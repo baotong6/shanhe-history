@@ -183,6 +183,78 @@
     "luoyang-protection": {
       "label": "洛阳市人大·汉魏故城保护管理条例",
       "url": "https://lysrd.henanrd.gov.cn/2019/01-10/173791.html"
+    },
+    "mobei-fangyu": {
+      "label": "《读史方舆纪要》卷51·郏县摩陂",
+      "url": "https://zh.wikisource.org/zh-hans/讀史方輿紀要/卷五十一"
+    },
+    "mobei-town": {
+      "label": "河南政务服务网·郏县长桥镇",
+      "url": "https://www.hnzwfw.gov.cn/410425105000/detail.html?region=410425105000"
+    },
+    "mobei-town-map": {
+      "label": "长桥镇（郏县）现代区域地图参照",
+      "url": "https://zh.wikipedia.org/wiki/长桥镇_(郏县)"
+    },
+    "jiangxia-wei-chgis": {
+      "label": "复旦历史地名查询·魏江夏郡",
+      "url": "https://tgaz.fudan.edu.cn/tgaz/placename/hvd_34524"
+    },
+    "jiangxia-alternative": {
+      "label": "《汉末至刘宋沙羡县治所考论》及历史地理讨论",
+      "url": "https://risd.ccnu.edu.cn/__local/0/8D/BB/3EABC7D98567BD87AEED1860669_16CD53A3_7109F.pdf"
+    },
+    "yinguan-chgis": {
+      "label": "复旦历史地名查询·阴馆县（西晋复置）",
+      "url": "https://tgaz.fudan.edu.cn/tgaz/placename/hvd_95545"
+    },
+    "loufan-chgis": {
+      "label": "复旦历史地名查询·楼烦县",
+      "url": "https://tgaz.fudan.edu.cn/tgaz/placename/hvd_95358"
+    },
+    "loufan-shanxi": {
+      "label": "《山西通志》卷53·楼烦史事",
+      "url": "https://zh.wikisource.org/zh-hans/山西通志_(四庫全書本)/卷053"
+    },
+    "chengshan-chronicle": {
+      "label": "山东地情档案·荣成市志·古代兵事纪略",
+      "url": "https://shandong-chorography.org/database/ba/section/3/article/711/"
+    },
+    "chengshan-coast": {
+      "label": "山东地情档案·荣成市志·海岸",
+      "url": "https://shandong-chorography.org/database/ca3/section/1/article/56/"
+    },
+    "luoyang-tingsong-fangyu": {
+      "label": "《读史方舆纪要》卷48·洛阳平望观",
+      "url": "https://zh.wikisource.org/wiki/讀史方輿紀要/卷四十八"
+    },
+    "luoyang-ritual-space": {
+      "label": "汉魏洛阳城的祭祀礼制建筑空间·河洛文化",
+      "url": "https://sites.lynu.edu.cn/hlwh/info/1023/1668.htm"
+    },
+    "weisu-research": {
+      "label": "洛阳西朱村曹魏大墓学术座谈·地望与圜丘遗址",
+      "url": "https://m.thepaper.cn/newsDetail_forward_3457632"
+    },
+    "xizhucun-excavation": {
+      "label": "洛阳市考古研究院·西朱村曹魏墓",
+      "url": "https://lykgyjy.cn/wenwubaohu/658.html"
+    },
+    "xizhucun-epigraphy": {
+      "label": "复旦大学出土文献与古文字研究中心·西朱村M1石楬研究",
+      "url": "https://www.fdgwz.org.cn/Web/Show/4294"
+    },
+    "chaoxian-chronicle": {
+      "label": "道光《巢县志》卷2·居巢地望与湖口",
+      "url": "https://zh.wikisource.org/zh-hans/道光巢县志/卷02"
+    },
+    "chencang-jintai-map": {
+      "label": "金台区现代区域坐标参照",
+      "url": "https://www.abcdtools.com/city-to-latlong/6097440"
+    },
+    "chencang-daijiawan-map": {
+      "label": "宝鸡戴家湾遗址·现代地名定位",
+      "url": "https://www.amap.com/place/B03950PDLT"
     }
   },
   "places": [
@@ -1462,25 +1534,59 @@
     },
     {
       "id": "sgz-site-mobei",
-      "name": "摩陂",
-      "kind": "历史地点（区域参照）",
+      "name": "摩陂／龙陂",
+      "kind": "历史地点区域参照",
       "aliases": [
         "龍陂",
-        "龙陂"
+        "龙陂",
+        "摩陂"
       ],
       "history": [
-        "曹叡青龙元年到摩陂，史书称因祥瑞改元。郏县候选坐标冲突，摩陂的具体位置仍需考证。"
+        "曹叡青龙元年到摩陂，史书称因祥瑞改元。郏县候选坐标冲突，摩陂的具体位置仍需考证。",
+        "《读史方舆纪要》记摩陂在郏县南、汝水支流汇集处；河南政务服务网介绍长桥镇有摩陂大营遗址，采用长桥镇地域点。郏县CHGIS坐标不一致，未采用；井址与古湖边界不明。"
       ],
       "references": [
         {
           "paragraphId": "sgz-v03-p0016",
           "locator": "幸摩陂觀龍"
+        },
+        {
+          "paragraphId": "sgz-v03-p0015",
+          "locator": "九月，行幸摩陂"
+        },
+        {
+          "source": "mobei-fangyu",
+          "locator": "郏县南故摩陂及曹叡两次临幸"
+        },
+        {
+          "source": "mobei-town",
+          "locator": "长桥镇摩陂大营遗址介绍"
+        },
+        {
+          "source": "mobei-town-map",
+          "locator": "长桥镇现代坐标参照"
         }
       ],
-      "modern": [],
-      "anchor": null,
+      "modern": [
+        {
+          "name": "河南郏县长桥镇区域",
+          "url": "https://www.hnzwfw.gov.cn/410425105000/detail.html?region=410425105000",
+          "lat": 33.94,
+          "lon": 113.35,
+          "note": "仅为所述历史地望的粗略区域点，非遗址确坐标"
+        }
+      ],
+      "anchor": {
+        "lat": 33.94,
+        "lon": 113.35,
+        "label": "史事区域参照（非事件确址）"
+      },
       "region": "中原",
-      "precision": "unknown"
+      "precision": "regional",
+      "valid": [
+        219,
+        280
+      ]
     },
     {
       "id": "sgz-site-zigui",
@@ -4850,6 +4956,922 @@
       ],
       "region": "中原",
       "precision": "regional"
+    },
+    {
+      "id": "sgz-v03-site-jiangxia-wei",
+      "name": "江夏郡（曹魏）",
+      "kind": "历史地点区域参照",
+      "aliases": [
+        "江夏",
+        "魏江夏郡",
+        "石陽相關區域"
+      ],
+      "history": [
+        "曹魏与孙吴分有江夏郡，文聘、胡质所守属魏；复旦历史地名条目据《三国郡县表附考证》指魏治石阳在今应城东南，另有今黄陂等地望解释，故只作魏江夏地区候选参照。",
+        "CHGIS 单条记录 江夏郡（208—250年）仅作古地望的区域参照，不等于事件地点或当年建置证明。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v03-p0002",
+          "locator": "孫權攻江夏郡，太守文聘堅守"
+        },
+        {
+          "paragraphId": "sgz-v03-p0035",
+          "locator": "朱然等二萬人圍江夏郡"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 江夏郡；核对 226 年史事与记录 34524"
+        },
+        {
+          "source": "jiangxia-wei-chgis",
+          "locator": "魏江夏石阳治所地望"
+        },
+        {
+          "source": "jiangxia-alternative",
+          "locator": "石阳、江夏郡治地望异说"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今湖北省应城市东南夹河口西南",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 30.77,
+          "lon": 113.6,
+          "note": "仅为所述历史地望的粗略区域点，非遗址确坐标"
+        }
+      ],
+      "anchor": {
+        "lat": 30.77,
+        "lon": 113.6,
+        "label": "史事区域参照（非事件确址）"
+      },
+      "region": "荆楚",
+      "precision": "regional",
+      "valid": [
+        208,
+        250
+      ]
+    },
+    {
+      "id": "sgz-v03-site-xunyang",
+      "name": "寻阳（汉魏旧县）",
+      "kind": "历史地点区域参照",
+      "aliases": [
+        "尋陽",
+        "寻阳县",
+        "尋陽縣",
+        "浔阳（旧县）"
+      ],
+      "history": [
+        "本纪记曹休在寻阳破吴别将。汉魏时期寻阳县与后世寻阳郡治及江西九江市范围不同，取武穴旧县候选区域。",
+        "CHGIS 单条记录 寻阳县（-202—333年）仅作古地望的区域参照，不等于事件地点或当年建置证明。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v03-p0003",
+          "locator": "曹休又破其別將於尋陽"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 寻阳县；核对 226 年史事与记录 41256"
+        }
+      ],
+      "modern": [
+        {
+          "name": "湖北武穴市东北太白湖西侧",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 29.91,
+          "lon": 115.7,
+          "note": "仅为所述历史地望的粗略区域点，非遗址确坐标"
+        }
+      ],
+      "anchor": {
+        "lat": 29.91,
+        "lon": 115.7,
+        "label": "史事区域参照（非事件确址）"
+      },
+      "region": "荆楚",
+      "precision": "regional",
+      "valid": [
+        -202,
+        333
+      ]
+    },
+    {
+      "id": "sgz-v03-site-tianshui",
+      "name": "天水郡（曹魏）",
+      "kind": "历史地点区域参照",
+      "aliases": [
+        "天水",
+        "天水郡"
+      ],
+      "history": [
+        "东汉汉阳郡在曹魏恢复天水郡名称；不能将此前汉阳郡记录改名，也非现代天水市中心。",
+        "CHGIS 单条记录 天水郡（224—268年）仅作古地望的区域参照，不等于事件地点或当年建置证明。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v03-p0006",
+          "locator": "天水、南安、安定三郡吏民叛應亮"
+        },
+        {
+          "paragraphId": "sgz-v03-p0013",
+          "locator": "諸葛亮寇天水"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 天水郡；核对 231 年史事与记录 211776"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今甘肃省甘谷县东",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 34.74,
+          "lon": 105.45,
+          "note": "仅为所述历史地望的粗略区域点，非遗址确坐标"
+        }
+      ],
+      "anchor": {
+        "lat": 34.74,
+        "lon": 105.45,
+        "label": "史事区域参照（非事件确址）"
+      },
+      "region": "关陇",
+      "precision": "regional",
+      "valid": [
+        224,
+        268
+      ]
+    },
+    {
+      "id": "sgz-v03-site-xincheng-jun",
+      "name": "新城郡（曹魏）",
+      "kind": "历史地点区域参照",
+      "aliases": [
+        "新城郡",
+        "新城"
+      ],
+      "history": [
+        "曹魏新城郡郡治在今房县相关区域。孟达攻防的具体城址已有上庸相关区域索引，不以郡治替代。",
+        "CHGIS 单条记录 新城郡（220—489年）仅作古地望的区域参照，不等于事件地点或当年建置证明。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v03-p0004",
+          "locator": "新城太守孟達反"
+        },
+        {
+          "paragraphId": "sgz-v03-p0005",
+          "locator": "分新城之上庸、武陵、巫縣爲上庸郡"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 新城郡；核对 228 年史事与记录 34546"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今湖北省房县",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 32.06,
+          "lon": 110.73,
+          "note": "仅为所述历史地望的粗略区域点，非遗址确坐标"
+        }
+      ],
+      "anchor": {
+        "lat": 32.06,
+        "lon": 110.73,
+        "label": "史事区域参照（非事件确址）"
+      },
+      "region": "荆楚",
+      "precision": "regional",
+      "valid": [
+        220,
+        489
+      ]
+    },
+    {
+      "id": "sgz-v03-site-xi-jun",
+      "name": "锡郡（曹魏）",
+      "kind": "历史地点区域参照",
+      "aliases": [
+        "錫郡",
+        "锡县",
+        "錫縣"
+      ],
+      "history": [
+        "太和二年分置锡郡，景初元年省郡；数据库记年界至236，原文记237，不擅改正文。",
+        "CHGIS 单条记录 锡郡（228—236年）仅作古地望的区域参照，不等于事件地点或当年建置证明。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v03-p0005",
+          "locator": "錫縣爲錫郡"
+        },
+        {
+          "paragraphId": "sgz-v03-p0033",
+          "locator": "省錫郡，以錫縣屬魏興郡"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 锡郡；核对 228 年史事与记录 71195"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今陕西白河县东、汉水南",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 32.81,
+          "lon": 110.13,
+          "note": "仅为所述历史地望的粗略区域点，非遗址确坐标"
+        }
+      ],
+      "anchor": {
+        "lat": 32.81,
+        "lon": 110.13,
+        "label": "史事区域参照（非事件确址）"
+      },
+      "region": "荆楚",
+      "precision": "regional",
+      "valid": [
+        228,
+        237
+      ]
+    },
+    {
+      "id": "sgz-v03-site-yinguan",
+      "name": "阴馆（旧县地域）",
+      "kind": "历史地点区域参照",
+      "aliases": [
+        "陰館",
+        "阴馆县",
+        "陰館縣"
+      ],
+      "history": [
+        "CHGIS东汉县记录止于212年，复旦条目西晋265年复置且仍治夏关城；233年本纪是旧地名屯军证据，不宣称此时正式县制存在。",
+        "CHGIS 单条记录 阴馆县（23—212年）仅作古地望的区域参照，不等于事件地点或当年建置证明。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v03-p0017",
+          "locator": "軌以進軍屯陰館"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 阴馆县；核对 233 年史事与记录 95544（前代旧地名；不代表该年仍设县）"
+        },
+        {
+          "source": "yinguan-chgis",
+          "locator": "复置阴馆故治及迁治说明"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今山西朔州市朔城区滋润乡夏关城村",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 39.24,
+          "lon": 112.73,
+          "note": "仅为所述历史地望的粗略区域点，非遗址确坐标"
+        }
+      ],
+      "anchor": {
+        "lat": 39.24,
+        "lon": 112.73,
+        "label": "史事区域参照（非事件确址）"
+      },
+      "region": "河北与河东",
+      "precision": "regional",
+      "valid": [
+        233,
+        233
+      ]
+    },
+    {
+      "id": "sgz-v03-site-loufan",
+      "name": "楼烦（雁门旧县地域）",
+      "kind": "历史地点区域参照",
+      "aliases": [
+        "樓煩",
+        "楼烦县",
+        "樓煩縣"
+      ],
+      "history": [
+        "CHGIS早期楼烦县记录止于212年，旧地名仍见233年史事；《山西通志》将此战联系宁武、阳方口一带；采用雁门旧县苗庄候选区域，不用今太原市楼烦县城。",
+        "CHGIS 单条记录 楼烦县（-201—212年）仅作古地望的区域参照，不等于事件地点或当年建置证明。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v03-p0017",
+          "locator": "戰於樓煩，二將敗沒"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 楼烦县；核对 233 年史事与记录 95358（前代旧地名；不代表该年仍设县）"
+        },
+        {
+          "source": "loufan-chgis",
+          "locator": "汉代楼烦县旧治"
+        },
+        {
+          "source": "loufan-shanxi",
+          "locator": "233年史事地望解释"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今山西宁武县苗庄村东北约300米",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 38.93,
+          "lon": 112.23,
+          "note": "仅为所述历史地望的粗略区域点，非遗址确坐标"
+        }
+      ],
+      "anchor": {
+        "lat": 38.93,
+        "lon": 112.23,
+        "label": "史事区域参照（非事件确址）"
+      },
+      "region": "河北与河东",
+      "precision": "regional",
+      "valid": [
+        233,
+        233
+      ]
+    },
+    {
+      "id": "sgz-v03-site-chengshan",
+      "name": "成山",
+      "kind": "历史地点区域参照",
+      "aliases": [
+        "成山角",
+        "成山头",
+        "成山頭"
+      ],
+      "history": [
+        "《荣成市志》联系田豫、周贺史事与成山角，采用方志所给海岸岬角区域坐标，不能认作海战精准位置。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v03-p0015",
+          "locator": "討吴將周賀於成山"
+        },
+        {
+          "source": "chengshan-chronicle",
+          "locator": "古代兵事成山角"
+        },
+        {
+          "source": "chengshan-coast",
+          "locator": "成山角北纬37度23分、东经122度42分"
+        }
+      ],
+      "modern": [
+        {
+          "name": "山东荣成成山角",
+          "url": "https://shandong-chorography.org/database/ca3/section/1/article/56/",
+          "lat": 37.38,
+          "lon": 122.7,
+          "note": "仅为所述历史地望的粗略区域点，非遗址确坐标"
+        }
+      ],
+      "anchor": {
+        "lat": 37.38,
+        "lon": 122.7,
+        "label": "史事区域参照（非事件确址）"
+      },
+      "region": "山东",
+      "precision": "regional",
+      "valid": [
+        232,
+        232
+      ]
+    },
+    {
+      "id": "sgz-v03-site-shouguang",
+      "name": "寿光县（汉魏）",
+      "kind": "历史地点区域参照",
+      "aliases": [
+        "壽光縣",
+        "寿光",
+        "壽光"
+      ],
+      "history": [
+        "235年本纪记陨石于寿光县，仅定位县域，不把县治当陨石落点。",
+        "CHGIS 单条记录 寿光县（107—419年）仅作古地望的区域参照，不等于事件地点或当年建置证明。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v03-p0026",
+          "locator": "隕石于壽光縣"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 寿光县；核对 235 年史事与记录 85268"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今山东寿光县东北牟城村",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 36.92,
+          "lon": 118.86,
+          "note": "仅为所述历史地望的粗略区域点，非遗址确坐标"
+        }
+      ],
+      "anchor": {
+        "lat": 36.92,
+        "lon": 118.86,
+        "label": "史事区域参照（非事件确址）"
+      },
+      "region": "山东",
+      "precision": "regional",
+      "valid": [
+        107,
+        419
+      ]
+    },
+    {
+      "id": "sgz-v03-site-shanchi",
+      "name": "山茌县",
+      "kind": "历史地点区域参照",
+      "aliases": [
+        "山茌",
+        "山茌縣"
+      ],
+      "history": [
+        "山茌县报告祥瑞是改历的叙事背景，不是颁布新历地点或曹叡亲临地点。",
+        "CHGIS 单条记录 山茌县（232—422年）仅作古地望的区域参照，不等于事件地点或当年建置证明。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v03-p0032",
+          "locator": "山茌縣言黃龍見"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 山茌县；核对 237 年史事与记录 45128"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今山东长清县东南张夏镇",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 36.46,
+          "lon": 116.89,
+          "note": "仅为所述历史地望的粗略区域点，非遗址确坐标"
+        }
+      ],
+      "anchor": {
+        "lat": 36.46,
+        "lon": 116.89,
+        "label": "史事区域参照（非事件确址）"
+      },
+      "region": "山东",
+      "precision": "regional",
+      "valid": [
+        232,
+        422
+      ]
+    },
+    {
+      "id": "sgz-v03-site-luoyang-temple",
+      "name": "洛阳宗庙（曹魏）",
+      "kind": "历史地点区域参照",
+      "aliases": [
+        "洛陽宗廟",
+        "洛阳宗庙",
+        "太祖庙庭",
+        "太祖廟庭",
+        "宗廟門外"
+      ],
+      "history": [
+        "本纪明记太和三年洛阳宗庙成，太和元年初营及后刻《典论》为同一礼制区域线索；沿用洛阳故城区域，具体庙址待专题研究。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v03-p0010",
+          "locator": "洛陽宗廟未成"
+        },
+        {
+          "paragraphId": "sgz-v03-p0004",
+          "locator": "初營宗廟"
+        },
+        {
+          "paragraphId": "sgz-v03-p0012",
+          "locator": "以文帝《典論》刻石"
+        },
+        {
+          "paragraphId": "sgz-v03-p0016",
+          "locator": "於太祖廟庭"
+        }
+      ],
+      "modern": [
+        {
+          "name": "汉魏洛阳故城区域",
+          "url": "https://lysrd.henanrd.gov.cn/2019/01-10/173791.html",
+          "lat": 34.72,
+          "lon": 112.62,
+          "note": "仅为所述历史地望的粗略区域点，非遗址确坐标"
+        }
+      ],
+      "anchor": {
+        "lat": 34.72,
+        "lon": 112.62,
+        "label": "史事区域参照（非事件确址）"
+      },
+      "region": "中原",
+      "precision": "regional",
+      "valid": [
+        227,
+        280
+      ]
+    },
+    {
+      "id": "sgz-v03-site-tingsong",
+      "name": "平望观／听讼观",
+      "kind": "历史地点区域参照",
+      "aliases": [
+        "平望觀",
+        "平望观",
+        "聽訟觀",
+        "听讼观"
+      ],
+      "history": [
+        "《读史方舆纪要》联系洛阳华林园平望观与听讼观；该书改名年次作太和四年，本纪作三年，保留本纪纪年；使用故城区域点。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v03-p0009",
+          "locator": "改平望觀曰聽訟觀"
+        },
+        {
+          "source": "luoyang-tingsong-fangyu",
+          "locator": "平望观地望及改名记载"
+        },
+        {
+          "paragraphId": "sgz-v03-p0009",
+          "locator": "每斷大獄，常幸觀臨聽之"
+        }
+      ],
+      "modern": [
+        {
+          "name": "汉魏洛阳故城区域",
+          "url": "https://lysrd.henanrd.gov.cn/2019/01-10/173791.html",
+          "lat": 34.72,
+          "lon": 112.62,
+          "note": "仅为所述历史地望的粗略区域点，非遗址确坐标"
+        }
+      ],
+      "anchor": {
+        "lat": 34.72,
+        "lon": 112.62,
+        "label": "史事区域参照（非事件确址）"
+      },
+      "region": "中原",
+      "precision": "regional",
+      "valid": [
+        227,
+        280
+      ]
+    },
+    {
+      "id": "sgz-v03-site-chonghua",
+      "name": "崇华殿／九龙殿",
+      "kind": "历史地点区域参照",
+      "aliases": [
+        "崇華殿",
+        "崇华殿",
+        "九龍殿",
+        "九龙殿"
+      ],
+      "history": [
+        "青龙二年、三年均发生火灾，三年明载洛阳崇华殿并改名九龙殿，沿用洛阳故城区域中心而非殿址。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v03-p0021",
+          "locator": "崇華殿災"
+        },
+        {
+          "paragraphId": "sgz-v03-p0028",
+          "locator": "洛陽崇華殿災"
+        },
+        {
+          "paragraphId": "sgz-v03-p0028",
+          "locator": "改名九龍殿"
+        }
+      ],
+      "modern": [
+        {
+          "name": "汉魏洛阳故城区域",
+          "url": "https://lysrd.henanrd.gov.cn/2019/01-10/173791.html",
+          "lat": 34.72,
+          "lon": 112.62,
+          "note": "仅为所述历史地望的粗略区域点，非遗址确坐标"
+        }
+      ],
+      "anchor": {
+        "lat": 34.72,
+        "lon": 112.62,
+        "label": "史事区域参照（非事件确址）"
+      },
+      "region": "中原",
+      "precision": "regional",
+      "valid": [
+        227,
+        280
+      ]
+    },
+    {
+      "id": "sgz-v03-site-chencang-lower",
+      "name": "陈仓城（曹魏下城）",
+      "kind": "历史地点区域参照",
+      "aliases": [
+        "陳倉",
+        "陈仓城",
+        "陈仓下城"
+      ],
+      "history": [
+        "宝鸡市文物局考古介绍区分秦汉陈仓上城与曹魏郝昭所筑下城，戴家湾发掘区在下城南。CHGIS县治坐标冲突，采用金台区现代区域参照，仅标示宝鸡戴家湾相关城市范围，不标为上城或遗址坐标。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v03-p0006",
+          "locator": "諸葛亮圍陳倉"
+        },
+        {
+          "source": "chencang-excavation",
+          "locator": "戴家湾考古与陈仓上下城"
+        },
+        {
+          "source": "chencang-daijiawan-map",
+          "locator": "戴家湾遗址今属金台区"
+        },
+        {
+          "source": "chencang-jintai-map",
+          "locator": "金台区现代区域坐标"
+        }
+      ],
+      "modern": [
+        {
+          "name": "宝鸡金台区戴家湾相关城市区域",
+          "url": "https://www.amap.com/place/B03950PDLT",
+          "lat": 34.4,
+          "lon": 107.23,
+          "note": "仅为所述历史地望的粗略区域点，非遗址确坐标"
+        }
+      ],
+      "anchor": {
+        "lat": 34.4,
+        "lon": 107.23,
+        "label": "史事区域参照（非事件确址）"
+      },
+      "region": "关陇",
+      "precision": "regional",
+      "valid": [
+        228,
+        228
+      ]
+    },
+    {
+      "id": "sgz-v03-site-weisu",
+      "name": "委粟山圜丘",
+      "kind": "历史地点区域参照",
+      "aliases": [
+        "委粟山",
+        "圜丘",
+        "禹宿谷堆"
+      ],
+      "history": [
+        "学术研究与洛阳市考古研究院资料将圜丘相关遗址联系万安山北麓禹宿谷堆。西朱村M1坐标及其西约2.5公里的关系推算粗略区域参照，非实测圜丘中心。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v03-p0036",
+          "locator": "營洛陽南委粟山爲圜丘"
+        },
+        {
+          "source": "luoyang-ritual-space",
+          "locator": "委粟山圜丘地望及踏查"
+        },
+        {
+          "source": "weisu-research",
+          "locator": "M1坐标与圜丘相对位置"
+        },
+        {
+          "source": "xizhucun-excavation",
+          "locator": "圜丘与曹魏墓位置关系"
+        }
+      ],
+      "modern": [
+        {
+          "name": "万安山北麓禹宿谷堆相关区域",
+          "url": "https://sites.lynu.edu.cn/hlwh/info/1023/1668.htm",
+          "lat": 34.54,
+          "lon": 112.61,
+          "note": "仅为所述历史地望的粗略区域点，非遗址确坐标"
+        }
+      ],
+      "anchor": {
+        "lat": 34.54,
+        "lon": 112.61,
+        "label": "史事区域参照（非事件确址）"
+      },
+      "region": "中原",
+      "precision": "regional",
+      "valid": [
+        237,
+        280
+      ]
+    },
+    {
+      "id": "sgz-v03-site-nanan",
+      "name": "南安郡（陇右）",
+      "kind": "待考历史地点",
+      "aliases": [
+        "南安",
+        "南安郡"
+      ],
+      "history": [
+        "CHGIS南安郡记录止于213年，与228年原文存在时段缺口，暂不使用坐标。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v03-p0006",
+          "locator": "天水、南安、安定三郡吏民叛應亮"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "region": "关陇",
+      "precision": "unknown"
+    },
+    {
+      "id": "sgz-v03-site-juchao-lake",
+      "name": "居巢湖口",
+      "kind": "待考历史地点",
+      "aliases": [
+        "居巢湖口",
+        "巢湖湖口"
+      ],
+      "history": [
+        "本纪记孙权入居巢湖口，《巢县志》涉及巢湖与湖口地望；水域历史变化，具体湖口定位未核，不套用居巢旧县治。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v03-p0023",
+          "locator": "孫權入居巢湖口"
+        },
+        {
+          "source": "chaoxian-chronicle",
+          "locator": "湖口及吴孙权北征叙述"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "region": "江淮与江东",
+      "precision": "unknown"
+    },
+    {
+      "id": "sgz-v03-site-liaodong",
+      "name": "辽东（曹魏及燕）",
+      "kind": "待考历史地点",
+      "aliases": [
+        "遼東",
+        "辽东郡",
+        "遼東郡"
+      ],
+      "history": [
+        "私用CHGIS数据未检得适用记录；辽东郡、南界及襄平并非完全重合，郡域事件不直接使用襄平城点。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v03-p0006",
+          "locator": "遂以淵領遼東太守"
+        },
+        {
+          "paragraphId": "sgz-v03-p0035",
+          "locator": "遂自立爲燕王"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "region": "辽东",
+      "precision": "unknown"
+    },
+    {
+      "id": "sgz-v03-site-liaodong-south",
+      "name": "辽东南界",
+      "kind": "待考历史地点",
+      "aliases": [
+        "遼東南界"
+      ],
+      "history": [
+        "本纪记毌丘俭屯辽东南界；边界与具体驻军地点待考。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v03-p0035",
+          "locator": "屯遼東南界"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "region": "辽东",
+      "precision": "unknown"
+    },
+    {
+      "id": "sgz-v03-site-chaoyang-ling",
+      "name": "朝阳陵",
+      "kind": "待考历史地点",
+      "aliases": [
+        "朝陽陵"
+      ],
+      "history": [
+        "甄后改葬之陵；具体地望、候选考证待后续专题处理。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v03-p0012",
+          "locator": "改葬文昭甄后于朝陽陵"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "region": "中原",
+      "precision": "unknown"
+    },
+    {
+      "id": "sgz-v03-site-minling",
+      "name": "愍陵",
+      "kind": "待考历史地点",
+      "aliases": [
+        "悼毛后愍陵"
+      ],
+      "history": [
+        "毛后愍陵位置待核，不以洛阳宫代替。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v03-p0036",
+          "locator": "葬悼毛后于愍陵"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "region": "中原",
+      "precision": "unknown"
+    },
+    {
+      "id": "sgz-v03-site-gaoping-ling",
+      "name": "高平陵",
+      "kind": "待考历史地点",
+      "aliases": [
+        "魏明帝高平陵"
+      ],
+      "history": [
+        "西朱村曹魏皇室墓葬与明帝陵区的关联有研究，但无已验证的陵墓确坐标，暂保留待考，勿与已确认曹操高陵相混。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v03-p0043",
+          "locator": "癸丑，葬高平陵"
+        },
+        {
+          "source": "xizhucun-excavation",
+          "locator": "西朱村曹魏墓考古"
+        },
+        {
+          "source": "xizhucun-epigraphy",
+          "locator": "高平陵及墓主推测"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "region": "中原",
+      "precision": "unknown"
+    },
+    {
+      "id": "sgz-v03-site-chongwen",
+      "name": "崇文观",
+      "kind": "待考历史地点",
+      "aliases": [
+        "崇文觀"
+      ],
+      "history": [
+        "本纪未交代具体地点；不从曹叡此前在许昌推断观址。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v03-p0029",
+          "locator": "置崇文觀"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "region": "中原",
+      "precision": "unknown"
     }
   ],
   "cases": [
@@ -5349,7 +6371,8 @@
     {
       "eventId": "sgz-cao-rui-mobei-233",
       "placeId": "sgz-site-mobei",
-      "role": "实际地点待定位"
+      "role": "明确到达，非观龙井址",
+      "map": true
     },
     {
       "eventId": "sgz-wu-ban-feng-xi-zigui-221",
@@ -5935,7 +6958,7 @@
     {
       "eventId": "sgz-cao-cao-mobei-219",
       "placeId": "sgz-site-mobei",
-      "role": "驻军地点待考",
+      "role": "曹操所驻摩陂区域，不是军营确址",
       "map": true
     },
     {
@@ -6138,6 +7161,282 @@
       "eventId": "sgz-cao-pi-guard-guangling",
       "placeId": "sgz-v02-site-xu-county",
       "role": "八月经行徐县的推定区域，不是十月观兵地点"
+    },
+    {
+      "eventId": "sgz-wen-pin-jiangxia-226",
+      "placeId": "sgz-v03-site-jiangxia-wei",
+      "role": "魏江夏郡争议区域，非文聘守城确址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-xun-yu-jiangxia-226",
+      "placeId": "sgz-v03-site-jiangxia-wei",
+      "role": "荀禹所至魏江夏郡区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-hu-zhi-jiangxia-237",
+      "placeId": "sgz-v03-site-jiangxia-wei",
+      "role": "魏江夏郡范围，非237年围城确址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-jiangxia-southern-commandery-227",
+      "placeId": "sgz-v03-site-jiangxia-wei",
+      "role": "分置都尉所辖郡"
+    },
+    {
+      "eventId": "sgz-cao-xiu-xunyang-226",
+      "placeId": "sgz-v03-site-xunyang",
+      "role": "汉魏寻阳县区域，非确切战场",
+      "map": true
+    },
+    {
+      "eventId": "sgz-qu-ying-xiping-227",
+      "placeId": "sgz-v01-site-xiping-jun",
+      "role": "西平郡域，未明两个县官的遇害地",
+      "map": true
+    },
+    {
+      "eventId": "sgz-zhuge-tianshui-231",
+      "placeId": "sgz-v03-site-tianshui",
+      "role": "天水郡域，未确定具体交战地点",
+      "map": true
+    },
+    {
+      "eventId": "sgz-zhuge-three-commandery-228",
+      "placeId": "sgz-v03-site-tianshui",
+      "role": "响应北伐的郡域之一"
+    },
+    {
+      "eventId": "sgz-zhuge-three-commandery-228",
+      "placeId": "sgz-v01-site-anding-jun",
+      "role": "响应北伐的郡域之一"
+    },
+    {
+      "eventId": "meng-da-contact",
+      "placeId": "sgz-v03-site-xincheng-jun",
+      "role": "孟达官职辖区，非联络确址"
+    },
+    {
+      "eventId": "sima-yi-meng-da",
+      "placeId": "sgz-v03-site-xincheng-jun",
+      "role": "所讨新城郡，实际围城确址另考"
+    },
+    {
+      "eventId": "sgz-shangyong-xi-commandery-228",
+      "placeId": "sgz-v03-site-xincheng-jun",
+      "role": "行政分置的原郡"
+    },
+    {
+      "eventId": "sgz-shangyong-xi-commandery-228",
+      "placeId": "sgz-v03-site-xi-jun",
+      "role": "新置辖区"
+    },
+    {
+      "eventId": "sgz-shangyong-restored-237",
+      "placeId": "sgz-v03-site-xi-jun",
+      "role": "被省辖区"
+    },
+    {
+      "eventId": "sgz-cao-rui-mobei-232",
+      "placeId": "sgz-site-mobei",
+      "role": "明确到达，长桥镇地域参照",
+      "map": true
+    },
+    {
+      "eventId": "sgz-bi-gui-yinguan-233",
+      "placeId": "sgz-v03-site-yinguan",
+      "role": "旧县地望区域，军营确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-su-shang-loufan-233",
+      "placeId": "sgz-v03-site-loufan",
+      "role": "雁门旧县区域，非精确战场",
+      "map": true
+    },
+    {
+      "eventId": "sgz-hu-zun-anding-233",
+      "placeId": "sgz-v01-site-anding-jun",
+      "role": "安定郡保塞部众所在区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-sima-yi-henei-239",
+      "placeId": "sgz-v01-site-henei",
+      "role": "河内郡域，非具体驿站",
+      "map": true
+    },
+    {
+      "eventId": "sgz-tian-yu-chengshan-232",
+      "placeId": "sgz-v03-site-chengshan",
+      "role": "成山角区域，非战船具体位置",
+      "map": true
+    },
+    {
+      "eventId": "sgz-shouguang-meteorite-235",
+      "placeId": "sgz-v03-site-shouguang",
+      "role": "历史寿光县范围，非陨石落点",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-rui-calendar-237",
+      "placeId": "sgz-v03-site-shanchi",
+      "role": "祥瑞报告来源地，非改历仪式现场"
+    },
+    {
+      "eventId": "sgz-bian-gaoling-burial-230",
+      "placeId": "sgz-v01-site-gaoling",
+      "role": "卞后祔葬区域，沿用曹操高陵遗址考证",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-rui-temple-start-227",
+      "placeId": "sgz-v03-site-luoyang-temple",
+      "role": "洛阳故城城市级区域参照，非独立建筑址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-han-ji-temple-arrives-229",
+      "placeId": "sgz-v03-site-luoyang-temple",
+      "role": "洛阳故城城市级区域参照，非独立建筑址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-pi-dianlun-stele-230",
+      "placeId": "sgz-v03-site-luoyang-temple",
+      "role": "洛阳故城城市级区域参照，非独立建筑址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-rui-merit-temple-233",
+      "placeId": "sgz-v03-site-luoyang-temple",
+      "role": "洛阳故城城市级区域参照，非独立建筑址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-rui-tingsong-229",
+      "placeId": "sgz-v03-site-tingsong",
+      "role": "洛阳故城城市级区域参照，非独立建筑址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-chonghua-fire-234",
+      "placeId": "sgz-v03-site-chonghua",
+      "role": "洛阳故城城市级区域参照，非独立建筑址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-chonghua-fire-235",
+      "placeId": "sgz-v03-site-chonghua",
+      "role": "洛阳故城城市级区域参照，非独立建筑址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-jiulong-rebuild-235",
+      "placeId": "sgz-v03-site-chonghua",
+      "role": "洛阳故城城市级区域参照，非独立建筑址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-zhuge-chencang",
+      "placeId": "sgz-v03-site-chencang-lower",
+      "role": "曹魏陈仓下城城市区域，非具体城垣位置",
+      "map": true
+    },
+    {
+      "eventId": "sgz-weisu-altar-built-237",
+      "placeId": "sgz-v03-site-weisu",
+      "role": "圜丘相关区域（约略推算）",
+      "map": true
+    },
+    {
+      "eventId": "sgz-weisu-sacrifice-237",
+      "placeId": "sgz-v03-site-weisu",
+      "role": "圜丘相关区域，未确认曹叡本人在场",
+      "map": true
+    },
+    {
+      "eventId": "sgz-zhuge-three-commandery-228",
+      "placeId": "sgz-v03-site-nanan",
+      "role": "响应北伐郡域之一"
+    },
+    {
+      "eventId": "sgz-sun-quan-juchao-234",
+      "placeId": "sgz-v03-site-juchao-lake",
+      "role": "实际到达湖口，坐标待考"
+    },
+    {
+      "eventId": "sgz-gongsun-yuan-seizes-228",
+      "placeId": "sgz-v03-site-liaodong",
+      "role": "夺位区域"
+    },
+    {
+      "eventId": "sgz-gongsun-yuan-wu-envoys-233",
+      "placeId": "sgz-v03-site-liaodong",
+      "role": "背景区域"
+    },
+    {
+      "eventId": "sgz-guanqiu-jian-liaodong-237",
+      "placeId": "sgz-v03-site-liaodong",
+      "role": "边界屯军相关区域"
+    },
+    {
+      "eventId": "sgz-wuhuan-submission-237",
+      "placeId": "sgz-v03-site-liaodong",
+      "role": "迁出区域"
+    },
+    {
+      "eventId": "sgz-cao-rui-liaodong-pardon-237",
+      "placeId": "sgz-v03-site-liaodong",
+      "role": "赦令所及区域"
+    },
+    {
+      "eventId": "sgz-gongsun-yuan-yan-237",
+      "placeId": "sgz-v03-site-liaodong",
+      "role": "自立区域"
+    },
+    {
+      "eventId": "sgz-sima-yi-liaodong-order-238",
+      "placeId": "sgz-v03-site-liaodong",
+      "role": "奉命征讨目标"
+    },
+    {
+      "eventId": "sgz-guanqiu-jian-liaodong-237",
+      "placeId": "sgz-v03-site-liaodong-south",
+      "role": "屯军地名"
+    },
+    {
+      "eventId": "sgz-zhen-chaoyang-burial-230",
+      "placeId": "sgz-v03-site-chaoyang-ling",
+      "role": "改葬地"
+    },
+    {
+      "eventId": "sgz-mao-minling-burial-237",
+      "placeId": "sgz-v03-site-minling",
+      "role": "安葬地"
+    },
+    {
+      "eventId": "sgz-cao-rui-gaoping-burial-239",
+      "placeId": "sgz-v03-site-gaoping-ling",
+      "role": "安葬地"
+    },
+    {
+      "eventId": "sgz-chongwen-academy-236",
+      "placeId": "sgz-v03-site-chongwen",
+      "role": "设馆地"
+    },
+    {
+      "eventId": "sgz-guo-shouyang-burial-235",
+      "placeId": "sgz-v02-site-shouyang",
+      "role": "首阳陵涧西相关区域，尚无坐标"
+    },
+    {
+      "eventId": "sgz-cao-rui-tingsong-hearings",
+      "placeId": "sgz-v03-site-tingsong",
+      "role": "亲临听讼地点的洛阳故城区域",
+      "map": true
     }
   ],
   "lexicon": [
@@ -6352,6 +7651,22 @@
     "邳水",
     "赤石城",
     "太平谷",
-    "沙羡"
+    "沙羡",
+    "江夏郡",
+    "尋陽",
+    "天水郡",
+    "陰館",
+    "樓煩",
+    "成山",
+    "寿光",
+    "山茌",
+    "委粟山",
+    "圜丘",
+    "朝陽陵",
+    "愍陵",
+    "高平陵",
+    "居巢湖口",
+    "聽訟觀",
+    "崇華殿"
   ]
 }

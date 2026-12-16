@@ -1,14 +1,6 @@
 {
   "biographies": [
     {
-      "id": "sgz-b03-01",
-      "personId": "p-0124",
-      "name": "曹叡",
-      "volume": 3,
-      "sectionId": "sgz-v03-s00",
-      "status": "已有部分段落事件"
-    },
-    {
       "id": "sgz-b04-01",
       "personId": "p-0140",
       "name": "曹芳",
@@ -3825,30 +3817,6 @@
       "locations": []
     },
     {
-      "id": "sgz-zhuge-chencang",
-      "title": "诸葛亮由散关围陈仓",
-      "locations": [
-        {
-          "name": "散关",
-          "role": "途经",
-          "placeId": null,
-          "precision": "unknown"
-        },
-        {
-          "name": "陈仓",
-          "role": "现场",
-          "placeId": null,
-          "precision": "unknown"
-        },
-        {
-          "name": "汉中",
-          "role": "到达",
-          "placeId": "hanzhong",
-          "precision": "historical-region"
-        }
-      ]
-    },
-    {
       "id": "sgz-zhuge-burial-instructions",
       "title": "诸葛亮遗命葬于定军山",
       "locations": [
@@ -4656,18 +4624,6 @@
       "locations": [
         {
           "name": "召陵",
-          "role": "现场",
-          "placeId": null,
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
-      "id": "sgz-cao-rui-mobei-233",
-      "title": "曹叡到摩陂观龙并改元",
-      "locations": [
-        {
-          "name": "摩陂",
           "role": "现场",
           "placeId": null,
           "precision": "unknown"
@@ -5565,18 +5521,6 @@
       "locations": []
     },
     {
-      "id": "sgz-cao-cao-mobei-219",
-      "title": "曹操驻摩陂",
-      "locations": [
-        {
-          "name": "摩陂",
-          "role": "现场",
-          "placeId": null,
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
       "id": "sgz-cao-teng-feng-feiting",
       "title": "曹腾受封费亭侯",
       "locations": [
@@ -6345,6 +6289,1135 @@
       "id": "sgz-cao-pi-royal-rank-rule-222",
       "title": "魏廷规定诸王庶子封爵等级",
       "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-childhood",
+      "title": "曹叡幼年常在曹操左右",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-qi-221",
+      "title": "曹叡受封齐公",
+      "locations": [
+        {
+          "name": "齊",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-rui-crown-prince-226",
+      "title": "曹丕病重立曹叡为太子",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-dowagers-226",
+      "title": "曹叡尊卞后、郭后为太皇太后、皇太后",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-zhen-posthumous",
+      "title": "曹叡追谥生母为文昭皇后",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-brother-yangping-226",
+      "title": "曹蕤受封阳平王",
+      "locations": [
+        {
+          "name": "陽平",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-jiong-qinghe",
+      "title": "曹冏受封清河王",
+      "locations": [
+        {
+          "name": "清河",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-jiong-dies-226",
+      "title": "清河王曹冏去世",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-offices-226",
+      "title": "曹叡调整三公及诸大将军官职",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-ancestral-rites-227",
+      "title": "曹叡郊祀曹操、明堂宗祀曹丕",
+      "locations": [
+        {
+          "name": "郊壇",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "明堂",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-jiangxia-southern-commandery-227",
+      "title": "魏置江夏南部都尉",
+      "locations": [
+        {
+          "name": "江夏南部",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-rui-jitian-227",
+      "title": "曹叡亲耕藉田",
+      "locations": [
+        {
+          "name": "藉田",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-rui-sun-rite-227",
+      "title": "曹叡东郊行朝日礼",
+      "locations": [
+        {
+          "name": "東郊",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-rui-wuzhu-227",
+      "title": "魏恢复行用五铢钱",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-moon-rite-227",
+      "title": "曹叡西郊行夕月礼",
+      "locations": [
+        {
+          "name": "西郊",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-rui-review-east-227",
+      "title": "曹叡在东郊治兵",
+      "locations": [
+        {
+          "name": "東郊",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-yanqi-prince-227",
+      "title": "焉耆王遣子入侍魏廷",
+      "locations": [
+        {
+          "name": "焉耆",
+          "role": "出发",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-rui-mao-empress-227",
+      "title": "曹叡立毛氏为皇后",
+      "locations": []
+    },
+    {
+      "id": "sgz-mao-jia-marquis-227",
+      "title": "毛嘉受封列侯",
+      "locations": []
+    },
+    {
+      "id": "sgz-shangyong-xi-commandery-228",
+      "title": "魏分新城郡置上庸郡、锡郡",
+      "locations": [
+        {
+          "name": "新城",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "上庸",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "武陵",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "巫縣",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "錫縣",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-zhuge-three-commandery-228",
+      "title": "诸葛亮北伐，天水南安安定响应",
+      "locations": [
+        {
+          "name": "天水",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "南安",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "安定",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "關右",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-rui-confucian-scholar-228",
+      "title": "曹叡下诏选博士、郡国贡士重经学",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-mu-fanyang-228",
+      "title": "曹穆受封繁阳王",
+      "locations": [
+        {
+          "name": "繁陽",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-xiu-dies-228",
+      "title": "大司马曹休去世",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-select-generals-228",
+      "title": "曹叡令公卿近臣荐举良将",
+      "locations": []
+    },
+    {
+      "id": "sgz-wang-lang-dies-228",
+      "title": "司徒王朗去世",
+      "locations": []
+    },
+    {
+      "id": "sgz-gongsun-yuan-seizes-228",
+      "title": "公孙渊夺公孙恭辽东太守之位",
+      "locations": [
+        {
+          "name": "遼東",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-li-dies-229",
+      "title": "元城王曹礼去世",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-mu-dies-229",
+      "title": "繁阳王曹穆去世",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-high-ancestor-229",
+      "title": "曹叡追尊高祖及吴氏",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-succession-rule-229",
+      "title": "曹叡明定外藩继统的宗法规则",
+      "locations": [
+        {
+          "name": "宗廟",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-yuezhi-bodiao-229",
+      "title": "大月氏王波调遣使入贡并受魏封",
+      "locations": [
+        {
+          "name": "大月氏",
+          "role": "出发",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-rui-classics-officials-230",
+      "title": "曹叡令经学考试选拔郎吏",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-general-promotions-230",
+      "title": "曹真、司马懿、公孙渊迁大将军等官",
+      "locations": []
+    },
+    {
+      "id": "sgz-zhong-yao-dies-230",
+      "title": "太傅钟繇去世",
+      "locations": []
+    },
+    {
+      "id": "sgz-bian-dies-230",
+      "title": "太皇太后卞氏去世",
+      "locations": []
+    },
+    {
+      "id": "sgz-shangyong-abolished-230",
+      "title": "魏省上庸郡",
+      "locations": [
+        {
+          "name": "上庸郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-rui-east-tour-230",
+      "title": "曹叡东巡并遣使祭中岳",
+      "locations": [
+        {
+          "name": "中嶽",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-rui-redemption-230",
+      "title": "曹叡令非殊死罪者可赎",
+      "locations": []
+    },
+    {
+      "id": "sgz-zhen-chaoyang-burial-230",
+      "title": "文昭甄皇后改葬朝阳陵",
+      "locations": [
+        {
+          "name": "朝陽陵",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-rui-select-230",
+      "title": "曹叡令公卿举贤良",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-jitian-231",
+      "title": "曹叡正月耕藉田",
+      "locations": [
+        {
+          "name": "藉田",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-zhen-dies-231",
+      "title": "大司马曹真去世",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-pray-rain-231",
+      "title": "曹叡因久旱举行大雩",
+      "locations": []
+    },
+    {
+      "id": "sgz-kebineng-youzhou-231",
+      "title": "轲比能、儿禅至幽州贡马",
+      "locations": [
+        {
+          "name": "幽州",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-xiongnu-command-office-231",
+      "title": "魏恢复护匈奴中郎将",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-northern-war-rewards-231",
+      "title": "曹叡因诸葛亮退军封赏将士",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-yin-born-231",
+      "title": "皇子曹殷出生",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-princes-audience-231",
+      "title": "曹叡令诸王、宗室公侯携嫡子入朝",
+      "locations": [
+        {
+          "name": "京都",
+          "role": "计划到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-hua-xin-dies-231",
+      "title": "太尉华歆去世",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-princely-kingdoms-232",
+      "title": "曹叡改封诸侯王皆以郡为国",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-east-tour-232",
+      "title": "曹叡东巡沿途慰问民众",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-fruit-offering-232",
+      "title": "魏开始向宗庙进献新果",
+      "locations": [
+        {
+          "name": "廟",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-yin-dies-232",
+      "title": "皇子曹殷去世并追封安平哀王",
+      "locations": []
+    },
+    {
+      "id": "sgz-dong-zhao-situ-232",
+      "title": "董昭由卫尉升司徒",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-zhi-dies-232",
+      "title": "陈思王曹植去世",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-select-233",
+      "title": "曹叡令公卿举贤良笃行之士",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-prince-rui-dies-233",
+      "title": "北海王曹蕤去世",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-clan-women-233",
+      "title": "魏改宗室非诸王女为邑主",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-ritual-ban-233",
+      "title": "魏禁止不在祀典的山川祭祀",
+      "locations": []
+    },
+    {
+      "id": "sgz-qin-lang-xianbei-233",
+      "title": "秦朗奉命讨鲜卑，步度根部众出塞",
+      "locations": [
+        {
+          "name": "漠北",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-daihu-you-surrender-233",
+      "title": "戴胡阿狼泥等至并州归降",
+      "locations": [
+        {
+          "name": "并州",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-gongsun-yuan-wu-envoys-233",
+      "title": "公孙渊遣送吴使首级并受魏封",
+      "locations": [
+        {
+          "name": "遼東",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "樂浪",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-rui-lash-law-234",
+      "title": "曹叡下诏减轻官刑鞭杖",
+      "locations": []
+    },
+    {
+      "id": "sgz-liu-xie-dies-234",
+      "title": "山阳公刘协去世",
+      "locations": []
+    },
+    {
+      "id": "sgz-liu-xie-posthumous-234",
+      "title": "刘协获追谥汉孝献皇帝并以汉礼葬",
+      "locations": []
+    },
+    {
+      "id": "sgz-sun-quan-juchao-234",
+      "title": "孙权至居巢湖口",
+      "locations": [
+        {
+          "name": "居巢湖口",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-lu-xun-sun-shao-234",
+      "title": "陆逊、孙韶受命分别进入淮、沔",
+      "locations": [
+        {
+          "name": "淮",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "沔",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-rui-east-campaign-234",
+      "title": "曹叡七月亲御龙舟东征",
+      "locations": [
+        {
+          "name": "合肥新城",
+          "role": "计划到达",
+          "placeId": "hefei-new",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-rui-review-troops-234",
+      "title": "曹叡八月大阅军并遣使犒合肥寿春诸军",
+      "locations": [
+        {
+          "name": "合肥",
+          "role": "述及",
+          "placeId": "hefei",
+          "precision": "historical-region"
+        },
+        {
+          "name": "壽春",
+          "role": "述及",
+          "placeId": "shouchun",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-rui-death-sentence-law-234",
+      "title": "曹叡诏有司删定死刑条款",
+      "locations": []
+    },
+    {
+      "id": "sgz-sima-yi-taiwei-235",
+      "title": "司马懿由大将军升太尉",
+      "locations": []
+    },
+    {
+      "id": "sgz-shuofang-restored-235",
+      "title": "魏复置朔方郡",
+      "locations": [
+        {
+          "name": "朔方郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-guo-dowager-dies-235",
+      "title": "文德郭皇后去世",
+      "locations": []
+    },
+    {
+      "id": "sgz-guo-shouyang-burial-235",
+      "title": "文德郭皇后葬于首阳陵涧西",
+      "locations": [
+        {
+          "name": "首陽陵澗西",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-fang-cao-xun-created-235",
+      "title": "曹芳、曹询分别受封齐王、秦王",
+      "locations": [
+        {
+          "name": "齊",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "秦",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-gun-dies-235",
+      "title": "中山王曹衮去世",
+      "locations": []
+    },
+    {
+      "id": "sgz-chongwen-academy-236",
+      "title": "魏置崇文观并征文士",
+      "locations": [
+        {
+          "name": "崇文觀",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-dong-zhao-dies-236",
+      "title": "司徒董昭去世",
+      "locations": []
+    },
+    {
+      "id": "sgz-sushen-tribute-236",
+      "title": "肃慎氏向魏献楛矢",
+      "locations": [
+        {
+          "name": "肅慎",
+          "role": "出发",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-rui-judicial-review-236",
+      "title": "曹叡命天下死刑案件从宽审理并核奏求恩",
+      "locations": []
+    },
+    {
+      "id": "sgz-goguryeo-wei-236",
+      "title": "高句丽王宫遣人至幽州向魏示好",
+      "locations": [
+        {
+          "name": "幽州",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "高句驪",
+          "role": "出发",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-chen-qun-dies-236",
+      "title": "司空陈群去世",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-calendar-237",
+      "title": "曹叡改景初历与正朔制度",
+      "locations": [
+        {
+          "name": "山茌縣",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-chen-jiao-wei-zhen-promotions-237",
+      "title": "陈矫任司徒、卫臻任司空",
+      "locations": []
+    },
+    {
+      "id": "sgz-shangyong-restored-237",
+      "title": "魏复置上庸郡并省锡郡",
+      "locations": [
+        {
+          "name": "魏陽",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "安富",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "上庸",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "錫郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "魏興郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-rui-three-ancestors-237",
+      "title": "魏议定曹操、曹丕、曹叡三祖庙不毁",
+      "locations": []
+    },
+    {
+      "id": "sgz-chen-jiao-dies-237",
+      "title": "司徒陈矫去世",
+      "locations": []
+    },
+    {
+      "id": "sgz-guanqiu-jian-liaodong-237",
+      "title": "毌丘俭屯辽东南界、讨公孙渊后撤军",
+      "locations": [
+        {
+          "name": "遼東南界",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "遼水",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-wuhuan-submission-237",
+      "title": "寇娄敦、王护留随毌丘俭内附",
+      "locations": [
+        {
+          "name": "遼東",
+          "role": "出发",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-rui-liaodong-pardon-237",
+      "title": "魏赦公孙渊胁迫的辽东将吏士民",
+      "locations": [
+        {
+          "name": "遼東",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-gongsun-yuan-yan-237",
+      "title": "公孙渊自立燕王建绍汉年号",
+      "locations": [
+        {
+          "name": "遼東",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-rui-shipbuilding-237",
+      "title": "曹叡令青兖幽冀四州造海船",
+      "locations": [
+        {
+          "name": "青州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "兖州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "幽州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "冀州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-rui-flood-relief-237",
+      "title": "魏遣使赈救冀兖徐豫四州水灾",
+      "locations": [
+        {
+          "name": "冀州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "兖州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "徐州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "豫州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-mao-empress-dies-237",
+      "title": "明悼毛皇后去世",
+      "locations": []
+    },
+    {
+      "id": "sgz-mao-minling-burial-237",
+      "title": "毛皇后葬愍陵",
+      "locations": [
+        {
+          "name": "愍陵",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-xiangyang-southern-office-237",
+      "title": "魏置襄阳南部都尉",
+      "locations": [
+        {
+          "name": "臨沮",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "宜城",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "旍陽",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "邔",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-xiangyang-yiyang-transfer-237",
+      "title": "襄阳郡部分县改属义阳郡",
+      "locations": [
+        {
+          "name": "鄀葉縣",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "義陽郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-sima-yi-liaodong-order-238",
+      "title": "司马懿奉诏讨辽东公孙渊",
+      "locations": [
+        {
+          "name": "遼東",
+          "role": "计划到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-han-ji-situ-238",
+      "title": "韩暨由大中大夫任司徒",
+      "locations": []
+    },
+    {
+      "id": "sgz-han-ji-dies-238",
+      "title": "司徒韩暨去世",
+      "locations": []
+    },
+    {
+      "id": "sgz-runyin-pei-division-238",
+      "title": "魏分沛国置汝阴郡并重划沛王国",
+      "locations": [
+        {
+          "name": "汝陰郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "沛王國",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "譙郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-yuyang-hunu-anle-238",
+      "title": "魏省狐奴县并复置安乐县",
+      "locations": [
+        {
+          "name": "漁陽郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "狐奴縣",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "安樂縣",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-qiang-mangzhong-238",
+      "title": "烧当羌芒中、注诣等起事",
+      "locations": [
+        {
+          "name": "涼州",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-liaodong-reward-238",
+      "title": "曹叡录讨公孙渊功封赏司马懿等",
+      "locations": []
+    },
+    {
+      "id": "sgz-wei-zhen-cui-lin-238",
+      "title": "卫臻为司徒、崔林为司空",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-illness-238",
+      "title": "曹叡十二月病重",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-guo-empress-238",
+      "title": "曹叡立明元郭皇后",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-yu-cao-shuang-238",
+      "title": "曹宇任大将军后被免，曹爽接任",
+      "locations": []
+    },
+    {
+      "id": "sgz-deng-nu-palace-235",
+      "title": "寿春农妇被称登女并安置后宫",
+      "locations": [
+        {
+          "name": "壽春",
+          "role": "述及",
+          "placeId": "shouchun",
+          "precision": "historical-region"
+        },
+        {
+          "name": "後宮",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-deng-nu-dies-238",
+      "title": "曹叡病中登女遇害",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-gaoping-burial-239",
+      "title": "曹叡葬高平陵",
+      "locations": [
+        {
+          "name": "高平陵",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
     }
   ],
   "unresolvedActors": [
@@ -6414,6 +7487,12 @@
     },
     {
       "name": "王双",
+      "events": [
+        "sgz-zhuge-chencang"
+      ]
+    },
+    {
+      "name": "费曜",
       "events": [
         "sgz-zhuge-chencang"
       ]
@@ -7024,7 +8103,8 @@
     {
       "name": "曹腾",
       "events": [
-        "sgz-cao-teng-feng-feiting"
+        "sgz-cao-teng-feng-feiting",
+        "sgz-cao-rui-high-ancestor-229"
       ]
     },
     {
@@ -7140,7 +8220,8 @@
     {
       "name": "公孙恭",
       "events": [
-        "sgz-gongsun-gong-chariots-221"
+        "sgz-gongsun-gong-chariots-221",
+        "sgz-gongsun-yuan-seizes-228"
       ]
     },
     {
@@ -7171,6 +8252,210 @@
       "name": "段昭",
       "events": [
         "sgz-ren-fu-duan-zhao-licheng-225"
+      ]
+    },
+    {
+      "name": "荀禹",
+      "events": [
+        "sgz-xun-yu-jiangxia-226"
+      ]
+    },
+    {
+      "name": "曹冏",
+      "events": [
+        "sgz-cao-jiong-qinghe",
+        "sgz-cao-jiong-dies-226"
+      ]
+    },
+    {
+      "name": "张霸",
+      "events": [
+        "sgz-sima-yi-xiangyang-226"
+      ]
+    },
+    {
+      "name": "麴英",
+      "events": [
+        "sgz-qu-ying-xiping-227"
+      ]
+    },
+    {
+      "name": "郝昭",
+      "events": [
+        "sgz-qu-ying-xiping-227"
+      ]
+    },
+    {
+      "name": "鹿磐",
+      "events": [
+        "sgz-qu-ying-xiping-227"
+      ]
+    },
+    {
+      "name": "焉耆王",
+      "events": [
+        "sgz-yanqi-prince-227"
+      ]
+    },
+    {
+      "name": "毛嘉",
+      "events": [
+        "sgz-mao-jia-marquis-227"
+      ]
+    },
+    {
+      "name": "曹穆",
+      "events": [
+        "sgz-cao-mu-fanyang-228",
+        "sgz-cao-mu-dies-229"
+      ]
+    },
+    {
+      "name": "吴氏（曹腾夫人）",
+      "events": [
+        "sgz-cao-rui-high-ancestor-229"
+      ]
+    },
+    {
+      "name": "波调",
+      "events": [
+        "sgz-yuezhi-bodiao-229"
+      ]
+    },
+    {
+      "name": "儿禅",
+      "events": [
+        "sgz-kebineng-youzhou-231"
+      ]
+    },
+    {
+      "name": "曹殷",
+      "events": [
+        "sgz-cao-yin-born-231",
+        "sgz-cao-yin-dies-232"
+      ]
+    },
+    {
+      "name": "周贺",
+      "events": [
+        "sgz-tian-yu-chengshan-232"
+      ]
+    },
+    {
+      "name": "毕轨",
+      "events": [
+        "sgz-bi-gui-yinguan-233"
+      ]
+    },
+    {
+      "name": "苏尚",
+      "events": [
+        "sgz-su-shang-loufan-233"
+      ]
+    },
+    {
+      "name": "董弼",
+      "events": [
+        "sgz-su-shang-loufan-233"
+      ]
+    },
+    {
+      "name": "步度根",
+      "events": [
+        "sgz-su-shang-loufan-233",
+        "sgz-qin-lang-xianbei-233"
+      ]
+    },
+    {
+      "name": "秦朗",
+      "events": [
+        "sgz-qin-lang-xianbei-233",
+        "sgz-daihu-you-surrender-233"
+      ]
+    },
+    {
+      "name": "胡薄居姿职",
+      "events": [
+        "sgz-hu-zun-anding-233"
+      ]
+    },
+    {
+      "name": "戴胡阿狼泥",
+      "events": [
+        "sgz-daihu-you-surrender-233"
+      ]
+    },
+    {
+      "name": "张弥",
+      "events": [
+        "sgz-gongsun-yuan-wu-envoys-233"
+      ]
+    },
+    {
+      "name": "许晏",
+      "events": [
+        "sgz-gongsun-yuan-wu-envoys-233"
+      ]
+    },
+    {
+      "name": "曹询",
+      "events": [
+        "sgz-cao-fang-cao-xun-created-235"
+      ]
+    },
+    {
+      "name": "肃慎使者",
+      "events": [
+        "sgz-sushen-tribute-236"
+      ]
+    },
+    {
+      "name": "高句丽王宫",
+      "events": [
+        "sgz-goguryeo-wei-236"
+      ]
+    },
+    {
+      "name": "胡卫（吴使）",
+      "events": [
+        "sgz-goguryeo-wei-236"
+      ]
+    },
+    {
+      "name": "寇娄敦",
+      "events": [
+        "sgz-wuhuan-submission-237"
+      ]
+    },
+    {
+      "name": "王护留",
+      "events": [
+        "sgz-wuhuan-submission-237"
+      ]
+    },
+    {
+      "name": "芒中",
+      "events": [
+        "sgz-qiang-mangzhong-238"
+      ]
+    },
+    {
+      "name": "注诣",
+      "events": [
+        "sgz-qiang-mangzhong-238"
+      ]
+    },
+    {
+      "name": "凉州刺史",
+      "events": [
+        "sgz-qiang-mangzhong-238"
+      ]
+    },
+    {
+      "name": "登女（寿春农妇）",
+      "events": [
+        "sgz-deng-nu-palace-235",
+        "sgz-deng-nu-dies-238"
       ]
     },
     {
@@ -7273,6 +8558,12 @@
       "name": "何太后",
       "events": [
         "ling-di-dies"
+      ]
+    },
+    {
+      "name": "张颖",
+      "events": [
+        "sun-quan-xincheng"
       ]
     }
   ]

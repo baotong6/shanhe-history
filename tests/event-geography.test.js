@@ -34,9 +34,12 @@ test('new original-source events and repaired places work in the published catal
   const activities=getActivities(catalog.eventsByPerson.get('person-6'),'person-6');
   assert.ok(activities.some(e=>e.id==='sgz-cao-cao-zhongmou-189'));
   assert.ok(activities.some(e=>e.id==='sgz-cao-cao-jiwu-189'));
-  for(const id of ['sgz-cao-rui-mobei-233','sgz-cao-pi-shaoling-canal-225','sgz-liu-shan-guanban-236']){
+  for(const id of ['sgz-cao-pi-shaoling-canal-225','sgz-liu-shan-guanban-236']){
     assert.equal(catalog.eventIndex.get(id).place.anchor,null);
   }
+  // Volume 3 rechecks the formerly unplaced Mobei using local geography.
+  assert.equal(catalog.eventIndex.get('sgz-cao-rui-mobei-233').placeId,'sgz-site-mobei');
+  assert.ok(catalog.eventIndex.get('sgz-cao-rui-mobei-233').place.anchor);
   // The actual 221 in-place witnesses in Zigui are Wu Ban and Feng Xi.
   const event=catalog.eventIndex.get('sgz-wu-ban-feng-xi-zigui-221');
   assert.ok(event.participations.some(p=>p.person.name==='冯习'&&p.presence==='attested'));
