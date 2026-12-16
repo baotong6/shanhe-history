@@ -3,6 +3,7 @@ import {dateText, isLiterary} from '../utils/catalog.js';
 import {personHref} from '../utils/links.js';
 import {openComparison} from './comparison.js';
 import {referenceList} from './references.js';
+import {geographyRole} from '../utils/sgz.js';
 
 const PRECISION = {regional:'区域定位', approximate:'近似点位', exact:'经考证点位', literary:'文学关联区域', unknown:'位置待考'};
 const TIME_KINDS = {event:'发生', duration:'持续', activity:'活动'};
@@ -53,25 +54,48 @@ function renderEvent(content, event, related, choose, catalog) {
   meta.append(element('span',`badge${isLiterary(event) ? ' literary' : ''}`,event.sourceType),
     time, element('span','',event.category));
   content.append(meta, element('p','detail-summary',event.summary));
+  if (event.time.original && !['day','month'].includes(event.time.precision)) {
+    content.append(element('p','',event.time.original));
+  }
   if (event.detail !== event.summary) content.append(element('p','',event.detail));
   if (isLiterary(event)) content.append(element('p','','本条属于小说叙述，年代为阅读索引。'));
   const personLinks = element('div','detail-people');
-  for (const person of event.people) {
+  for (const {person,roles} of event.participations) {
     const link = element('a','',person.name);
     link.href = personHref(person.id);
+    if (roles?.length) link.append(element('small','participant-role',` · ${roles.join('、')}`));
     personLinks.append(link);
   }
   content.append(personLinks);
+  if (event.unresolvedPeople?.length) content.append(element('p','',`待建关联 · ${event.unresolvedPeople.map(person => person.name).join('、')}`));
 
   const geography = section(PRECISION[event.geography.precision]);
   geography.append(element('p','',event.geography.note));
   placeDetails(geography, catalog, event.place);
+  const locations = [...new Map((event.originalEvidence ?? []).flatMap(item => item.locations)
+    .map(location => [`${location.role}|${location.name}`,location])).values()];
+  if (locations.length) {
+    const sourcePlaces = element('details');
+    const list = element('ul');
+    sourcePlaces.append(element('summary','','原文地名与地点角色'),list);
+    for (const location of locations) list.append(element('li','',
+      `${geographyRole(location.role)} · ${location.name}${location.precision === 'unknown' ? '（坐标待考）' : '（区域参照）'}`));
+    geography.append(sourcePlaces);
+  }
   const sources = section('史料与出处');
   sources.append(referenceList(event.references), element('p','review',`考证状态 · ${event.reviewStatus}`));
   for (const account of event.accounts) {
     const alternative = element('details');
     alternative.append(element('summary','','史料异说'), element('p','',account.description), referenceList(account.references));
     sources.append(alternative);
+  }
+  if (event.originalEvidence?.length) {
+    const passages = element('details');
+    passages.append(element('summary','','《三国志》段落与整理摘要'));
+    for (const item of event.originalEvidence) {
+      passages.append(referenceList([item.reference]),element('p','',item.summary));
+    }
+    sources.append(passages);
   }
   content.append(geography, sources);
   const comparisons = catalog.parallels.get(event.id);
@@ -102,7 +126,8 @@ export function renderDetail(selection, catalog, shown, choose) {
   if (!selection) return;
   const {kind, data} = selection;
   if (kind === 'event') {
-    renderEvent(content, data, shown.filter(item => item.placeId === data.placeId && item.id !== data.id), choose, catalog);
+    const nearby = data.placeId ? shown.filter(item => item.placeId === data.placeId && item.id !== data.id) : [];
+    renderEvent(content, data, nearby, choose, catalog);
     return;
   }
 

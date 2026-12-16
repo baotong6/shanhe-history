@@ -4,12 +4,41 @@ import {getActivities, getTrajectory} from './utils/activities.js';
 import {dateText, isLiterary, loadCatalog} from './utils/catalog.js';
 import {byId, element} from './utils/dom.js';
 import {eventHref, personHref} from './utils/links.js';
+import {biographyHref, paragraphHref} from './utils/sgz.js';
 
 const eventLink = event => {
   const link = element('a','',event.title);
   link.href = eventHref(event.id);
   return link;
 };
+
+function showBiography(profile) {
+  const facts = byId('person-facts');
+  const add = (label, value, paragraph) => {
+    const valueCell = element('dd','',value || '待考');
+    if (paragraph) {
+      const source = element('a','fact-ref','原文');
+      const volume = Number(paragraph.slice(5,7));
+      source.href = paragraphHref(volume,paragraph);
+      valueCell.append(source);
+    }
+    facts.append(element('dt','',label),valueCell);
+  };
+  const {birth,death,affiliations} = profile.evidence;
+  add('字',profile.courtesyName,profile.courtesyName && profile.openingParagraphId);
+  add('籍贯',profile.nativePlace,profile.nativePlace && profile.openingParagraphId);
+  add('生年',birth && `${birth.year} 年 · ${birth.note}`,birth?.paragraphId);
+  add('卒年',death && `${death.year} 年 · ${death.note}`,death?.paragraphId);
+  for (const entry of affiliations ?? [{label:null}]) add('所属政权',entry.label,entry.paragraphId);
+  if (!profile.personalNameRecorded) add('名讳','本传使用称号或姓氏');
+  facts.hidden = false;
+  const link = element('a','',`《三国志》卷${profile.volume} · ${profile.sectionTitle} ↗`);
+  link.href = biographyHref(profile);
+  byId('person-corpus-link').replaceChildren(link);
+  byId('person-corpus-link').hidden = false;
+  byId('person-coverage').textContent = profile.review?.status ?? '按现有条目展示，传记逐段提取待推进';
+  byId('person-coverage').hidden = false;
+}
 
 async function start() {
   const catalog = await loadCatalog();
@@ -21,9 +50,12 @@ async function start() {
   }
 
   document.title = `${person.name} · 人物档案 · 千古舆图 · ChronoAtlas`;
+  const profile = catalog.sgz.profilesByPerson.get(person.id);
   byId('person-name').textContent = person.name;
   byId('person-aliases').textContent = (person.aliases ?? []).join(' · ');
-  byId('person-bio').textContent = person.bio ?? '现有档案按下列可追溯的史事整理。';
+  byId('person-bio').textContent = person.bio ?? (profile ?
+    `《三国志》${profile.category}人物。档案依卷内原文与已提取史事整理。` : '现有档案按下列可追溯的史事整理。');
+  if (profile) showBiography(profile);
   byId('person-atlas').href = `./?person=${encodeURIComponent(person.id)}`;
   if (person.citations?.length) byId('person-sources').append(referenceList(person.citations.map(catalog.resolveCitation)));
 
@@ -84,6 +116,9 @@ async function start() {
     const row = element('li');
     const copy = element('div','life-copy');
     copy.append(eventLink(event), element('span','profile-muted',event.place.ancientName));
+    const roles = event.participations.find(edge => edge.personId === person.id)?.roles;
+    if (roles?.length) copy.append(element('span','profile-muted',roles.join(' · ')));
+    if (event.time.startYear === null && event.time.original) copy.append(element('span','profile-muted',event.time.original));
     row.append(element('time','',dateText(event.time)), copy);
     if (activityIds.has(event.id)) {
       const locate = element('button','text-button life-location','定位');
@@ -97,8 +132,15 @@ async function start() {
       };
       row.append(locate);
     }
-    byId('person-events').append(row);
+    byId(event.time.startYear === null ? 'person-undated-list' : 'person-events').append(row);
+    if (['任官','辞免','离任','封立'].includes(event.category)) {
+      const office = element('li');
+      office.append(element('time','profile-muted',dateText(event.time) + ' · '),eventLink(event));
+      byId('offices-list').append(office);
+    }
   }
+  byId('person-undated').hidden = !byId('person-undated-list').children.length;
+  byId('person-offices').hidden = !byId('offices-list').children.length;
 }
 
 start().catch(error => {

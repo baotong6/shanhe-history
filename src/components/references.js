@@ -6,8 +6,10 @@ export function referenceList(references) {
     const row = element('li');
     const link = element('a','',ref.label + ' ');
     link.href = ref.url;
-    link.target = '_blank';
-    link.rel = 'noopener noreferrer';
+    if (!ref.internal) {
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+    }
     link.append(icon('arrow'));
     row.append(link);
     if (ref.locator) row.append(element('span','reference-locator',ref.locator));

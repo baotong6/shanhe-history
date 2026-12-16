@@ -83,8 +83,8 @@ async function start() {
     const list = byId('event-list');
     list.replaceChildren();
     const mapped = new Set(shown.filter(event => event.place.anchor).map(event => event.placeId)).size;
-    const unlocated = new Set(shown.filter(event => !event.place.anchor).map(event => event.placeId)).size;
-    byId('event-count').textContent = `${shown.length} 条 · ${mapped} 地${unlocated ? ` · ${unlocated} 地待定位` : ''}`;
+    const unlocated = shown.filter(event => !event.place.anchor).length;
+    byId('event-count').textContent = `${shown.length} 条 · ${mapped} 地${unlocated ? ` · ${unlocated} 条待定位` : ''}`;
     if (!shown.length) list.append(element('p','empty','当前筛选条件下暂无记录。'));
     for (const event of shown) {
       const row = element('button', `event-row${isLiterary(event) ? ' is-literary' : ''}`);
@@ -187,7 +187,7 @@ async function start() {
     byId('map').focus({preventScroll:true});
   };
   byId('open-about').onclick = () => about.showModal();
-  byId('catalog-about').textContent = `公元 184—280 年目前收录 ${catalog.historicalEvents.length} 条历史事件与 ${catalog.stories.length} 条文学故事。现代底图可放大至街道和乡镇级。`;
+  byId('catalog-about').textContent = `三国数据库收录 ${catalog.historicalEvents.length + catalog.sgz.facts.events.length} 条历史事件与 ${catalog.stories.length} 条文学故事。年代未详的条目可从搜索、人物档案及《三国志》文献目录阅读。`;
   for (const chapter of catalog.chapters) {
     const row = element('li');
     const link = element('a','',chapter.reference.label.replace('《三国演义》',''));

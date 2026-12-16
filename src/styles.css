@@ -313,3 +313,43 @@ select { min-width: 0; background: #1c2b27; border: 1px solid var(--border); bor
   .profile-geography { position: static; order: -1; }
   .profile-map { height: min(54dvh, 390px); }
 }
+
+.person-facts { display: grid; grid-template-columns: max-content minmax(0,1fr); gap: 5px 12px; margin: 12px 0; font-size: 12px; }
+.person-facts dt { color: var(--muted); }
+.person-facts dd { margin: 0; }
+.fact-ref { margin-left: 8px; font-size: 11px; }
+.participant-role { color: var(--muted); font-size: 11px; }
+.corpus-page { max-width: 1220px; padding: 20px 24px; margin: auto; }
+.corpus-header { padding: 0 0 16px; }
+.corpus-header h1 { margin-bottom: 9px; }
+.corpus-coverage { max-width: 410px; }
+.corpus-coverage summary, .original-notes summary { color: var(--green); cursor: pointer; }
+.corpus-grid { display: grid; grid-template-columns: 225px minmax(0,1fr); gap: 18px; align-items: start; }
+.corpus-sidebar, .corpus-text { background: var(--panel); border: 1px solid var(--border); border-radius: 7px; padding: 16px; }
+.corpus-sidebar { position: sticky; top: 16px; max-height: 86dvh; overflow: auto; }
+.corpus-sidebar label { display: grid; grid-template-columns: 24px minmax(0,1fr); align-items: center; margin-bottom: 9px; color: var(--muted); }
+.corpus-sidebar #biography-nav { margin-top: 13px; }
+.biography-index { padding: 0; margin: 6px 0 0; list-style: none; }
+.biography-index li { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 5px 0; }
+.biography-index [aria-current] { color: var(--text); text-decoration: underline; }
+.corpus-text { padding: 20px clamp(14px,3vw,34px); }
+.corpus-text h2 { font: 700 30px/1.2 var(--serif); margin: 0; }
+.corpus-text h3 { font: 700 21px/1.4 var(--serif); }
+.source-license { display: inline-block; margin-left: 14px; color: var(--muted); }
+.original-paragraph { padding: 12px 0; border-top: 1px solid var(--border); scroll-margin-top: 10px; }
+.original-paragraph:target { border-color: var(--green); }
+.original-paragraph .classical { font: 16px/1.85 var(--serif); margin: 5px 0; }
+.original-notes { margin: 7px 0; border-left: 2px solid var(--border); padding: 2px 9px; font-size: 12px; }
+.original-paragraph .note-text { color: var(--muted); font-size: 14px; scroll-margin-top: 10px; }
+.paragraph-id { font-size: 11px; color: var(--muted); }
+.paragraph-summary { margin-top: 9px; padding: 8px 11px; background: var(--bg); border-radius: 6px; }
+.paragraph-summary h4, .paragraph-summary p { margin: 4px 0; }
+.paragraph-event + .paragraph-event { border-top: 1px solid var(--border); margin-top: 8px; padding-top: 8px; }
+@media (max-width: 760px) {
+  .corpus-page { padding: 10px; }
+  .corpus-grid { grid-template-columns: 1fr; gap: 9px; }
+  .corpus-sidebar { position: static; max-height: 235px; }
+}
+@media (max-width: 550px) {
+  .topbar:not(.profile-topbar) .top-actions button span { display: none; }
+}

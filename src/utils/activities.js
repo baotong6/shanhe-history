@@ -1,8 +1,11 @@
 import {isLiterary} from './catalog.js';
 
 export function getActivities(events, personId) {
-  return events.filter(event => event.place.anchor && !isLiterary(event) &&
-    event.participations.some(edge => edge.personId === personId && edge.presence === 'attested'));
+  return events.flatMap(event => {
+    if (!event.place.anchor || isLiterary(event)) return [];
+    const participant = event.participations.find(edge => edge.personId === personId && edge.presence === 'attested');
+    return participant ? [{...event,activityTime:participant.activityTime}] : [];
+  });
 }
 
 // Only connect successive, unambiguous year groups. Multiple stops in one year
@@ -10,7 +13,8 @@ export function getActivities(events, personId) {
 export function getTrajectory(activities) {
   const years = new Map();
   for (const event of activities) {
-    const {startYear, endYear, precision} = event.time;
+    const {startYear, endYear, precision} = event.activityTime ?? event.time;
+    if (!Number.isInteger(startYear)) continue;
     if (!years.has(startYear)) years.set(startYear, {year:startYear, latest:startYear, uncertain:false, places:new Map()});
     const group = years.get(startYear);
     group.places.set(event.placeId, event.place);

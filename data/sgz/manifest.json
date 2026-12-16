@@ -1,0 +1,5107 @@
+{
+  "id": "sgz-wikisource-zh-v1",
+  "title": "三國志（維基文庫點校本）",
+  "author": "陳壽",
+  "annotator": "裴松之",
+  "publisher": "中文維基文庫",
+  "sourceUrl": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%BF%97",
+  "license": {
+    "ancientText": "公有領域",
+    "transcription": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "中文維基文庫貢獻者，詳見各卷固定版本及其編輯歷史"
+  },
+  "normalization": "保留原字形，分離全文段落與小字夾注，移除站方導航、腳註標號和未識別的小字；保留公開轉錄的標點與校勘括記。",
+  "volumes": [
+    {
+      "id": "sgz-v01",
+      "number": 1,
+      "book": "魏書",
+      "bookNumber": 1,
+      "title": "武帝紀",
+      "source": {
+        "revision": 14160150,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷01&oldid=14160150",
+        "sha256": "cc1fd7682013d1cb3a69d465206c57b714804f2ba0005c30c43edee777a20b82"
+      },
+      "paragraphCount": 128,
+      "bodyParagraphCount": 123,
+      "annotationCount": 122,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v01-s00",
+          "title": "武帝紀",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 128
+        }
+      ]
+    },
+    {
+      "id": "sgz-v02",
+      "number": 2,
+      "book": "魏書",
+      "bookNumber": 2,
+      "title": "文帝紀",
+      "source": {
+        "revision": 14160154,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷02&oldid=14160154",
+        "sha256": "7d3737ef506c0757b2ac6d13ec58dafd555194e794343fcfcf7b75a9d62ad803"
+      },
+      "paragraphCount": 39,
+      "bodyParagraphCount": 39,
+      "annotationCount": 47,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v02-s00",
+          "title": "文帝紀",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 39
+        }
+      ]
+    },
+    {
+      "id": "sgz-v03",
+      "number": 3,
+      "book": "魏書",
+      "bookNumber": 3,
+      "title": "明帝紀",
+      "source": {
+        "revision": 14160156,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷03&oldid=14160156",
+        "sha256": "b997e4e0a70513954010dac1b98b67fa34c1eedc1174cbffd48dbd1eb0473252"
+      },
+      "paragraphCount": 45,
+      "bodyParagraphCount": 44,
+      "annotationCount": 36,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v03-s00",
+          "title": "明帝紀",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 45
+        }
+      ]
+    },
+    {
+      "id": "sgz-v04",
+      "number": 4,
+      "book": "魏書",
+      "bookNumber": 4,
+      "title": "三少帝紀",
+      "source": {
+        "revision": 14160158,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷04&oldid=14160158",
+        "sha256": "f567bdbba643659605c6d48063e29c352cbd48ad4e6802e307de07b6fb26979d"
+      },
+      "paragraphCount": 84,
+      "bodyParagraphCount": 84,
+      "annotationCount": 33,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v04-s00",
+          "title": "三少帝紀",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v04-s01",
+          "title": "齊王",
+          "level": 2,
+          "anchor": "齊王",
+          "paragraphCount": 27
+        },
+        {
+          "id": "sgz-v04-s02",
+          "title": "高貴鄉公",
+          "level": 2,
+          "anchor": "高貴鄉公",
+          "paragraphCount": 36
+        },
+        {
+          "id": "sgz-v04-s03",
+          "title": "陳留王",
+          "level": 2,
+          "anchor": "陳留王",
+          "paragraphCount": 20
+        },
+        {
+          "id": "sgz-v04-s04",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v05",
+      "number": 5,
+      "book": "魏書",
+      "bookNumber": 5,
+      "title": "后妃傳",
+      "source": {
+        "revision": 14160160,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷05&oldid=14160160",
+        "sha256": "c06d12900f449491ee06c31fed9baf3c327c78ce551385cbba876a18904723c8"
+      },
+      "paragraphCount": 23,
+      "bodyParagraphCount": 23,
+      "annotationCount": 19,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v05-s00",
+          "title": "后妃傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v05-s01",
+          "title": "序",
+          "level": 2,
+          "anchor": "序",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v05-s02",
+          "title": "武宣卞皇后",
+          "level": 2,
+          "anchor": "武宣卞皇后",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v05-s03",
+          "title": "文昭甄皇后",
+          "level": 2,
+          "anchor": "文昭甄皇后",
+          "paragraphCount": 7
+        },
+        {
+          "id": "sgz-v05-s04",
+          "title": "文德郭皇后",
+          "level": 2,
+          "anchor": "文德郭皇后",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v05-s05",
+          "title": "明悼毛皇后",
+          "level": 2,
+          "anchor": "明悼毛皇后",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v05-s06",
+          "title": "明元郭皇后",
+          "level": 2,
+          "anchor": "明元郭皇后",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v05-s07",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v06",
+      "number": 6,
+      "book": "魏書",
+      "bookNumber": 6,
+      "title": "董二袁劉傳",
+      "source": {
+        "revision": 14160162,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷06&oldid=14160162",
+        "sha256": "c3ccf8a5c2aa8f638719d093b1037760b1bb3cd79f5a0de6037b747596b4aa11"
+      },
+      "paragraphCount": 36,
+      "bodyParagraphCount": 36,
+      "annotationCount": 90,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v06-s00",
+          "title": "董二袁劉傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v06-s01",
+          "title": "董卓",
+          "level": 2,
+          "anchor": "董卓",
+          "paragraphCount": 7
+        },
+        {
+          "id": "sgz-v06-s02",
+          "title": "李傕、郭汜",
+          "level": 3,
+          "anchor": "李傕、郭汜",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v06-s03",
+          "title": "馬騰、韓遂",
+          "level": 3,
+          "anchor": "馬騰、韓遂",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v06-s04",
+          "title": "袁紹",
+          "level": 2,
+          "anchor": "袁紹",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v06-s05",
+          "title": "沮授、田豐",
+          "level": 3,
+          "anchor": "沮授、田豐",
+          "paragraphCount": 6
+        },
+        {
+          "id": "sgz-v06-s06",
+          "title": "子 譚、熙、尚",
+          "level": 3,
+          "anchor": "子_譚、熙、尚",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v06-s07",
+          "title": "袁術",
+          "level": 2,
+          "anchor": "袁術",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v06-s08",
+          "title": "劉表",
+          "level": 2,
+          "anchor": "劉表",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v06-s09",
+          "title": "少子 琮",
+          "level": 3,
+          "anchor": "少子_琮",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v06-s10",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v07",
+      "number": 7,
+      "book": "魏書",
+      "bookNumber": 7,
+      "title": "呂布張邈臧洪傳",
+      "source": {
+        "revision": 14160164,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷07&oldid=14160164",
+        "sha256": "d105599f5d306b5793dd3f9875605e49d15c5ed610c6c5264f482a999586f7f8"
+      },
+      "paragraphCount": 22,
+      "bodyParagraphCount": 22,
+      "annotationCount": 25,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v07-s00",
+          "title": "呂布張邈臧洪傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v07-s01",
+          "title": "呂布",
+          "level": 2,
+          "anchor": "呂布",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v07-s02",
+          "title": "張邈",
+          "level": 3,
+          "anchor": "張邈",
+          "paragraphCount": 8
+        },
+        {
+          "id": "sgz-v07-s03",
+          "title": "陳宮",
+          "level": 3,
+          "anchor": "陳宮",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v07-s04",
+          "title": "陳登",
+          "level": 3,
+          "anchor": "陳登",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v07-s05",
+          "title": "臧洪",
+          "level": 2,
+          "anchor": "臧洪",
+          "paragraphCount": 7
+        },
+        {
+          "id": "sgz-v07-s06",
+          "title": "作者評價",
+          "level": 2,
+          "anchor": "作者評價",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v08",
+      "number": 8,
+      "book": "魏書",
+      "bookNumber": 8,
+      "title": "二公孫陶四張傳",
+      "source": {
+        "revision": 14160166,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷08&oldid=14160166",
+        "sha256": "42f37075ea530d1065717111e47c2231c2d5a872a34ebcc2b62ef083ce109298"
+      },
+      "paragraphCount": 50,
+      "bodyParagraphCount": 34,
+      "annotationCount": 61,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v08-s00",
+          "title": "二公孫陶四張傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v08-s01",
+          "title": "公孫瓚",
+          "level": 2,
+          "anchor": "公孫瓚",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v08-s02",
+          "title": "劉虞",
+          "level": 3,
+          "anchor": "劉虞",
+          "paragraphCount": 10
+        },
+        {
+          "id": "sgz-v08-s03",
+          "title": "陶謙",
+          "level": 2,
+          "anchor": "陶謙",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v08-s04",
+          "title": "張楊",
+          "level": 2,
+          "anchor": "張楊",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v08-s05",
+          "title": "公孫度",
+          "level": 2,
+          "anchor": "公孫度",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v08-s06",
+          "title": "公孫淵",
+          "level": 3,
+          "anchor": "公孫淵",
+          "paragraphCount": 17
+        },
+        {
+          "id": "sgz-v08-s07",
+          "title": "張燕",
+          "level": 2,
+          "anchor": "張燕",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v08-s08",
+          "title": "張繡",
+          "level": 2,
+          "anchor": "張繡",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v08-s09",
+          "title": "張魯",
+          "level": 2,
+          "anchor": "張魯",
+          "paragraphCount": 9
+        },
+        {
+          "id": "sgz-v08-s10",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v09",
+      "number": 9,
+      "book": "魏書",
+      "bookNumber": 9,
+      "title": "諸夏侯曹傳",
+      "source": {
+        "revision": 14188554,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷09&oldid=14188554",
+        "sha256": "b3f1aef159b566a652a3dbaf54588cde522cbede7fcbfc1199b4534231b094c9"
+      },
+      "paragraphCount": 42,
+      "bodyParagraphCount": 42,
+      "annotationCount": 49,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v09-s00",
+          "title": "諸夏侯曹傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v09-s01",
+          "title": "夏侯惇",
+          "level": 2,
+          "anchor": "夏侯惇",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v09-s02",
+          "title": "韓浩、史渙",
+          "level": 3,
+          "anchor": "韓浩、史渙",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v09-s03",
+          "title": "夏侯淵",
+          "level": 2,
+          "anchor": "夏侯淵",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v09-s04",
+          "title": "子霸等",
+          "level": 3,
+          "anchor": "子霸等",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v09-s05",
+          "title": "曹仁",
+          "level": 2,
+          "anchor": "曹仁",
+          "paragraphCount": 6
+        },
+        {
+          "id": "sgz-v09-s06",
+          "title": "弟 純",
+          "level": 3,
+          "anchor": "弟_純",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v09-s07",
+          "title": "曹洪",
+          "level": 2,
+          "anchor": "曹洪",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v09-s08",
+          "title": "曹休",
+          "level": 2,
+          "anchor": "曹休",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v09-s09",
+          "title": "曹真",
+          "level": 2,
+          "anchor": "曹真",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v09-s10",
+          "title": "子 爽",
+          "level": 3,
+          "anchor": "子_爽",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v09-s11",
+          "title": "鄧颺等",
+          "level": 3,
+          "anchor": "鄧颺等",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v09-s12",
+          "title": "何晏",
+          "level": 3,
+          "anchor": "何晏",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v09-s13",
+          "title": "夏侯尚",
+          "level": 2,
+          "anchor": "夏侯尚",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v09-s14",
+          "title": "子 玄",
+          "level": 3,
+          "anchor": "子_玄",
+          "paragraphCount": 7
+        },
+        {
+          "id": "sgz-v09-s15",
+          "title": "許允",
+          "level": 3,
+          "anchor": "許允",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v09-s16",
+          "title": "王經",
+          "level": 3,
+          "anchor": "王經",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v09-s17",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v10",
+      "number": 10,
+      "book": "魏書",
+      "bookNumber": 10,
+      "title": "荀彧荀攸賈詡傳",
+      "source": {
+        "revision": 14160170,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷10&oldid=14160170",
+        "sha256": "bb5fe2eca845ca021de05d45012541ab7d889a0117da64638ff8540fecbf8797"
+      },
+      "paragraphCount": 43,
+      "bodyParagraphCount": 42,
+      "annotationCount": 39,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v10-s00",
+          "title": "荀彧荀攸賈詡傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v10-s01",
+          "title": "荀彧",
+          "level": 2,
+          "anchor": "荀彧",
+          "paragraphCount": 24
+        },
+        {
+          "id": "sgz-v10-s02",
+          "title": "彧子 惲",
+          "level": 3,
+          "anchor": "彧子_惲",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v10-s03",
+          "title": "惲子 甝",
+          "level": 4,
+          "anchor": "惲子_甝",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v10-s04",
+          "title": "惲子 霬",
+          "level": 4,
+          "anchor": "惲子_霬",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v10-s05",
+          "title": "荀攸",
+          "level": 2,
+          "anchor": "荀攸",
+          "paragraphCount": 8
+        },
+        {
+          "id": "sgz-v10-s06",
+          "title": "賈詡",
+          "level": 2,
+          "anchor": "賈詡",
+          "paragraphCount": 6
+        },
+        {
+          "id": "sgz-v10-s07",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 2
+        }
+      ]
+    },
+    {
+      "id": "sgz-v11",
+      "number": 11,
+      "book": "魏書",
+      "bookNumber": 11,
+      "title": "袁張涼國田王邴管傳",
+      "source": {
+        "revision": 14160172,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷11&oldid=14160172",
+        "sha256": "70418e13ae24f1f566c52297efae3af35a2f13060bbf304186655e31c7f8d4e4"
+      },
+      "paragraphCount": 41,
+      "bodyParagraphCount": 38,
+      "annotationCount": 47,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v11-s00",
+          "title": "袁張涼國田王邴管傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v11-s01",
+          "title": "袁渙",
+          "level": 2,
+          "anchor": "袁渙",
+          "paragraphCount": 6
+        },
+        {
+          "id": "sgz-v11-s02",
+          "title": "張範",
+          "level": 2,
+          "anchor": "張範",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v11-s03",
+          "title": "涼茂",
+          "level": 2,
+          "anchor": "涼茂",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v11-s04",
+          "title": "國淵",
+          "level": 2,
+          "anchor": "國淵",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v11-s05",
+          "title": "田疇",
+          "level": 2,
+          "anchor": "田疇",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v11-s06",
+          "title": "王脩",
+          "level": 2,
+          "anchor": "王脩",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v11-s07",
+          "title": "王裒",
+          "level": 3,
+          "anchor": "王裒",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v11-s08",
+          "title": "邴原",
+          "level": 2,
+          "anchor": "邴原",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v11-s09",
+          "title": "管寧",
+          "level": 2,
+          "anchor": "管寧",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v11-s10",
+          "title": "王烈",
+          "level": 3,
+          "anchor": "王烈",
+          "paragraphCount": 8
+        },
+        {
+          "id": "sgz-v11-s11",
+          "title": "張臶、胡昭",
+          "level": 3,
+          "anchor": "張臶、胡昭",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v11-s12",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12",
+      "number": 12,
+      "book": "魏書",
+      "bookNumber": 12,
+      "title": "崔毛徐何邢鮑司馬傳",
+      "source": {
+        "revision": 14160174,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷12&oldid=14160174",
+        "sha256": "5af4c177951a7262475069d68604e8e802f57e6bb0c9f38f7c6a9ed3d0ab89e2"
+      },
+      "paragraphCount": 51,
+      "bodyParagraphCount": 51,
+      "annotationCount": 26,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v12-s00",
+          "title": "崔毛徐何邢鮑司馬傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v12-s01",
+          "title": "崔琰",
+          "level": 2,
+          "anchor": "崔琰",
+          "paragraphCount": 9
+        },
+        {
+          "id": "sgz-v12-s02",
+          "title": "孔融",
+          "level": 3,
+          "anchor": "孔融",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v12-s03",
+          "title": "毛玠",
+          "level": 2,
+          "anchor": "毛玠",
+          "paragraphCount": 8
+        },
+        {
+          "id": "sgz-v12-s04",
+          "title": "徐奕",
+          "level": 2,
+          "anchor": "徐奕",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v12-s05",
+          "title": "何夔",
+          "level": 2,
+          "anchor": "何夔",
+          "paragraphCount": 9
+        },
+        {
+          "id": "sgz-v12-s06",
+          "title": "子 曾",
+          "level": 3,
+          "anchor": "子_曾",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v12-s07",
+          "title": "邢顒",
+          "level": 2,
+          "anchor": "邢顒",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v12-s08",
+          "title": "鮑勛",
+          "level": 2,
+          "anchor": "鮑勛",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v12-s09",
+          "title": "司馬芝",
+          "level": 2,
+          "anchor": "司馬芝",
+          "paragraphCount": 11
+        },
+        {
+          "id": "sgz-v12-s10",
+          "title": "子 岐",
+          "level": 3,
+          "anchor": "子_岐",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v12-s11",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v13",
+      "number": 13,
+      "book": "魏書",
+      "bookNumber": 13,
+      "title": "鍾繇華歆王朗傳",
+      "source": {
+        "revision": 14160177,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷13&oldid=14160177",
+        "sha256": "bdb6070923bb86dfdb1d34290249159853d12b8b18fe1aeeaa6fc75f2e59c905"
+      },
+      "paragraphCount": 30,
+      "bodyParagraphCount": 29,
+      "annotationCount": 40,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v13-s00",
+          "title": "鍾繇華歆王朗傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v13-s01",
+          "title": "鍾繇",
+          "level": 2,
+          "anchor": "鍾繇",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v13-s02",
+          "title": "子 毓",
+          "level": 3,
+          "anchor": "子_毓",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v13-s03",
+          "title": "華歆",
+          "level": 2,
+          "anchor": "華歆",
+          "paragraphCount": 6
+        },
+        {
+          "id": "sgz-v13-s04",
+          "title": "王朗",
+          "level": 2,
+          "anchor": "王朗",
+          "paragraphCount": 8
+        },
+        {
+          "id": "sgz-v13-s05",
+          "title": "子 肅",
+          "level": 3,
+          "anchor": "子_肅",
+          "paragraphCount": 8
+        },
+        {
+          "id": "sgz-v13-s06",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v14",
+      "number": 14,
+      "book": "魏書",
+      "bookNumber": 14,
+      "title": "程郭董劉蔣劉傳",
+      "source": {
+        "revision": 14160180,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷14&oldid=14160180",
+        "sha256": "1168f1e20749e5b539324fcfbea8d13dfce56ba5456a37eefec0aba365c55c95"
+      },
+      "paragraphCount": 94,
+      "bodyParagraphCount": 89,
+      "annotationCount": 46,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v14-s00",
+          "title": "程郭董劉蔣劉傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v14-s01",
+          "title": "程昱",
+          "level": 2,
+          "anchor": "程昱",
+          "paragraphCount": 7
+        },
+        {
+          "id": "sgz-v14-s02",
+          "title": "孫 曉",
+          "level": 3,
+          "anchor": "孫_曉",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v14-s03",
+          "title": "郭嘉",
+          "level": 2,
+          "anchor": "郭嘉",
+          "paragraphCount": 12
+        },
+        {
+          "id": "sgz-v14-s04",
+          "title": "董昭",
+          "level": 2,
+          "anchor": "董昭",
+          "paragraphCount": 21
+        },
+        {
+          "id": "sgz-v14-s05",
+          "title": "劉曄",
+          "level": 2,
+          "anchor": "劉曄",
+          "paragraphCount": 20
+        },
+        {
+          "id": "sgz-v14-s06",
+          "title": "子 陶",
+          "level": 3,
+          "anchor": "子_陶",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v14-s07",
+          "title": "蔣濟",
+          "level": 2,
+          "anchor": "蔣濟",
+          "paragraphCount": 16
+        },
+        {
+          "id": "sgz-v14-s08",
+          "title": "劉放",
+          "level": 2,
+          "anchor": "劉放",
+          "paragraphCount": 13
+        },
+        {
+          "id": "sgz-v14-s09",
+          "title": "評論",
+          "level": 2,
+          "anchor": "評論",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v15",
+      "number": 15,
+      "book": "魏書",
+      "bookNumber": 15,
+      "title": "劉司馬梁張溫賈傳",
+      "source": {
+        "revision": 14160182,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷15&oldid=14160182",
+        "sha256": "9aac182dd4ea6bc89814e2b5932dc4518ca672a2bc5660bedd2bcb6930e438e8"
+      },
+      "paragraphCount": 36,
+      "bodyParagraphCount": 33,
+      "annotationCount": 30,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v15-s00",
+          "title": "劉司馬梁張溫賈傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v15-s01",
+          "title": "劉馥",
+          "level": 2,
+          "anchor": "劉馥",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v15-s02",
+          "title": "子 靖",
+          "level": 3,
+          "anchor": "子_靖",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v15-s03",
+          "title": "司馬朗",
+          "level": 2,
+          "anchor": "司馬朗",
+          "paragraphCount": 6
+        },
+        {
+          "id": "sgz-v15-s04",
+          "title": "梁習",
+          "level": 2,
+          "anchor": "梁習",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v15-s05",
+          "title": "王思",
+          "level": 3,
+          "anchor": "王思",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v15-s06",
+          "title": "張旣",
+          "level": 2,
+          "anchor": "張旣",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v15-s07",
+          "title": "游楚",
+          "level": 3,
+          "anchor": "游楚",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v15-s08",
+          "title": "子 緝",
+          "level": 3,
+          "anchor": "子_緝",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v15-s09",
+          "title": "溫恢",
+          "level": 2,
+          "anchor": "溫恢",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v15-s10",
+          "title": "孟建",
+          "level": 3,
+          "anchor": "孟建",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v15-s11",
+          "title": "賈逵",
+          "level": 2,
+          "anchor": "賈逵",
+          "paragraphCount": 6
+        },
+        {
+          "id": "sgz-v15-s12",
+          "title": "子 充",
+          "level": 3,
+          "anchor": "子_充",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v15-s13",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v16",
+      "number": 16,
+      "book": "魏書",
+      "bookNumber": 16,
+      "title": "任蘇杜鄭倉傳",
+      "source": {
+        "revision": 14160184,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷16&oldid=14160184",
+        "sha256": "a354825ded6eecdc9dcce97a0672d3de5b3ee9de6701dd0ec1f9a4893ee5d2cd"
+      },
+      "paragraphCount": 43,
+      "bodyParagraphCount": 41,
+      "annotationCount": 35,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v16-s00",
+          "title": "任蘇杜鄭倉傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v16-s01",
+          "title": "任峻",
+          "level": 2,
+          "anchor": "任峻",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v16-s02",
+          "title": "蘇則",
+          "level": 2,
+          "anchor": "蘇則",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v16-s03",
+          "title": "杜畿",
+          "level": 2,
+          "anchor": "杜畿",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v16-s04",
+          "title": "子 恕",
+          "level": 3,
+          "anchor": "子_恕",
+          "paragraphCount": 18
+        },
+        {
+          "id": "sgz-v16-s05",
+          "title": "樂詳",
+          "level": 3,
+          "anchor": "樂詳",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v16-s06",
+          "title": "鄭渾",
+          "level": 2,
+          "anchor": "鄭渾",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v16-s07",
+          "title": "倉慈",
+          "level": 2,
+          "anchor": "倉慈",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v16-s08",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17",
+      "number": 17,
+      "book": "魏書",
+      "bookNumber": 17,
+      "title": "張樂于張徐傳",
+      "source": {
+        "revision": 14160186,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷17&oldid=14160186",
+        "sha256": "b475a7d434ba103c0a90bc54fe6581ad8838793adf80d3a7258fe4c8d9398a42"
+      },
+      "paragraphCount": 21,
+      "bodyParagraphCount": 21,
+      "annotationCount": 12,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v17-s00",
+          "title": "張樂于張徐傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v17-s01",
+          "title": "張遼",
+          "level": 2,
+          "anchor": "張遼",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v17-s02",
+          "title": "樂進",
+          "level": 2,
+          "anchor": "樂進",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v17-s03",
+          "title": "于禁",
+          "level": 2,
+          "anchor": "于禁",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v17-s04",
+          "title": "張郃",
+          "level": 2,
+          "anchor": "張郃",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v17-s05",
+          "title": "徐晃",
+          "level": 2,
+          "anchor": "徐晃",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v17-s06",
+          "title": "朱靈",
+          "level": 3,
+          "anchor": "-{朱}-靈",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v17-s07",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v18",
+      "number": 18,
+      "book": "魏書",
+      "bookNumber": 18,
+      "title": "二李臧文呂許典二龐閻傳",
+      "source": {
+        "revision": 14160188,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷18&oldid=14160188",
+        "sha256": "70dcc8b050cdd705e04180e2ae1aacdbc7a06b322867280ca3d9527165386f44"
+      },
+      "paragraphCount": 33,
+      "bodyParagraphCount": 30,
+      "annotationCount": 20,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v18-s00",
+          "title": "二李臧文呂許典二龐閻傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v18-s01",
+          "title": "李典",
+          "level": 2,
+          "anchor": "李典",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v18-s02",
+          "title": "李通",
+          "level": 2,
+          "anchor": "李通",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v18-s03",
+          "title": "臧霸",
+          "level": 2,
+          "anchor": "臧霸",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v18-s04",
+          "title": "孫觀",
+          "level": 3,
+          "anchor": "孫觀",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v18-s05",
+          "title": "文聘",
+          "level": 2,
+          "anchor": "文聘",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v18-s06",
+          "title": "呂虔",
+          "level": 2,
+          "anchor": "呂虔",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v18-s07",
+          "title": "王祥",
+          "level": 3,
+          "anchor": "王祥",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v18-s08",
+          "title": "許褚",
+          "level": 2,
+          "anchor": "許褚",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v18-s09",
+          "title": "典韋",
+          "level": 2,
+          "anchor": "典韋",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v18-s10",
+          "title": "龐德",
+          "level": 2,
+          "anchor": "龐德",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v18-s11",
+          "title": "龐淯",
+          "level": 2,
+          "anchor": "龐淯",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v18-s12",
+          "title": "母 趙娥",
+          "level": 3,
+          "anchor": "母_趙娥",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v18-s13",
+          "title": "閻溫",
+          "level": 2,
+          "anchor": "閻溫",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v18-s14",
+          "title": "張恭",
+          "level": 3,
+          "anchor": "張恭",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v18-s15",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19",
+      "number": 19,
+      "book": "魏書",
+      "bookNumber": 19,
+      "title": "任城陳蕭王傳",
+      "source": {
+        "revision": 14160190,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷19&oldid=14160190",
+        "sha256": "b04b6647383be9320eb0f268ef74dc7a3d5743d242cac93f04e225f53d52373d"
+      },
+      "paragraphCount": 31,
+      "bodyParagraphCount": 26,
+      "annotationCount": 26,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v19-s00",
+          "title": "任城陳蕭王傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v19-s01",
+          "title": "任城王曹彰",
+          "level": 2,
+          "anchor": "任城王曹彰",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v19-s02",
+          "title": "陳思王曹植",
+          "level": 2,
+          "anchor": "陳思王曹植",
+          "paragraphCount": 26
+        },
+        {
+          "id": "sgz-v19-s03",
+          "title": "蕭懷王曹熊",
+          "level": 2,
+          "anchor": "蕭懷王曹熊",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v19-s04",
+          "title": "評論",
+          "level": 2,
+          "anchor": "評論",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v20",
+      "number": 20,
+      "book": "魏書",
+      "bookNumber": 20,
+      "title": "武文世王公傳",
+      "source": {
+        "revision": 14160192,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷20&oldid=14160192",
+        "sha256": "8c8c102f859da6ac0d5ce0c23b66a001bd97a17c70bf03f7b18ca81cf6621d3a"
+      },
+      "paragraphCount": 47,
+      "bodyParagraphCount": 39,
+      "annotationCount": 19,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v20-s00",
+          "title": "武文世王公傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v20-s01",
+          "title": "武帝諸子",
+          "level": 1,
+          "anchor": "武帝諸子",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v20-s02",
+          "title": "豐愍王昂",
+          "level": 2,
+          "anchor": "-{豐}-愍王昂",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v20-s03",
+          "title": "相殤王鑠",
+          "level": 2,
+          "anchor": "相殤王鑠",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v20-s04",
+          "title": "鄧哀王沖",
+          "level": 2,
+          "anchor": "鄧哀王沖",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v20-s05",
+          "title": "彭城王據",
+          "level": 2,
+          "anchor": "彭城王據",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v20-s06",
+          "title": "燕王宇",
+          "level": 2,
+          "anchor": "燕王宇",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v20-s07",
+          "title": "沛穆王林",
+          "level": 2,
+          "anchor": "沛穆王林",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v20-s08",
+          "title": "中山恭王衮",
+          "level": 2,
+          "anchor": "中山恭王衮",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v20-s09",
+          "title": "濟陽懷王玹",
+          "level": 2,
+          "anchor": "濟陽懷王玹",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v20-s10",
+          "title": "陳留恭王峻",
+          "level": 2,
+          "anchor": "陳留恭王峻",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v20-s11",
+          "title": "范陽閔王矩",
+          "level": 2,
+          "anchor": "-{范}-陽閔王矩",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v20-s12",
+          "title": "趙王幹",
+          "level": 2,
+          "anchor": "趙王-{幹}-",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v20-s13",
+          "title": "臨邑殤公子上",
+          "level": 2,
+          "anchor": "臨邑殤公子上",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v20-s14",
+          "title": "楚王彪",
+          "level": 2,
+          "anchor": "楚王彪",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v20-s15",
+          "title": "剛殤公子勤",
+          "level": 2,
+          "anchor": "剛殤公子勤",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v20-s16",
+          "title": "谷城殤公子乘",
+          "level": 2,
+          "anchor": "-{谷}-城殤公子乘",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v20-s17",
+          "title": "郿戴公子整",
+          "level": 2,
+          "anchor": "郿戴公子整",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v20-s18",
+          "title": "靈殤公子京",
+          "level": 2,
+          "anchor": "靈殤公子京",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v20-s19",
+          "title": "樊安公均",
+          "level": 2,
+          "anchor": "樊安公均",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v20-s20",
+          "title": "廣宗殤公子棘",
+          "level": 2,
+          "anchor": "廣宗殤公子棘",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v20-s21",
+          "title": "東平靈王徽",
+          "level": 2,
+          "anchor": "東平靈王徽",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v20-s22",
+          "title": "樂陵王茂",
+          "level": 2,
+          "anchor": "樂陵王茂",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v20-s23",
+          "title": "文帝諸子",
+          "level": 1,
+          "anchor": "文帝諸子",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v20-s24",
+          "title": "贊哀王協",
+          "level": 2,
+          "anchor": "贊哀王協",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v20-s25",
+          "title": "北海悼王蕤",
+          "level": 2,
+          "anchor": "北海悼王蕤",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v20-s26",
+          "title": "東武陽懷王鑑",
+          "level": 2,
+          "anchor": "東武陽懷王-{鑑}-",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v20-s27",
+          "title": "東海定王霖",
+          "level": 2,
+          "anchor": "東海定王霖",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v20-s28",
+          "title": "元城哀王曹禮",
+          "level": 2,
+          "anchor": "元城哀王曹禮",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v20-s29",
+          "title": "邯鄲懷王邕",
+          "level": 2,
+          "anchor": "邯鄲懷王邕",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v20-s30",
+          "title": "淸河悼王貢",
+          "level": 2,
+          "anchor": "淸河悼王貢",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v20-s31",
+          "title": "廣平哀王儼",
+          "level": 2,
+          "anchor": "廣平哀王儼",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v20-s32",
+          "title": "評",
+          "level": 1,
+          "anchor": "評",
+          "paragraphCount": 9
+        }
+      ]
+    },
+    {
+      "id": "sgz-v21",
+      "number": 21,
+      "book": "魏書",
+      "bookNumber": 21,
+      "title": "王衛二劉傅傳",
+      "source": {
+        "revision": 14160194,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷21&oldid=14160194",
+        "sha256": "ef02742cc84435b6f18436b8eab477c3be3752e8c226ce86061a9bd3f0e1fe7f"
+      },
+      "paragraphCount": 41,
+      "bodyParagraphCount": 40,
+      "annotationCount": 53,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v21-s00",
+          "title": "王衛二劉傅傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v21-s01",
+          "title": "王粲",
+          "level": 2,
+          "anchor": "王粲",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v21-s02",
+          "title": "附 徐幹",
+          "level": 3,
+          "anchor": "附_徐-{幹}-",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v21-s03",
+          "title": "附 陳琳",
+          "level": 3,
+          "anchor": "附_陳琳",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v21-s04",
+          "title": "附 阮瑀",
+          "level": 3,
+          "anchor": "附_阮瑀",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v21-s05",
+          "title": "附 應瑒、劉楨",
+          "level": 3,
+          "anchor": "附_應瑒、劉楨",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v21-s06",
+          "title": "附 邯鄲淳、繁欽、路粹、丁儀、丁廙、楊脩、荀緯",
+          "level": 3,
+          "anchor": "附_邯鄲淳、繁欽、路粹、丁儀、丁廙、楊脩、荀緯",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v21-s07",
+          "title": "附 應璩",
+          "level": 3,
+          "anchor": "附_應璩",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v21-s08",
+          "title": "附 阮籍",
+          "level": 3,
+          "anchor": "附_阮籍",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v21-s09",
+          "title": "附 嵇康",
+          "level": 3,
+          "anchor": "附_嵇康",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v21-s10",
+          "title": "附 呉質",
+          "level": 3,
+          "anchor": "附_呉質",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v21-s11",
+          "title": "衞覬",
+          "level": 2,
+          "anchor": "衞覬",
+          "paragraphCount": 6
+        },
+        {
+          "id": "sgz-v21-s12",
+          "title": "劉廙",
+          "level": 2,
+          "anchor": "劉廙",
+          "paragraphCount": 6
+        },
+        {
+          "id": "sgz-v21-s13",
+          "title": "劉劭",
+          "level": 2,
+          "anchor": "劉劭",
+          "paragraphCount": 6
+        },
+        {
+          "id": "sgz-v21-s14",
+          "title": "附 繆襲",
+          "level": 3,
+          "anchor": "附_繆襲",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v21-s15",
+          "title": "附 仲長統",
+          "level": 3,
+          "anchor": "附_仲長統",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v21-s16",
+          "title": "附 蘇林、夏侯惠、孫該、杜摯",
+          "level": 3,
+          "anchor": "附_蘇林、夏侯惠、孫該、杜摯",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v21-s17",
+          "title": "傅嘏",
+          "level": 2,
+          "anchor": "傅嘏",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v21-s18",
+          "title": "評",
+          "level": 2,
+          "anchor": "評",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v22",
+      "number": 22,
+      "book": "魏書",
+      "bookNumber": 22,
+      "title": "桓二陳徐衛盧傳",
+      "source": {
+        "revision": 14160196,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷22&oldid=14160196",
+        "sha256": "aef07f25894138ef5f86e6be3de369ea7234a27e1db569c37ae4e86edcfe7cd2"
+      },
+      "paragraphCount": 55,
+      "bodyParagraphCount": 55,
+      "annotationCount": 20,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v22-s00",
+          "title": "桓二陳徐衛盧傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v22-s01",
+          "title": "桓階",
+          "level": 2,
+          "anchor": "桓階",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v22-s02",
+          "title": "陳羣",
+          "level": 2,
+          "anchor": "陳羣",
+          "paragraphCount": 17
+        },
+        {
+          "id": "sgz-v22-s03",
+          "title": "子 泰",
+          "level": 3,
+          "anchor": "子_泰",
+          "paragraphCount": 7
+        },
+        {
+          "id": "sgz-v22-s04",
+          "title": "陳矫",
+          "level": 2,
+          "anchor": "陳矫",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v22-s05",
+          "title": "徐宣",
+          "level": 2,
+          "anchor": "徐宣",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v22-s06",
+          "title": "衛臻",
+          "level": 2,
+          "anchor": "衛臻",
+          "paragraphCount": 6
+        },
+        {
+          "id": "sgz-v22-s07",
+          "title": "盧毓",
+          "level": 2,
+          "anchor": "盧毓",
+          "paragraphCount": 11
+        },
+        {
+          "id": "sgz-v22-s08",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v23",
+      "number": 23,
+      "book": "魏書",
+      "bookNumber": 23,
+      "title": "和常楊杜趙裴傳",
+      "source": {
+        "revision": 14160198,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷23&oldid=14160198",
+        "sha256": "527079e764897db4c7343cb243b656a7117f219a90a3239a9bb5cfccc43176af"
+      },
+      "paragraphCount": 29,
+      "bodyParagraphCount": 28,
+      "annotationCount": 19,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v23-s00",
+          "title": "和常楊杜趙裴傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v23-s01",
+          "title": "和洽",
+          "level": 2,
+          "anchor": "和洽",
+          "paragraphCount": 7
+        },
+        {
+          "id": "sgz-v23-s02",
+          "title": "常林",
+          "level": 2,
+          "anchor": "常林",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v23-s03",
+          "title": "楊俊",
+          "level": 2,
+          "anchor": "楊俊",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v23-s04",
+          "title": "杜襲",
+          "level": 2,
+          "anchor": "杜襲",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v23-s05",
+          "title": "趙儼",
+          "level": 2,
+          "anchor": "趙儼",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v23-s06",
+          "title": "裴潛",
+          "level": 2,
+          "anchor": "裴潛",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v23-s07",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v24",
+      "number": 24,
+      "book": "魏書",
+      "bookNumber": 24,
+      "title": "韓崔高孫王傳",
+      "source": {
+        "revision": 14160200,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷24&oldid=14160200",
+        "sha256": "724b7c47f09a052aa15b566e683688ea505decc73148bae554f99b11d98cf09b"
+      },
+      "paragraphCount": 35,
+      "bodyParagraphCount": 35,
+      "annotationCount": 16,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v24-s00",
+          "title": "韓崔高孫王傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v24-s01",
+          "title": "韓曁",
+          "level": 2,
+          "anchor": "韓曁",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v24-s02",
+          "title": "崔林",
+          "level": 2,
+          "anchor": "崔林",
+          "paragraphCount": 7
+        },
+        {
+          "id": "sgz-v24-s03",
+          "title": "高柔",
+          "level": 2,
+          "anchor": "高柔",
+          "paragraphCount": 16
+        },
+        {
+          "id": "sgz-v24-s04",
+          "title": "孫禮",
+          "level": 2,
+          "anchor": "孫禮",
+          "paragraphCount": 6
+        },
+        {
+          "id": "sgz-v24-s05",
+          "title": "王觀",
+          "level": 2,
+          "anchor": "王觀",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v24-s06",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v25",
+      "number": 25,
+      "book": "魏書",
+      "bookNumber": 25,
+      "title": "辛毗楊阜高堂隆傳",
+      "source": {
+        "revision": 14160202,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷25&oldid=14160202",
+        "sha256": "1e055265a3e6fe5fef3257ec10dec0e956aacfba004c6940f16cc3334bb99637"
+      },
+      "paragraphCount": 51,
+      "bodyParagraphCount": 51,
+      "annotationCount": 11,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v25-s00",
+          "title": "辛毗楊阜高堂隆傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v25-s01",
+          "title": "辛毗",
+          "level": 2,
+          "anchor": "辛毗",
+          "paragraphCount": 8
+        },
+        {
+          "id": "sgz-v25-s02",
+          "title": "楊阜",
+          "level": 2,
+          "anchor": "楊阜",
+          "paragraphCount": 13
+        },
+        {
+          "id": "sgz-v25-s03",
+          "title": "高堂隆",
+          "level": 2,
+          "anchor": "高堂隆",
+          "paragraphCount": 26
+        },
+        {
+          "id": "sgz-v25-s04",
+          "title": "棧潛",
+          "level": 3,
+          "anchor": "棧潛",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v25-s05",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v26",
+      "number": 26,
+      "book": "魏書",
+      "bookNumber": 26,
+      "title": "滿田牽郭傳",
+      "source": {
+        "revision": 14160204,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷26&oldid=14160204",
+        "sha256": "12ac7d26b8475df84b3cf6a86f13f907d397a28237ef7417d376fbf6c728a75c"
+      },
+      "paragraphCount": 31,
+      "bodyParagraphCount": 31,
+      "annotationCount": 10,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v26-s00",
+          "title": "滿田牽郭傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v26-s01",
+          "title": "滿寵",
+          "level": 2,
+          "anchor": "滿寵",
+          "paragraphCount": 7
+        },
+        {
+          "id": "sgz-v26-s02",
+          "title": "田豫",
+          "level": 2,
+          "anchor": "田豫",
+          "paragraphCount": 9
+        },
+        {
+          "id": "sgz-v26-s03",
+          "title": "牽招",
+          "level": 2,
+          "anchor": "牽招",
+          "paragraphCount": 8
+        },
+        {
+          "id": "sgz-v26-s04",
+          "title": "郭淮",
+          "level": 2,
+          "anchor": "郭淮",
+          "paragraphCount": 6
+        },
+        {
+          "id": "sgz-v26-s05",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v27",
+      "number": 27,
+      "book": "魏書",
+      "bookNumber": 27,
+      "title": "徐胡二王傳",
+      "source": {
+        "revision": 14160207,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷27&oldid=14160207",
+        "sha256": "0937219b0b5592f6e36b9e675a5a11f83d16d16932e3a48b89913af02a91899f"
+      },
+      "paragraphCount": 29,
+      "bodyParagraphCount": 29,
+      "annotationCount": 15,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v27-s00",
+          "title": "徐胡二王傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v27-s01",
+          "title": "徐邈",
+          "level": 2,
+          "anchor": "徐邈",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v27-s02",
+          "title": "胡質",
+          "level": 2,
+          "anchor": "胡質",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v27-s03",
+          "title": "王昶",
+          "level": 2,
+          "anchor": "王昶",
+          "paragraphCount": 9
+        },
+        {
+          "id": "sgz-v27-s04",
+          "title": "王基",
+          "level": 2,
+          "anchor": "王基",
+          "paragraphCount": 10
+        },
+        {
+          "id": "sgz-v27-s05",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v28",
+      "number": 28,
+      "book": "魏書",
+      "bookNumber": 28,
+      "title": "王毌丘諸葛鄧鍾傳",
+      "source": {
+        "revision": 14160210,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷28&oldid=14160210",
+        "sha256": "d4a1eabeab34988ece2b08cf92bf256d7948947c79422e1a54a2307f4946fab4"
+      },
+      "paragraphCount": 65,
+      "bodyParagraphCount": 65,
+      "annotationCount": 49,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v28-s00",
+          "title": "王毌丘諸葛鄧鍾傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v28-s01",
+          "title": "王凌",
+          "level": 2,
+          "anchor": "王凌",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v28-s02",
+          "title": "毌丘儉",
+          "level": 2,
+          "anchor": "毌丘儉",
+          "paragraphCount": 7
+        },
+        {
+          "id": "sgz-v28-s03",
+          "title": "文钦",
+          "level": 3,
+          "anchor": "文钦",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v28-s04",
+          "title": "諸葛誕",
+          "level": 2,
+          "anchor": "諸葛誕",
+          "paragraphCount": 7
+        },
+        {
+          "id": "sgz-v28-s05",
+          "title": "唐咨",
+          "level": 3,
+          "anchor": "唐咨",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v28-s06",
+          "title": "鄧艾",
+          "level": 2,
+          "anchor": "鄧艾",
+          "paragraphCount": 22
+        },
+        {
+          "id": "sgz-v28-s07",
+          "title": "州泰",
+          "level": 3,
+          "anchor": "州泰",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v28-s08",
+          "title": "鍾會",
+          "level": 2,
+          "anchor": "鍾會",
+          "paragraphCount": 19
+        },
+        {
+          "id": "sgz-v28-s09",
+          "title": "王弼",
+          "level": 3,
+          "anchor": "王弼",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v28-s10",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v29",
+      "number": 29,
+      "book": "魏書",
+      "bookNumber": 29,
+      "title": "方技傳",
+      "source": {
+        "revision": 14160213,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷29&oldid=14160213",
+        "sha256": "a0d2022c4274d6456d09f42faf9a517f9f0d0d90595f076131a8e82f27e5d609"
+      },
+      "paragraphCount": 51,
+      "bodyParagraphCount": 51,
+      "annotationCount": 26,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v29-s00",
+          "title": "方技傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v29-s01",
+          "title": "華佗",
+          "level": 1,
+          "anchor": "華佗",
+          "paragraphCount": 19
+        },
+        {
+          "id": "sgz-v29-s02",
+          "title": "杜夔",
+          "level": 1,
+          "anchor": "杜夔",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v29-s03",
+          "title": "朱建平",
+          "level": 1,
+          "anchor": "朱建平",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v29-s04",
+          "title": "周宣",
+          "level": 1,
+          "anchor": "周宣",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v29-s05",
+          "title": "管輅",
+          "level": 1,
+          "anchor": "管輅",
+          "paragraphCount": 19
+        },
+        {
+          "id": "sgz-v29-s06",
+          "title": "【評】",
+          "level": 1,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v30",
+      "number": 30,
+      "book": "魏書",
+      "bookNumber": 30,
+      "title": "烏丸鮮卑東夷傳",
+      "source": {
+        "revision": 14160215,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷30&oldid=14160215",
+        "sha256": "c17fab76dfae66b0f3dc71f55431f85ed6137229d4df3240c92149e49f2a9d58"
+      },
+      "paragraphCount": 44,
+      "bodyParagraphCount": 35,
+      "annotationCount": 27,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v30-s00",
+          "title": "烏丸鮮卑東夷傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v30-s01",
+          "title": "【烏丸鮮卑】",
+          "level": 2,
+          "anchor": "【烏丸鮮卑】",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v30-s02",
+          "title": "烏丸",
+          "level": 2,
+          "anchor": "烏丸",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v30-s03",
+          "title": "鮮卑",
+          "level": 2,
+          "anchor": "鮮卑",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v30-s04",
+          "title": "軻比能",
+          "level": 2,
+          "anchor": "軻比能",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v30-s05",
+          "title": "【東夷】",
+          "level": 2,
+          "anchor": "【東夷】",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v30-s06",
+          "title": "夫餘",
+          "level": 2,
+          "anchor": "夫餘",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v30-s07",
+          "title": "高句麗",
+          "level": 2,
+          "anchor": "高句麗",
+          "paragraphCount": 6
+        },
+        {
+          "id": "sgz-v30-s08",
+          "title": "東沃沮",
+          "level": 2,
+          "anchor": "東沃沮",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v30-s09",
+          "title": "挹婁",
+          "level": 2,
+          "anchor": "挹婁",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v30-s10",
+          "title": "濊",
+          "level": 2,
+          "anchor": "濊",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v30-s11",
+          "title": "韓",
+          "level": 2,
+          "anchor": "韓",
+          "paragraphCount": 7
+        },
+        {
+          "id": "sgz-v30-s12",
+          "title": "倭人",
+          "level": 2,
+          "anchor": "倭人",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v30-s13",
+          "title": "【西戎】",
+          "level": 2,
+          "anchor": "【西戎】",
+          "paragraphCount": 8
+        },
+        {
+          "id": "sgz-v30-s14",
+          "title": "【史評】",
+          "level": 2,
+          "anchor": "【史評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v31",
+      "number": 31,
+      "book": "蜀書",
+      "bookNumber": 1,
+      "title": "劉二牧傳",
+      "source": {
+        "revision": 14160217,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷31&oldid=14160217",
+        "sha256": "6808a9cf2836fb5e1149940af1e715c71b049a11918fa167ae902d897506f2ea"
+      },
+      "paragraphCount": 11,
+      "bodyParagraphCount": 11,
+      "annotationCount": 20,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v31-s00",
+          "title": "劉二牧傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v31-s01",
+          "title": "劉焉",
+          "level": 2,
+          "anchor": "劉焉",
+          "paragraphCount": 6
+        },
+        {
+          "id": "sgz-v31-s02",
+          "title": "劉璋",
+          "level": 2,
+          "anchor": "劉璋",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v31-s03",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v32",
+      "number": 32,
+      "book": "蜀書",
+      "bookNumber": 2,
+      "title": "先主傳",
+      "source": {
+        "revision": 14160219,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷32&oldid=14160219",
+        "sha256": "411b0a3cb580c33e725a6e787324282a42a487aa536fc24ad95c75f570964b15"
+      },
+      "paragraphCount": 42,
+      "bodyParagraphCount": 38,
+      "annotationCount": 50,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v32-s00",
+          "title": "先主傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v32-s01",
+          "title": "先主 劉備",
+          "level": 2,
+          "anchor": "先主_劉備",
+          "paragraphCount": 41
+        },
+        {
+          "id": "sgz-v32-s02",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v33",
+      "number": 33,
+      "book": "蜀書",
+      "bookNumber": 3,
+      "title": "後主傳",
+      "source": {
+        "revision": 14160221,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷33&oldid=14160221",
+        "sha256": "23381914be6fe53f018cb0d85988f25c2e704bf155f620e02e179e745895190d"
+      },
+      "paragraphCount": 48,
+      "bodyParagraphCount": 48,
+      "annotationCount": 15,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v33-s00",
+          "title": "後主傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v33-s01",
+          "title": "後主 劉禪",
+          "level": 2,
+          "anchor": "後主_劉禪",
+          "paragraphCount": 48
+        }
+      ]
+    },
+    {
+      "id": "sgz-v34",
+      "number": 34,
+      "book": "蜀書",
+      "bookNumber": 4,
+      "title": "二主妃子傳",
+      "source": {
+        "revision": 14160223,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷34&oldid=14160223",
+        "sha256": "ff85322ffed67ba07674267d8bfd9fdbd6482ad1f502b3fe31e29b04a771978d"
+      },
+      "paragraphCount": 10,
+      "bodyParagraphCount": 10,
+      "annotationCount": 6,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v34-s00",
+          "title": "二主妃子傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v34-s01",
+          "title": "皇后",
+          "level": 1,
+          "anchor": "皇后",
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v34-s02",
+          "title": "先主甘皇后",
+          "level": 2,
+          "anchor": "先主甘皇后",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v34-s03",
+          "title": "先主穆皇后",
+          "level": 2,
+          "anchor": "先主穆皇后",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v34-s04",
+          "title": "後主敬哀皇后",
+          "level": 2,
+          "anchor": "後主敬哀皇后",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v34-s05",
+          "title": "後主張皇后",
+          "level": 2,
+          "anchor": "後主張皇后",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v34-s06",
+          "title": "皇子",
+          "level": 1,
+          "anchor": "皇子",
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v34-s07",
+          "title": "先主子 永",
+          "level": 2,
+          "anchor": "先主子_永",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v34-s08",
+          "title": "先主子 理",
+          "level": 2,
+          "anchor": "先主子_理",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v34-s09",
+          "title": "後主太子 璿",
+          "level": 2,
+          "anchor": "後主太子_璿",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v34-s10",
+          "title": "【評】",
+          "level": 1,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v35",
+      "number": 35,
+      "book": "蜀書",
+      "bookNumber": 5,
+      "title": "諸葛亮傳",
+      "source": {
+        "revision": 14160225,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷35&oldid=14160225",
+        "sha256": "f7bdc6d4be23e7c9112937f7785a2ea66c81163bd5eb0f18ee096c4d39366177"
+      },
+      "paragraphCount": 44,
+      "bodyParagraphCount": 40,
+      "annotationCount": 38,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v35-s00",
+          "title": "諸葛亮傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v35-s01",
+          "title": "諸葛亮",
+          "level": 2,
+          "anchor": "諸葛亮",
+          "paragraphCount": 38
+        },
+        {
+          "id": "sgz-v35-s02",
+          "title": "諸葛喬",
+          "level": 2,
+          "anchor": "諸葛喬",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v35-s03",
+          "title": "諸葛瞻",
+          "level": 2,
+          "anchor": "諸葛瞻",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v35-s04",
+          "title": "董厥",
+          "level": 2,
+          "anchor": "董厥",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v35-s05",
+          "title": "評",
+          "level": 2,
+          "anchor": "評",
+          "paragraphCount": 3
+        }
+      ]
+    },
+    {
+      "id": "sgz-v36",
+      "number": 36,
+      "book": "蜀書",
+      "bookNumber": 6,
+      "title": "關張馬黃趙傳",
+      "source": {
+        "revision": 14160227,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷36&oldid=14160227",
+        "sha256": "9fab40b91a0b63f456a41464dd693c58efd92750bb7e472c5bb4c63602750256"
+      },
+      "paragraphCount": 18,
+      "bodyParagraphCount": 18,
+      "annotationCount": 22,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v36-s00",
+          "title": "關張馬黃趙傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v36-s01",
+          "title": "關羽",
+          "level": 2,
+          "anchor": "關羽",
+          "paragraphCount": 6
+        },
+        {
+          "id": "sgz-v36-s02",
+          "title": "張飛",
+          "level": 2,
+          "anchor": "張飛",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v36-s03",
+          "title": "馬超",
+          "level": 2,
+          "anchor": "馬超",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v36-s04",
+          "title": "黃忠",
+          "level": 2,
+          "anchor": "黃忠",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v36-s05",
+          "title": "趙雲",
+          "level": 2,
+          "anchor": "趙雲",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v36-s06",
+          "title": "評",
+          "level": 2,
+          "anchor": "評",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v37",
+      "number": 37,
+      "book": "蜀書",
+      "bookNumber": 7,
+      "title": "龐統法正傳",
+      "source": {
+        "revision": 14160231,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷37&oldid=14160231",
+        "sha256": "f4f8e6ceeeb0a554b99bf21c0b71a029554f3c48b14ca0b14bcd1ba5f95d5ff9"
+      },
+      "paragraphCount": 9,
+      "bodyParagraphCount": 9,
+      "annotationCount": 13,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v37-s00",
+          "title": "龐統法正傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v37-s01",
+          "title": "龐統",
+          "level": 2,
+          "anchor": "龐統",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v37-s02",
+          "title": "法正",
+          "level": 2,
+          "anchor": "法正",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v37-s03",
+          "title": "評",
+          "level": 2,
+          "anchor": "評",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v38",
+      "number": 38,
+      "book": "蜀書",
+      "bookNumber": 8,
+      "title": "許麋孫簡伊秦傳",
+      "source": {
+        "revision": 14160233,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷38&oldid=14160233",
+        "sha256": "9f6ef2e18a0c44c8db1f0d8b5858805f1b6f5cd99dc5845216ea77db63a2bde7"
+      },
+      "paragraphCount": 25,
+      "bodyParagraphCount": 25,
+      "annotationCount": 20,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v38-s00",
+          "title": "許麋孫簡伊秦傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v38-s01",
+          "title": "許靖",
+          "level": 2,
+          "anchor": "許靖",
+          "paragraphCount": 8
+        },
+        {
+          "id": "sgz-v38-s02",
+          "title": "麋竺",
+          "level": 2,
+          "anchor": "麋竺",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v38-s03",
+          "title": "孫乾",
+          "level": 2,
+          "anchor": "孫-{乾}-",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v38-s04",
+          "title": "簡雍",
+          "level": 2,
+          "anchor": "簡雍",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v38-s05",
+          "title": "伊籍",
+          "level": 2,
+          "anchor": "伊籍",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v38-s06",
+          "title": "秦宓",
+          "level": 2,
+          "anchor": "秦宓",
+          "paragraphCount": 11
+        },
+        {
+          "id": "sgz-v38-s07",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v39",
+      "number": 39,
+      "book": "蜀書",
+      "bookNumber": 9,
+      "title": "董劉馬陳董呂傳",
+      "source": {
+        "revision": 14160237,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷39&oldid=14160237",
+        "sha256": "cf523cfbe8482210766101bc1a9c5b053efc200215840dd7fcf699ff70626e71"
+      },
+      "paragraphCount": 20,
+      "bodyParagraphCount": 20,
+      "annotationCount": 17,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v39-s00",
+          "title": "董劉馬陳董呂傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v39-s01",
+          "title": "董和",
+          "level": 2,
+          "anchor": "董和",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v39-s02",
+          "title": "劉巴",
+          "level": 2,
+          "anchor": "劉巴",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v39-s03",
+          "title": "馬良",
+          "level": 2,
+          "anchor": "馬良",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v39-s04",
+          "title": "陳震",
+          "level": 2,
+          "anchor": "陳震",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v39-s05",
+          "title": "董允",
+          "level": 2,
+          "anchor": "董允",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v39-s06",
+          "title": "陳祗",
+          "level": 3,
+          "anchor": "陳祗",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v39-s07",
+          "title": "呂乂",
+          "level": 2,
+          "anchor": "呂乂",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v39-s08",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v40",
+      "number": 40,
+      "book": "蜀書",
+      "bookNumber": 10,
+      "title": "劉彭廖李劉魏楊傳",
+      "source": {
+        "revision": 14160240,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷40&oldid=14160240",
+        "sha256": "8df1a52715cf53df18475e076d31c14046079a10403b03590e75877626fc45cc"
+      },
+      "paragraphCount": 29,
+      "bodyParagraphCount": 29,
+      "annotationCount": 17,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v40-s00",
+          "title": "劉彭廖李劉魏楊傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v40-s01",
+          "title": "劉封",
+          "level": 2,
+          "anchor": "劉封",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v40-s02",
+          "title": "孟達",
+          "level": 3,
+          "anchor": "孟達",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v40-s03",
+          "title": "彭羕",
+          "level": 2,
+          "anchor": "彭羕",
+          "paragraphCount": 7
+        },
+        {
+          "id": "sgz-v40-s04",
+          "title": "廖立",
+          "level": 2,
+          "anchor": "廖立",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v40-s05",
+          "title": "李嚴",
+          "level": 2,
+          "anchor": "李嚴",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v40-s06",
+          "title": "劉琰",
+          "level": 2,
+          "anchor": "劉琰",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v40-s07",
+          "title": "魏延",
+          "level": 2,
+          "anchor": "魏延",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v40-s08",
+          "title": "楊儀",
+          "level": 2,
+          "anchor": "楊儀",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v40-s09",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v41",
+      "number": 41,
+      "book": "蜀書",
+      "bookNumber": 11,
+      "title": "霍王向張楊費傳",
+      "source": {
+        "revision": 14160242,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷41&oldid=14160242",
+        "sha256": "fa24944bee1f1cc5433ea56768d9343eeff451bf13623645549f6bd5aab2f510"
+      },
+      "paragraphCount": 19,
+      "bodyParagraphCount": 18,
+      "annotationCount": 12,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v41-s00",
+          "title": "霍王向張楊費傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v41-s01",
+          "title": "霍峻",
+          "level": 2,
+          "anchor": "霍峻",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v41-s02",
+          "title": "子 霍弋",
+          "level": 3,
+          "anchor": "子_霍弋",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v41-s03",
+          "title": "王連",
+          "level": 2,
+          "anchor": "王連",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v41-s04",
+          "title": "向朗",
+          "level": 2,
+          "anchor": "向朗",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v41-s05",
+          "title": "侄 向寵",
+          "level": 3,
+          "anchor": "侄_向寵",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v41-s06",
+          "title": "張裔",
+          "level": 2,
+          "anchor": "張裔",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v41-s07",
+          "title": "楊洪",
+          "level": 2,
+          "anchor": "楊洪",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v41-s08",
+          "title": "何祗",
+          "level": 3,
+          "anchor": "何祗",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v41-s09",
+          "title": "費詩",
+          "level": 2,
+          "anchor": "費詩",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v41-s10",
+          "title": "評",
+          "level": 2,
+          "anchor": "評",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v42",
+      "number": 42,
+      "book": "蜀書",
+      "bookNumber": 12,
+      "title": "杜周杜許孟來尹李譙郤傳",
+      "source": {
+        "revision": 14160245,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷42&oldid=14160245",
+        "sha256": "58b38b38068acbeee6cf36c51b08036f261e73fb7172b6857db0fc3382ac9eca"
+      },
+      "paragraphCount": 45,
+      "bodyParagraphCount": 45,
+      "annotationCount": 28,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v42-s00",
+          "title": "杜周杜許孟來尹李譙郤傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v42-s01",
+          "title": "杜微",
+          "level": 2,
+          "anchor": "杜微",
+          "paragraphCount": 6
+        },
+        {
+          "id": "sgz-v42-s02",
+          "title": "周羣",
+          "level": 2,
+          "anchor": "周羣",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v42-s03",
+          "title": "杜瓊",
+          "level": 2,
+          "anchor": "杜瓊",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v42-s04",
+          "title": "許慈",
+          "level": 2,
+          "anchor": "許慈",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v42-s05",
+          "title": "孟光",
+          "level": 2,
+          "anchor": "孟光",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v42-s06",
+          "title": "來敏",
+          "level": 2,
+          "anchor": "來敏",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v42-s07",
+          "title": "尹默",
+          "level": 2,
+          "anchor": "尹默",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v42-s08",
+          "title": "李譔",
+          "level": 2,
+          "anchor": "李譔",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v42-s09",
+          "title": "陳術",
+          "level": 3,
+          "anchor": "陳術",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v42-s10",
+          "title": "譙周",
+          "level": 2,
+          "anchor": "譙周",
+          "paragraphCount": 15
+        },
+        {
+          "id": "sgz-v42-s11",
+          "title": "孫 譙秀",
+          "level": 3,
+          "anchor": "孫_譙秀",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v42-s12",
+          "title": "郤正",
+          "level": 2,
+          "anchor": "郤正",
+          "paragraphCount": 6
+        },
+        {
+          "id": "sgz-v42-s13",
+          "title": "評價",
+          "level": 2,
+          "anchor": "評價",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v43",
+      "number": 43,
+      "book": "蜀書",
+      "bookNumber": 13,
+      "title": "黃李呂馬王張傳",
+      "source": {
+        "revision": 14160248,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷43&oldid=14160248",
+        "sha256": "cc0f8bd74223fc53ace3e8a36f7f8f165eab2f7639ed863b961c44f6b43555cd"
+      },
+      "paragraphCount": 28,
+      "bodyParagraphCount": 28,
+      "annotationCount": 18,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v43-s00",
+          "title": "黃李呂馬王張傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v43-s01",
+          "title": "黃權",
+          "level": 2,
+          "anchor": "黃權",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v43-s02",
+          "title": "李恢",
+          "level": 2,
+          "anchor": "李恢",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v43-s03",
+          "title": "呂凱",
+          "level": 2,
+          "anchor": "呂凱",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v43-s04",
+          "title": "馬忠",
+          "level": 2,
+          "anchor": "馬忠",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v43-s05",
+          "title": "王平",
+          "level": 2,
+          "anchor": "王平",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v43-s06",
+          "title": "句扶",
+          "level": 3,
+          "anchor": "句扶",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v43-s07",
+          "title": "張嶷",
+          "level": 2,
+          "anchor": "張嶷",
+          "paragraphCount": 10
+        },
+        {
+          "id": "sgz-v43-s08",
+          "title": "【評價】",
+          "level": 2,
+          "anchor": "【評價】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v44",
+      "number": 44,
+      "book": "蜀書",
+      "bookNumber": 14,
+      "title": "蔣琬費禕姜維傳",
+      "source": {
+        "revision": 14160250,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷44&oldid=14160250",
+        "sha256": "b569af5ef21923763a4d9c8372161e0af148e114a04a8f631cf6d8aeec8a7a18"
+      },
+      "paragraphCount": 24,
+      "bodyParagraphCount": 24,
+      "annotationCount": 20,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v44-s00",
+          "title": "蔣琬費禕姜維傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v44-s01",
+          "title": "蔣琬",
+          "level": 2,
+          "anchor": "蔣琬",
+          "paragraphCount": 9
+        },
+        {
+          "id": "sgz-v44-s02",
+          "title": "費禕",
+          "level": 2,
+          "anchor": "費禕",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v44-s03",
+          "title": "姜維",
+          "level": 2,
+          "anchor": "姜維",
+          "paragraphCount": 9
+        },
+        {
+          "id": "sgz-v44-s04",
+          "title": "評價",
+          "level": 2,
+          "anchor": "評價",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v45",
+      "number": 45,
+      "book": "蜀書",
+      "bookNumber": 15,
+      "title": "鄧張宗楊傳",
+      "source": {
+        "revision": 14160252,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷45&oldid=14160252",
+        "sha256": "4889ce6824aff6c02accd5dd068cbc9682132a6c53ff4d7d9af68df8f91b6c56"
+      },
+      "paragraphCount": 144,
+      "bodyParagraphCount": 144,
+      "annotationCount": 14,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v45-s00",
+          "title": "鄧張宗楊傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v45-s01",
+          "title": "鄧芝",
+          "level": 2,
+          "anchor": "鄧芝",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v45-s02",
+          "title": "張翼",
+          "level": 2,
+          "anchor": "張翼",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v45-s03",
+          "title": "宗預",
+          "level": 2,
+          "anchor": "宗預",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v45-s04",
+          "title": "廖化",
+          "level": 3,
+          "anchor": "廖化",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v45-s05",
+          "title": "楊戲",
+          "level": 2,
+          "anchor": "楊戲",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v45-s06",
+          "title": "季漢輔臣贊",
+          "level": 3,
+          "anchor": "季漢輔臣贊",
+          "paragraphCount": 129
+        },
+        {
+          "id": "sgz-v45-s07",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v46",
+      "number": 46,
+      "book": "吳書",
+      "bookNumber": 1,
+      "title": "孫破虜討逆傳",
+      "source": {
+        "revision": 14160254,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷46&oldid=14160254",
+        "sha256": "f1ae10b0b2b7eb8ea026a149b22aa7bf9b0c4c34cb6d77d217330271b8d24996"
+      },
+      "paragraphCount": 20,
+      "bodyParagraphCount": 20,
+      "annotationCount": 36,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v46-s00",
+          "title": "孫破虜討逆傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v46-s01",
+          "title": "孫堅",
+          "level": 2,
+          "anchor": "孫堅",
+          "paragraphCount": 9
+        },
+        {
+          "id": "sgz-v46-s02",
+          "title": "孫策",
+          "level": 2,
+          "anchor": "孫策",
+          "paragraphCount": 10
+        },
+        {
+          "id": "sgz-v46-s03",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v47",
+      "number": 47,
+      "book": "吳書",
+      "bookNumber": 2,
+      "title": "吳主傳",
+      "source": {
+        "revision": 14160256,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷47&oldid=14160256",
+        "sha256": "ba64e806f6e9dd5d486198d4886049732c957e52bc9d05642f7a4d1e696e562e"
+      },
+      "paragraphCount": 64,
+      "bodyParagraphCount": 64,
+      "annotationCount": 62,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v47-s00",
+          "title": "吳主傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v47-s01",
+          "title": "孫權",
+          "level": 2,
+          "anchor": "孫權",
+          "paragraphCount": 63
+        },
+        {
+          "id": "sgz-v47-s02",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v48",
+      "number": 48,
+      "book": "吳書",
+      "bookNumber": 3,
+      "title": "三嗣主傳",
+      "source": {
+        "revision": 14160258,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷48&oldid=14160258",
+        "sha256": "b1f54b178451933b7be9316a49ee0668fd18ae4dfb124ed6c7a273998b2fbf71"
+      },
+      "paragraphCount": 47,
+      "bodyParagraphCount": 45,
+      "annotationCount": 44,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v48-s00",
+          "title": "三嗣主傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v48-s01",
+          "title": "孫亮",
+          "level": 2,
+          "anchor": "孫亮",
+          "paragraphCount": 10
+        },
+        {
+          "id": "sgz-v48-s02",
+          "title": "孫休",
+          "level": 2,
+          "anchor": "孫休",
+          "paragraphCount": 10
+        },
+        {
+          "id": "sgz-v48-s03",
+          "title": "孫皓",
+          "level": 2,
+          "anchor": "孫皓",
+          "paragraphCount": 24
+        },
+        {
+          "id": "sgz-v48-s04",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 3
+        }
+      ]
+    },
+    {
+      "id": "sgz-v49",
+      "number": 49,
+      "book": "吳書",
+      "bookNumber": 4,
+      "title": "劉繇太史慈士燮傳",
+      "source": {
+        "revision": 14160262,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷49&oldid=14160262",
+        "sha256": "744b4db9a3ff2495829b5e0ebba6bd09550b7b0cec4591ac662f0be2796672d3"
+      },
+      "paragraphCount": 19,
+      "bodyParagraphCount": 19,
+      "annotationCount": 15,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v49-s00",
+          "title": "劉繇太史慈士燮傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v49-s01",
+          "title": "劉繇",
+          "level": 2,
+          "anchor": "劉繇",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v49-s02",
+          "title": "笮融",
+          "level": 3,
+          "anchor": "笮融",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v49-s03",
+          "title": "子 基",
+          "level": 3,
+          "anchor": "子_基",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v49-s04",
+          "title": "太史慈",
+          "level": 2,
+          "anchor": "太史慈",
+          "paragraphCount": 6
+        },
+        {
+          "id": "sgz-v49-s05",
+          "title": "士燮",
+          "level": 2,
+          "anchor": "士燮",
+          "paragraphCount": 7
+        },
+        {
+          "id": "sgz-v49-s06",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v50",
+      "number": 50,
+      "book": "吳書",
+      "bookNumber": 5,
+      "title": "妃嬪傳",
+      "source": {
+        "revision": 14160264,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷50&oldid=14160264",
+        "sha256": "281b6876714b8f88806a11989b56fc48bb46fb2663d9a4521c87f69891396aa3"
+      },
+      "paragraphCount": 19,
+      "bodyParagraphCount": 19,
+      "annotationCount": 18,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v50-s00",
+          "title": "妃嬪傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v50-s01",
+          "title": "吳夫人",
+          "level": 2,
+          "anchor": "吳夫人",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v50-s02",
+          "title": "謝夫人",
+          "level": 2,
+          "anchor": "謝夫人",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v50-s03",
+          "title": "徐夫人",
+          "level": 2,
+          "anchor": "徐夫人",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v50-s04",
+          "title": "步夫人",
+          "level": 2,
+          "anchor": "步夫人",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v50-s05",
+          "title": "琅邪王夫人",
+          "level": 2,
+          "anchor": "琅邪王夫人",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v50-s06",
+          "title": "南陽王夫人",
+          "level": 2,
+          "anchor": "南陽王夫人",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v50-s07",
+          "title": "潘夫人",
+          "level": 2,
+          "anchor": "潘夫人",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v50-s08",
+          "title": "全夫人",
+          "level": 2,
+          "anchor": "全夫人",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v50-s09",
+          "title": "朱夫人",
+          "level": 2,
+          "anchor": "朱夫人",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v50-s10",
+          "title": "何姬",
+          "level": 2,
+          "anchor": "何姬",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v50-s11",
+          "title": "滕夫人",
+          "level": 2,
+          "anchor": "滕夫人",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v50-s12",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v51",
+      "number": 51,
+      "book": "吳書",
+      "bookNumber": 6,
+      "title": "宗室傳",
+      "source": {
+        "revision": 14160266,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷51&oldid=14160266",
+        "sha256": "f7c3cc2335279222f4040510f8077c7adfc7e0e331ef50d5e6b31b6b88a1190c"
+      },
+      "paragraphCount": 19,
+      "bodyParagraphCount": 19,
+      "annotationCount": 22,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v51-s00",
+          "title": "宗室傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v51-s01",
+          "title": "孫靜",
+          "level": 2,
+          "anchor": "孫靜",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v51-s02",
+          "title": "孫瑜",
+          "level": 3,
+          "anchor": "孫瑜",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v51-s03",
+          "title": "孫皎",
+          "level": 3,
+          "anchor": "孫皎",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v51-s04",
+          "title": "孫奐",
+          "level": 3,
+          "anchor": "孫奐",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v51-s05",
+          "title": "孫賁",
+          "level": 2,
+          "anchor": "孫賁",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v51-s06",
+          "title": "孫輔",
+          "level": 2,
+          "anchor": "孫輔",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v51-s07",
+          "title": "孫翊",
+          "level": 2,
+          "anchor": "孫翊",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v51-s08",
+          "title": "孫匡",
+          "level": 2,
+          "anchor": "孫匡",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v51-s09",
+          "title": "孫韶",
+          "level": 2,
+          "anchor": "孫韶",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v51-s10",
+          "title": "孫桓",
+          "level": 2,
+          "anchor": "孫桓",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v51-s11",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v52",
+      "number": 52,
+      "book": "吳書",
+      "bookNumber": 7,
+      "title": "張顧諸葛步傳",
+      "source": {
+        "revision": 14160268,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷52&oldid=14160268",
+        "sha256": "7cfd53b675d90975150d431f28533e65daa328ab04cc75a16b5b1eed1eed2ea0"
+      },
+      "paragraphCount": 44,
+      "bodyParagraphCount": 44,
+      "annotationCount": 38,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v52-s00",
+          "title": "張顧諸葛步傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v52-s01",
+          "title": "張昭",
+          "level": 2,
+          "anchor": "張昭",
+          "paragraphCount": 7
+        },
+        {
+          "id": "sgz-v52-s02",
+          "title": "昭弟子 奮",
+          "level": 3,
+          "anchor": "昭弟子_奮",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v52-s03",
+          "title": "昭子 承",
+          "level": 3,
+          "anchor": "昭子_承",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v52-s04",
+          "title": "昭子 休",
+          "level": 3,
+          "anchor": "昭子_休",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v52-s05",
+          "title": "顧雍",
+          "level": 2,
+          "anchor": "顧雍",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v52-s06",
+          "title": "雍子 邵",
+          "level": 3,
+          "anchor": "雍子_邵",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v52-s07",
+          "title": "邵子 譚",
+          "level": 4,
+          "anchor": "邵子_譚",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v52-s08",
+          "title": "邵子 承",
+          "level": 4,
+          "anchor": "邵子_承",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v52-s09",
+          "title": "諸葛瑾",
+          "level": 2,
+          "anchor": "諸葛瑾",
+          "paragraphCount": 6
+        },
+        {
+          "id": "sgz-v52-s10",
+          "title": "瑾子 融",
+          "level": 3,
+          "anchor": "瑾子_融",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v52-s11",
+          "title": "歩騭",
+          "level": 2,
+          "anchor": "歩騭",
+          "paragraphCount": 14
+        },
+        {
+          "id": "sgz-v52-s12",
+          "title": "周昭",
+          "level": 3,
+          "anchor": "周昭",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v52-s13",
+          "title": "評",
+          "level": 2,
+          "anchor": "評",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v53",
+      "number": 53,
+      "book": "吳書",
+      "bookNumber": 8,
+      "title": "張嚴程闞薛傳",
+      "source": {
+        "revision": 14160270,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷53&oldid=14160270",
+        "sha256": "50763bdcbd0c90d19339125697e8609afd2ddbe0c86be7b9ca6b2c8ddd093e20"
+      },
+      "paragraphCount": 27,
+      "bodyParagraphCount": 27,
+      "annotationCount": 24,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v53-s00",
+          "title": "張嚴程闞薛傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v53-s01",
+          "title": "張紘",
+          "level": 2,
+          "anchor": "張紘",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v53-s02",
+          "title": "嚴畯",
+          "level": 2,
+          "anchor": "嚴畯",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v53-s03",
+          "title": "裴玄",
+          "level": 3,
+          "anchor": "裴玄",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v53-s04",
+          "title": "程秉",
+          "level": 2,
+          "anchor": "程秉",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v53-s05",
+          "title": "徵崇",
+          "level": 3,
+          "anchor": "徵崇",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v53-s06",
+          "title": "闞澤",
+          "level": 2,
+          "anchor": "闞澤",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v53-s07",
+          "title": "唐固",
+          "level": 3,
+          "anchor": "唐固",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v53-s08",
+          "title": "薛綜",
+          "level": 2,
+          "anchor": "薛綜",
+          "paragraphCount": 10
+        },
+        {
+          "id": "sgz-v53-s09",
+          "title": "子 瑩",
+          "level": 3,
+          "anchor": "子_瑩",
+          "paragraphCount": 6
+        },
+        {
+          "id": "sgz-v53-s10",
+          "title": "作者評論",
+          "level": 2,
+          "anchor": "作者評論",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v54",
+      "number": 54,
+      "book": "吳書",
+      "bookNumber": 9,
+      "title": "周瑜魯肅呂蒙傳",
+      "source": {
+        "revision": 14160272,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷54&oldid=14160272",
+        "sha256": "892fdca0dd6c5a450df699159e0d516d62a1e46572916f6259f0d356a273eb31"
+      },
+      "paragraphCount": 40,
+      "bodyParagraphCount": 40,
+      "annotationCount": 23,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v54-s00",
+          "title": "周瑜魯肅呂蒙傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v54-s01",
+          "title": "周瑜",
+          "level": 2,
+          "anchor": "周瑜",
+          "paragraphCount": 15
+        },
+        {
+          "id": "sgz-v54-s02",
+          "title": "魯肅",
+          "level": 2,
+          "anchor": "魯肅",
+          "paragraphCount": 9
+        },
+        {
+          "id": "sgz-v54-s03",
+          "title": "呂蒙",
+          "level": 2,
+          "anchor": "呂蒙",
+          "paragraphCount": 15
+        },
+        {
+          "id": "sgz-v54-s04",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v55",
+      "number": 55,
+      "book": "吳書",
+      "bookNumber": 10,
+      "title": "十二虎臣傳",
+      "source": {
+        "revision": 14160274,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷55&oldid=14160274",
+        "sha256": "3f5fd7587f8fbd008fee1a5bcc847c42de2808d7a0f5a19a0a681aee8187aee0"
+      },
+      "paragraphCount": 59,
+      "bodyParagraphCount": 59,
+      "annotationCount": 20,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v55-s00",
+          "title": "十二虎臣傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v55-s01",
+          "title": "程普",
+          "level": 2,
+          "anchor": "程普",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v55-s02",
+          "title": "黃蓋",
+          "level": 2,
+          "anchor": "黃蓋",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v55-s03",
+          "title": "韓當",
+          "level": 2,
+          "anchor": "韓當",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v55-s04",
+          "title": "蔣欽",
+          "level": 2,
+          "anchor": "蔣欽",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v55-s05",
+          "title": "周泰",
+          "level": 2,
+          "anchor": "周泰",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v55-s06",
+          "title": "陳武",
+          "level": 2,
+          "anchor": "陳武",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v55-s07",
+          "title": "庶子 陳表",
+          "level": 3,
+          "anchor": "庶子_陳表",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v55-s08",
+          "title": "董襲",
+          "level": 2,
+          "anchor": "董襲",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v55-s09",
+          "title": "甘寧",
+          "level": 2,
+          "anchor": "甘寧",
+          "paragraphCount": 8
+        },
+        {
+          "id": "sgz-v55-s10",
+          "title": "凌統",
+          "level": 2,
+          "anchor": "凌統",
+          "paragraphCount": 7
+        },
+        {
+          "id": "sgz-v55-s11",
+          "title": "徐盛",
+          "level": 2,
+          "anchor": "徐盛",
+          "paragraphCount": 6
+        },
+        {
+          "id": "sgz-v55-s12",
+          "title": "潘璋",
+          "level": 2,
+          "anchor": "潘璋",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v55-s13",
+          "title": "丁奉",
+          "level": 2,
+          "anchor": "丁奉",
+          "paragraphCount": 6
+        },
+        {
+          "id": "sgz-v55-s14",
+          "title": "評",
+          "level": 2,
+          "anchor": "評",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v56",
+      "number": 56,
+      "book": "吳書",
+      "bookNumber": 11,
+      "title": "朱治朱然呂範朱桓傳",
+      "source": {
+        "revision": 14160278,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷56&oldid=14160278",
+        "sha256": "bc0e80adb56a4e9b3c02ba248f83db404952eb2c6af4f29db9c2574a465d6cf1"
+      },
+      "paragraphCount": 29,
+      "bodyParagraphCount": 29,
+      "annotationCount": 14,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v56-s00",
+          "title": "朱治朱然呂範朱桓傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v56-s01",
+          "title": "朱治",
+          "level": 2,
+          "anchor": "朱治",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v56-s02",
+          "title": "朱然",
+          "level": 2,
+          "anchor": "朱然",
+          "paragraphCount": 7
+        },
+        {
+          "id": "sgz-v56-s03",
+          "title": "子 施績",
+          "level": 3,
+          "anchor": "子_施績",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v56-s04",
+          "title": "呂範",
+          "level": 2,
+          "anchor": "呂範",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v56-s05",
+          "title": "子 據",
+          "level": 3,
+          "anchor": "子_據",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v56-s06",
+          "title": "朱桓",
+          "level": 2,
+          "anchor": "朱桓",
+          "paragraphCount": 6
+        },
+        {
+          "id": "sgz-v56-s07",
+          "title": "子 異",
+          "level": 3,
+          "anchor": "子_異",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v56-s08",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v57",
+      "number": 57,
+      "book": "吳書",
+      "bookNumber": 12,
+      "title": "虞陸張駱陸吾朱傳",
+      "source": {
+        "revision": 14160280,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷57&oldid=14160280",
+        "sha256": "929b2328fa08eab1cb7797b930698ac57e5dee7cba8d85ac67ce026bcb460463"
+      },
+      "paragraphCount": 44,
+      "bodyParagraphCount": 42,
+      "annotationCount": 25,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v57-s00",
+          "title": "虞陸張駱陸吾朱傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v57-s01",
+          "title": "虞翻",
+          "level": 2,
+          "anchor": "虞翻",
+          "paragraphCount": 11
+        },
+        {
+          "id": "sgz-v57-s02",
+          "title": "子 汜等",
+          "level": 3,
+          "anchor": "子_汜等",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v57-s03",
+          "title": "陸績",
+          "level": 2,
+          "anchor": "陸績",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v57-s04",
+          "title": "張溫",
+          "level": 2,
+          "anchor": "張溫",
+          "paragraphCount": 10
+        },
+        {
+          "id": "sgz-v57-s05",
+          "title": "駱統",
+          "level": 2,
+          "anchor": "駱統",
+          "paragraphCount": 6
+        },
+        {
+          "id": "sgz-v57-s06",
+          "title": "陸瑁",
+          "level": 2,
+          "anchor": "陸瑁",
+          "paragraphCount": 7
+        },
+        {
+          "id": "sgz-v57-s07",
+          "title": "吾粲",
+          "level": 2,
+          "anchor": "吾粲",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v57-s08",
+          "title": "朱據",
+          "level": 2,
+          "anchor": "朱據",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v57-s09",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v58",
+      "number": 58,
+      "book": "吳書",
+      "bookNumber": 13,
+      "title": "陸遜傳",
+      "source": {
+        "revision": 14160282,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷58&oldid=14160282",
+        "sha256": "88efa38cd954a67e31e24c930487a9196c948f86c0924c53e5d68ecbe8eaad41"
+      },
+      "paragraphCount": 48,
+      "bodyParagraphCount": 48,
+      "annotationCount": 14,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v58-s00",
+          "title": "陸遜傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v58-s01",
+          "title": "陸遜",
+          "level": 2,
+          "anchor": "陸遜",
+          "paragraphCount": 31
+        },
+        {
+          "id": "sgz-v58-s02",
+          "title": "陸抗",
+          "level": 2,
+          "anchor": "陸抗",
+          "paragraphCount": 16
+        },
+        {
+          "id": "sgz-v58-s03",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v59",
+      "number": 59,
+      "book": "吳書",
+      "bookNumber": 14,
+      "title": "吳主五子傳",
+      "source": {
+        "revision": 14160284,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷59&oldid=14160284",
+        "sha256": "730fdc84f9400eace594d60237efdbd3994072adf8b260c5c76603c6cff7ac6a"
+      },
+      "paragraphCount": 19,
+      "bodyParagraphCount": 19,
+      "annotationCount": 16,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v59-s00",
+          "title": "吳主五子傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v59-s01",
+          "title": "孫登",
+          "level": 2,
+          "anchor": "孫登",
+          "paragraphCount": 6
+        },
+        {
+          "id": "sgz-v59-s02",
+          "title": "孫慮",
+          "level": 2,
+          "anchor": "孫慮",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v59-s03",
+          "title": "孫和",
+          "level": 2,
+          "anchor": "孫和",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v59-s04",
+          "title": "孫霸",
+          "level": 2,
+          "anchor": "孫霸",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v59-s05",
+          "title": "孫奮",
+          "level": 2,
+          "anchor": "孫奮",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v59-s06",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v60",
+      "number": 60,
+      "book": "吳書",
+      "bookNumber": 15,
+      "title": "賀全呂周鍾離傳",
+      "source": {
+        "revision": 14160286,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷60&oldid=14160286",
+        "sha256": "b0018d86832d73aaa191e96a70fed302d408daebc3591a0f17a5bf54d8353037"
+      },
+      "paragraphCount": 46,
+      "bodyParagraphCount": 46,
+      "annotationCount": 22,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v60-s00",
+          "title": "賀全呂周鍾離傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v60-s01",
+          "title": "賀齊",
+          "level": 2,
+          "anchor": "賀齊",
+          "paragraphCount": 10
+        },
+        {
+          "id": "sgz-v60-s02",
+          "title": "全琮",
+          "level": 2,
+          "anchor": "全琮",
+          "paragraphCount": 6
+        },
+        {
+          "id": "sgz-v60-s03",
+          "title": "呂岱",
+          "level": 2,
+          "anchor": "呂岱",
+          "paragraphCount": 12
+        },
+        {
+          "id": "sgz-v60-s04",
+          "title": "周魴",
+          "level": 2,
+          "anchor": "周魴",
+          "paragraphCount": 13
+        },
+        {
+          "id": "sgz-v60-s05",
+          "title": "鍾離牧",
+          "level": 2,
+          "anchor": "鍾離牧",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v60-s06",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v61",
+      "number": 61,
+      "book": "吳書",
+      "bookNumber": 16,
+      "title": "潘濬陸凱傳",
+      "source": {
+        "revision": 14160288,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷61&oldid=14160288",
+        "sha256": "3bdf66caff71e20dff23be1e8ca06279735aacb161cee17f6d162b32bb1ab439"
+      },
+      "paragraphCount": 33,
+      "bodyParagraphCount": 29,
+      "annotationCount": 13,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v61-s00",
+          "title": "潘濬陸凱傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v61-s01",
+          "title": "潘濬",
+          "level": 2,
+          "anchor": "潘濬",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v61-s02",
+          "title": "陸凱",
+          "level": 2,
+          "anchor": "陸凱",
+          "paragraphCount": 24
+        },
+        {
+          "id": "sgz-v61-s03",
+          "title": "弟 胤",
+          "level": 3,
+          "anchor": "弟_胤",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v61-s04",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v62",
+      "number": 62,
+      "book": "吳書",
+      "bookNumber": 17,
+      "title": "是儀胡綜傳",
+      "source": {
+        "revision": 14160290,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷62&oldid=14160290",
+        "sha256": "381a3c58c048d6a180a6a0d4933abd3fda39a087e38e6c24ffeb7d42730575b0"
+      },
+      "paragraphCount": 19,
+      "bodyParagraphCount": 19,
+      "annotationCount": 4,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v62-s00",
+          "title": "是儀胡綜傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v62-s01",
+          "title": "是儀",
+          "level": 2,
+          "anchor": "是儀",
+          "paragraphCount": 5
+        },
+        {
+          "id": "sgz-v62-s02",
+          "title": "胡綜",
+          "level": 2,
+          "anchor": "胡綜",
+          "paragraphCount": 12
+        },
+        {
+          "id": "sgz-v62-s03",
+          "title": "徐詳",
+          "level": 2,
+          "anchor": "徐詳",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v62-s04",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v63",
+      "number": 63,
+      "book": "吳書",
+      "bookNumber": 18,
+      "title": "吳範劉惇趙達傳",
+      "source": {
+        "revision": 14160292,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷63&oldid=14160292",
+        "sha256": "7609b1e7f837d95c2c8ad3809b844a44db4792478d6b1c82aeef30bba48e7c6d"
+      },
+      "paragraphCount": 17,
+      "bodyParagraphCount": 17,
+      "annotationCount": 6,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v63-s00",
+          "title": "吳範劉惇趙達傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v63-s01",
+          "title": "吳範",
+          "level": 2,
+          "anchor": "吳範",
+          "paragraphCount": 9
+        },
+        {
+          "id": "sgz-v63-s02",
+          "title": "劉惇",
+          "level": 2,
+          "anchor": "劉惇",
+          "paragraphCount": 3
+        },
+        {
+          "id": "sgz-v63-s03",
+          "title": "趙達",
+          "level": 2,
+          "anchor": "趙達",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v63-s04",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v64",
+      "number": 64,
+      "book": "吳書",
+      "bookNumber": 19,
+      "title": "諸葛滕二孫濮陽傳",
+      "source": {
+        "revision": 14160294,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷64&oldid=14160294",
+        "sha256": "e1c16fd8cb0bd76cab824aa598930af6700f032842177e20fb07e4874a7c412c"
+      },
+      "paragraphCount": 44,
+      "bodyParagraphCount": 44,
+      "annotationCount": 22,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v64-s00",
+          "title": "諸葛滕二孫濮陽傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v64-s01",
+          "title": "諸葛恪",
+          "level": 2,
+          "anchor": "諸葛恪",
+          "paragraphCount": 25
+        },
+        {
+          "id": "sgz-v64-s02",
+          "title": "聶友",
+          "level": 3,
+          "anchor": "聶友",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v64-s03",
+          "title": "滕胤",
+          "level": 2,
+          "anchor": "滕胤",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v64-s04",
+          "title": "孫峻",
+          "level": 2,
+          "anchor": "孫峻",
+          "paragraphCount": 1
+        },
+        {
+          "id": "sgz-v64-s05",
+          "title": "留贊",
+          "level": 4,
+          "anchor": "留贊",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v64-s06",
+          "title": "孫綝",
+          "level": 2,
+          "anchor": "孫綝",
+          "paragraphCount": 10
+        },
+        {
+          "id": "sgz-v64-s07",
+          "title": "濮陽興",
+          "level": 2,
+          "anchor": "濮陽興",
+          "paragraphCount": 2
+        },
+        {
+          "id": "sgz-v64-s08",
+          "title": "【評】",
+          "level": 2,
+          "anchor": "【評】",
+          "paragraphCount": 1
+        }
+      ]
+    },
+    {
+      "id": "sgz-v65",
+      "number": 65,
+      "book": "吳書",
+      "bookNumber": 20,
+      "title": "王樓賀韋華傳",
+      "source": {
+        "revision": 14160296,
+        "url": "https://zh.wikisource.org/w/index.php?title=三國志_(維基文庫點校本)/卷65&oldid=14160296",
+        "sha256": "ec85696dd9e2694c8361e83c38d83319ab67321d7864b9c4ac25fd58b76a2d2e"
+      },
+      "paragraphCount": 43,
+      "bodyParagraphCount": 43,
+      "annotationCount": 5,
+      "excludedSmallRuns": 0,
+      "sections": [
+        {
+          "id": "sgz-v65-s00",
+          "title": "王樓賀韋華傳",
+          "level": 0,
+          "anchor": null,
+          "paragraphCount": 0
+        },
+        {
+          "id": "sgz-v65-s01",
+          "title": "王蕃",
+          "level": 2,
+          "anchor": "王蕃",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v65-s02",
+          "title": "樓玄",
+          "level": 2,
+          "anchor": "樓玄",
+          "paragraphCount": 4
+        },
+        {
+          "id": "sgz-v65-s03",
+          "title": "賀邵",
+          "level": 2,
+          "anchor": "賀邵",
+          "paragraphCount": 7
+        },
+        {
+          "id": "sgz-v65-s04",
+          "title": "韋曜",
+          "level": 2,
+          "anchor": "韋曜",
+          "paragraphCount": 14
+        },
+        {
+          "id": "sgz-v65-s05",
+          "title": "華覈",
+          "level": 2,
+          "anchor": "華覈",
+          "paragraphCount": 13
+        },
+        {
+          "id": "sgz-v65-s06",
+          "title": "評",
+          "level": 2,
+          "anchor": "評",
+          "paragraphCount": 1
+        }
+      ]
+    }
+  ]
+}

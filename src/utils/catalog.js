@@ -1,3 +1,5 @@
+import {addSgz, readSgz} from './sgz.js';
+
 export const SOURCE_TYPES = [
   '正史', '其他历史文献', '地方志', '野史与笔记', '文学演义', '民间传说',
 ];
@@ -20,7 +22,9 @@ export function yearText(year) {
   return year < 0 ? `前${-year}` : String(year);
 }
 
-export function dateText({startYear, endYear, precision}) {
+export function dateText({startYear, endYear, precision, original}) {
+  if (startYear === null) return precision === 'sequence' ? '仅知先后' : '年代未详';
+  if (['day','month'].includes(precision)) return `${yearText(startYear)} 年 · ${original}`;
   const start = yearText(startYear);
   if (startYear !== endYear) return `${start}—${yearText(endYear)} 年`;
   return precision === 'approximate' ? `约 ${start} 年` : `${start} 年`;
@@ -103,10 +107,13 @@ export function createCatalog({events, places, modern, people, periods, polities
 }
 
 export async function loadCatalog() {
-  const entries = await Promise.all(Object.entries(DATASETS).map(async ([key, file]) => {
+  const datasets = Promise.all(Object.entries(DATASETS).map(async ([key, file]) => {
     const response = await fetch(new URL(`../../data/${file}.json`, import.meta.url));
     if (!response.ok) throw new Error(`${file} HTTP ${response.status}`);
     return [key, await response.json()];
   }));
-  return createCatalog(Object.fromEntries(entries));
+  const sourceFiles = Promise.all(
+    ['manifest','profiles','events','profile-evidence','section-review','relationships'].map(readSgz));
+  const [entries, source] = await Promise.all([datasets,sourceFiles]);
+  return addSgz(createCatalog(Object.fromEntries(entries)), ...source);
 }

@@ -19,6 +19,7 @@
       <span><strong>千古舆图</strong><small>CHRONOATLAS</small></span>
     </a>
     <nav class="top-actions" aria-label="主导航">
+      <a class="nav-button corpus-nav" href="./sgz.html">《三国志》</a>
       <a class="nav-button current" href="./"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#compass"></use></svg>探索地图</a>
     </nav>
   </header>
@@ -29,6 +30,9 @@
         <h1 id="person-name"></h1>
         <p id="person-aliases" class="profile-muted"></p>
         <p id="person-bio"></p>
+        <dl id="person-facts" class="person-facts" hidden></dl>
+        <p id="person-corpus-link" hidden></p>
+        <p id="person-coverage" class="profile-muted" hidden></p>
         <div id="person-sources"></div>
         <a id="person-atlas" class="nav-button current" href="./">在地图中筛选此人 ↗</a>
       </header>
@@ -36,6 +40,14 @@
         <h2 id="life-title">生平时间轴</h2>
         <p id="life-range" class="profile-muted"></p>
         <ol id="person-events" class="life-events"></ol>
+        <section id="person-undated" hidden>
+          <h3>仅知先后或年代未详</h3>
+          <ol id="person-undated-list" class="life-events"></ol>
+        </section>
+      </section>
+      <section class="detail-section" id="person-offices" aria-labelledby="offices-title" hidden>
+        <h2 id="offices-title">官职与任免</h2>
+        <ul id="offices-list"></ul>
       </section>
       <section class="detail-section" id="person-relations" aria-labelledby="relation-title" hidden>
         <h2 id="relation-title">人物关系</h2>
