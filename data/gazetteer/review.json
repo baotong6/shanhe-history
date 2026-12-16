@@ -99,6 +99,22 @@
     "chgis-ref-sgz-site-hanshou-shu": {
       "label": "复旦历史地名查询 · 汉寿县",
       "url": "https://tgaz.fudan.edu.cn/tgaz/placename/hvd_44587"
+    },
+    "shen-chronicle": {
+      "label": "《莘县志》· 汉代建置",
+      "url": "https://shandong-chorography.org/database/cf4/section/1/article/524/"
+    },
+    "sd-tongzhi-gaotang": {
+      "label": "《山东通志》卷九 · 高唐故城",
+      "url": "https://zh.wikisource.org/zh-hans/山東通志_(四庫全書本)/卷09"
+    },
+    "gaoling-excavation": {
+      "label": "河南省文物考古研究院：安阳西高穴曹操高陵",
+      "url": "https://www.hnswwkgyjy.cn/NewsView.php?News_ID=113"
+    },
+    "gaoling-map": {
+      "label": "Mapcarta / OpenStreetMap：曹操高陵遗址博物馆区域",
+      "url": "https://mapcarta.com/W1349895070"
     }
   },
   "places": [
@@ -113,7 +129,8 @@
       ],
       "history": [
         "东汉属兖州东郡。曹操迁顿丘令，初平三年又驻军顿丘。建安十七年（212）划入魏郡。",
-        "西晋泰始二年（266）置顿丘郡。郡、县是两个行政层级。清代《读史方舆纪要》区分汉代故城与隋唐复置后的治所。"
+        "西晋泰始二年（266）置顿丘郡。郡、县是两个行政层级。清代《读史方舆纪要》区分汉代故城与隋唐复置后的治所。",
+        "CHGIS 匹配东汉顿丘县治，位置取清丰西南固城集一带；现代清丰县城只作地理参照。"
       ],
       "references": [
         {
@@ -139,6 +156,10 @@
         {
           "source": "fyd16",
           "locator": "清丰·顿丘城"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 顿丘县；核对 175 年，记录 82304"
         }
       ],
       "modern": [
@@ -147,13 +168,20 @@
           "url": "https://en.wikipedia.org/wiki/Qingfeng_County",
           "lat": 35.885,
           "lon": 115.104,
-          "note": "现代行政区参考点"
+          "note": "此前的现代行政区参考点，不作为本次古县投图点"
+        },
+        {
+          "name": "今河南清丰西南固城集",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 35.87,
+          "lon": 115.04,
+          "note": "古县区域参照"
         }
       ],
       "anchor": {
-        "lat": 35.885,
-        "lon": 115.104,
-        "label": "现代区域参照"
+        "lat": 35.87,
+        "lon": 115.04,
+        "label": "史事区域参照（CHGIS V6 单地核对，古址待核）"
       },
       "valid": [
         150,
@@ -231,7 +259,8 @@
       ],
       "history": [
         "东汉属东郡。初平二年（191）《武帝纪》记曹操任东郡太守并治东武阳，次年于毒等攻东武阳。212 年划入魏郡。",
-        "汉末县治存在不同时间段。史料追考在今莘县及朝城一带，当前地图使用莘县区域参照。"
+        "汉末县治存在不同时间段。史料追考在今莘县及朝城一带，当前地图使用莘县区域参照。",
+        "CHGIS 对应191—192年东武阳县治区域；《莘县志》区分后来的朝城县和阳平县，原先用莘县现代县城的点应改至朝城附近古县区域。"
       ],
       "references": [
         {
@@ -253,6 +282,14 @@
         {
           "source": "fyd34",
           "locator": "朝城县·东武阳城"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 东武阳县；核对 191 年，记录 85093"
+        },
+        {
+          "source": "shen-chronicle",
+          "locator": "汉代东武阳与阳平"
         }
       ],
       "modern": [
@@ -261,16 +298,23 @@
           "url": "https://en.wikipedia.org/wiki/Shen_County",
           "lat": 36.234,
           "lon": 115.671,
-          "note": "现代行政区参考点"
+          "note": "此前的现代行政区参考点，不作为本次古县投图点"
+        },
+        {
+          "name": "今山东莘县西南朝城镇西四十里",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 36.07,
+          "lon": 115.47,
+          "note": "古县区域参照"
         }
       ],
       "anchor": {
-        "lat": 36.234,
-        "lon": 115.671,
-        "label": "现代区域参照"
+        "lat": 36.07,
+        "lon": 115.47,
+        "label": "史事区域参照（CHGIS V6 单地核对，古址待核）"
       },
       "valid": [
-        150,
+        191,
         280
       ],
       "region": "中原",
@@ -388,7 +432,8 @@
       ],
       "history": [
         "东汉属东郡。曹操初平三年纪事记陶谦屯发干。212 年划入魏郡，《晋书》地理志另载其属阳平郡。",
-        "《读史方舆纪要》把发干故城放在明代东阿县西南；古今县界与县治变动较多，公开地图保留待定。"
+        "旧《读史方舆纪要》记发干故城在明代东阿县西南；古今县界与县治变动，古址仍需校核。",
+        "CHGIS 指向冠县东南一带的东汉发干县候选；与旧方志所说方位需进一步对读，此处只作县域区域参照，不是陶谦确切营寨。"
       ],
       "references": [
         {
@@ -410,13 +455,32 @@
         {
           "source": "fyd34",
           "locator": "东阿县·发干城"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 发干县；核对 192 年，记录 45323"
         }
       ],
-      "modern": [],
-      "anchor": null,
-      "valid": null,
+      "modern": [
+        {
+          "name": "今山东冠县东千户营西南侯家附近",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 36.46,
+          "lon": 115.59,
+          "note": "古县区域参照"
+        }
+      ],
+      "anchor": {
+        "lat": 36.46,
+        "lon": 115.59,
+        "label": "史事区域参照（CHGIS V6 单地核对，古址待核）"
+      },
+      "valid": [
+        150,
+        280
+      ],
       "region": "中原",
-      "precision": "unknown"
+      "precision": "regional"
     },
     {
       "id": "qiao-county",
@@ -1396,6 +1460,2509 @@
       ],
       "region": "荆楚",
       "precision": "regional"
+    },
+    {
+      "id": "sgz-v01-site-yingchuan",
+      "name": "颍川郡",
+      "kind": "历史郡国区域参照",
+      "aliases": [
+        "颍川郡",
+        "潁川郡",
+        "潁川",
+        "颍川"
+      ],
+      "history": [
+        "古郡域，非郡治战场。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0003",
+          "locator": "拜騎都尉，討潁川賊"
+        },
+        {
+          "paragraphId": "sgz-v01-p0007",
+          "locator": "伷屯潁川"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 颍川郡；核对 184 年、记录 210732；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今河南省禹州市",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 34.16,
+          "lon": 113.47,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 34.16,
+        "lon": 113.47,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        220
+      ],
+      "precision": "regional",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-henei",
+      "name": "河内郡",
+      "kind": "历史郡国区域参照",
+      "aliases": [
+        "河内郡",
+        "河內郡",
+        "河內",
+        "河内"
+      ],
+      "history": [
+        "驻屯发生于河内郡，军营具体位置不详。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0007",
+          "locator": "是時紹屯河內"
+        },
+        {
+          "paragraphId": "sgz-v01-p0009",
+          "locator": "進屯河內"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 河内郡；核对 190 年、记录 210688；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今河南省武涉县西南",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 35.05,
+          "lon": 113.25,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 35.05,
+        "lon": 113.25,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        266
+      ],
+      "precision": "regional",
+      "region": "河北与河东"
+    },
+    {
+      "id": "sgz-v01-site-nanyang",
+      "name": "南阳郡",
+      "kind": "历史郡国区域参照",
+      "aliases": [
+        "南阳郡",
+        "南陽郡",
+        "南陽",
+        "南阳"
+      ],
+      "history": [
+        "南阳郡域，非现代南阳市市中心或具体驻屯地。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0007",
+          "locator": "術屯南陽"
+        },
+        {
+          "paragraphId": "sgz-v01-p0034",
+          "locator": "張濟自關中走南陽"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 南阳郡；核对 190 年、记录 210925；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今河南省南阳市",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 33.0,
+          "lon": 112.54,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 33.0,
+        "lon": 112.54,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        264
+      ],
+      "precision": "regional",
+      "region": "荆楚"
+    },
+    {
+      "id": "sgz-v01-site-zhi",
+      "name": "铚",
+      "kind": "历史县域参照",
+      "aliases": [
+        "銍县",
+        "銍縣",
+        "銍"
+      ],
+      "history": [
+        "汉代沛国铚县，曹操龙亢兵散后经行之地。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0009",
+          "locator": "至銍、建平，復收兵得千餘人"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 銍县；核对 190 年、记录 43221；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "安徽濉溪县孙疃西北",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 33.58,
+          "lon": 116.74,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 33.58,
+        "lon": 116.74,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-jianping",
+      "name": "建平",
+      "kind": "历史县域参照",
+      "aliases": [
+        "建平县",
+        "建平縣",
+        "建平"
+      ],
+      "history": [
+        "东汉建平县在今夏邑附近，不能对应现代辽宁建平县。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0009",
+          "locator": "至銍、建平，復收兵得千餘人"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 建平县；核对 190 年、记录 82138；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今河南夏邑西南马头镇",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 34.08,
+          "lon": 115.95,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 34.08,
+        "lon": 115.95,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        219
+      ],
+      "precision": "regional",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-neihuang",
+      "name": "内黄",
+      "kind": "历史县域参照",
+      "aliases": [
+        "内黄县",
+        "內黃縣",
+        "內黃"
+      ],
+      "history": [
+        "汉代内黄县治及现代内黄县城不同；战场不明。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0016",
+          "locator": "又擊匈奴於夫羅於內黃"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 内黄县；核对 192 年、记录 82244；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今河南汤阴东北故城",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 35.98,
+          "lon": 114.66,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 35.98,
+        "lon": 114.66,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-dongping",
+      "name": "东平国",
+      "kind": "历史郡国区域参照",
+      "aliases": [
+        "东平国",
+        "東平國",
+        "東平",
+        "东平"
+      ],
+      "history": [
+        "青州黄巾转入东平国；为郡国范围参考，非具体战场。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0018",
+          "locator": "殺任城相鄭遂，轉入東平"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 东平国；核对 192 年、记录 210600；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今山东省东平县西北",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 35.97,
+          "lon": 116.39,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 35.97,
+        "lon": 116.39,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-jibei",
+      "name": "济北国",
+      "kind": "历史郡国区域参照",
+      "aliases": [
+        "济北国",
+        "濟北國",
+        "濟北",
+        "济北"
+      ],
+      "history": [
+        "曹操追黄巾至济北，继而受降；受降地点仅知区域。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0018",
+          "locator": "追黃巾至濟北"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 济北国；核对 192 年、记录 210454；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今山东省长清县南",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 36.47,
+          "lon": 116.85,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 36.47,
+        "lon": 116.85,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        266
+      ],
+      "precision": "regional",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-gaotang",
+      "name": "高唐",
+      "kind": "历史县域参照",
+      "aliases": [
+        "高唐县",
+        "高唐縣",
+        "高唐"
+      ],
+      "history": [
+        "刘备屯高唐；CHGIS 对应禹城伦镇附近古高唐，清代方志对古邑、县治已有异说，取区域参考而非具体驻地。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0019",
+          "locator": "瓚使劉備屯高唐"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 高唐县；核对 192 年、记录 45087；仅用于本史事区域参照"
+        },
+        {
+          "source": "sd-tongzhi-gaotang",
+          "locator": "高唐故城"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今山东禹城县西南伦镇西",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 36.78,
+          "lon": 116.56,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 36.78,
+        "lon": 116.56,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "河北与河东"
+    },
+    {
+      "id": "sgz-v01-site-fengqiu",
+      "name": "封丘",
+      "kind": "历史县域参照",
+      "aliases": [
+        "封丘县",
+        "封丘縣",
+        "封丘"
+      ],
+      "history": [
+        "袁术退守封丘县，区域参照。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0020",
+          "locator": "術退保封丘，遂圍之"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 封丘县；核对 193 年、记录 82323；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今河南封丘县",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 35.04,
+          "lon": 114.41,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 35.04,
+        "lon": 114.41,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-ningling",
+      "name": "宁陵",
+      "kind": "历史县域参照",
+      "aliases": [
+        "宁陵县",
+        "寧陵縣",
+        "寧陵"
+      ],
+      "history": [
+        "袁术退走宁陵，曹操继续追击。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0020",
+          "locator": "走寧陵，又追之"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 宁陵县；核对 193 年、记录 82085；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今河南宁陵",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 34.45,
+          "lon": 115.32,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 34.45,
+        "lon": 115.32,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-dingtao",
+      "name": "定陶",
+      "kind": "历史县域参照",
+      "aliases": [
+        "定陶县",
+        "定陶縣",
+        "定陶"
+      ],
+      "history": [
+        "曹操初平四年还军定陶，兴平二年再攻。县治附近与具体战地有区别。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0020",
+          "locator": "夏，太祖還軍定陶"
+        },
+        {
+          "paragraphId": "sgz-v01-p0027",
+          "locator": "襲定陶。濟陰太守吳資保南城"
+        },
+        {
+          "paragraphId": "sgz-v01-p0027",
+          "locator": "太祖復攻，拔定陶"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 定陶县；核对 193 年、记录 85058；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今山东定陶县西北二公里李线庄",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 35.09,
+          "lon": 115.55,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 35.09,
+        "lon": 115.55,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-langya",
+      "name": "琅邪国",
+      "kind": "历史郡国区域参照",
+      "aliases": [
+        "琅邪国",
+        "琅邪國",
+        "琅邪"
+      ],
+      "history": [
+        "东汉末琅邪国，曹嵩避乱仅能定位郡国范围；死因及确址待考。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0023",
+          "locator": "避難琅邪，爲陶謙所害"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 琅邪国；核对 194 年、记录 210536；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今山东省临沂市区",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 35.06,
+          "lon": 118.33,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 35.06,
+        "lon": 118.33,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        215
+      ],
+      "precision": "regional",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-xiangben",
+      "name": "襄贲",
+      "kind": "历史县域参照",
+      "aliases": [
+        "襄贲县",
+        "襄賁縣",
+        "襄賁"
+      ],
+      "history": [
+        "古襄贲县，今兰陵县长城一带，仅作县域参照。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0023",
+          "locator": "遂攻拔襄賁"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 襄贲县；核对 194 年、记录 85588；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今山东苍山县南长城",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 34.7,
+          "lon": 118.06,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 34.7,
+        "lon": 118.06,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-chengshi",
+      "name": "乘氏",
+      "kind": "历史县域参照",
+      "aliases": [
+        "乘氏县",
+        "乘氏縣",
+        "乘氏"
+      ],
+      "history": [
+        "吕布于乘氏为李进所败；县域参照。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0025",
+          "locator": "布到乘氏，爲其縣人李進所破"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 乘氏县；核对 194 年、记录 85002；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今山东巨野县西南五十七里",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 35.23,
+          "lon": 115.93,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 35.23,
+        "lon": 115.93,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-shanyang",
+      "name": "山阳郡",
+      "kind": "历史郡国区域参照",
+      "aliases": [
+        "山阳郡",
+        "山陽郡",
+        "山陽",
+        "山阳"
+      ],
+      "history": [
+        "濮阳及乘氏后吕布向东屯山阳，按兖州语境选山阳郡，非河南山阳县。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0025",
+          "locator": "東屯山陽"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 山阳郡；核对 194 年、记录 212613；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今山东省巨野县前昌邑",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 35.14,
+          "lon": 116.13,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 35.14,
+        "lon": 116.13,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        211
+      ],
+      "precision": "regional",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-juye",
+      "name": "巨野",
+      "kind": "历史县域参照",
+      "aliases": [
+        "巨野县",
+        "巨野縣",
+        "巨野"
+      ],
+      "history": [
+        "巨野古县，属山阳郡一带；薛兰李封屯地仅知县域。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0027",
+          "locator": "布將薛蘭、李封屯鉅野，太祖攻之"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 巨野县；核对 195 年、记录 85108；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今山东巨野县城",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 35.4,
+          "lon": 116.09,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 35.4,
+        "lon": 116.09,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-dongmin",
+      "name": "东缗",
+      "kind": "历史县域参照",
+      "aliases": [
+        "东缗县",
+        "東緡縣",
+        "東緡",
+        "東緍"
+      ],
+      "history": [
+        "吕布陈宫从东缗出军。别名保留固定原文的東緍。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0027",
+          "locator": "布復從東緍與陳宮將萬餘人來戰"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 东缗县；核对 195 年、记录 85135；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今山东金乡县城",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 35.07,
+          "lon": 116.3,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 35.07,
+        "lon": 116.3,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        211
+      ],
+      "precision": "regional",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-yongqiu",
+      "name": "雍丘",
+      "kind": "历史县域参照",
+      "aliases": [
+        "雍丘县",
+        "雍丘縣",
+        "雍丘"
+      ],
+      "history": [
+        "张超据雍丘，后为曹操攻取；现代杞县一带。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0027",
+          "locator": "使其弟超將家屬保雍丘"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 雍丘县；核对 195 年、记录 44326；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今河南杞县",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 34.55,
+          "lon": 114.77,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 34.55,
+        "lon": 114.77,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-wuping",
+      "name": "武平",
+      "kind": "历史县域参照",
+      "aliases": [
+        "武平县",
+        "武平縣",
+        "武平"
+      ],
+      "history": [
+        "东汉陈国武平县，曹操临武平。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0029",
+          "locator": "太祖軍臨武平，袁術所置陳相袁嗣降"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 武平县；核对 196 年、记录 82102；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今河南鹿邑西北庙王庄（武平城）",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 33.94,
+          "lon": 115.28,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 33.94,
+        "lon": 115.28,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-wuyin",
+      "name": "舞阴",
+      "kind": "历史县域参照",
+      "aliases": [
+        "舞阴县",
+        "舞陰縣",
+        "舞陰"
+      ],
+      "history": [
+        "古舞阴县在河南泌阳羊册附近，非今天舞阳县城。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0035",
+          "locator": "公乃引兵還舞陰"
+        },
+        {
+          "paragraphId": "sgz-v01-p0037",
+          "locator": "攻舞陰，下之"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 舞阴县；核对 197 年、记录 82657；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今河南泌阳西北羊册乡古城寨",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 32.96,
+          "lon": 113.19,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 32.96,
+        "lon": 113.19,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "荆楚"
+    },
+    {
+      "id": "sgz-v01-site-rang",
+      "name": "穰",
+      "kind": "历史县域参照",
+      "aliases": [
+        "穰县",
+        "穰縣",
+        "穰"
+      ],
+      "history": [
+        "张绣退穰、曹操后来围穰；古县域参考。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0035",
+          "locator": "繡奔穰，與劉表合"
+        },
+        {
+          "paragraphId": "sgz-v01-p0038",
+          "locator": "公圍張繡於穰"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 穰县；核对 197 年、记录 82696；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今河南邓州市",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 32.68,
+          "lon": 112.08,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 32.68,
+        "lon": 112.08,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "荆楚"
+    },
+    {
+      "id": "sgz-v01-site-ye-county",
+      "name": "叶县",
+      "kind": "历史县域参照",
+      "aliases": [
+        "叶县",
+        "葉縣",
+        "葉"
+      ],
+      "history": [
+        "古叶县在今叶县南，与邺城名称不同。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0037",
+          "locator": "不利，還屯葉"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 叶县；核对 197 年、记录 82811；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今河南叶县南旧县街",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 33.5,
+          "lon": 113.3,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 33.5,
+        "lon": 113.3,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "荆楚"
+    },
+    {
+      "id": "sgz-v01-site-huyang",
+      "name": "湖阳",
+      "kind": "历史县域参照",
+      "aliases": [
+        "湖阳县",
+        "湖陽縣",
+        "湖陽"
+      ],
+      "history": [
+        "邓济据湖阳，曹操进攻；今唐河县湖阳一带。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0037",
+          "locator": "表將鄧濟據湖陽。攻拔之"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 湖阳县；核对 197 年、记录 82644；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今河南唐河南湖阳镇",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 32.41,
+          "lon": 112.75,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 32.41,
+        "lon": 112.75,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        265
+      ],
+      "precision": "regional",
+      "region": "荆楚"
+    },
+    {
+      "id": "sgz-v01-site-pengcheng",
+      "name": "彭城",
+      "kind": "历史县域参照",
+      "aliases": [
+        "彭城县",
+        "彭城縣",
+        "彭城"
+      ],
+      "history": [
+        "彭城古县与彭城国同名，同处徐州附近；本次事件按城邑区域。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0039",
+          "locator": "冬十月，屠彭城，獲其相侯諧"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 彭城县；核对 198 年、记录 42777；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "江苏铜山县",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 34.27,
+          "lon": 117.19,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 34.27,
+        "lon": 117.19,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-pei-county",
+      "name": "沛县",
+      "kind": "历史县域参照",
+      "aliases": [
+        "沛县",
+        "沛縣",
+        "沛"
+      ],
+      "history": [
+        "刘备屯沛，古沛县，非曹操籍贯沛国谯县。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0044",
+          "locator": "舉兵屯沛"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 沛县；核对 199 年、记录 42807；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "江苏沛县",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 34.74,
+          "lon": 116.93,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 34.74,
+        "lon": 116.93,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-yangwu",
+      "name": "阳武",
+      "kind": "历史县域参照",
+      "aliases": [
+        "阳武县",
+        "陽武縣",
+        "陽武"
+      ],
+      "history": [
+        "袁绍进保阳武，县治区域与现代原阳行政区不同。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0047",
+          "locator": "紹進保陽武"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 阳武县；核对 200 年、记录 82525；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今河南原阳东南二十八里",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 34.98,
+          "lon": 114.1,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 34.98,
+        "lon": 114.1,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-runan",
+      "name": "汝南郡",
+      "kind": "历史郡国区域参照",
+      "aliases": [
+        "汝南郡",
+        "汝南"
+      ],
+      "history": [
+        "刘备离汝南奔刘表，只作郡域参照。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0053",
+          "locator": "備聞公自行，走奔劉表"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 汝南郡；核对 201 年、记录 210811；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今河南省平舆县北",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 33.18,
+          "lon": 114.53,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 33.18,
+        "lon": 114.53,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-yangping-east",
+      "name": "阳平（东郡）",
+      "kind": "历史县域参照",
+      "aliases": [
+        "阳平县",
+        "陽平縣",
+        "陽平",
+        "阳平"
+      ],
+      "history": [
+        "吕旷吕翔屯阳平，东郡古县。与汉中阳平关、东武阳均不同。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0059",
+          "locator": "東平呂曠、呂翔叛尚，屯陽平"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 阳平县；核对 203 年、记录 45339；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今山东莘县",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 36.24,
+          "lon": 115.67,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 36.24,
+        "lon": 115.67,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-yiyang",
+      "name": "易阳",
+      "kind": "历史县域参照",
+      "aliases": [
+        "易阳县",
+        "易陽縣",
+        "易陽"
+      ],
+      "history": [
+        "易阳令韩范举县降，记为所辖地而非降仪确址，不作本人行迹。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0060",
+          "locator": "易陽令韓範、涉長梁岐舉縣降"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 易阳县；核对 204 年、记录 87036；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今河北永年县洺关镇东南",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 36.77,
+          "lon": 114.51,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 36.77,
+        "lon": 114.51,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "河北与河东"
+    },
+    {
+      "id": "sgz-v01-site-guan",
+      "name": "故安",
+      "kind": "历史县域参照",
+      "aliases": [
+        "故安县",
+        "故安縣",
+        "故安"
+      ],
+      "history": [
+        "袁尚败奔故安，今河北易县一带。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0063",
+          "locator": "尚奔故安，遂并其衆"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 故安县；核对 204 年、记录 87318；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今河北易县易州镇东南东固安",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 39.29,
+          "lon": 115.57,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 39.29,
+        "lon": 115.57,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "河北与河东"
+    },
+    {
+      "id": "sgz-v01-site-chunyu",
+      "name": "淳于",
+      "kind": "历史县域参照",
+      "aliases": [
+        "淳于县",
+        "淳於縣",
+        "淳於"
+      ],
+      "history": [
+        "曹操到淳于，古淳于县在今安丘东北。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0068",
+          "locator": "公東征海賊管承，至淳于"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 淳于县；核对 206 年、记录 85333；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今山东安丘县东北杞城",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 36.54,
+          "lon": 119.32,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 36.54,
+        "lon": 119.32,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-daling",
+      "name": "大陵",
+      "kind": "历史县域参照",
+      "aliases": [
+        "大陵县",
+        "大陵縣",
+        "大陵"
+      ],
+      "history": [
+        "商曜据大陵，夏侯渊、徐晃进攻；古太原郡大陵县。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0076",
+          "locator": "太原商曜等以大陵叛，遣夏侯淵、徐晃圍破之"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 大陵县；核对 211 年、记录 95604；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今山西文水县东北大城南村",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 37.47,
+          "lon": 112.11,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 37.47,
+        "lon": 112.11,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "河北与河东"
+    },
+    {
+      "id": "sgz-v01-site-anding-jun",
+      "name": "安定郡",
+      "kind": "历史郡国区域参照",
+      "aliases": [
+        "安定郡",
+        "安定"
+      ],
+      "history": [
+        "杨秋奔安定、曹操围安定、毌丘兴任太守。仅郡域参考，具体城址另核。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0078",
+          "locator": "圍安定。秋降，復其爵位"
+        },
+        {
+          "paragraphId": "sgz-v01-p0090",
+          "locator": "安定太守毌丘興將之官"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 安定郡；核对 211 年、记录 211762；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今甘肃省泾川县北泾河北岸",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 35.35,
+          "lon": 107.35,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 35.35,
+        "lon": 107.35,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        268
+      ],
+      "precision": "regional",
+      "region": "关陇"
+    },
+    {
+      "id": "sgz-v01-site-lantian",
+      "name": "蓝田",
+      "kind": "历史县域参照",
+      "aliases": [
+        "蓝田县",
+        "藍田縣",
+        "藍田"
+      ],
+      "history": [
+        "梁兴等屯蓝田，夏侯渊攻平。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0079",
+          "locator": "馬超餘衆梁興等屯藍田，使夏侯淵擊平之"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 蓝田县；核对 212 年、记录 70749；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今蓝田县西三十里坝水西岸",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 34.24,
+          "lon": 109.15,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 34.24,
+        "lon": 109.15,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "关陇"
+    },
+    {
+      "id": "sgz-v01-site-hanyang-jun",
+      "name": "汉阳郡",
+      "kind": "历史郡国区域参照",
+      "aliases": [
+        "汉阳郡",
+        "漢陽郡",
+        "漢陽",
+        "汉阳"
+      ],
+      "history": [
+        "东汉汉阳郡即西北天水地区，不是今武汉汉阳。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0088",
+          "locator": "馬超在漢陽"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 汉阳郡；核对 213 年、记录 211775；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今甘肃省甘谷县东",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 34.74,
+          "lon": 105.45,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 34.74,
+        "lon": 105.45,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        223
+      ],
+      "precision": "regional",
+      "region": "关陇"
+    },
+    {
+      "id": "sgz-v01-site-xiping-jun",
+      "name": "西平郡",
+      "kind": "历史郡国区域参照",
+      "aliases": [
+        "西平郡",
+        "西平"
+      ],
+      "history": [
+        "韩遂败走西平，按西北凉州语境为西平郡，非豫州西平县。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0089",
+          "locator": "遂走西平"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 西平郡；核对 214 年、记录 211841；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今青海省西宁市",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 36.62,
+          "lon": 101.79,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 36.62,
+        "lon": 101.79,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        207,
+        280
+      ],
+      "precision": "regional",
+      "region": "关陇"
+    },
+    {
+      "id": "sgz-v01-site-fuhan",
+      "name": "枹罕",
+      "kind": "历史县域参照",
+      "aliases": [
+        "枹罕县",
+        "枹罕縣",
+        "枹罕"
+      ],
+      "history": [
+        "夏侯渊取枹罕；古县在今甘肃临夏一带。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0093",
+          "locator": "冬十月，屠枹罕，斬建"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 枹罕县；核对 214 年、记录 70126；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今甘肃临夏县",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 35.5,
+          "lon": 102.98,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 35.5,
+        "lon": 102.98,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "关陇"
+    },
+    {
+      "id": "sgz-v01-site-nanzheng",
+      "name": "南郑",
+      "kind": "历史县域参照",
+      "aliases": [
+        "南郑县",
+        "南鄭縣",
+        "南鄭"
+      ],
+      "history": [
+        "曹操进南郑与自南郑还军；县域参照。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0098",
+          "locator": "公軍入南鄭"
+        },
+        {
+          "paragraphId": "sgz-v01-p0103",
+          "locator": "公自南鄭還"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 南郑县；核对 215 年、记录 70983；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今陕西汉中市东二里",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 33.08,
+          "lon": 107.05,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 33.08,
+        "lon": 107.05,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "巴蜀与汉中"
+    },
+    {
+      "id": "sgz-v01-site-jinan",
+      "name": "济南国",
+      "kind": "历史郡国区域参照",
+      "aliases": [
+        "济南国",
+        "濟南國",
+        "濟南",
+        "济南"
+      ],
+      "history": [
+        "曹操为济南相治理诸县，任期具体年份待考；国域参照。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0003",
+          "locator": "於是奏免其八"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 济南国；核对 185 年、记录 210446；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今山东省章丘县西北",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 36.79,
+          "lon": 117.42,
+          "note": "CHGIS 单地候选的区域参照，非事件确址。"
+        }
+      ],
+      "anchor": {
+        "lat": 36.79,
+        "lon": 117.42,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "precision": "regional",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-wuguan",
+      "name": "武关",
+      "kind": "待考历史地点",
+      "aliases": [
+        "武關"
+      ],
+      "history": [
+        "古武关具体通行处待核"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0017",
+          "locator": "布敗，東出武關"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "关陇"
+    },
+    {
+      "id": "sgz-v01-site-kuangting",
+      "name": "匡亭",
+      "kind": "待考历史地点",
+      "aliases": [],
+      "history": [
+        "亭名，未见当年可靠县治/聚落坐标。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0020",
+          "locator": "術使將劉詳屯匡亭。太祖擊詳"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-taishou",
+      "name": "太寿",
+      "kind": "待考历史地点",
+      "aliases": [
+        "太壽"
+      ],
+      "history": [
+        "本纪记太寿，尚未取得可与事年对应的地名点。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0020",
+          "locator": "追到太壽，決渠水灌城"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-tan",
+      "name": "郯东",
+      "kind": "待考历史地点",
+      "aliases": [
+        "郯東",
+        "郯"
+      ],
+      "history": [
+        "郯东战场具体地点未详，不能套东海郡治。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0023",
+          "locator": "還過郯，謙將曹豹與劉備屯郯東，要太祖"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-liang",
+      "name": "梁",
+      "kind": "待考历史地点",
+      "aliases": [],
+      "history": [
+        "杨奉屯梁的地名所指尚需考证。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0031",
+          "locator": "奉別屯梁"
+        },
+        {
+          "paragraphId": "sgz-v01-p0032",
+          "locator": "遂攻其梁屯，拔之"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-chen",
+      "name": "陈",
+      "kind": "待考历史地点",
+      "aliases": [
+        "陳"
+      ],
+      "history": [
+        "本纪陈地语境，陈国/陈郡和县治有异，战地未明。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0036",
+          "locator": "術侵陳，公東征之"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-anzhong",
+      "name": "安众",
+      "kind": "待考历史地点",
+      "aliases": [
+        "安衆",
+        "安眾"
+      ],
+      "history": [
+        "安众古县停用、时段及位置仍待核。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0038",
+          "locator": "到安衆，繡與表兵合守險"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "荆楚"
+    },
+    {
+      "id": "sgz-v01-site-shequan",
+      "name": "射犬",
+      "kind": "待考历史地点",
+      "aliases": [],
+      "history": [
+        "古射犬地点，暂缺独立可靠定位。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0041",
+          "locator": "以其衆屬袁紹，屯射犬"
+        },
+        {
+          "paragraphId": "sgz-v01-p0041",
+          "locator": "公遂濟河，圍射犬。洪、尚率衆降"
+        },
+        {
+          "paragraphId": "sgz-v01-p0042",
+          "locator": "旣下射犬，生禽种"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-quancheng",
+      "name": "犬城",
+      "kind": "待考历史地点",
+      "aliases": [],
+      "history": [
+        "犬城与射犬是否同一处待专题考证。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0041",
+          "locator": "與渙、仁相遇犬城"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-aocang",
+      "name": "敖仓",
+      "kind": "待考历史地点",
+      "aliases": [
+        "敖倉"
+      ],
+      "history": [
+        "敖仓不是现代县级行政. 古仓具体地理尚待复核。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0041",
+          "locator": "還軍敖倉"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-yanjin",
+      "name": "延津南",
+      "kind": "待考历史地点",
+      "aliases": [
+        "延津"
+      ],
+      "history": [
+        "汉末黄河古渡与现今县名不可直接等同。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0047",
+          "locator": "紹於是渡河追公軍，至延津南"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-cangting",
+      "name": "仓亭",
+      "kind": "待考历史地点",
+      "aliases": [
+        "倉亭"
+      ],
+      "history": [
+        "古黄河渡口，暂无同年可靠点位。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0053",
+          "locator": "擊紹倉亭軍，破之"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-xiping",
+      "name": "西平（汝南）",
+      "kind": "待考历史地点",
+      "aliases": [
+        "西平"
+      ],
+      "history": [
+        "CHGIS候选两套坐标有冲突；不使用西北西平郡。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0059",
+          "locator": "公征劉表，軍西平"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "中原"
+    },
+    {
+      "id": "sgz-v01-site-huanshui",
+      "name": "洹水",
+      "kind": "待考历史地点",
+      "aliases": [],
+      "history": [
+        "河流具体进军点不详。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0060",
+          "locator": "公進軍到洹水，由降"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "河北与河东"
+    },
+    {
+      "id": "sgz-v01-site-maocheng",
+      "name": "毛城",
+      "kind": "待考历史地点",
+      "aliases": [],
+      "history": [
+        "武安长屯毛城，地名具体位置待核。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0060",
+          "locator": "武安長尹楷屯毛城"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "河北与河东"
+    },
+    {
+      "id": "sgz-v01-site-handan",
+      "name": "邯郸",
+      "kind": "待考历史地点",
+      "aliases": [
+        "邯鄲"
+      ],
+      "history": [
+        "CHGIS候选两套坐标冲突，待以古城遗址核对。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0060",
+          "locator": "尚將沮鵠守邯鄲，又擊拔之"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "河北与河东"
+    },
+    {
+      "id": "sgz-v01-site-she",
+      "name": "涉",
+      "kind": "待考历史地点",
+      "aliases": [],
+      "history": [
+        "CHGIS同一时间有两条不同位置候选；归附仪式地点未详。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0060",
+          "locator": "易陽令韓範、涉長梁岐舉縣降"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "河北与河东"
+    },
+    {
+      "id": "sgz-v01-site-guangping",
+      "name": "犷平",
+      "kind": "待考历史地点",
+      "aliases": [
+        "獷平"
+      ],
+      "history": [
+        "犷平与广平县并非同名，古址待核。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0065",
+          "locator": "三郡烏丸攻鮮于輔於獷平"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "河北与河东"
+    },
+    {
+      "id": "sgz-v01-site-wuzhong",
+      "name": "无终",
+      "kind": "待考历史地点",
+      "aliases": [
+        "無終"
+      ],
+      "history": [
+        "北征所至古无终县，暂无可确认的当年县治点。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0071",
+          "locator": "夏五月，至無終"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "河北与河东"
+    },
+    {
+      "id": "sgz-v01-site-liucheng",
+      "name": "柳城",
+      "kind": "待考历史地点",
+      "aliases": [],
+      "history": [
+        "北征柳城，不能套现代广西柳城县。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0071",
+          "locator": "九月，公引兵自柳城還"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "河北与河东"
+    },
+    {
+      "id": "sgz-v01-site-yishui",
+      "name": "易水",
+      "kind": "待考历史地点",
+      "aliases": [],
+      "history": [
+        "河流所指，具体会见点未明。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0071",
+          "locator": "十一月至易水"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "河北与河东"
+    },
+    {
+      "id": "sgz-v01-site-baqiu",
+      "name": "巴丘（荆州）",
+      "kind": "待考历史地点",
+      "aliases": [
+        "巴丘"
+      ],
+      "history": [
+        "曹操自江陵征刘备途中所至，不能认作江西巴丘县；与巴丘旧点需进一步消歧。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0073",
+          "locator": "公自江陵征備，至巴丘"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "荆楚"
+    },
+    {
+      "id": "sgz-v01-site-shaobei",
+      "name": "芍陂",
+      "kind": "待考历史地点",
+      "aliases": [],
+      "history": [
+        "历史水利工程，非县邑点，暂无核验坐标。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0074",
+          "locator": "開芍陂屯田"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "淮南"
+    },
+    {
+      "id": "sgz-v01-site-pubanjin",
+      "name": "蒲阪津",
+      "kind": "待考历史地点",
+      "aliases": [
+        "蒲坂津"
+      ],
+      "history": [
+        "有蒲坂县记录，但不能将古津渡与古县治等同。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0077",
+          "locator": "徐晃、朱靈等夜渡蒲阪津"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "关陇"
+    },
+    {
+      "id": "sgz-v01-site-xingguo",
+      "name": "兴国",
+      "kind": "待考历史地点",
+      "aliases": [
+        "興國"
+      ],
+      "history": [
+        "西北氐人聚居地，不能套现代江西兴国县。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0089",
+          "locator": "淵與諸將攻興國"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "关陇"
+    },
+    {
+      "id": "sgz-v01-site-chencang",
+      "name": "陈仓",
+      "kind": "待考历史地点",
+      "aliases": [
+        "陳倉"
+      ],
+      "history": [
+        "CHGIS 同条记录两套坐标不一致，已保留专项遗址来源。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0098",
+          "locator": "公西征張魯，至陳倉"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "关陇"
+    },
+    {
+      "id": "sgz-v01-site-hechi",
+      "name": "河池",
+      "kind": "待考历史地点",
+      "aliases": [],
+      "history": [
+        "武都方向古河池县，非广西河池市。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0098",
+          "locator": "公自陳倉以出散關，至河池"
+        },
+        {
+          "paragraphId": "sgz-v01-p0098",
+          "locator": "五月，公攻屠之"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "关陇"
+    },
+    {
+      "id": "sgz-v01-site-juchao",
+      "name": "居巢",
+      "kind": "待考历史地点",
+      "aliases": [],
+      "history": [
+        "CHGIS 151—239 年居巢记录指向桐城一带，但旧方志有巢湖沿岸说法；此处不强行定位。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0106",
+          "locator": "王軍居巢"
+        },
+        {
+          "paragraphId": "sgz-v01-p0106",
+          "locator": "留夏侯惇、曹仁、張遼等屯居巢"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "淮南"
+    },
+    {
+      "id": "sgz-v01-site-haoxi",
+      "name": "郝谿",
+      "kind": "待考历史地点",
+      "aliases": [
+        "郝溪"
+      ],
+      "history": [
+        "濡须一带江西郝谿地名尚未定位。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0106",
+          "locator": "進軍屯江西郝谿"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "淮南"
+    },
+    {
+      "id": "sgz-v01-site-xiabian",
+      "name": "下辩",
+      "kind": "待考历史地点",
+      "aliases": [
+        "下辯",
+        "下辨"
+      ],
+      "history": [
+        "古武都下辩地，未核定县治。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0108",
+          "locator": "劉備遣張飛、馬超、吳蘭等屯下辯"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "关陇"
+    },
+    {
+      "id": "sgz-v01-site-lulong",
+      "name": "卢龙塞",
+      "kind": "待考历史地点",
+      "aliases": [
+        "盧龍塞"
+      ],
+      "history": [
+        "古塞范围待考。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0071",
+          "locator": "引軍出盧龍塞"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "河北与河东"
+    },
+    {
+      "id": "sgz-v01-site-baitan",
+      "name": "白檀",
+      "kind": "待考历史地点",
+      "aliases": [],
+      "history": [
+        "北征所经白檀，待核古地名。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0071",
+          "locator": "經白檀，歷平岡"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "河北与河东"
+    },
+    {
+      "id": "sgz-v01-site-pinggang",
+      "name": "平冈",
+      "kind": "待考历史地点",
+      "aliases": [
+        "平岡"
+      ],
+      "history": [
+        "北征所经平冈，古县位置待考。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0071",
+          "locator": "經白檀，歷平岡"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "precision": "unknown",
+      "region": "河北与河东"
+    },
+    {
+      "id": "sgz-v01-site-gaoling",
+      "name": "曹操高陵",
+      "kind": "考古遗址区域",
+      "aliases": [
+        "高陵",
+        "西高穴"
+      ],
+      "history": [
+        "河南省文物考古研究院据考古发掘认定安阳西高穴墓为曹操高陵。点为遗址博物馆附近区域参照，不指墓室精确坐标。与汉代高陵县无关。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0122",
+          "locator": "二月丁卯，葬高陵"
+        },
+        {
+          "source": "gaoling-excavation",
+          "locator": "安阳西高穴曹操高陵"
+        },
+        {
+          "source": "gaoling-map",
+          "locator": "曹操高陵遗址博物馆"
+        }
+      ],
+      "modern": [
+        {
+          "name": "安阳西高穴高陵遗址区域",
+          "url": "https://www.hnswwkgyjy.cn/NewsView.php?News_ID=113",
+          "lat": 36.24,
+          "lon": 114.26,
+          "note": "遗址周边区域参照"
+        }
+      ],
+      "anchor": {
+        "lat": 36.24,
+        "lon": 114.26,
+        "label": "考古遗址区域参照"
+      },
+      "valid": [
+        218,
+        280
+      ],
+      "precision": "regional",
+      "region": "河北与河东"
     }
   ],
   "cases": [
@@ -1913,6 +4480,588 @@
       "eventId": "sgz-liubei-launches-eastern-campaign",
       "placeId": "sgz-site-zigui",
       "role": "吴班、冯习所部到达地"
+    },
+    {
+      "eventId": "sgz-cao-cao-yingchuan-184",
+      "placeId": "sgz-v01-site-yingchuan",
+      "role": "事件所在历史郡国，非郡治确址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-kong-zhou-yingchuan-190",
+      "placeId": "sgz-v01-site-yingchuan",
+      "role": "事件所在历史郡国，非郡治确址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-yuan-shao-henei-190",
+      "placeId": "sgz-v01-site-henei",
+      "role": "事件所在历史郡国，非郡治确址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-henei-190",
+      "placeId": "sgz-v01-site-henei",
+      "role": "事件所在历史郡国，非郡治确址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-yuan-shu-nanyang-190",
+      "placeId": "sgz-v01-site-nanyang",
+      "role": "事件所在历史郡国，非郡治确址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-zhang-ji-nanyang-196",
+      "placeId": "sgz-v01-site-nanyang",
+      "role": "事件所在历史郡国，非郡治确址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-zhi-190",
+      "placeId": "sgz-v01-site-zhi",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-jianping-190",
+      "placeId": "sgz-v01-site-jianping",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-neihuang-192",
+      "placeId": "sgz-v01-site-neihuang",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-huangjin-dongping-192",
+      "placeId": "sgz-v01-site-dongping",
+      "role": "事件所在历史郡国，非郡治确址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-liu-bei-gaotang-192",
+      "placeId": "sgz-v01-site-gaotang",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-yuan-shu-fengqiu-193",
+      "placeId": "sgz-v01-site-fengqiu",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-yuan-shu-ningling-193",
+      "placeId": "sgz-v01-site-ningling",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-dingtao-193",
+      "placeId": "sgz-v01-site-dingtao",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-dingtao-195",
+      "placeId": "sgz-v01-site-dingtao",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-dingtao-capture-195",
+      "placeId": "sgz-v01-site-dingtao",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-song-langya",
+      "placeId": "sgz-v01-site-langya",
+      "role": "事件所在历史郡国，非郡治确址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-xiangben-194",
+      "placeId": "sgz-v01-site-xiangben",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-lu-bu-chengshi-194",
+      "placeId": "sgz-v01-site-chengshi",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-lu-bu-shanyang-194",
+      "placeId": "sgz-v01-site-shanyang",
+      "role": "事件所在历史郡国，非郡治确址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-juye-195",
+      "placeId": "sgz-v01-site-juye",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-lu-bu-dongmin-195",
+      "placeId": "sgz-v01-site-dongmin",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-zhang-chao-yongqiu-195",
+      "placeId": "sgz-v01-site-yongqiu",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-wuping-196",
+      "placeId": "sgz-v01-site-wuping",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-wuyin-197",
+      "placeId": "sgz-v01-site-wuyin",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-wuyin-capture-197",
+      "placeId": "sgz-v01-site-wuyin",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-zhang-xiu-rang-197",
+      "placeId": "sgz-v01-site-rang",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-rang-198",
+      "placeId": "sgz-v01-site-rang",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-hong-ye-197",
+      "placeId": "sgz-v01-site-ye-county",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-huyang-197",
+      "placeId": "sgz-v01-site-huyang",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-pengcheng-198",
+      "placeId": "sgz-v01-site-pengcheng",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-liu-bei-pei-199",
+      "placeId": "sgz-v01-site-pei-county",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-yuan-shao-yangwu-200",
+      "placeId": "sgz-v01-site-yangwu",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-liu-bei-leaves-runan-201",
+      "placeId": "sgz-v01-site-runan",
+      "role": "事件所在历史郡国，非郡治确址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-lu-kuang-lu-xiang-yangping-203",
+      "placeId": "sgz-v01-site-yangping-east",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-han-fan-yiyang-204",
+      "placeId": "sgz-v01-site-yiyang",
+      "role": "归附所涉辖地，非本人行迹",
+      "map": true
+    },
+    {
+      "eventId": "sgz-yuan-shang-gu-an-204",
+      "placeId": "sgz-v01-site-guan",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-chunyu-206",
+      "placeId": "sgz-v01-site-chunyu",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-xiahou-yuan-xu-huang-daling-211",
+      "placeId": "sgz-v01-site-daling",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-anyang-anding-211",
+      "placeId": "sgz-v01-site-anding-jun",
+      "role": "事件所在历史郡国，非郡治确址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-wuqiu-xing-anding-214",
+      "placeId": "sgz-v01-site-anding-jun",
+      "role": "事件所在历史郡国，非郡治确址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-xiahou-yuan-lantian-212",
+      "placeId": "sgz-v01-site-lantian",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-ma-chao-hanyang-213",
+      "placeId": "sgz-v01-site-hanyang-jun",
+      "role": "事件所在历史郡国，非郡治确址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-han-sui-xiping-214",
+      "placeId": "sgz-v01-site-xiping-jun",
+      "role": "事件所在历史郡国，非郡治确址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-xiahou-yuan-fuhan-214",
+      "placeId": "sgz-v01-site-fuhan",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-nanzheng-215",
+      "placeId": "sgz-v01-site-nanzheng",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-nanzheng-leaves-215",
+      "placeId": "sgz-v01-site-nanzheng",
+      "role": "史事所在古县区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-jinan",
+      "placeId": "sgz-v01-site-jinan",
+      "role": "任职辖地，非本人行迹",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-juancheng-193",
+      "placeId": "sgz-site-juancheng",
+      "role": "史事在地的区域参照",
+      "map": true
+    },
+    {
+      "eventId": "sgz-xun-yu-juancheng-194",
+      "placeId": "sgz-site-juancheng",
+      "role": "史事在地的区域参照",
+      "map": true
+    },
+    {
+      "eventId": "sgz-lu-bu-juancheng-194",
+      "placeId": "sgz-site-juancheng",
+      "role": "史事在地的区域参照",
+      "map": true
+    },
+    {
+      "eventId": "sgz-yuan-shu-xiangyi-193",
+      "placeId": "sgz-site-xiangyi",
+      "role": "史事在地的区域参照",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-song-qiao",
+      "placeId": "qiao-county",
+      "role": "史事在地的区域参照",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-qiao-return-209",
+      "placeId": "qiao-county",
+      "role": "史事在地的区域参照",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-qiao-216",
+      "placeId": "qiao-county",
+      "role": "史事在地的区域参照",
+      "map": true
+    },
+    {
+      "eventId": "cao-cao-qingzhou",
+      "placeId": "sgz-v01-site-jibei",
+      "role": "受降过程所涉济北国域；寿张东战另有独立事件",
+      "map": true
+    },
+    {
+      "eventId": "sgz-lu-bu-wuguan-192",
+      "placeId": "sgz-v01-site-wuguan",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-liu-xiang-kuangting-193",
+      "placeId": "sgz-v01-site-kuangting",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-taishou-193",
+      "placeId": "sgz-v01-site-taishou",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-tan-194",
+      "placeId": "sgz-v01-site-tan",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-yang-feng-liang-196",
+      "placeId": "sgz-v01-site-liang",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-yang-feng-liang-196",
+      "placeId": "sgz-v01-site-liang",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-chen-197",
+      "placeId": "sgz-v01-site-chen",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-anzhong-198",
+      "placeId": "sgz-v01-site-anzhong",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-sui-gu-shequan-199",
+      "placeId": "sgz-v01-site-shequan",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-shequan-199",
+      "placeId": "sgz-v01-site-shequan",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-wei-zhong-shequan-199",
+      "placeId": "sgz-v01-site-shequan",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-ren-quancheng-199",
+      "placeId": "sgz-v01-site-quancheng",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-aocang-199",
+      "placeId": "sgz-v01-site-aocang",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-yanjin-200",
+      "placeId": "sgz-v01-site-yanjin",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-cangting-201",
+      "placeId": "sgz-v01-site-cangting",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-xiping-203",
+      "placeId": "sgz-v01-site-xiping",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-huanshui-204",
+      "placeId": "sgz-v01-site-huanshui",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-yin-kai-maocheng-204",
+      "placeId": "sgz-v01-site-maocheng",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-handan-204",
+      "placeId": "sgz-v01-site-handan",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-liang-qi-she-204",
+      "placeId": "sgz-v01-site-she",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-xianyu-fu-guangping-205",
+      "placeId": "sgz-v01-site-guangping",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-wuzhong-207",
+      "placeId": "sgz-v01-site-wuzhong",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-liucheng-207",
+      "placeId": "sgz-v01-site-liucheng",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-yishui-207",
+      "placeId": "sgz-v01-site-yishui",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-baqiu-208",
+      "placeId": "sgz-v01-site-baqiu",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-shaobei-209",
+      "placeId": "sgz-v01-site-shaobei",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-xu-huang-pubanjin-211",
+      "placeId": "sgz-v01-site-pubanjin",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-xiahou-yuan-xingguo-214",
+      "placeId": "sgz-v01-site-xingguo",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-chencang-215",
+      "placeId": "sgz-v01-site-chencang",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-hechi-215",
+      "placeId": "sgz-v01-site-hechi",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-hechi-dou-mao-215",
+      "placeId": "sgz-v01-site-hechi",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-juchao-217",
+      "placeId": "sgz-v01-site-juchao",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-xiahou-dun-juchao-217",
+      "placeId": "sgz-v01-site-juchao",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-haoxi-217",
+      "placeId": "sgz-v01-site-haoxi",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-zhang-fei-xiabian-217",
+      "placeId": "sgz-v01-site-xiabian",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-lulong-207",
+      "placeId": "sgz-v01-site-lulong",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-baitan-207",
+      "placeId": "sgz-v01-site-baitan",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-pinggang-207",
+      "placeId": "sgz-v01-site-pinggang",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-mobei-219",
+      "placeId": "sgz-site-mobei",
+      "role": "驻军地点待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-gaoling-220",
+      "placeId": "sgz-v01-site-gaoling",
+      "role": "安葬地点区域",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-shouling-218",
+      "placeId": "sgz-v01-site-gaoling",
+      "role": "寿陵规划区域，祠西原确址待核",
+      "map": true
     }
   ],
   "lexicon": [

@@ -1,14 +1,6 @@
 {
   "biographies": [
     {
-      "id": "sgz-b01-01",
-      "personId": "person-6",
-      "name": "曹操",
-      "volume": 1,
-      "sectionId": "sgz-v01-s00",
-      "status": "已有部分段落事件"
-    },
-    {
       "id": "sgz-b02-01",
       "personId": "p-0074",
       "name": "曹丕",
@@ -3495,18 +3487,6 @@
       ]
     },
     {
-      "id": "sgz-cao-cao-jinan",
-      "title": "曹操任济南相并奏免属县长吏",
-      "locations": [
-        {
-          "name": "济南国",
-          "role": "辖地",
-          "placeId": null,
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
       "id": "sgz-cao-cao-declines-dongjun",
       "title": "曹操未赴东郡太守任",
       "locations": [
@@ -4625,30 +4605,6 @@
       ]
     },
     {
-      "id": "sgz-tao-qian-stations-fagan",
-      "title": "陶谦屯发干以逼袁绍",
-      "locations": [
-        {
-          "name": "发干",
-          "role": "现场",
-          "placeId": null,
-          "precision": "unknown"
-        },
-        {
-          "name": "高唐",
-          "role": "述及",
-          "placeId": null,
-          "precision": "unknown"
-        },
-        {
-          "name": "平原",
-          "role": "述及",
-          "placeId": null,
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
       "id": "sgz-wei-transfers-four-counties",
       "title": "卫国、顿丘、东武阳、发干改隶魏郡",
       "locations": [
@@ -4773,6 +4729,1062 @@
           "precision": "unknown"
         }
       ]
+    },
+    {
+      "id": "sgz-cao-cao-wang-fen-refusal",
+      "title": "曹操拒绝王芬等废立之议",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-cao-yangzhou-recruit-190",
+      "title": "曹操与夏侯惇赴扬州募兵",
+      "locations": [
+        {
+          "name": "揚州",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-liu-dai-qiao-mao-190",
+      "title": "刘岱杀桥瑁并以王肱领东郡太守",
+      "locations": [
+        {
+          "name": "東郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-refuses-yu-190",
+      "title": "曹操拒绝袁绍韩馥拥立刘虞的主张",
+      "locations": []
+    },
+    {
+      "id": "sgz-liu-yu-declines-191",
+      "title": "刘虞拒绝称帝",
+      "locations": []
+    },
+    {
+      "id": "sgz-lu-bu-wuguan-192",
+      "title": "吕布离开关中经武关东走",
+      "locations": [
+        {
+          "name": "武關",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "武關",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-bao-xin-welcomes-cao-dongjun-192",
+      "title": "鲍信、万潜赴东郡迎曹操",
+      "locations": [
+        {
+          "name": "東郡",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-liu-xiang-kuangting-193",
+      "title": "刘详屯匡亭与曹操交战",
+      "locations": [
+        {
+          "name": "匡亭",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-taishou-193",
+      "title": "曹操追袁术至太寿",
+      "locations": [
+        {
+          "name": "太壽",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-tan-194",
+      "title": "曹操在郯东与曹豹、刘备交战",
+      "locations": [
+        {
+          "name": "郯東",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-ying-ru-196",
+      "title": "曹操讨何仪等部",
+      "locations": [
+        {
+          "name": "汝南",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "潁川",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-yang-feng-liang-196",
+      "title": "杨奉别屯梁",
+      "locations": [
+        {
+          "name": "梁",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-yang-feng-liang-196",
+      "title": "曹操攻取杨奉在梁的军屯",
+      "locations": [
+        {
+          "name": "梁",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-tuntian-196",
+      "title": "曹操采纳枣祗韩浩建议推行屯田",
+      "locations": []
+    },
+    {
+      "id": "sgz-liu-bei-comes-cao-196",
+      "title": "吕布取下邳后刘备投奔曹操",
+      "locations": [
+        {
+          "name": "下邳",
+          "role": "述及",
+          "placeId": "xiapi",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-chen-197",
+      "title": "曹操东征进犯陈的袁术",
+      "locations": [
+        {
+          "name": "陳",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-anzhong-198",
+      "title": "曹操在安众与张绣军交战",
+      "locations": [
+        {
+          "name": "安衆",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-zang-ba-coastal",
+      "title": "曹操接纳臧霸等并分青徐沿海地区",
+      "locations": [
+        {
+          "name": "青州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "徐州",
+          "role": "辖地",
+          "placeId": "xuzhou",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-bi-chen-restored-198",
+      "title": "曹操宽宥毕谌，任其为鲁相",
+      "locations": [
+        {
+          "name": "魯",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-sui-gu-shequan-199",
+      "title": "眭固领张杨余众屯射犬",
+      "locations": [
+        {
+          "name": "射犬",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-ren-quancheng-199",
+      "title": "曹仁史涣与眭固战于犬城",
+      "locations": [
+        {
+          "name": "犬城",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-shequan-199",
+      "title": "曹操围射犬并受薛洪缪尚降",
+      "locations": [
+        {
+          "name": "射犬",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-aocang-199",
+      "title": "曹操回军敖仓",
+      "locations": [
+        {
+          "name": "敖倉",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-wei-zhong-shequan-199",
+      "title": "魏种于射犬被俘后获曹操释放任用",
+      "locations": [
+        {
+          "name": "射犬",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-wei-zhong-henei-199",
+      "title": "魏种被任为河内太守",
+      "locations": [
+        {
+          "name": "河內",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-zhang-xiu-surrenders-199",
+      "title": "张绣率众归降曹操",
+      "locations": []
+    },
+    {
+      "id": "sgz-liu-xun-surrenders",
+      "title": "刘勋率众归降曹操",
+      "locations": [
+        {
+          "name": "廬江",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-yanjin-200",
+      "title": "曹操与袁绍军战于延津南",
+      "locations": [
+        {
+          "name": "延津南",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-ren-liu-bi-run-an-200",
+      "title": "曹仁讨刘辟等部",
+      "locations": [
+        {
+          "name": "汝南",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-cangting-201",
+      "title": "曹操击败袁绍仓亭军",
+      "locations": [
+        {
+          "name": "倉亭",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-military-order-203",
+      "title": "曹操下令订立将领失利处分制度",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-cao-school-order-203",
+      "title": "曹操令郡国兴办学校",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-cao-xiping-203",
+      "title": "曹操征刘表，驻西平",
+      "locations": [
+        {
+          "name": "西平",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-qishui-baigou-204",
+      "title": "曹操连通淇水白沟",
+      "locations": [
+        {
+          "name": "淇水",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "白溝",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-huanshui-204",
+      "title": "曹操至洹水，苏由归降",
+      "locations": [
+        {
+          "name": "洹水",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-yin-kai-maocheng-204",
+      "title": "曹操攻尹楷屯守的毛城",
+      "locations": [
+        {
+          "name": "毛城",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-handan-204",
+      "title": "曹操取沮鹄守卫的邯郸",
+      "locations": [
+        {
+          "name": "邯鄲",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-liang-qi-she-204",
+      "title": "涉长梁岐举县归降",
+      "locations": [
+        {
+          "name": "涉",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-yuan-tomb-204",
+      "title": "曹操克邺后祭袁绍墓并抚恤其家",
+      "locations": [
+        {
+          "name": "紹墓",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-hebei-relief-204",
+      "title": "曹操减免河北租赋并抑制兼并",
+      "locations": [
+        {
+          "name": "河北",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-jiao-chu-zhang-nan-205",
+      "title": "焦触张南反袁熙袁尚",
+      "locations": [
+        {
+          "name": "三郡烏丸",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-zhang-yan-surrender-205",
+      "title": "张燕率众降曹操",
+      "locations": []
+    },
+    {
+      "id": "sgz-xianyu-fu-guangping-205",
+      "title": "鲜于辅在犷平受攻，曹操救援",
+      "locations": [
+        {
+          "name": "獷平",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-canals-206",
+      "title": "曹操开凿平虏渠泉州渠",
+      "locations": [
+        {
+          "name": "平虜渠",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "泉州渠",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-wuzhong-207",
+      "title": "曹操北征抵无终",
+      "locations": [
+        {
+          "name": "無終",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-tian-chou-guide-207",
+      "title": "田畴请求为曹操北征向导",
+      "locations": [
+        {
+          "name": "盧龍塞",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-liucheng-207",
+      "title": "曹操从柳城回军",
+      "locations": [
+        {
+          "name": "柳城",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-yishui-207",
+      "title": "曹操到易水受诸乌丸首领来贺",
+      "locations": [
+        {
+          "name": "易水",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-baqiu-208",
+      "title": "曹操南征刘备到巴丘",
+      "locations": [
+        {
+          "name": "巴丘",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-shaobei-209",
+      "title": "曹操开芍陂屯田",
+      "locations": [
+        {
+          "name": "芍陂",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-recruit-talent-210",
+      "title": "曹操发布求贤令",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-cao-tongque-210",
+      "title": "曹操兴建铜爵台",
+      "locations": [
+        {
+          "name": "銅爵臺",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-xiahou-yuan-hedong-211",
+      "title": "夏侯渊等奉命出河东会钟繇",
+      "locations": [
+        {
+          "name": "河東",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-xu-huang-pubanjin-211",
+      "title": "徐晃朱灵渡蒲阪津",
+      "locations": [
+        {
+          "name": "蒲阪津",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-wei-ancestral-213",
+      "title": "魏国始建社稷宗庙",
+      "locations": [
+        {
+          "name": "魏國",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-wei-canal-213",
+      "title": "魏国建金虎台并疏渠接白沟",
+      "locations": [
+        {
+          "name": "金虎臺",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "白溝",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-daughters-han-palace-213",
+      "title": "汉献帝聘曹操三女为贵人",
+      "locations": []
+    },
+    {
+      "id": "sgz-xiahou-yuan-xingguo-214",
+      "title": "夏侯渊攻兴国",
+      "locations": [
+        {
+          "name": "興國",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-fu-hou-deposed-214",
+      "title": "汉皇后伏氏被废",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-cao-judicial-officers-214",
+      "title": "曹操举贤并下令选明法者任司法",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-jie-empress-215",
+      "title": "汉献帝立曹操中女为皇后",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-cao-chencang-215",
+      "title": "曹操西征张鲁抵陈仓",
+      "locations": [
+        {
+          "name": "陳倉",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-hechi-215",
+      "title": "曹操出散关到河池",
+      "locations": [
+        {
+          "name": "河池",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "散關",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-hechi-dou-mao-215",
+      "title": "曹操在河池攻窦茂",
+      "locations": [
+        {
+          "name": "河池",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-pu-hu-du-huo-215",
+      "title": "朴胡杜濩归附并分别受任巴东巴西太守",
+      "locations": [
+        {
+          "name": "巴東",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "巴西",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-rank-order-215",
+      "title": "曹操增设赏军功爵等级",
+      "locations": []
+    },
+    {
+      "id": "sgz-zhang-lu-surrender-215",
+      "title": "张鲁自巴中率余众归降曹操",
+      "locations": [
+        {
+          "name": "巴中",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-huchuquan-court-216",
+      "title": "呼厨泉来朝并留在魏国",
+      "locations": [
+        {
+          "name": "魏",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-juchao-217",
+      "title": "曹操至居巢驻军",
+      "locations": [
+        {
+          "name": "居巢",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-haoxi-217",
+      "title": "曹操进屯郝谿",
+      "locations": [
+        {
+          "name": "郝谿",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-xiahou-dun-juchao-217",
+      "title": "夏侯惇曹仁张辽留屯居巢",
+      "locations": [
+        {
+          "name": "居巢",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-zhang-fei-xiabian-217",
+      "title": "张飞马超吴兰屯下辩",
+      "locations": [
+        {
+          "name": "下辯",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-wu-lan-yinping-218",
+      "title": "吴兰为阴平氐强端所杀",
+      "locations": [
+        {
+          "name": "陰平",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-zhang-daijun-218",
+      "title": "曹彰受命讨代郡上谷乌丸",
+      "locations": [
+        {
+          "name": "代郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "上谷",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-bian-shi-weihou-219",
+      "title": "卞氏被立为魏王后",
+      "locations": []
+    },
+    {
+      "id": "sgz-zhong-yao-removed-219",
+      "title": "钟繇因魏讽事免相国",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-cao-mobei-219",
+      "title": "曹操驻摩陂",
+      "locations": [
+        {
+          "name": "摩陂",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-teng-feng-feiting",
+      "title": "曹腾受封费亭侯",
+      "locations": [
+        {
+          "name": "費亭",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-bridge-he-recognition",
+      "title": "桥玄与何颙赏识年轻曹操",
+      "locations": []
+    },
+    {
+      "id": "sgz-bian-zhang-han-sui-jincheng",
+      "title": "边章韩遂在金城方面反叛",
+      "locations": [
+        {
+          "name": "金城",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-yuan-shu-jiujiang-193",
+      "title": "袁术从宁陵退向九江",
+      "locations": [
+        {
+          "name": "九江",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-sun-ce-cross-river",
+      "title": "孙策受袁术派遣渡江",
+      "locations": [
+        {
+          "name": "江",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-yanzhou-official-195",
+      "title": "曹操正式获拜兖州牧",
+      "locations": [
+        {
+          "name": "兖州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-hong-han-emperor-196",
+      "title": "曹洪受命西迎献帝未能通过",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-cao-feiting-196",
+      "title": "曹操迁镇东将军封费亭侯",
+      "locations": [
+        {
+          "name": "費亭",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-sikong-196",
+      "title": "曹操让大将军于袁绍，受拜司空",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-cao-yuan-strategy-dialogue",
+      "title": "曹操与袁绍讨论立足之策",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-cao-jizhou-governor-204",
+      "title": "曹操受命领冀州牧",
+      "locations": [
+        {
+          "name": "冀州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-jizhou-law-205",
+      "title": "曹操令冀州与前袁氏部属更始",
+      "locations": [
+        {
+          "name": "冀州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-zhao-du-gu-an-205",
+      "title": "故安赵犊霍奴在幽州起事",
+      "locations": [
+        {
+          "name": "故安",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-lulong-207",
+      "title": "曹操北征经卢龙塞",
+      "locations": [
+        {
+          "name": "盧龍塞",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "盧龍塞",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-baitan-207",
+      "title": "曹操北征经过白檀",
+      "locations": [
+        {
+          "name": "白檀",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-pinggang-207",
+      "title": "曹操北征经过平冈",
+      "locations": [
+        {
+          "name": "平岡",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-wei-offices-213",
+      "title": "魏国初置尚书侍中六卿",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-cao-wei-rank-214",
+      "title": "汉廷提高魏公位次",
+      "locations": []
+    },
+    {
+      "id": "sgz-zhong-yao-chancellor-216",
+      "title": "钟繇受任魏国相国",
+      "locations": []
+    },
+    {
+      "id": "sgz-hua-xin-censor-217",
+      "title": "华歆任御史大夫",
+      "locations": []
     }
   ],
   "unresolvedActors": [
@@ -4797,7 +5809,8 @@
     {
       "name": "车胄",
       "events": [
-        "sgz-liu-bei-seizes-xuzhou"
+        "sgz-liu-bei-seizes-xuzhou",
+        "sgz-liu-bei-xiapi-che-zhou-199"
       ]
     },
     {
@@ -4809,7 +5822,9 @@
     {
       "name": "吴兰",
       "events": [
-        "sgz-liubei-yangping-218"
+        "sgz-liubei-yangping-218",
+        "sgz-zhang-fei-xiabian-217",
+        "sgz-wu-lan-yinping-218"
       ]
     },
     {
@@ -4961,6 +5976,555 @@
       ]
     },
     {
+      "name": "王芬",
+      "events": [
+        "sgz-cao-cao-wang-fen-refusal"
+      ]
+    },
+    {
+      "name": "周旌",
+      "events": [
+        "sgz-cao-cao-wang-fen-refusal"
+      ]
+    },
+    {
+      "name": "袁遗",
+      "events": [
+        "sgz-zhang-miao-suanzao-190",
+        "guandong-coalition"
+      ]
+    },
+    {
+      "name": "孔伷",
+      "events": [
+        "sgz-kong-zhou-yingchuan-190",
+        "guandong-coalition"
+      ]
+    },
+    {
+      "name": "陈温",
+      "events": [
+        "sgz-cao-cao-yangzhou-recruit-190"
+      ]
+    },
+    {
+      "name": "周昕",
+      "events": [
+        "sgz-cao-cao-yangzhou-recruit-190"
+      ]
+    },
+    {
+      "name": "王肱",
+      "events": [
+        "sgz-liu-dai-qiao-mao-190"
+      ]
+    },
+    {
+      "name": "於夫罗",
+      "events": [
+        "sgz-cao-cao-neihuang-192"
+      ]
+    },
+    {
+      "name": "郑遂",
+      "events": [
+        "sgz-huangjin-dongping-192"
+      ]
+    },
+    {
+      "name": "万潜",
+      "events": [
+        "sgz-bao-xin-welcomes-cao-dongjun-192"
+      ]
+    },
+    {
+      "name": "单经",
+      "events": [
+        "sgz-shan-jing-pingyuan-192"
+      ]
+    },
+    {
+      "name": "刘详",
+      "events": [
+        "sgz-liu-xiang-kuangting-193"
+      ]
+    },
+    {
+      "name": "阙宣",
+      "events": [
+        "sgz-que-xuan-xiapi-193"
+      ]
+    },
+    {
+      "name": "曹嵩",
+      "events": [
+        "sgz-cao-song-qiao",
+        "sgz-cao-song-langya"
+      ]
+    },
+    {
+      "name": "曹豹",
+      "events": [
+        "sgz-cao-cao-tan-194"
+      ]
+    },
+    {
+      "name": "李进",
+      "events": [
+        "sgz-lu-bu-chengshi-194"
+      ]
+    },
+    {
+      "name": "吴资",
+      "events": [
+        "sgz-cao-cao-dingtao-195"
+      ]
+    },
+    {
+      "name": "薛兰",
+      "events": [
+        "sgz-cao-cao-juye-195"
+      ]
+    },
+    {
+      "name": "李封",
+      "events": [
+        "sgz-cao-cao-juye-195"
+      ]
+    },
+    {
+      "name": "张超",
+      "events": [
+        "sgz-zhang-chao-yongqiu-195"
+      ]
+    },
+    {
+      "name": "袁嗣",
+      "events": [
+        "sgz-cao-cao-wuping-196"
+      ]
+    },
+    {
+      "name": "何仪",
+      "events": [
+        "sgz-cao-cao-ying-ru-196"
+      ]
+    },
+    {
+      "name": "刘辟",
+      "events": [
+        "sgz-cao-cao-ying-ru-196",
+        "sgz-cao-ren-liu-bi-run-an-200"
+      ]
+    },
+    {
+      "name": "黄邵",
+      "events": [
+        "sgz-cao-cao-ying-ru-196"
+      ]
+    },
+    {
+      "name": "何曼",
+      "events": [
+        "sgz-cao-cao-ying-ru-196"
+      ]
+    },
+    {
+      "name": "韩暹",
+      "events": [
+        "sgz-cao-cao-luoyang-196",
+        "xian-di-luoyang"
+      ]
+    },
+    {
+      "name": "枣祗",
+      "events": [
+        "sgz-cao-cao-tuntian-196"
+      ]
+    },
+    {
+      "name": "张济",
+      "events": [
+        "sgz-zhang-ji-nanyang-196"
+      ]
+    },
+    {
+      "name": "桥蕤",
+      "events": [
+        "sgz-cao-cao-chen-197"
+      ]
+    },
+    {
+      "name": "李丰",
+      "events": [
+        "sgz-cao-cao-chen-197"
+      ]
+    },
+    {
+      "name": "梁纲",
+      "events": [
+        "sgz-cao-cao-chen-197"
+      ]
+    },
+    {
+      "name": "乐就",
+      "events": [
+        "sgz-cao-cao-chen-197"
+      ]
+    },
+    {
+      "name": "邓济",
+      "events": [
+        "sgz-cao-cao-huyang-197"
+      ]
+    },
+    {
+      "name": "侯谐",
+      "events": [
+        "sgz-cao-cao-pengcheng-198"
+      ]
+    },
+    {
+      "name": "吴敦",
+      "events": [
+        "sgz-cao-cao-zang-ba-coastal"
+      ]
+    },
+    {
+      "name": "尹礼",
+      "events": [
+        "sgz-cao-cao-zang-ba-coastal"
+      ]
+    },
+    {
+      "name": "昌豨",
+      "events": [
+        "sgz-cao-cao-zang-ba-coastal"
+      ]
+    },
+    {
+      "name": "毕谌",
+      "events": [
+        "sgz-bi-chen-restored-198"
+      ]
+    },
+    {
+      "name": "眭固",
+      "events": [
+        "sgz-sui-gu-shequan-199",
+        "sgz-cao-ren-quancheng-199"
+      ]
+    },
+    {
+      "name": "杨丑",
+      "events": [
+        "sgz-sui-gu-shequan-199"
+      ]
+    },
+    {
+      "name": "薛洪",
+      "events": [
+        "sgz-cao-cao-shequan-199"
+      ]
+    },
+    {
+      "name": "缪尚",
+      "events": [
+        "sgz-cao-cao-shequan-199"
+      ]
+    },
+    {
+      "name": "魏种",
+      "events": [
+        "sgz-wei-zhong-shequan-199",
+        "sgz-wei-zhong-henei-199"
+      ]
+    },
+    {
+      "name": "王忠",
+      "events": [
+        "sgz-liu-bei-pei-199"
+      ]
+    },
+    {
+      "name": "文丑",
+      "events": [
+        "sgz-cao-cao-yanjin-200"
+      ]
+    },
+    {
+      "name": "龚都",
+      "events": [
+        "sgz-liu-bei-leaves-runan-201"
+      ]
+    },
+    {
+      "name": "贾信",
+      "events": [
+        "sgz-cao-cao-xu-203",
+        "sgz-jia-xin-liyang-203"
+      ]
+    },
+    {
+      "name": "吕旷",
+      "events": [
+        "sgz-lu-kuang-lu-xiang-yangping-203"
+      ]
+    },
+    {
+      "name": "吕翔",
+      "events": [
+        "sgz-lu-kuang-lu-xiang-yangping-203"
+      ]
+    },
+    {
+      "name": "苏由",
+      "events": [
+        "sgz-cao-cao-huanshui-204"
+      ]
+    },
+    {
+      "name": "尹楷",
+      "events": [
+        "sgz-yin-kai-maocheng-204"
+      ]
+    },
+    {
+      "name": "沮鹄",
+      "events": [
+        "sgz-cao-cao-handan-204"
+      ]
+    },
+    {
+      "name": "韩范",
+      "events": [
+        "sgz-han-fan-yiyang-204"
+      ]
+    },
+    {
+      "name": "梁岐",
+      "events": [
+        "sgz-liang-qi-she-204"
+      ]
+    },
+    {
+      "name": "焦触",
+      "events": [
+        "sgz-jiao-chu-zhang-nan-205"
+      ]
+    },
+    {
+      "name": "张南",
+      "events": [
+        "sgz-jiao-chu-zhang-nan-205"
+      ]
+    },
+    {
+      "name": "鲜于辅",
+      "events": [
+        "sgz-xianyu-fu-guangping-205"
+      ]
+    },
+    {
+      "name": "管承",
+      "events": [
+        "sgz-cao-cao-chunyu-206"
+      ]
+    },
+    {
+      "name": "普富卢",
+      "events": [
+        "sgz-cao-cao-yishui-207"
+      ]
+    },
+    {
+      "name": "那楼",
+      "events": [
+        "sgz-cao-cao-yishui-207"
+      ]
+    },
+    {
+      "name": "张憙",
+      "events": [
+        "sgz-cao-cao-baqiu-208"
+      ]
+    },
+    {
+      "name": "商曜",
+      "events": [
+        "sgz-xiahou-yuan-xu-huang-daling-211"
+      ]
+    },
+    {
+      "name": "杨秋",
+      "events": [
+        "sgz-cao-cao-anyang-anding-211"
+      ]
+    },
+    {
+      "name": "梁兴",
+      "events": [
+        "sgz-xiahou-yuan-lantian-212"
+      ]
+    },
+    {
+      "name": "毌丘兴",
+      "events": [
+        "sgz-wuqiu-xing-anding-214"
+      ]
+    },
+    {
+      "name": "范陵",
+      "events": [
+        "sgz-wuqiu-xing-anding-214"
+      ]
+    },
+    {
+      "name": "宋建",
+      "events": [
+        "sgz-xiahou-yuan-fuhan-214"
+      ]
+    },
+    {
+      "name": "伏寿",
+      "events": [
+        "sgz-fu-hou-deposed-214"
+      ]
+    },
+    {
+      "name": "曹节",
+      "events": [
+        "sgz-cao-jie-empress-215"
+      ]
+    },
+    {
+      "name": "窦茂",
+      "events": [
+        "sgz-cao-cao-hechi-dou-mao-215"
+      ]
+    },
+    {
+      "name": "朴胡",
+      "events": [
+        "sgz-pu-hu-du-huo-215"
+      ]
+    },
+    {
+      "name": "杜濩",
+      "events": [
+        "sgz-pu-hu-du-huo-215"
+      ]
+    },
+    {
+      "name": "呼厨泉",
+      "events": [
+        "sgz-huchuquan-court-216"
+      ]
+    },
+    {
+      "name": "去卑",
+      "events": [
+        "sgz-huchuquan-court-216"
+      ]
+    },
+    {
+      "name": "强端",
+      "events": [
+        "sgz-wu-lan-yinping-218"
+      ]
+    },
+    {
+      "name": "无臣氐",
+      "events": [
+        "sgz-cao-zhang-daijun-218"
+      ]
+    },
+    {
+      "name": "侯音",
+      "events": [
+        "sgz-hou-yin-wan-218",
+        "sgz-cao-ren-wan-219"
+      ]
+    },
+    {
+      "name": "卞氏",
+      "events": [
+        "sgz-bian-shi-weihou-219"
+      ]
+    },
+    {
+      "name": "魏讽",
+      "events": [
+        "sgz-zhong-yao-removed-219"
+      ]
+    },
+    {
+      "name": "曹腾",
+      "events": [
+        "sgz-cao-teng-feng-feiting"
+      ]
+    },
+    {
+      "name": "桥玄",
+      "events": [
+        "sgz-cao-cao-bridge-he-recognition"
+      ]
+    },
+    {
+      "name": "何颙",
+      "events": [
+        "sgz-cao-cao-bridge-he-recognition"
+      ]
+    },
+    {
+      "name": "边章",
+      "events": [
+        "sgz-bian-zhang-han-sui-jincheng"
+      ]
+    },
+    {
+      "name": "苌奴",
+      "events": [
+        "sgz-cao-hong-han-emperor-196"
+      ]
+    },
+    {
+      "name": "赵犊",
+      "events": [
+        "sgz-zhao-du-gu-an-205"
+      ]
+    },
+    {
+      "name": "霍奴",
+      "events": [
+        "sgz-zhao-du-gu-an-205"
+      ]
+    },
+    {
+      "name": "赵衢",
+      "events": [
+        "sgz-ma-chao-hanzhong-214"
+      ]
+    },
+    {
+      "name": "尹奉",
+      "events": [
+        "sgz-ma-chao-hanzhong-214"
+      ]
+    },
+    {
+      "name": "宋宪",
+      "events": [
+        "battle-xiapi"
+      ]
+    },
+    {
+      "name": "魏续",
+      "events": [
+        "battle-xiapi"
+      ]
+    },
+    {
       "name": "徐庶",
       "events": [
         "liu-bei-visits-zhuge"
@@ -4970,6 +6534,78 @@
       "name": "刘延",
       "events": [
         "guan-yu-boma"
+      ]
+    },
+    {
+      "name": "王匡",
+      "events": [
+        "guandong-coalition"
+      ]
+    },
+    {
+      "name": "卫兹",
+      "events": [
+        "cao-cao-xingyang"
+      ]
+    },
+    {
+      "name": "曹安民",
+      "events": [
+        "zhang-xiu-wan"
+      ]
+    },
+    {
+      "name": "高览",
+      "events": [
+        "cao-cao-guandu"
+      ]
+    },
+    {
+      "name": "速仆丸",
+      "events": [
+        "gongsun-kang-yuan"
+      ]
+    },
+    {
+      "name": "公孙阳",
+      "events": [
+        "sunquan-ruxu"
+      ]
+    },
+    {
+      "name": "郗虑",
+      "events": [
+        "cao-cao-duke-wei"
+      ]
+    },
+    {
+      "name": "杨昂",
+      "events": [
+        "cao-cao-yangping"
+      ]
+    },
+    {
+      "name": "杨任",
+      "events": [
+        "cao-cao-yangping"
+      ]
+    },
+    {
+      "name": "吉本",
+      "events": [
+        "geng-ji-xu"
+      ]
+    },
+    {
+      "name": "严匡",
+      "events": [
+        "geng-ji-xu"
+      ]
+    },
+    {
+      "name": "何太后",
+      "events": [
+        "ling-di-dies"
       ]
     }
   ]
