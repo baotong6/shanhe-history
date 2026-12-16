@@ -27,6 +27,78 @@
     "fyd47": {
       "label": "《读史方舆纪要》卷47 开封府",
       "url": "https://zh.wikisource.org/wiki/讀史方輿紀要/卷四十七"
+    },
+    "chgis-v6-reference": {
+      "label": "CHGIS V6（单条地名定位核对，Harvard/Fudan，2016）",
+      "url": "https://chgis.fas.harvard.edu/data/chgis/v6/"
+    },
+    "dong-a-chronicle": {
+      "label": "《东阿县志》· 古县城",
+      "url": "https://shandong-chorography.org/database/cf6/section/1/article/15/"
+    },
+    "juancheng-chronicle": {
+      "label": "《鄄城县志》· 古县城",
+      "url": "https://shandong-chorography.org/database/ch8/section/1/article/12/"
+    },
+    "jiwu-fangyu": {
+      "label": "《读史方舆纪要》卷50 · 宁陵",
+      "url": "https://ctext.org/wiki.pl?chapter=343893&if=gb"
+    },
+    "longkang-chronicle": {
+      "label": "怀远县人民政府 · 建置沿革",
+      "url": "https://www.ahhy.gov.cn/zjhy/jzyg/29518701.html"
+    },
+    "jiangzhou-excavation": {
+      "label": "重庆市文化遗产研究院 · 重庆城古城垣遗址调查简报",
+      "url": "https://www.cqkaogu.cn/web/article/1420142202218057728/web/content_1420142202218057728.html"
+    },
+    "yixing-history": {
+      "label": "宜兴市人民政府 · 宜兴概况",
+      "url": "https://www.yixing.gov.cn/zgyx/zzxx/yxgk/yxwww_zxzx_yxgk.shtml"
+    },
+    "guoshan-stele": {
+      "label": "《国山碑考》· 吴骞",
+      "url": "https://www.shidianguji.com/mid-page/7622046892335792154"
+    },
+    "zitong-record": {
+      "label": "《四川通志》卷27 · 梓潼故县",
+      "url": "https://zh.wikisource.org/wiki/四川通志_(四庫全書本)/卷27"
+    },
+    "hanshou-geo": {
+      "label": "复旦历史地名查询 · 汉寿县",
+      "url": "https://tgaz.fudan.edu.cn/tgaz/placename/hvd_44587"
+    },
+    "shaoling-site": {
+      "label": "召陵镇 · 地方介绍",
+      "url": "https://www.hnzwfw.gov.cn/zlz/detail.html?region=zlz"
+    },
+    "chencang-excavation": {
+      "label": "宝鸡市文物局 · 秦人在宝鸡的早期足迹",
+      "url": "https://wwj.baoji.gov.cn/zzzb/wbwy/202309/t20230905_755253.html"
+    },
+    "chgis-ref-sgz-site-zhongmou": {
+      "label": "复旦历史地名查询 · 中牟县",
+      "url": "https://tgaz.fudan.edu.cn/tgaz/placename/hvd_44356"
+    },
+    "chgis-ref-sgz-site-anyi": {
+      "label": "复旦历史地名查询 · 安邑县",
+      "url": "https://tgaz.fudan.edu.cn/tgaz/placename/hvd_95291"
+    },
+    "chgis-ref-sgz-site-junyi": {
+      "label": "复旦历史地名查询 · 浚仪县",
+      "url": "https://tgaz.fudan.edu.cn/tgaz/placename/hvd_44392"
+    },
+    "chgis-ref-sgz-site-guangling-old": {
+      "label": "复旦历史地名查询 · 广陵郡",
+      "url": "https://tgaz.fudan.edu.cn/tgaz/placename/hvd_33417"
+    },
+    "chgis-ref-sgz-site-jiangzhou": {
+      "label": "复旦历史地名查询 · 江州县",
+      "url": "https://tgaz.fudan.edu.cn/tgaz/placename/hvd_44662"
+    },
+    "chgis-ref-sgz-site-hanshou-shu": {
+      "label": "复旦历史地名查询 · 汉寿县",
+      "url": "https://tgaz.fudan.edu.cn/tgaz/placename/hvd_44587"
     }
   },
   "places": [
@@ -539,6 +611,791 @@
       ],
       "region": "中原",
       "precision": "regional"
+    },
+    {
+      "id": "sgz-site-zhongmou",
+      "name": "中牟",
+      "kind": "历史县治区域",
+      "aliases": [
+        "中牟縣",
+        "中牟县"
+      ],
+      "history": [
+        "本纪记曹操东归在中牟受拘后获释。东汉中牟属河南尹；地名库另有同址不同记录，不能视作两个事件。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0005",
+          "locator": "過中牟，爲亭長所疑"
+        },
+        {
+          "source": "chgis-ref-sgz-site-zhongmou",
+          "locator": "V6 地名 中牟县；核对 189 年、名称与记录 44356，区域定位，非史事确址"
+        }
+      ],
+      "modern": [
+        {
+          "name": "河南中牟古县区域",
+          "url": "https://tgaz.fudan.edu.cn/tgaz/placename/hvd_44356",
+          "lat": 34.73,
+          "lon": 114.06,
+          "note": "仅供史事定位，非人物活动的确切坐标。"
+        }
+      ],
+      "anchor": {
+        "lat": 34.73,
+        "lon": 114.06,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        184,
+        280
+      ],
+      "region": "中原",
+      "precision": "regional"
+    },
+    {
+      "id": "sgz-site-jiwu",
+      "name": "己吾",
+      "kind": "历史县治区域",
+      "aliases": [
+        "己吾县",
+        "己吾縣",
+        "已吾",
+        "已吾县",
+        "已吾縣"
+      ],
+      "history": [
+        "《武帝纪》作己吾，CHGIS 时序县名作已吾；《读史方舆纪要》将曹操初起兵的己吾城记于宁陵附近。以故城区域而非完整县界定位。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0005",
+          "locator": "始起兵於己吾"
+        },
+        {
+          "source": "jiwu-fangyu",
+          "locator": "宁陵·己吾城"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 地名 已吾县；核对 189 年、名称与记录 82087，区域定位，非史事确址"
+        }
+      ],
+      "modern": [
+        {
+          "name": "河南宁陵西南己吾故城一带",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 34.31,
+          "lon": 115.18,
+          "note": "仅供史事定位，非人物活动的确切坐标。"
+        }
+      ],
+      "anchor": {
+        "lat": 34.31,
+        "lon": 115.18,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        184,
+        265
+      ],
+      "region": "中原",
+      "precision": "regional"
+    },
+    {
+      "id": "sgz-site-longkang",
+      "name": "龙亢",
+      "kind": "历史县治区域",
+      "aliases": [
+        "龍亢",
+        "龙亢县",
+        "龍亢縣"
+      ],
+      "history": [
+        "曹操从扬州募兵归途中到达龙亢。怀远地方建置材料亦载三国龙亢县。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0009",
+          "locator": "還到龍亢，士卒多叛"
+        },
+        {
+          "source": "longkang-chronicle",
+          "locator": "龙亢县沿革"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 地名 龙亢县；核对 190 年、名称与记录 43182，区域定位，非史事确址"
+        }
+      ],
+      "modern": [
+        {
+          "name": "安徽怀远龙亢镇一带",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 33.14,
+          "lon": 116.89,
+          "note": "仅供史事定位，非人物活动的确切坐标。"
+        }
+      ],
+      "anchor": {
+        "lat": 33.14,
+        "lon": 116.89,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        184,
+        280
+      ],
+      "region": "江淮与江东",
+      "precision": "regional"
+    },
+    {
+      "id": "sgz-site-juancheng",
+      "name": "鄄城",
+      "kind": "历史县治区域",
+      "aliases": [
+        "鄄城县",
+        "鄄城縣"
+      ],
+      "history": [
+        "兴平元年曹操返回鄄城；《鄄城县志》将汉代古县城定位于今旧城集，不以现代县城代替。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0025",
+          "locator": "秋九月，太祖還鄄城"
+        },
+        {
+          "source": "juancheng-chronicle",
+          "locator": "第一节古县城"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 地名 鄄城县；核对 194 年、名称与记录 85065，区域定位，非史事确址"
+        }
+      ],
+      "modern": [
+        {
+          "name": "山东鄄城县旧城镇一带",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 35.67,
+          "lon": 115.5,
+          "note": "仅供史事定位，非人物活动的确切坐标。"
+        }
+      ],
+      "anchor": {
+        "lat": 35.67,
+        "lon": 115.5,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        184,
+        280
+      ],
+      "region": "中原",
+      "precision": "regional"
+    },
+    {
+      "id": "sgz-site-donga",
+      "name": "东阿",
+      "kind": "历史县治区域",
+      "aliases": [
+        "東阿",
+        "东阿县",
+        "東阿縣"
+      ],
+      "history": [
+        "本纪载曹操兴平元年十月到东阿。县志记汉代故城在今阳谷阿城镇附近，与现代东阿县城不是同址。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0025",
+          "locator": "太祖至東阿"
+        },
+        {
+          "source": "dong-a-chronicle",
+          "locator": "汉代古县城"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 地名 东阿县；核对 194 年、名称与记录 45303，区域定位，非史事确址"
+        }
+      ],
+      "modern": [
+        {
+          "name": "山东阳谷阿城镇古东阿城一带",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 36.16,
+          "lon": 116.05,
+          "note": "仅供史事定位，非人物活动的确切坐标。"
+        }
+      ],
+      "anchor": {
+        "lat": 36.16,
+        "lon": 116.05,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        184,
+        280
+      ],
+      "region": "中原",
+      "precision": "regional"
+    },
+    {
+      "id": "sgz-site-anyi",
+      "name": "安邑",
+      "kind": "历史县治区域",
+      "aliases": [
+        "安邑县",
+        "安邑縣"
+      ],
+      "history": [
+        "兴平二年汉献帝东归渡河到安邑。CHGIS 历史地名条目明确此时为河东郡安邑，参考禹王城区域。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0028",
+          "locator": "渡河幸安邑"
+        },
+        {
+          "source": "chgis-ref-sgz-site-anyi",
+          "locator": "V6 地名 安邑县；核对 195 年、名称与记录 95291，区域定位，非史事确址"
+        }
+      ],
+      "modern": [
+        {
+          "name": "山西夏县禹王乡古安邑一带",
+          "url": "https://tgaz.fudan.edu.cn/tgaz/placename/hvd_95291",
+          "lat": 35.18,
+          "lon": 111.16,
+          "note": "仅供史事定位，非人物活动的确切坐标。"
+        }
+      ],
+      "anchor": {
+        "lat": 35.18,
+        "lon": 111.16,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        184,
+        280
+      ],
+      "region": "河北与河东",
+      "precision": "regional"
+    },
+    {
+      "id": "sgz-site-changyi",
+      "name": "昌邑",
+      "kind": "历史县治区域",
+      "aliases": [
+        "昌邑县",
+        "昌邑縣"
+      ],
+      "history": [
+        "建安四年曹操返回昌邑，按东汉山阳郡县名定位；不是现代潍坊昌邑市。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0041",
+          "locator": "公還至昌邑"
+        },
+        {
+          "source": "hh111",
+          "locator": "山阳郡·昌邑"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 地名 昌邑县；核对 199 年、名称与记录 85133，区域定位，非史事确址"
+        }
+      ],
+      "modern": [
+        {
+          "name": "山东巨野东南古昌邑一带",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 35.14,
+          "lon": 116.12,
+          "note": "仅供史事定位，非人物活动的确切坐标。"
+        }
+      ],
+      "anchor": {
+        "lat": 35.14,
+        "lon": 116.12,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        184,
+        280
+      ],
+      "region": "中原",
+      "precision": "regional"
+    },
+    {
+      "id": "sgz-site-junyi",
+      "name": "浚仪",
+      "kind": "历史县治区域",
+      "aliases": [
+        "浚儀",
+        "浚仪县",
+        "浚儀縣"
+      ],
+      "history": [
+        "建安七年曹操在浚仪治理睢阳渠；县域参照点并非渠段坐标。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0054",
+          "locator": "遂至浚儀，治睢陽渠"
+        },
+        {
+          "source": "chgis-ref-sgz-site-junyi",
+          "locator": "V6 地名 浚仪县；核对 202 年、名称与记录 44392，区域定位，非史事确址"
+        }
+      ],
+      "modern": [
+        {
+          "name": "河南开封古城一带",
+          "url": "https://tgaz.fudan.edu.cn/tgaz/placename/hvd_44392",
+          "lat": 34.79,
+          "lon": 114.34,
+          "note": "仅供史事定位，非人物活动的确切坐标。"
+        }
+      ],
+      "anchor": {
+        "lat": 34.79,
+        "lon": 114.34,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        184,
+        280
+      ],
+      "region": "中原",
+      "precision": "regional"
+    },
+    {
+      "id": "sgz-site-xiangyi",
+      "name": "襄邑",
+      "kind": "历史县治区域",
+      "aliases": [
+        "襄邑县",
+        "襄邑縣"
+      ],
+      "history": [
+        "黄初三年曹丕巡幸襄邑；核对陈留旧辖县与时序县名。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v02-p0023",
+          "locator": "甲午，行幸襄邑"
+        },
+        {
+          "source": "hh111",
+          "locator": "陈留郡·襄邑"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 地名 襄邑县；核对 222 年、名称与记录 82160，区域定位，非史事确址"
+        }
+      ],
+      "modern": [
+        {
+          "name": "河南睢县一带",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 34.43,
+          "lon": 115.07,
+          "note": "仅供史事定位，非人物活动的确切坐标。"
+        }
+      ],
+      "anchor": {
+        "lat": 34.43,
+        "lon": 115.07,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        184,
+        280
+      ],
+      "region": "中原",
+      "precision": "regional"
+    },
+    {
+      "id": "sgz-site-guangling-old",
+      "name": "广陵故城",
+      "kind": "历史故城区域",
+      "aliases": [
+        "廣陵故城",
+        "广陵旧城",
+        "廣陵舊城"
+      ],
+      "history": [
+        "黄初五年曹丕到广陵，黄初六年到广陵故城。CHGIS 显示224年郡治在扬州蜀冈一带，225年行政郡治移至淮阴；故城不随郡治迁移，两个事件均用广陵旧城区域参照。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v02-p0032",
+          "locator": "九月，遂至廣陵"
+        },
+        {
+          "paragraphId": "sgz-v02-p0036",
+          "locator": "行幸廣陵故城"
+        },
+        {
+          "source": "chgis-ref-sgz-site-guangling-old",
+          "locator": "V6 地名 广陵郡；核对 224 年、名称与记录 33417，区域定位，非史事确址"
+        }
+      ],
+      "modern": [
+        {
+          "name": "江苏扬州蜀冈一带",
+          "url": "https://tgaz.fudan.edu.cn/tgaz/placename/hvd_33417",
+          "lat": 32.39,
+          "lon": 119.44,
+          "note": "仅供史事定位，非人物活动的确切坐标。"
+        }
+      ],
+      "anchor": {
+        "lat": 32.39,
+        "lon": 119.44,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        224,
+        225
+      ],
+      "region": "江淮与江东",
+      "precision": "regional"
+    },
+    {
+      "id": "sgz-site-jiangzhou",
+      "name": "江州",
+      "kind": "历史县治区域",
+      "aliases": [
+        "江州縣",
+        "江州县"
+      ],
+      "history": [
+        "建兴四年李严回江州筑城。CHGIS 将当期县治推至嘉陵江南城区，重庆城古城垣调查从渝中古城论述李严筑城，因此仅用两江交汇区域参照，不将点位视作已解决的城墙遗址。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v33-p0005",
+          "locator": "還住江州，築大城"
+        },
+        {
+          "source": "jiangzhou-excavation",
+          "locator": "蜀汉李严更筑江州城"
+        },
+        {
+          "source": "chgis-ref-sgz-site-jiangzhou",
+          "locator": "V6 地名 江州县；核对 226 年、名称与记录 44662，区域定位，非史事确址"
+        }
+      ],
+      "modern": [
+        {
+          "name": "重庆长江、嘉陵江交汇城区",
+          "url": "https://tgaz.fudan.edu.cn/tgaz/placename/hvd_44662",
+          "lat": 29.56,
+          "lon": 106.56,
+          "note": "仅供史事定位，非人物活动的确切坐标。"
+        }
+      ],
+      "anchor": {
+        "lat": 29.56,
+        "lon": 106.56,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        201,
+        280
+      ],
+      "region": "巴蜀与汉中",
+      "precision": "regional"
+    },
+    {
+      "id": "sgz-site-zitong-jun",
+      "name": "梓潼郡",
+      "kind": "历史郡域参照",
+      "aliases": [
+        "梓潼郡治"
+      ],
+      "history": [
+        "建兴九年李严被废徙梓潼郡。此为郡级区域参照，非李严实际住址；不得推断其准确居所。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v33-p0010",
+          "locator": "都護李嚴廢徙梓潼郡"
+        },
+        {
+          "source": "zitong-record",
+          "locator": "梓潼故县·蜀汉郡治"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 地名 梓潼郡；核对 231 年、名称与记录 211231，区域定位，非史事确址"
+        }
+      ],
+      "modern": [
+        {
+          "name": "四川梓潼县一带",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 31.64,
+          "lon": 105.16,
+          "note": "仅供史事定位，非人物活动的确切坐标。"
+        }
+      ],
+      "anchor": {
+        "lat": 31.64,
+        "lon": 105.16,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        217,
+        280
+      ],
+      "region": "巴蜀与汉中",
+      "precision": "regional"
+    },
+    {
+      "id": "sgz-site-hanjia-jun",
+      "name": "汉嘉郡",
+      "kind": "历史郡域参照",
+      "aliases": [
+        "漢嘉郡"
+      ],
+      "history": [
+        "建兴十三年杨仪被废徙汉嘉郡。CHGIS 郡级记录指向芦山县一带；实际流徙居所未详，不据郡治连人物路线。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v33-p0014",
+          "locator": "中軍師楊儀廢徙漢嘉郡"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 地名 汉嘉郡；核对 235 年、名称与记录 211136，区域定位，非史事确址"
+        }
+      ],
+      "modern": [
+        {
+          "name": "四川芦山县一带",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 30.16,
+          "lon": 102.92,
+          "note": "仅供史事定位，非人物活动的确切坐标。"
+        }
+      ],
+      "anchor": {
+        "lat": 30.16,
+        "lon": 102.92,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        184,
+        280
+      ],
+      "region": "巴蜀与汉中",
+      "precision": "regional"
+    },
+    {
+      "id": "sgz-site-hanshou-shu",
+      "name": "汉寿（蜀）",
+      "kind": "历史县治区域",
+      "aliases": [
+        "漢壽",
+        "汉寿",
+        "漢壽縣",
+        "汉寿县"
+      ],
+      "history": [
+        "费祎延熙十四年回驻汉寿，十六年在汉寿遇害。CHGIS 辨识为梓潼郡汉寿，与武陵郡同名县不同；旧葭萌县改名后治所的考证存在差异，地图采用区域参照。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v33-p0029",
+          "locator": "復北駐漢壽"
+        },
+        {
+          "paragraphId": "sgz-v33-p0031",
+          "locator": "費禕為魏降人郭循所殺於漢壽"
+        },
+        {
+          "source": "hanshou-geo",
+          "locator": "梓潼郡汉寿县考证"
+        },
+        {
+          "source": "chgis-ref-sgz-site-hanshou-shu",
+          "locator": "V6 地名 汉寿县；核对 253 年、名称与记录 44587，区域定位，非史事确址"
+        }
+      ],
+      "modern": [
+        {
+          "name": "四川广元南部黄金坝、昭化相关区域",
+          "url": "https://tgaz.fudan.edu.cn/tgaz/placename/hvd_44587",
+          "lat": 32.1,
+          "lon": 105.71,
+          "note": "仅供史事定位，非人物活动的确切坐标。"
+        }
+      ],
+      "anchor": {
+        "lat": 32.1,
+        "lon": 105.71,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        217,
+        279
+      ],
+      "region": "巴蜀与汉中",
+      "precision": "regional"
+    },
+    {
+      "id": "sgz-site-yangxian",
+      "name": "阳羡",
+      "kind": "历史县治区域",
+      "aliases": [
+        "陽羨",
+        "阳羡县",
+        "陽羨縣"
+      ],
+      "history": [
+        "孙吴天玺元年董朝奉命至阳羡县封禅国山；宜兴地方沿革与国山碑材料相互参照。碑刻与本纪对周处的记载可能不一致；县城区域点不是国山碑坐标。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v48-p0034",
+          "locator": "至陽羨縣，封襌國山"
+        },
+        {
+          "source": "yixing-history",
+          "locator": "阳羡县建置"
+        },
+        {
+          "source": "guoshan-stele",
+          "locator": "国山与封禅碑考"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 地名 阳羡县；核对 276 年、名称与记录 40463，区域定位，非史事确址"
+        }
+      ],
+      "modern": [
+        {
+          "name": "江苏宜兴市一带",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 31.35,
+          "lon": 119.82,
+          "note": "仅供史事定位，非人物活动的确切坐标。"
+        }
+      ],
+      "anchor": {
+        "lat": 31.35,
+        "lon": 119.82,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        184,
+        280
+      ],
+      "region": "江淮与江东",
+      "precision": "regional"
+    },
+    {
+      "id": "sgz-site-shaoling",
+      "name": "召陵",
+      "kind": "历史地点（区域参照）",
+      "aliases": [
+        "邵陵",
+        "召陵县"
+      ],
+      "history": [
+        "曹丕黄初六年到召陵并疏渠。现代召陵镇有古城遗存，但此次 CHGIS 记录的时段不能覆盖225年且两套坐标不一致，因此暂不投点。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v02-p0034",
+          "locator": "行幸召陵，通討虜渠"
+        },
+        {
+          "source": "shaoling-site",
+          "locator": "召陵故城遗址"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "region": "中原",
+      "precision": "unknown"
+    },
+    {
+      "id": "sgz-site-mobei",
+      "name": "摩陂",
+      "kind": "历史地点（区域参照）",
+      "aliases": [
+        "龍陂",
+        "龙陂"
+      ],
+      "history": [
+        "曹叡青龙元年到摩陂，史书称因祥瑞改元。郏县候选坐标冲突，摩陂的具体位置仍需考证。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v03-p0016",
+          "locator": "幸摩陂觀龍"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "region": "中原",
+      "precision": "unknown"
+    },
+    {
+      "id": "sgz-site-zigui",
+      "name": "秭归",
+      "kind": "历史县域参照",
+      "aliases": [
+        "秭歸",
+        "秭归县",
+        "秭歸縣"
+      ],
+      "history": [
+        "章武元年吴班、冯习军至秭归，次年刘备军在此驻留。此地沿用秭归历史区域参照，三峡地区历代县治与现代县城不同，古址未核定。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v32-p0034",
+          "locator": "吳班、馮習⋯軍次秭歸"
+        },
+        {
+          "paragraphId": "sgz-v32-p0035",
+          "locator": "先主軍還秭歸"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 秭归县；核对 221—222 年，记录 45809"
+        }
+      ],
+      "modern": [
+        {
+          "name": "湖北秭归县历史区域",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 31.0,
+          "lon": 110.69,
+          "note": "县域参照，非精确县治。"
+        }
+      ],
+      "anchor": {
+        "lat": 31.0,
+        "lon": 110.69,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "valid": [
+        184,
+        280
+      ],
+      "region": "荆楚",
+      "precision": "regional"
     }
   ],
   "cases": [
@@ -909,6 +1766,153 @@
       "eventId": "sgz-cao-cao-native-qiao",
       "placeId": "pei-state",
       "role": "籍贯所属郡国"
+    },
+    {
+      "eventId": "sgz-cao-cao-zhongmou-189",
+      "placeId": "sgz-site-zhongmou",
+      "role": "实际在地地点",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-jiwu-189",
+      "placeId": "sgz-site-jiwu",
+      "role": "实际在地地点",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-longkang-190",
+      "placeId": "sgz-site-longkang",
+      "role": "实际在地地点",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-juancheng-194",
+      "placeId": "sgz-site-juancheng",
+      "role": "实际在地地点",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-donga-194",
+      "placeId": "sgz-site-donga",
+      "role": "实际在地地点",
+      "map": true
+    },
+    {
+      "eventId": "sgz-xian-di-anyi-195",
+      "placeId": "sgz-site-anyi",
+      "role": "实际在地地点",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-changyi-199",
+      "placeId": "sgz-site-changyi",
+      "role": "实际在地地点",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-junyi-canal-202",
+      "placeId": "sgz-site-junyi",
+      "role": "实际在地地点",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-pi-xiangyi-222",
+      "placeId": "sgz-site-xiangyi",
+      "role": "实际在地地点",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-pi-guangling-224",
+      "placeId": "sgz-site-guangling-old",
+      "role": "实际在地地点",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-pi-guard-guangling",
+      "placeId": "sgz-site-guangling-old",
+      "role": "实际在地地点",
+      "map": true
+    },
+    {
+      "eventId": "sgz-li-yan-jiangzhou",
+      "placeId": "sgz-site-jiangzhou",
+      "role": "实际在地地点",
+      "map": true
+    },
+    {
+      "eventId": "sgz-li-yan-demoted",
+      "placeId": "sgz-site-zitong-jun",
+      "role": "流徙目的郡（区域参照，居所未详）",
+      "map": true
+    },
+    {
+      "eventId": "sgz-yang-yi-exiled",
+      "placeId": "sgz-site-hanjia-jun",
+      "role": "流徙目的郡（区域参照，居所未详）",
+      "map": true
+    },
+    {
+      "eventId": "sgz-fei-yi-hanshou-251",
+      "placeId": "sgz-site-hanshou-shu",
+      "role": "实际在地地点",
+      "map": true
+    },
+    {
+      "eventId": "sgz-fei-yi-killed",
+      "placeId": "sgz-site-hanshou-shu",
+      "role": "实际在地地点",
+      "map": true
+    },
+    {
+      "eventId": "sgz-dong-chao-yangxian-276",
+      "placeId": "sgz-site-yangxian",
+      "role": "实际在地地点",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-qiao-relief-202",
+      "placeId": "qiao-county",
+      "role": "实际在地地点",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-qiao-boats-209",
+      "placeId": "qiao-county",
+      "role": "实际在地地点",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-pi-qiao-feast-220",
+      "placeId": "qiao-county",
+      "role": "实际在地地点",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-pi-shaoling-canal-225",
+      "placeId": "sgz-site-shaoling",
+      "role": "实际地点待定位"
+    },
+    {
+      "eventId": "sgz-cao-rui-mobei-233",
+      "placeId": "sgz-site-mobei",
+      "role": "实际地点待定位"
+    },
+    {
+      "eventId": "sgz-wu-ban-feng-xi-zigui-221",
+      "placeId": "sgz-site-zigui",
+      "role": "实际在地地点",
+      "map": true
+    },
+    {
+      "eventId": "sgz-liu-bei-zigui-222",
+      "placeId": "sgz-site-zigui",
+      "role": "实际在地地点",
+      "map": true
+    },
+    {
+      "eventId": "sgz-liubei-launches-eastern-campaign",
+      "placeId": "sgz-site-zigui",
+      "role": "吴班、冯习所部到达地"
     }
   ],
   "lexicon": [

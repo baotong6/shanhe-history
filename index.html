@@ -38,6 +38,11 @@
       <div class="explore-head">
         <div class="eyebrow" id="atlas-years"></div>
         <div class="title-row"><h1 id="explore-title">三国纪事</h1><button id="close-explore" class="icon-button subtle" type="button" aria-label="收起探索面板" title="收起探索面板"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#panel"></use></svg></button></div>
+        <div class="filters atlas-mode" aria-label="浏览内容">
+          <button id="mode-events" class="filter" type="button" aria-pressed="true">历史事件</button>
+          <button id="mode-places" class="filter" type="button" aria-pressed="false">历史地名</button>
+        </div>
+        <div id="event-controls">
         <div class="filters" id="source-filters" aria-label="史料筛选"></div>
         <label class="category-label" for="category">事件类型<select id="category"><option value="">全部类型</option></select></label>
         <details class="extra-filters" id="extra-filters">
@@ -47,6 +52,21 @@
           <label class="category-label" for="region">区域<select id="region"><option value="">全部区域</option></select></label>
           <button class="text-button" id="clear-facets" type="button">清除筛选</button>
         </details>
+        </div>
+        <div id="place-controls" hidden>
+          <label class="category-label" for="place-query">检索地名</label>
+          <input id="place-query" type="search" placeholder="名称、别名或今址" autocomplete="off">
+          <label class="category-label" for="place-source">来源<select id="place-source"><option value="">全部地名</option><option value="public">公开档案</option><option value="mentions">原文线索</option><option value="chgis">CHGIS 私有</option></select></label>
+          <label class="category-label" for="place-level">层级／数据层<select id="place-level"><option value="">全部层级</option><option value="province">州级</option><option value="prefecture">州郡级数据层</option><option value="county">县级</option><option value="other">其他／未定</option></select></label>
+          <label class="category-label" for="place-status">定位状态<select id="place-status"><option value="">全部状态</option><option value="mapped">有候选坐标</option><option value="pending">待考／冲突</option></select></label>
+          <div class="private-import">
+            <label class="sr-only" for="chgis-file">CHGIS 研究数据 CSV</label>
+            <input id="chgis-file" type="file" accept=".csv,text/csv" hidden>
+            <button type="button" class="filter" id="import-chgis">载入本地 CHGIS</button>
+            <button type="button" class="text-button" id="clear-chgis" hidden>卸载</button>
+            <p class="profile-muted" id="chgis-status" aria-live="polite">选择私有 CSV，数据仅在当前浏览器内读取。</p>
+          </div>
+        </div>
       </div>
       <div class="list-heading"><span id="event-list-label">历史记录</span><span id="event-count" aria-live="polite"></span></div>
       <div id="event-list" aria-labelledby="event-list-label"></div>
@@ -68,10 +88,10 @@
           <label><input type="radio" name="map-layer" value="auto" checked> 地形与街道</label>
           <label><input type="radio" name="map-layer" value="relief"> 离线地形</label>
           <label><input type="radio" name="map-layer" value="streets"> 现代街道</label>
-          <label><input type="checkbox" id="historical-places-layer"> 历史地名（含无史事地点）</label>
+          <label><input type="checkbox" id="historical-places-layer"> 历史地名（史事模式）</label>
         </fieldset>
       </div>
-      <div id="map-legend" aria-label="地图图例"><span><i class="legend-dot"></i>历史地点</span><span><i class="legend-dot literary"></i>文学故事</span><span><i class="legend-region"></i>区域定位</span></div>
+      <div id="map-legend" aria-label="地图图例"><span><i class="legend-dot"></i>历史地点</span><span><i class="legend-dot literary"></i>文学故事</span><span><i class="legend-region"></i>区域定位</span><span id="chgis-legend" hidden><i class="legend-dot chgis"></i>CHGIS 候选点</span></div>
       <aside id="detail" aria-label="地点与事件详情" hidden>
         <button id="close-detail" class="icon-button subtle" type="button" aria-label="关闭详情" title="关闭详情"><svg class="icon"><use href="./assets/icons.svg#close"></use></svg></button>
         <div id="detail-content"></div>

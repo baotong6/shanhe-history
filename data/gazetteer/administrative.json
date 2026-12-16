@@ -1,0 +1,1603 @@
+{
+  "schemaVersion": 1,
+  "baseline": {
+    "id": "eastern-han-junguozhi",
+    "label": "《续汉书·郡国志》东汉区划基准",
+    "referenceYear": 140,
+    "note": "永和五年（140）是本志户口数字的主要统计基准；这里只录该志列出的区划关系，并非断言每项建置均恰在140年成立或持续至184—280年。县级单位含县、邑、公国与侯国。以独立变更记录补充汉末行政区划，未知起止年不外推。"
+  },
+  "sources": {
+    "hh110": {
+      "label": "《续汉书·郡国志二》冀州",
+      "url": "https://zh.wikisource.org/wiki/後漢書_(維基文庫點校本)/卷110#魏郡"
+    },
+    "hh111": {
+      "label": "《续汉书·郡国志三》兖州",
+      "url": "https://zh.wikisource.org/wiki/後漢書_(維基文庫點校本)/卷111#兗州"
+    }
+  },
+  "places": [
+    {
+      "id": "eh-yan-zhou",
+      "name": "兖州",
+      "originalName": "兗州",
+      "kind": "州刺史部",
+      "level": 1,
+      "parentId": null,
+      "sourceId": "hh111",
+      "locator": "兗州",
+      "aliases": [
+        "兗州"
+      ],
+      "seatId": "eh-shanyang-01",
+      "expectedChildren": 8
+    },
+    {
+      "id": "eh-ji-zhou",
+      "name": "冀州",
+      "originalName": "冀州",
+      "kind": "州刺史部",
+      "level": 1,
+      "parentId": null,
+      "sourceId": "hh110",
+      "locator": "冀州",
+      "aliases": [],
+      "partialCoverage": true
+    },
+    {
+      "id": "eh-chenliu-jun",
+      "name": "陈留郡",
+      "originalName": "陳留郡",
+      "kind": "郡",
+      "level": 2,
+      "parentId": "eh-yan-zhou",
+      "sourceId": "hh111",
+      "locator": "陳留郡",
+      "aliases": [
+        "陳留郡"
+      ],
+      "seatId": "eh-chenliu-01",
+      "expectedChildren": 17
+    },
+    {
+      "id": "eh-chenliu-01",
+      "name": "陈留",
+      "originalName": "陳留",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-chenliu-jun",
+      "sourceId": "hh111",
+      "locator": "陳留郡 · 陳留",
+      "aliases": [
+        "陳留",
+        "陈留县",
+        "陳留縣"
+      ]
+    },
+    {
+      "id": "eh-chenliu-02",
+      "name": "浚仪",
+      "originalName": "浚儀",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-chenliu-jun",
+      "sourceId": "hh111",
+      "locator": "陳留郡 · 浚儀",
+      "aliases": [
+        "浚儀",
+        "浚仪县",
+        "浚儀縣"
+      ]
+    },
+    {
+      "id": "eh-chenliu-03",
+      "name": "尉氏",
+      "originalName": "尉氏",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-chenliu-jun",
+      "sourceId": "hh111",
+      "locator": "陳留郡 · 尉氏",
+      "aliases": [
+        "尉氏县",
+        "尉氏縣"
+      ]
+    },
+    {
+      "id": "eh-chenliu-04",
+      "name": "雍丘",
+      "originalName": "雍丘",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-chenliu-jun",
+      "sourceId": "hh111",
+      "locator": "陳留郡 · 雍丘",
+      "aliases": [
+        "雍丘县",
+        "雍丘縣"
+      ]
+    },
+    {
+      "id": "eh-chenliu-05",
+      "name": "襄邑",
+      "originalName": "襄邑",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-chenliu-jun",
+      "sourceId": "hh111",
+      "locator": "陳留郡 · 襄邑",
+      "aliases": [
+        "襄邑县",
+        "襄邑縣"
+      ]
+    },
+    {
+      "id": "eh-chenliu-06",
+      "name": "外黄",
+      "originalName": "外黃",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-chenliu-jun",
+      "sourceId": "hh111",
+      "locator": "陳留郡 · 外黃",
+      "aliases": [
+        "外黃",
+        "外黄县",
+        "外黃縣"
+      ]
+    },
+    {
+      "id": "eh-chenliu-07",
+      "name": "小黄",
+      "originalName": "小黃",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-chenliu-jun",
+      "sourceId": "hh111",
+      "locator": "陳留郡 · 小黃",
+      "aliases": [
+        "小黃",
+        "小黄县",
+        "小黃縣"
+      ]
+    },
+    {
+      "id": "eh-chenliu-08",
+      "name": "东昏",
+      "originalName": "東昬",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-chenliu-jun",
+      "sourceId": "hh111",
+      "locator": "陳留郡 · 東昬",
+      "aliases": [
+        "東昬",
+        "东昏县",
+        "東昬縣",
+        "東昏",
+        "東昏縣"
+      ]
+    },
+    {
+      "id": "eh-chenliu-09",
+      "name": "济阳",
+      "originalName": "濟陽",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-chenliu-jun",
+      "sourceId": "hh111",
+      "locator": "陳留郡 · 濟陽",
+      "aliases": [
+        "濟陽",
+        "济阳县",
+        "濟陽縣"
+      ]
+    },
+    {
+      "id": "eh-chenliu-10",
+      "name": "平丘",
+      "originalName": "平丘",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-chenliu-jun",
+      "sourceId": "hh111",
+      "locator": "陳留郡 · 平丘",
+      "aliases": [
+        "平丘县",
+        "平丘縣"
+      ]
+    },
+    {
+      "id": "eh-chenliu-11",
+      "name": "封丘",
+      "originalName": "封丘",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-chenliu-jun",
+      "sourceId": "hh111",
+      "locator": "陳留郡 · 封丘",
+      "aliases": [
+        "封丘县",
+        "封丘縣"
+      ]
+    },
+    {
+      "id": "suanzao",
+      "name": "酸枣",
+      "originalName": "酸棗",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-chenliu-jun",
+      "sourceId": "hh111",
+      "locator": "陳留郡 · 酸棗",
+      "aliases": [
+        "酸棗",
+        "酸枣县",
+        "酸棗縣"
+      ],
+      "reuseExisting": true
+    },
+    {
+      "id": "eh-chenliu-13",
+      "name": "长垣",
+      "originalName": "長垣",
+      "kind": "侯国",
+      "level": 3,
+      "parentId": "eh-chenliu-jun",
+      "sourceId": "hh111",
+      "locator": "陳留郡 · 長垣",
+      "aliases": [
+        "長垣",
+        "长垣侯国",
+        "長垣侯國"
+      ]
+    },
+    {
+      "id": "eh-chenliu-14",
+      "name": "己吾",
+      "originalName": "己吾",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-chenliu-jun",
+      "sourceId": "hh111",
+      "locator": "陳留郡 · 己吾",
+      "aliases": [
+        "己吾县",
+        "己吾縣"
+      ]
+    },
+    {
+      "id": "eh-chenliu-15",
+      "name": "考城",
+      "originalName": "考城",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-chenliu-jun",
+      "sourceId": "hh111",
+      "locator": "陳留郡 · 考城",
+      "aliases": [
+        "考城县",
+        "考城縣"
+      ]
+    },
+    {
+      "id": "eh-chenliu-16",
+      "name": "圉",
+      "originalName": "圉",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-chenliu-jun",
+      "sourceId": "hh111",
+      "locator": "陳留郡 · 圉",
+      "aliases": [
+        "圉县",
+        "圉縣"
+      ]
+    },
+    {
+      "id": "eh-chenliu-17",
+      "name": "扶沟",
+      "originalName": "扶溝",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-chenliu-jun",
+      "sourceId": "hh111",
+      "locator": "陳留郡 · 扶溝",
+      "aliases": [
+        "扶溝",
+        "扶沟县",
+        "扶溝縣"
+      ]
+    },
+    {
+      "id": "dongjun",
+      "name": "东郡",
+      "originalName": "東郡",
+      "kind": "郡",
+      "level": 2,
+      "parentId": "eh-yan-zhou",
+      "sourceId": "hh111",
+      "locator": "東郡",
+      "aliases": [
+        "東郡"
+      ],
+      "seatId": "puyang",
+      "expectedChildren": 15,
+      "reuseExisting": true
+    },
+    {
+      "id": "puyang",
+      "name": "濮阳",
+      "originalName": "濮陽",
+      "kind": "县",
+      "level": 3,
+      "parentId": "dongjun",
+      "sourceId": "hh111",
+      "locator": "東郡 · 濮陽",
+      "aliases": [
+        "濮陽",
+        "濮阳县",
+        "濮陽縣"
+      ],
+      "reuseExisting": true
+    },
+    {
+      "id": "eh-dongjun-02",
+      "name": "燕",
+      "originalName": "燕",
+      "kind": "县",
+      "level": 3,
+      "parentId": "dongjun",
+      "sourceId": "hh111",
+      "locator": "東郡 · 燕",
+      "aliases": [
+        "燕县",
+        "燕縣"
+      ]
+    },
+    {
+      "id": "boma",
+      "name": "白马",
+      "originalName": "白馬",
+      "kind": "县",
+      "level": 3,
+      "parentId": "dongjun",
+      "sourceId": "hh111",
+      "locator": "東郡 · 白馬",
+      "aliases": [
+        "白馬",
+        "白马县",
+        "白馬縣"
+      ],
+      "reuseExisting": true
+    },
+    {
+      "id": "dunqiu",
+      "name": "顿丘",
+      "originalName": "頓丘",
+      "kind": "县",
+      "level": 3,
+      "parentId": "dongjun",
+      "sourceId": "hh111",
+      "locator": "東郡 · 頓丘",
+      "aliases": [
+        "頓丘",
+        "顿丘县",
+        "頓丘縣"
+      ],
+      "reuseExisting": true
+    },
+    {
+      "id": "eh-dongjun-05",
+      "name": "东阿",
+      "originalName": "東阿",
+      "kind": "县",
+      "level": 3,
+      "parentId": "dongjun",
+      "sourceId": "hh111",
+      "locator": "東郡 · 東阿",
+      "aliases": [
+        "東阿",
+        "东阿县",
+        "東阿縣"
+      ]
+    },
+    {
+      "id": "dongwuyang",
+      "name": "东武阳",
+      "originalName": "東武陽",
+      "kind": "县",
+      "level": 3,
+      "parentId": "dongjun",
+      "sourceId": "hh111",
+      "locator": "東郡 · 東武陽",
+      "aliases": [
+        "東武陽",
+        "东武阳县",
+        "東武陽縣"
+      ],
+      "reuseExisting": true
+    },
+    {
+      "id": "eh-dongjun-07",
+      "name": "范",
+      "originalName": "范",
+      "kind": "县",
+      "level": 3,
+      "parentId": "dongjun",
+      "sourceId": "hh111",
+      "locator": "東郡 · 范",
+      "aliases": [
+        "范县",
+        "范縣"
+      ]
+    },
+    {
+      "id": "eh-dongjun-08",
+      "name": "临邑",
+      "originalName": "臨邑",
+      "kind": "县",
+      "level": 3,
+      "parentId": "dongjun",
+      "sourceId": "hh111",
+      "locator": "東郡 · 臨邑",
+      "aliases": [
+        "臨邑",
+        "临邑县",
+        "臨邑縣"
+      ]
+    },
+    {
+      "id": "eh-dongjun-09",
+      "name": "博平",
+      "originalName": "博平",
+      "kind": "县",
+      "level": 3,
+      "parentId": "dongjun",
+      "sourceId": "hh111",
+      "locator": "東郡 · 博平",
+      "aliases": [
+        "博平县",
+        "博平縣"
+      ]
+    },
+    {
+      "id": "eh-dongjun-10",
+      "name": "聊城",
+      "originalName": "聊城",
+      "kind": "县",
+      "level": 3,
+      "parentId": "dongjun",
+      "sourceId": "hh111",
+      "locator": "東郡 · 聊城",
+      "aliases": [
+        "聊城县",
+        "聊城縣"
+      ]
+    },
+    {
+      "id": "fagan",
+      "name": "发干",
+      "originalName": "發干",
+      "kind": "县",
+      "level": 3,
+      "parentId": "dongjun",
+      "sourceId": "hh111",
+      "locator": "東郡 · 發干",
+      "aliases": [
+        "發干",
+        "发干县",
+        "發干縣"
+      ],
+      "reuseExisting": true
+    },
+    {
+      "id": "eh-dongjun-12",
+      "name": "乐平",
+      "originalName": "樂平",
+      "kind": "侯国",
+      "level": 3,
+      "parentId": "dongjun",
+      "sourceId": "hh111",
+      "locator": "東郡 · 樂平",
+      "aliases": [
+        "樂平",
+        "乐平侯国",
+        "樂平侯國"
+      ]
+    },
+    {
+      "id": "eh-dongjun-13",
+      "name": "阳平",
+      "originalName": "陽平",
+      "kind": "侯国",
+      "level": 3,
+      "parentId": "dongjun",
+      "sourceId": "hh111",
+      "locator": "東郡 · 陽平",
+      "aliases": [
+        "陽平",
+        "阳平侯国",
+        "陽平侯國"
+      ]
+    },
+    {
+      "id": "weiguo-dongjun",
+      "name": "卫",
+      "originalName": "衞",
+      "kind": "公国",
+      "level": 3,
+      "parentId": "dongjun",
+      "sourceId": "hh111",
+      "locator": "東郡 · 衞",
+      "aliases": [
+        "衞",
+        "卫国",
+        "衞國",
+        "衛國",
+        "卫公国",
+        "衞公國",
+        "衛公國",
+        "衛"
+      ],
+      "reuseExisting": true
+    },
+    {
+      "id": "eh-dongjun-15",
+      "name": "谷城",
+      "originalName": "穀城",
+      "kind": "县",
+      "level": 3,
+      "parentId": "dongjun",
+      "sourceId": "hh111",
+      "locator": "東郡 · 穀城",
+      "aliases": [
+        "穀城",
+        "谷城县",
+        "穀城縣"
+      ]
+    },
+    {
+      "id": "eh-dongping-guo",
+      "name": "东平国",
+      "originalName": "東平國",
+      "kind": "王国",
+      "level": 2,
+      "parentId": "eh-yan-zhou",
+      "sourceId": "hh111",
+      "locator": "東平國",
+      "aliases": [
+        "東平國"
+      ],
+      "seatId": "eh-dongping-01",
+      "expectedChildren": 7
+    },
+    {
+      "id": "eh-dongping-01",
+      "name": "无盐",
+      "originalName": "無鹽",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-dongping-guo",
+      "sourceId": "hh111",
+      "locator": "東平國 · 無鹽",
+      "aliases": [
+        "無鹽",
+        "无盐县",
+        "無鹽縣"
+      ]
+    },
+    {
+      "id": "eh-dongping-02",
+      "name": "东平陆",
+      "originalName": "東平陸",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-dongping-guo",
+      "sourceId": "hh111",
+      "locator": "東平國 · 東平陸",
+      "aliases": [
+        "東平陸",
+        "东平陆县",
+        "東平陸縣"
+      ]
+    },
+    {
+      "id": "eh-dongping-03",
+      "name": "富成",
+      "originalName": "富成",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-dongping-guo",
+      "sourceId": "hh111",
+      "locator": "東平國 · 富成",
+      "aliases": [
+        "富成县",
+        "富成縣"
+      ]
+    },
+    {
+      "id": "eh-dongping-04",
+      "name": "章",
+      "originalName": "章",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-dongping-guo",
+      "sourceId": "hh111",
+      "locator": "東平國 · 章",
+      "aliases": [
+        "章县",
+        "章縣"
+      ]
+    },
+    {
+      "id": "shouzhang",
+      "name": "寿张",
+      "originalName": "壽張",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-dongping-guo",
+      "sourceId": "hh111",
+      "locator": "東平國 · 壽張",
+      "aliases": [
+        "壽張",
+        "寿张县",
+        "壽張縣"
+      ],
+      "reuseExisting": true
+    },
+    {
+      "id": "eh-dongping-06",
+      "name": "须昌",
+      "originalName": "須昌",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-dongping-guo",
+      "sourceId": "hh111",
+      "locator": "東平國 · 須昌",
+      "aliases": [
+        "須昌",
+        "须昌县",
+        "須昌縣"
+      ]
+    },
+    {
+      "id": "eh-dongping-07",
+      "name": "宁阳",
+      "originalName": "寧陽",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-dongping-guo",
+      "sourceId": "hh111",
+      "locator": "東平國 · 寧陽",
+      "aliases": [
+        "寧陽",
+        "宁阳县",
+        "寧陽縣"
+      ]
+    },
+    {
+      "id": "eh-rencheng-guo",
+      "name": "任城国",
+      "originalName": "任城國",
+      "kind": "王国",
+      "level": 2,
+      "parentId": "eh-yan-zhou",
+      "sourceId": "hh111",
+      "locator": "任城國",
+      "aliases": [
+        "任城國"
+      ],
+      "seatId": "eh-rencheng-01",
+      "expectedChildren": 3
+    },
+    {
+      "id": "eh-rencheng-01",
+      "name": "任城",
+      "originalName": "任城",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-rencheng-guo",
+      "sourceId": "hh111",
+      "locator": "任城國 · 任城",
+      "aliases": [
+        "任城县",
+        "任城縣"
+      ]
+    },
+    {
+      "id": "eh-rencheng-02",
+      "name": "亢父",
+      "originalName": "亢父",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-rencheng-guo",
+      "sourceId": "hh111",
+      "locator": "任城國 · 亢父",
+      "aliases": [
+        "亢父县",
+        "亢父縣"
+      ]
+    },
+    {
+      "id": "eh-rencheng-03",
+      "name": "樊",
+      "originalName": "樊",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-rencheng-guo",
+      "sourceId": "hh111",
+      "locator": "任城國 · 樊",
+      "aliases": [
+        "樊县",
+        "樊縣"
+      ]
+    },
+    {
+      "id": "eh-taishan-jun",
+      "name": "泰山郡",
+      "originalName": "泰山郡",
+      "kind": "郡",
+      "level": 2,
+      "parentId": "eh-yan-zhou",
+      "sourceId": "hh111",
+      "locator": "泰山郡",
+      "aliases": [],
+      "seatId": "eh-taishan-01",
+      "expectedChildren": 12
+    },
+    {
+      "id": "eh-taishan-01",
+      "name": "奉高",
+      "originalName": "奉髙",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-taishan-jun",
+      "sourceId": "hh111",
+      "locator": "泰山郡 · 奉髙",
+      "aliases": [
+        "奉髙",
+        "奉高县",
+        "奉髙縣"
+      ]
+    },
+    {
+      "id": "eh-taishan-02",
+      "name": "博",
+      "originalName": "博",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-taishan-jun",
+      "sourceId": "hh111",
+      "locator": "泰山郡 · 博",
+      "aliases": [
+        "博县",
+        "博縣"
+      ]
+    },
+    {
+      "id": "eh-taishan-03",
+      "name": "梁甫",
+      "originalName": "梁甫",
+      "kind": "侯国",
+      "level": 3,
+      "parentId": "eh-taishan-jun",
+      "sourceId": "hh111",
+      "locator": "泰山郡 · 梁甫",
+      "aliases": [
+        "梁甫侯国",
+        "梁甫侯國"
+      ]
+    },
+    {
+      "id": "eh-taishan-04",
+      "name": "钜平",
+      "originalName": "鉅平",
+      "kind": "侯国",
+      "level": 3,
+      "parentId": "eh-taishan-jun",
+      "sourceId": "hh111",
+      "locator": "泰山郡 · 鉅平",
+      "aliases": [
+        "鉅平",
+        "钜平侯国",
+        "鉅平侯國",
+        "巨平",
+        "巨平县"
+      ]
+    },
+    {
+      "id": "eh-taishan-05",
+      "name": "嬴",
+      "originalName": "嬴",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-taishan-jun",
+      "sourceId": "hh111",
+      "locator": "泰山郡 · 嬴",
+      "aliases": [
+        "嬴县",
+        "嬴縣"
+      ]
+    },
+    {
+      "id": "eh-taishan-06",
+      "name": "山茌",
+      "originalName": "山茌",
+      "kind": "侯国",
+      "level": 3,
+      "parentId": "eh-taishan-jun",
+      "sourceId": "hh111",
+      "locator": "泰山郡 · 山茌",
+      "aliases": [
+        "山茌侯国",
+        "山茌侯國"
+      ]
+    },
+    {
+      "id": "eh-taishan-07",
+      "name": "莱芜",
+      "originalName": "萊蕪",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-taishan-jun",
+      "sourceId": "hh111",
+      "locator": "泰山郡 · 萊蕪",
+      "aliases": [
+        "萊蕪",
+        "莱芜县",
+        "萊蕪縣"
+      ]
+    },
+    {
+      "id": "eh-taishan-08",
+      "name": "盖",
+      "originalName": "蓋",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-taishan-jun",
+      "sourceId": "hh111",
+      "locator": "泰山郡 · 蓋",
+      "aliases": [
+        "蓋",
+        "盖县",
+        "蓋縣"
+      ]
+    },
+    {
+      "id": "eh-taishan-09",
+      "name": "南武阳",
+      "originalName": "南武陽",
+      "kind": "侯国",
+      "level": 3,
+      "parentId": "eh-taishan-jun",
+      "sourceId": "hh111",
+      "locator": "泰山郡 · 南武陽",
+      "aliases": [
+        "南武陽",
+        "南武阳侯国",
+        "南武陽侯國"
+      ]
+    },
+    {
+      "id": "eh-taishan-10",
+      "name": "南城",
+      "originalName": "南城",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-taishan-jun",
+      "sourceId": "hh111",
+      "locator": "泰山郡 · 南城",
+      "aliases": [
+        "南城县",
+        "南城縣"
+      ]
+    },
+    {
+      "id": "eh-taishan-11",
+      "name": "费",
+      "originalName": "費",
+      "kind": "侯国",
+      "level": 3,
+      "parentId": "eh-taishan-jun",
+      "sourceId": "hh111",
+      "locator": "泰山郡 · 費",
+      "aliases": [
+        "費",
+        "费侯国",
+        "費侯國"
+      ]
+    },
+    {
+      "id": "eh-taishan-12",
+      "name": "牟",
+      "originalName": "牟",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-taishan-jun",
+      "sourceId": "hh111",
+      "locator": "泰山郡 · 牟",
+      "aliases": [
+        "牟县",
+        "牟縣"
+      ]
+    },
+    {
+      "id": "eh-jibei-guo",
+      "name": "济北国",
+      "originalName": "濟北國",
+      "kind": "王国",
+      "level": 2,
+      "parentId": "eh-yan-zhou",
+      "sourceId": "hh111",
+      "locator": "濟北國",
+      "aliases": [
+        "濟北國"
+      ],
+      "seatId": "eh-jibei-01",
+      "expectedChildren": 5
+    },
+    {
+      "id": "eh-jibei-01",
+      "name": "卢",
+      "originalName": "盧",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-jibei-guo",
+      "sourceId": "hh111",
+      "locator": "濟北國 · 盧",
+      "aliases": [
+        "盧",
+        "卢县",
+        "盧縣"
+      ]
+    },
+    {
+      "id": "eh-jibei-02",
+      "name": "蛇丘",
+      "originalName": "蛇丘",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-jibei-guo",
+      "sourceId": "hh111",
+      "locator": "濟北國 · 蛇丘",
+      "aliases": [
+        "蛇丘县",
+        "蛇丘縣"
+      ]
+    },
+    {
+      "id": "eh-jibei-03",
+      "name": "成",
+      "originalName": "成",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-jibei-guo",
+      "sourceId": "hh111",
+      "locator": "濟北國 · 成",
+      "aliases": [
+        "成县",
+        "成縣"
+      ]
+    },
+    {
+      "id": "eh-jibei-04",
+      "name": "茌平",
+      "originalName": "茌平",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-jibei-guo",
+      "sourceId": "hh111",
+      "locator": "濟北國 · 茌平",
+      "aliases": [
+        "茌平县",
+        "茌平縣"
+      ]
+    },
+    {
+      "id": "eh-jibei-05",
+      "name": "刚",
+      "originalName": "剛",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-jibei-guo",
+      "sourceId": "hh111",
+      "locator": "濟北國 · 剛",
+      "aliases": [
+        "剛",
+        "刚县",
+        "剛縣"
+      ]
+    },
+    {
+      "id": "eh-shanyang-jun",
+      "name": "山阳郡",
+      "originalName": "山陽郡",
+      "kind": "郡",
+      "level": 2,
+      "parentId": "eh-yan-zhou",
+      "sourceId": "hh111",
+      "locator": "山陽郡",
+      "aliases": [
+        "山陽郡"
+      ],
+      "seatId": "eh-shanyang-01",
+      "expectedChildren": 10
+    },
+    {
+      "id": "eh-shanyang-01",
+      "name": "昌邑",
+      "originalName": "昌邑",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-shanyang-jun",
+      "sourceId": "hh111",
+      "locator": "山陽郡 · 昌邑",
+      "aliases": [
+        "昌邑县",
+        "昌邑縣"
+      ]
+    },
+    {
+      "id": "eh-shanyang-02",
+      "name": "东缗",
+      "originalName": "東緡",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-shanyang-jun",
+      "sourceId": "hh111",
+      "locator": "山陽郡 · 東緡",
+      "aliases": [
+        "東緡",
+        "东缗县",
+        "東緡縣"
+      ]
+    },
+    {
+      "id": "eh-shanyang-03",
+      "name": "钜野",
+      "originalName": "鉅野",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-shanyang-jun",
+      "sourceId": "hh111",
+      "locator": "山陽郡 · 鉅野",
+      "aliases": [
+        "鉅野",
+        "钜野县",
+        "鉅野縣",
+        "巨野",
+        "巨野县"
+      ]
+    },
+    {
+      "id": "eh-shanyang-04",
+      "name": "高平",
+      "originalName": "髙平",
+      "kind": "侯国",
+      "level": 3,
+      "parentId": "eh-shanyang-jun",
+      "sourceId": "hh111",
+      "locator": "山陽郡 · 髙平",
+      "aliases": [
+        "髙平",
+        "高平侯国",
+        "髙平侯國"
+      ]
+    },
+    {
+      "id": "eh-shanyang-05",
+      "name": "湖陆",
+      "originalName": "湖陸",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-shanyang-jun",
+      "sourceId": "hh111",
+      "locator": "山陽郡 · 湖陸",
+      "aliases": [
+        "湖陸",
+        "湖陆县",
+        "湖陸縣"
+      ]
+    },
+    {
+      "id": "eh-shanyang-06",
+      "name": "南平阳",
+      "originalName": "南平陽",
+      "kind": "侯国",
+      "level": 3,
+      "parentId": "eh-shanyang-jun",
+      "sourceId": "hh111",
+      "locator": "山陽郡 · 南平陽",
+      "aliases": [
+        "南平陽",
+        "南平阳侯国",
+        "南平陽侯國"
+      ]
+    },
+    {
+      "id": "eh-shanyang-07",
+      "name": "方与",
+      "originalName": "方與",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-shanyang-jun",
+      "sourceId": "hh111",
+      "locator": "山陽郡 · 方與",
+      "aliases": [
+        "方與",
+        "方与县",
+        "方與縣"
+      ]
+    },
+    {
+      "id": "eh-shanyang-08",
+      "name": "瑕丘",
+      "originalName": "瑕丘",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-shanyang-jun",
+      "sourceId": "hh111",
+      "locator": "山陽郡 · 瑕丘",
+      "aliases": [
+        "瑕丘县",
+        "瑕丘縣"
+      ]
+    },
+    {
+      "id": "eh-shanyang-09",
+      "name": "金乡",
+      "originalName": "金鄕",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-shanyang-jun",
+      "sourceId": "hh111",
+      "locator": "山陽郡 · 金鄕",
+      "aliases": [
+        "金鄕",
+        "金乡县",
+        "金鄕縣"
+      ]
+    },
+    {
+      "id": "eh-shanyang-10",
+      "name": "防东",
+      "originalName": "防東",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-shanyang-jun",
+      "sourceId": "hh111",
+      "locator": "山陽郡 · 防東",
+      "aliases": [
+        "防東",
+        "防东县",
+        "防東縣"
+      ]
+    },
+    {
+      "id": "eh-jiyin-jun",
+      "name": "济阴郡",
+      "originalName": "濟陰郡",
+      "kind": "郡",
+      "level": 2,
+      "parentId": "eh-yan-zhou",
+      "sourceId": "hh111",
+      "locator": "濟陰郡",
+      "aliases": [
+        "濟陰郡"
+      ],
+      "seatId": "eh-jiyin-01",
+      "expectedChildren": 11
+    },
+    {
+      "id": "eh-jiyin-01",
+      "name": "定陶",
+      "originalName": "定陶",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-jiyin-jun",
+      "sourceId": "hh111",
+      "locator": "濟陰郡 · 定陶",
+      "aliases": [
+        "定陶县",
+        "定陶縣"
+      ]
+    },
+    {
+      "id": "eh-jiyin-02",
+      "name": "冤句",
+      "originalName": "冤句",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-jiyin-jun",
+      "sourceId": "hh111",
+      "locator": "濟陰郡 · 冤句",
+      "aliases": [
+        "冤句县",
+        "冤句縣"
+      ]
+    },
+    {
+      "id": "eh-jiyin-03",
+      "name": "成阳",
+      "originalName": "成陽",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-jiyin-jun",
+      "sourceId": "hh111",
+      "locator": "濟陰郡 · 成陽",
+      "aliases": [
+        "成陽",
+        "成阳县",
+        "成陽縣"
+      ]
+    },
+    {
+      "id": "eh-jiyin-04",
+      "name": "乘氏",
+      "originalName": "乘氏",
+      "kind": "侯国",
+      "level": 3,
+      "parentId": "eh-jiyin-jun",
+      "sourceId": "hh111",
+      "locator": "濟陰郡 · 乘氏",
+      "aliases": [
+        "乘氏侯国",
+        "乘氏侯國"
+      ]
+    },
+    {
+      "id": "eh-jiyin-05",
+      "name": "句阳",
+      "originalName": "句陽",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-jiyin-jun",
+      "sourceId": "hh111",
+      "locator": "濟陰郡 · 句陽",
+      "aliases": [
+        "句陽",
+        "句阳县",
+        "句陽縣"
+      ]
+    },
+    {
+      "id": "eh-jiyin-06",
+      "name": "鄄城",
+      "originalName": "鄄城",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-jiyin-jun",
+      "sourceId": "hh111",
+      "locator": "濟陰郡 · 鄄城",
+      "aliases": [
+        "鄄城县",
+        "鄄城縣"
+      ]
+    },
+    {
+      "id": "eh-jiyin-07",
+      "name": "离狐",
+      "originalName": "離狐",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-jiyin-jun",
+      "sourceId": "hh111",
+      "locator": "濟陰郡 · 離狐",
+      "aliases": [
+        "離狐",
+        "离狐县",
+        "離狐縣"
+      ]
+    },
+    {
+      "id": "eh-jiyin-08",
+      "name": "廪丘",
+      "originalName": "廩丘",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-jiyin-jun",
+      "sourceId": "hh111",
+      "locator": "濟陰郡 · 廩丘",
+      "aliases": [
+        "廩丘",
+        "廪丘县",
+        "廩丘縣"
+      ]
+    },
+    {
+      "id": "eh-jiyin-09",
+      "name": "单父",
+      "originalName": "單父",
+      "kind": "侯国",
+      "level": 3,
+      "parentId": "eh-jiyin-jun",
+      "sourceId": "hh111",
+      "locator": "濟陰郡 · 單父",
+      "aliases": [
+        "單父",
+        "单父侯国",
+        "單父侯國"
+      ]
+    },
+    {
+      "id": "eh-jiyin-10",
+      "name": "成武",
+      "originalName": "成武",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-jiyin-jun",
+      "sourceId": "hh111",
+      "locator": "濟陰郡 · 成武",
+      "aliases": [
+        "成武县",
+        "成武縣"
+      ]
+    },
+    {
+      "id": "eh-jiyin-11",
+      "name": "己氏",
+      "originalName": "己氏",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-jiyin-jun",
+      "sourceId": "hh111",
+      "locator": "濟陰郡 · 己氏",
+      "aliases": [
+        "己氏县",
+        "己氏縣"
+      ]
+    },
+    {
+      "id": "eh-wei-jun",
+      "name": "魏郡",
+      "originalName": "魏郡",
+      "kind": "郡",
+      "level": 2,
+      "parentId": "eh-ji-zhou",
+      "sourceId": "hh110",
+      "locator": "魏郡",
+      "aliases": [],
+      "seatId": "ye",
+      "expectedChildren": 15
+    },
+    {
+      "id": "ye",
+      "name": "邺",
+      "originalName": "鄴",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-wei-jun",
+      "sourceId": "hh110",
+      "locator": "魏郡 · 鄴",
+      "aliases": [
+        "鄴",
+        "邺县",
+        "鄴縣"
+      ],
+      "reuseExisting": true
+    },
+    {
+      "id": "eh-wei-02",
+      "name": "繁阳",
+      "originalName": "繁陽",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-wei-jun",
+      "sourceId": "hh110",
+      "locator": "魏郡 · 繁陽",
+      "aliases": [
+        "繁陽",
+        "繁阳县",
+        "繁陽縣"
+      ]
+    },
+    {
+      "id": "eh-wei-03",
+      "name": "内黄",
+      "originalName": "內黃",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-wei-jun",
+      "sourceId": "hh110",
+      "locator": "魏郡 · 內黃",
+      "aliases": [
+        "內黃",
+        "内黄县",
+        "內黃縣"
+      ]
+    },
+    {
+      "id": "eh-wei-04",
+      "name": "魏",
+      "originalName": "魏",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-wei-jun",
+      "sourceId": "hh110",
+      "locator": "魏郡 · 魏",
+      "aliases": [
+        "魏县",
+        "魏縣"
+      ]
+    },
+    {
+      "id": "eh-wei-05",
+      "name": "元城",
+      "originalName": "元城",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-wei-jun",
+      "sourceId": "hh110",
+      "locator": "魏郡 · 元城",
+      "aliases": [
+        "元城县",
+        "元城縣"
+      ]
+    },
+    {
+      "id": "liyang",
+      "name": "黎阳",
+      "originalName": "黎陽",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-wei-jun",
+      "sourceId": "hh110",
+      "locator": "魏郡 · 黎陽",
+      "aliases": [
+        "黎陽",
+        "黎阳县",
+        "黎陽縣"
+      ],
+      "reuseExisting": true
+    },
+    {
+      "id": "eh-wei-07",
+      "name": "阴安",
+      "originalName": "陰安",
+      "kind": "邑",
+      "level": 3,
+      "parentId": "eh-wei-jun",
+      "sourceId": "hh110",
+      "locator": "魏郡 · 陰安",
+      "aliases": [
+        "陰安",
+        "阴安邑",
+        "陰安邑"
+      ]
+    },
+    {
+      "id": "eh-wei-08",
+      "name": "馆陶",
+      "originalName": "館陶",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-wei-jun",
+      "sourceId": "hh110",
+      "locator": "魏郡 · 館陶",
+      "aliases": [
+        "館陶",
+        "馆陶县",
+        "館陶縣"
+      ]
+    },
+    {
+      "id": "eh-wei-09",
+      "name": "清渊",
+      "originalName": "清淵",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-wei-jun",
+      "sourceId": "hh110",
+      "locator": "魏郡 · 清淵",
+      "aliases": [
+        "清淵",
+        "清渊县",
+        "清淵縣"
+      ]
+    },
+    {
+      "id": "eh-wei-10",
+      "name": "平恩",
+      "originalName": "平恩",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-wei-jun",
+      "sourceId": "hh110",
+      "locator": "魏郡 · 平恩",
+      "aliases": [
+        "平恩县",
+        "平恩縣"
+      ]
+    },
+    {
+      "id": "eh-wei-11",
+      "name": "沙",
+      "originalName": "沙",
+      "kind": "侯国",
+      "level": 3,
+      "parentId": "eh-wei-jun",
+      "sourceId": "hh110",
+      "locator": "魏郡 · 沙",
+      "aliases": [
+        "沙侯国",
+        "沙侯國"
+      ]
+    },
+    {
+      "id": "eh-wei-12",
+      "name": "斥丘",
+      "originalName": "斥丘",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-wei-jun",
+      "sourceId": "hh110",
+      "locator": "魏郡 · 斥丘",
+      "aliases": [
+        "斥丘县",
+        "斥丘縣"
+      ]
+    },
+    {
+      "id": "eh-wei-13",
+      "name": "武安",
+      "originalName": "武安",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-wei-jun",
+      "sourceId": "hh110",
+      "locator": "魏郡 · 武安",
+      "aliases": [
+        "武安县",
+        "武安縣"
+      ]
+    },
+    {
+      "id": "eh-wei-14",
+      "name": "曲梁",
+      "originalName": "曲梁",
+      "kind": "侯国",
+      "level": 3,
+      "parentId": "eh-wei-jun",
+      "sourceId": "hh110",
+      "locator": "魏郡 · 曲梁",
+      "aliases": [
+        "曲梁侯国",
+        "曲梁侯國"
+      ]
+    },
+    {
+      "id": "eh-wei-15",
+      "name": "梁期",
+      "originalName": "梁期",
+      "kind": "县",
+      "level": 3,
+      "parentId": "eh-wei-jun",
+      "sourceId": "hh110",
+      "locator": "魏郡 · 梁期",
+      "aliases": [
+        "梁期县",
+        "梁期縣"
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "id": "eh-change-212-dongjun-to-wei",
+      "year": 212,
+      "fromParentId": "dongjun",
+      "toParentId": "eh-wei-jun",
+      "placeIds": [
+        "weiguo-dongjun",
+        "dunqiu",
+        "dongwuyang",
+        "fagan"
+      ],
+      "reference": {
+        "paragraphId": "sgz-v01-p0079",
+        "locator": "魏书·武帝纪，建安十七年：东郡四县级单位改隶魏郡"
+      },
+      "note": "本批仅结构化录入东郡四单位改隶，武帝纪同段另有河内等地改隶，待覆盖相关郡国后补录。该记录是变更时点，而非未经查证的后续有效区间。"
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 import {byId, element} from '../utils/dom.js';
 import {isLiterary} from '../utils/catalog.js';
 import {clusterPoints} from './clustering.js';
+import {validPlaceAtTime} from '../utils/chgis.js';
 
 const NATIONAL = [[17.5, 73], [54, 135]];
 const FOCUS = [[24, 98], [44, 124]];
@@ -46,6 +47,7 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
   let visible = [];
   let selected = '';
   let activeTime;
+  let independentPlaces=false;
   let selectionMarker;
   let tileErrors = 0;
   let tileLoads = 0;
@@ -159,9 +161,8 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
     const showHistory = byId('historical-places-layer')?.checked;
     for (const place of historicalPlaces) {
       if (!place.anchor || byPlace.has(place.id)) continue;
-      const validity = place.gazetteer.valid;
-      const inTime = !activeTime || !validity || validity[0] <= activeTime.end && validity[1] >= activeTime.start;
-      if (place.id === selected || showHistory && inTime) byPlace.set(place.id, {place, events:[]});
+      const inTime = validPlaceAtTime(place,activeTime);
+      if (place.id === selected || (showHistory||independentPlaces)&&inTime) byPlace.set(place.id, {place, events:[]});
     }
     const paddedBounds = map.getBounds().pad(.17);
     const points = [...byPlace.values()].filter(group => paddedBounds.contains([group.place.anchor.lat, group.place.anchor.lon]))
@@ -190,7 +191,7 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
           onCluster(places);
           if (zoom < 14) focusPoint(point, Math.min(14, zoom + 1.5));
         });
-        if (picked) marker.bindTooltip(anchor.place.ancientName, {permanent:true, direction:'right', offset:[15,0], className:'history-label'});
+        if (picked) marker.bindTooltip(element('span','',anchor.place.ancientName), {permanent:true, direction:'right', offset:[15,0], className:'history-label'});
         continue;
       }
       const gazetteer = !anchor.events.length;
@@ -201,7 +202,7 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
       const label = zoom >= 8 && anchor.events.length > 1 ? `${name} · ${anchor.events.length}` : name;
       const marker = L.marker(point, {
         icon:L.divIcon({
-          className:`marker${gazetteer ? ' gazetteer' : literary ? ' literary' : ''}${picked ? ' selected' : ''}`,
+          className:`marker${gazetteer ? ' gazetteer' : literary ? ' literary' : ''}${anchor.place.chgis ? ' chgis-marker' : ''}${picked ? ' selected' : ''}`,
           html:element('span','marker-body'), iconSize:[26,26],
         }),
         title, alt:title, zIndexOffset:picked ? 1000 : 0,
@@ -211,7 +212,7 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
         overlaps(labelBox, {left:item.x-10,right:item.x+10,top:item.y-10,bottom:item.y+10})));
       const permanent = !!picked || (zoom >= 6 && !coversMarker && !usedLabels.some(box => overlaps(box,labelBox)));
       if (permanent) usedLabels.push(labelBox);
-      marker.bindTooltip(label, {permanent, direction:'right', offset:[12,0], className:'history-label'});
+      marker.bindTooltip(element('span','',label), {permanent, direction:'right', offset:[12,0], className:'history-label'});
       marker.on('click', () => onPlace(anchor.place, anchor.events));
     }
     activeGroup = byPlace;
@@ -296,6 +297,18 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
   new ResizeObserver(() => map.invalidateSize({pan:false, debounceMoveend:true})).observe(byId('map'));
   fit(FOCUS);
   return {
+    setHistoricalPlaces(places,independent=false) {
+      historicalPlaces=places;
+      independentPlaces=independent;
+      const checkbox=byId('historical-places-layer');
+      if(checkbox)checkbox.disabled=independent;
+    },
+    useRelief() {
+      mode='relief';
+      const radio=document.querySelector('input[name="map-layer"][value="relief"]');
+      if(radio)radio.checked=true;
+      updateView();
+    },
     setEvents(events, activePlaceId) {
       visible = events;
       selected = activePlaceId;

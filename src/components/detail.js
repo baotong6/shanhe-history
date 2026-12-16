@@ -5,6 +5,7 @@ import {openComparison} from './comparison.js';
 import {referenceList} from './references.js';
 import {geographyRole} from '../utils/sgz.js';
 import {gazetteerReference, placeHref} from '../utils/gazetteer.js';
+import {intervalLabel} from '../utils/chgis.js';
 
 const PRECISION = {regional:'区域定位', approximate:'近似点位', exact:'经考证点位', literary:'文学关联区域', unknown:'位置待考'};
 const TIME_KINDS = {event:'发生', duration:'持续', activity:'活动'};
@@ -47,13 +48,77 @@ function placeDetails(geography, catalog, place) {
   }
 }
 
-function placeLink(place, text) {
+function placeLink(place, text, choosePlace) {
+  if(choosePlace){
+    const button=element('button','text-button',text??place.ancientName);
+    button.type='button';button.onclick=()=>choosePlace(place);return button;
+  }
   const link = element('a','',text ?? place.ancientName);
   link.href = placeHref(place.id);
   return link;
 }
 
-function renderGazetteer(content, place, catalog, choose) {
+function renderAdministrative(content,place,catalog,choosePlace){
+  const a=place.administration;
+  if(!a)return;
+  const block=section('东汉区划基准');
+  block.append(element('p','',`${a.kind} · ${a.baseline.label}`),element('p','profile-muted',a.baseline.note));
+  const lookup=id=>catalog.gazetteer.places.get(id);
+  const parent=lookup(a.parentId), seat=lookup(a.seatId);
+  if(parent)block.append(element('p','','上级辖区（基准）'),placeLink(parent,null,choosePlace));
+  if(seat)block.append(element('p','','治所（基准）'),placeLink(seat,null,choosePlace));
+  if(a.childIds.length){
+    const details=element('details'), list=element('ul','reference-list');
+    details.append(element('summary','',`已收录下级单位 ${a.childIds.length} 个${a.partialCoverage?'（部分覆盖）':''}`),list);
+    for(const id of a.childIds){const item=element('li');item.append(placeLink(lookup(id),null,choosePlace));list.append(item);}
+    block.append(details);
+  }
+  for(const change of a.changes){
+    const detail=element('details');
+    detail.append(element('summary','',`${change.year} 年 · 区划变更`),
+      element('p','',`${lookup(change.fromParentId).ancientName} → ${lookup(change.toParentId).ancientName}`),
+      element('p','',change.placeIds.map(id=>lookup(id).ancientName).join('、')),
+      element('p','profile-muted',change.note),
+      referenceList([gazetteerReference(change.reference.paragraphId,change.reference.locator)]));
+    block.append(detail);
+  }
+  block.append(referenceList([a.source]));
+  content.append(block);
+}
+function renderPrivatePlace(content,place,catalog,choosePlace){
+  const c=place.chgis;
+  heading(content,'CHGIS V6 · 私有研究地名',place.ancientName);
+  content.append(element('p','',`${c.feature_type||'类型待核'} · ${intervalLabel(c.startYear,c.endYear)}`),
+    element('p','profile-muted',`来源记录 ID：${c.sys_id} · ${c.layer==='county'?'县级数据层':'郡级数据层'}`),
+    element('p','',place.geographyStatus));
+  if(c.traditional_name&&c.traditional_name!==place.ancientName)content.append(element('p','',`原始繁体：${c.traditional_name}`));
+  if(c.modern_location)content.append(element('p','',`今址（来源记录）：${c.modern_location}`));
+  const geo=section('坐标考证');
+  const fmt=p=>p?`${p.lat.toFixed(5)}° N，${p.lon.toFixed(5)}° E`:'缺失';
+  geo.append(element('p','',`DBF 属性：${fmt(c.attribute)}`),element('p','',`SHP 几何：${fmt(c.shape)}`),
+    element('p','',c.differenceKm!==null?`两套坐标相差 ${c.differenceKm.toFixed(3)} km`:'无法比较两套坐标'),
+    element('p','profile-muted','1 km 为初筛阈值。坐标一致亦不表示古址、郡界已经考证。历史辖属须另行核证。'));
+  content.append(geo);
+  const forms=new Set([place.ancientName,...place.aliases]);
+  const siblings=catalog.privateChgis.filter(p=>p.id!==place.id&&p.ancientName===place.ancientName);
+  const publicMatches=[...catalog.places,...catalog.gazetteer.indexedNames].filter(p=>[p.ancientName,...p.aliases].some(n=>forms.has(n)));
+  if(siblings.length||publicMatches.length) {
+    const related=section('同名与文献线索（待消歧）');
+    related.append(element('p','profile-muted','同名或别名相符不等于同一历史地理实体；未自动合并史事。'));
+    const list=element('ul','reference-list');
+    for(const p of [...siblings,...publicMatches]){
+      const item=element('li');item.append(placeLink(p,p.chgis?`${p.ancientName} · ${intervalLabel(p.chgis.startYear,p.chgis.endYear)}`:
+        `${p.ancientName} · 公开档案／原文线索`,choosePlace));list.append(item);
+    }
+    related.append(list);content.append(related);
+  }
+  const source=section('来源与许可');
+  source.append(element('p','','CHGIS V6，Harvard University 与 Fudan University，2016。仅供私有研究；不得擅自再分发。'),
+    referenceList([{label:'CHGIS V6 项目说明',url:'https://chgis.fas.harvard.edu/data/chgis/v6/'}]));
+  content.append(source);
+}
+function renderGazetteer(content, place, catalog, choose, choosePlace) {
+  renderAdministrative(content,place,catalog,choosePlace);
   const gaz = place.gazetteer;
   if (gaz) {
     const history = section('历史沿革');
@@ -187,13 +252,14 @@ function renderEvent(content, event, related, choose, catalog) {
   }
 }
 
-export function renderDetail(selection, catalog, shown, choose) {
+export function renderDetail(selection, catalog, shown, choose, choosePlace) {
   const panel = byId('detail');
   panel.hidden = !selection;
   const content = byId('detail-content');
   content.replaceChildren();
   if (!selection) return;
   const {kind, data} = selection;
+  if(kind==='ancient'&&data.chgis){renderPrivatePlace(content,data,catalog,choosePlace);return;}
   if (kind === 'event') {
     const nearby = data.placeId ? shown.filter(item => item.placeId === data.placeId && item.id !== data.id) : [];
     renderEvent(content, data, nearby, choose, catalog);
@@ -232,14 +298,14 @@ export function renderDetail(selection, catalog, shown, choose) {
     if (data.geographyStatus) content.append(element('p','',data.geographyStatus));
     if (!data.anchor) content.append(element('p','', '此地坐标待考。'));
     placeDetails(content, catalog, data);
-    renderGazetteer(content,data,catalog,choose);
+    renderGazetteer(content,data,catalog,choose,choosePlace);
     return;
   }
   if (kind === 'cluster') {
     const list = element('ul','reference-list');
     for (const place of data) {
       const row = element('li');
-      row.append(placeLink(place));
+      row.append(placeLink(place,null,choosePlace));
       list.append(row);
     }
     content.append(list);

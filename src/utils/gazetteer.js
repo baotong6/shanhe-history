@@ -1,4 +1,5 @@
 import {paragraphHref} from './sgz.js';
+import {addAdministrative} from './administrative.js';
 
 const base = new URL('../../data/gazetteer/', import.meta.url);
 
@@ -79,10 +80,10 @@ export function addGazetteer(catalog, review, mentions, coverage) {
 }
 
 export async function loadGazetteer(catalog) {
-  const [review, mentions, coverage] = await Promise.all(['review','mentions','coverage'].map(async key => {
+  const [review, mentions, coverage, administrative] = await Promise.all(['review','mentions','coverage','administrative'].map(async key => {
     const response = await fetch(new URL(key + '.json',base));
     if (!response.ok) throw new Error(`Gazetteer ${key} HTTP ${response.status}`);
     return response.json();
   }));
-  return addGazetteer(catalog, review, mentions, coverage);
+  return addAdministrative(addGazetteer(catalog, review, mentions, coverage),administrative);
 }

@@ -2,6 +2,29 @@
 
 千古舆图以地点、时间和文献为索引，探索中国历史事件、人物和文学故事。v0.4 加入《三国志》65 卷正文与裴注、322 名主要传主及 116 名附传人物档案，以及带段落出处的史事。v0.3 的 124 条历史事件、191 名人物、71 处历史地点及演义对读继续可用。 [逐卷进度](docs/sgz_coverage.md)
 
+## v0.5：历史地名库
+
+地图左侧可切换「历史事件／历史地名」，地名不再依赖已有事件。地名浏览支持名称与别名检索、来源、层级、定位状态及时间筛选。《郡国志》公开基准先收录完整兖州与魏郡（106 个区划单位，11 个沿用旧 ID）；部分冀州仅用于组织魏郡，并非全县录入。区划基准不等同于任意三国年份的辖区，也不等同于古址坐标。
+
+CHGIS V6 下载文件只用于个人学术研究，原包许可不允许再分发。不得将其原始 ZIP、SQLite、CSV、坐标或派生索引发布到 GitHub Pages。前端可以选择**本地** CSV，只读取到当前页面内存，不上传、不持久保存；刷新需重新导入。请在绑定本机回环地址的本地预览中使用。生成脚本不需要额外 Python 库。
+
+假设两个 WGS84 ZIP 与 README 已在本项目的 `dataverse_files/` 中：
+
+```sh
+mkdir -p "$HOME/shanhe-chgis-private"
+python3 scripts/build-chgis-index.py \
+  --county dataverse_files/v6_time_cnty_pts_utf_wgs84.zip \
+  --prefecture dataverse_files/v6_time_pref_pts_utf_wgs84.zip \
+  --readme dataverse_files/CHGIS_V6_README.txt \
+  --output "$HOME/shanhe-chgis-private/CHGIS_V6_private.sqlite" \
+  --csv "$HOME/shanhe-chgis-private/CHGIS_V6_184-280_private.csv" \
+  --mentions data/gazetteer/mentions.json
+```
+
+生成后打开本地网页，切换「历史地名」，点击「载入本地 CHGIS」，选择生成的 CSV。SQLite 保留完整源记录，CSV 保留与 184—280 年相交的记录；按日期区分同名、迁治或改隶记录。两套源坐标相差超过 1 km、缺失或未通过一致性判断的记录仍可检索，但不绘制候选点。候选点不是已独立考证的古址，不能自动合并为正史地点。使用时遵守原数据许可。
+
+发布前检查 `git ls-files dataverse_files` 必须为空，同时检查 `git status --short`，只提交公开代码及具有明确来源的独立公开整理数据。若受限文件已被跟踪或发布，停止推送并处理历史记录；.gitignore 不会移除已被跟踪的文件。
+
 ## 本地预览
 
 需要 Python 3，无需安装前端依赖或配置密钥。在仓库根目录运行：
@@ -27,7 +50,7 @@ node scripts/validate-data.js
 node scripts/validate-sgz.js
 ```
 
-需要 Node.js 22 或更新版本。测试检查旧 ID 迁移、结构和引用约束、重复候选、异说与文学分流、人员在地证据、时间筛选和地图聚合。 [数据验证报告](docs/sgz_validation.md)
+需要 Node.js 22 或更新版本。测试同时检查行政区划层级、基准完整性、私有导入及坐标冲突处理，并检查旧 ID 迁移、结构和引用约束、重复候选、异说与文学分流、人员在地证据、时间筛选和地图聚合。 [数据验证报告](docs/sgz_validation.md)
 
 ## 增量维护《三国志》数据
 

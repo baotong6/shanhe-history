@@ -6,6 +6,8 @@ import {mountTimeline} from './timeline/view.js';
 import {byId, element, icon} from './utils/dom.js';
 import {isLiterary, loadCatalog, yearText} from './utils/catalog.js';
 import {eventHref} from './utils/links.js';
+import {importChgis, validPlaceAtTime, placeSubtitle, placeLayer} from './utils/chgis.js';
+import {matchesPlaceQuery} from './search/index.js';
 
 async function start() {
   const catalog = await loadCatalog();
@@ -23,6 +25,10 @@ async function start() {
   const linked = catalog.eventIndex.get(params.get('event'));
   const linkedPerson = catalog.personIndex.get(params.get('person'));
   const linkedPlace = catalog.gazetteer.places.get(params.get('place'));
+  catalog.privateChgis=[];
+  let browseMode=linkedPlace?'places':'events', matchedPlaces=[], placeLimit=100;
+  const placeQuery=byId('place-query'), placeSource=byId('place-source'), placeLevel=byId('place-level'), placeStatus=byId('place-status');
+  const mentionsIds=new Set(catalog.gazetteer.indexedNames.map(place=>place.id));
   let sourceType = '';
   let shown = catalog.events;
   let time;
@@ -44,18 +50,26 @@ async function start() {
 
   function refreshDetail() {
     const before = detail.scrollTop;
-    renderDetail(selection, catalog, shown, event => chooseEvent(event, true));
+    renderDetail(selection, catalog, shown, event => chooseEvent(event, true), choosePlace);
     detail.scrollTop = before;
   }
 
   function refreshMap() {
     const activePlace = selection?.kind === 'event' ? selection.data.placeId : selection?.kind === 'ancient' ? selection.data.id : '';
-    map.setEvents(shown, activePlace);
+    if(browseMode==='places') {
+      map.setHistoricalPlaces(matchedPlaces,true);
+      map.setEvents([],activePlace);
+    } else {
+      map.setHistoricalPlaces(catalog.gazetteer.reviewed);
+      map.setEvents(shown, activePlace);
+    }
+    byId('chgis-legend').hidden=browseMode!=='places'||!matchedPlaces.some(place=>place.chgis&&place.anchor);
   }
 
   function markSelected() {
     for (const row of byId('event-list').children) {
       if (row.dataset.eventId) row.setAttribute('aria-current', String(selection?.kind === 'event' && row.dataset.eventId === selection.data.id));
+      if (row.dataset.placeId) row.setAttribute('aria-current', String(selection?.kind==='ancient'&&row.dataset.placeId===selection.data.id));
     }
   }
 
@@ -69,9 +83,62 @@ async function start() {
   }
 
   function chooseEvent(event, focus = false) {
+    if(browseMode!=='events')setBrowseMode('events');
     if (mobile.matches) setExplore(false);
     select('event', event);
     if (focus) map.focusPlace(event.place);
+  }
+
+  function choosePlace(place) {
+    if(browseMode!=='places')setBrowseMode('places');
+    if(!validPlaceAtTime(place,time))timeline.reset();
+    if(!matchedPlaces.some(item=>item.id===place.id)){
+      placeQuery.value=placeSource.value=placeLevel.value=placeStatus.value='';
+      placeLimit=100;applyFilters();
+    }
+    if(mobile.matches)setExplore(false);
+    select('ancient',place);map.focusPlace(place);
+  }
+  function renderPlaceList() {
+    const list=byId('event-list');
+    list.replaceChildren();
+    const count=matchedPlaces.filter(place=>place.anchor).length;
+    byId('event-count').textContent=`${matchedPlaces.length} 条 · ${count} 有候选点`;
+    if(!matchedPlaces.length)list.append(element('p','empty','当前筛选暂无地名。'));
+    for(const place of matchedPlaces.slice(0,placeLimit)) {
+      const row=element('button','event-row place-row');
+      row.type='button';row.dataset.placeId=place.id;
+      const copy=element('span'), name=element('strong','',place.ancientName);
+      name.append(element('span','place-status',place.anchor?'可投图':'待考'));
+      copy.append(name,element('small','',mentionsIds.has(place.id)?'原文提及 · 待核':placeSubtitle(place)));
+      row.append(copy,icon('chevron'));row.onclick=()=>choosePlace(place);
+      list.append(row);
+    }
+    if(matchedPlaces.length>placeLimit) {
+      const more=element('button','filter','显示更多地名');
+      more.type='button';more.onclick=()=>{placeLimit+=100;renderPlaceList();markSelected();};
+      list.append(more);
+    }
+  }
+  function filterPlaces(){
+    return [...catalog.places,...catalog.gazetteer.indexedNames,...catalog.privateChgis].filter(place=>{
+      const source=place.chgis?'chgis':mentionsIds.has(place.id)?'mentions':'public';
+      return validPlaceAtTime(place,time)&&matchesPlaceQuery(place,placeQuery.value)&&
+        (!placeSource.value||placeSource.value===source)&&(!placeLevel.value||placeLevel.value===placeLayer(place))&&
+        (!placeStatus.value||(placeStatus.value==='mapped')===Boolean(place.anchor));
+    }).sort((a,b)=>a.ancientName.localeCompare(b.ancientName,'zh-CN')||
+      (a.chgis?.startYear??0)-(b.chgis?.startYear??0));
+  }
+  function setBrowseMode(mode){
+    browseMode=mode;
+    placeLimit=100;
+    byId('event-controls').hidden=mode==='places';
+    byId('place-controls').hidden=mode!=='places';
+    byId('mode-events').setAttribute('aria-pressed',String(mode==='events'));
+    byId('mode-places').setAttribute('aria-pressed',String(mode==='places'));
+    byId('explore-title').textContent=mode==='places'?'历史地名':'三国纪事';
+    byId('event-list-label').textContent=mode==='places'?'地名记录':'历史记录';
+    applyFilters();
   }
 
   function renderFilters() {
@@ -84,6 +151,10 @@ async function start() {
       (!polity.value || event.polityIds.includes(polity.value)) &&
       (!personFilter.value || event.personIds.includes(personFilter.value)) &&
       (!region.value || event.place.region === region.value));
+    if(browseMode==='places'){
+      matchedPlaces=filterPlaces();
+      renderPlaceList();renderFilters();markSelected();refreshDetail();refreshMap();return;
+    }
     const list = byId('event-list');
     list.replaceChildren();
     const mapped = new Set(shown.filter(event => event.place.anchor).map(event => event.placeId)).size;
@@ -145,6 +216,41 @@ async function start() {
     map.setTime(state);
     applyFilters();
   });
+  byId('mode-events').onclick=()=>setBrowseMode('events');
+  byId('mode-places').onclick=()=>setBrowseMode('places');
+  placeQuery.oninput=()=>{placeLimit=100;applyFilters();};
+  for(const field of [placeSource,placeLevel,placeStatus])field.onchange=()=>{placeLimit=100;applyFilters();};
+  const chgisFile=byId('chgis-file'), chgisButton=byId('import-chgis'), chgisStatus=byId('chgis-status');
+  chgisButton.onclick=()=>chgisFile.click();
+  chgisFile.onchange=async()=>{
+    const file=chgisFile.files?.[0];
+    if(!file)return;
+    chgisButton.disabled=true;
+    chgisStatus.textContent='正在读取本地文件…';
+    try {
+      if(file.size>15*1024*1024)throw Error('文件过大，请选择转换脚本生成的三国时期 CSV。');
+      const data=importChgis(await file.text(),catalog.periods[0].startYear,catalog.periods.at(-1).endYear);
+      catalog.privateChgis=data;
+      selection=null;
+      placeQuery.value=placeLevel.value=placeStatus.value='';
+      placeSource.value='chgis';
+      byId('clear-chgis').hidden=false;
+      map.useRelief();
+      timeline.reset();setBrowseMode('places');
+      chgisStatus.textContent=`已载入 ${data.length} 条私有记录；${data.filter(p=>p.anchor).length} 条可作为地图候选点。未上传文件。`;
+    } catch (error) {
+      chgisStatus.textContent=`读取失败：${error.message}${catalog.privateChgis.length?'（保留上次载入的数据）':''}`;
+    } finally {chgisButton.disabled=false;chgisFile.value='';}
+  };
+  byId('clear-chgis').onclick=()=>{
+    catalog.privateChgis=[];
+    if(selection?.data?.chgis)selection=null;
+    if(selection?.kind==='cluster')selection=null;
+    byId('clear-chgis').hidden=true;
+    chgisStatus.textContent='已卸载私有数据。选择 CSV 可以重新载入。';
+    if(placeSource.value==='chgis')placeSource.value='';
+    applyFilters();
+  };
 
   function allowResult(predicate) {
     if (shown.some(predicate) || !catalog.events.some(predicate)) return;
@@ -171,9 +277,7 @@ async function start() {
       select(kind, data);
       return;
     }
-    allowResult(event => event.placeId === data.id);
-    select(kind, data);
-    map.focusPlace(data);
+    choosePlace(data);
   });
 
   function setExplore(open) {
@@ -208,6 +312,7 @@ async function start() {
     byId('chapter-list').append(row);
   }
   map.resetOverview();
+  if(linkedPlace)setBrowseMode('places');
   if (linked) map.focusPlace(linked.place);
   if (linkedPlace) map.focusPlace(linkedPlace);
   if (linkedPerson) map.fitPlaces(shown.filter(event => !isLiterary(event)).map(event => event.place));

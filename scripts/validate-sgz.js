@@ -150,12 +150,34 @@ export async function verifySgz() {
     check(legacyEventIds.has(id) && !newIds.has(id),`旧事件关联无效 ${id}`);
     for (const witness of witnesses) validateWitness(witness,id);
   }
+  // Geographic editorial links are part of the effective published map, not a
+  // second set of events. Validate them and exclude mapped events from the
+  // unresolved-location queue even when the reading record retains a null ID.
+  const geoReview = JSON.parse(await readFile(new URL('../gazetteer/review.json',root),'utf8'));
+  const geoPlaces = new Map(geoReview.places.map(place=>[place.id,place]));
+  check(geoPlaces.size===geoReview.places.length,'地名考证索引 ID 重复');
+  const geoPrimary = new Map();
+  for(const place of geoReview.places){
+    if(place.anchor)check(Number.isFinite(place.anchor.lat)&&Number.isFinite(place.anchor.lon)&&
+      Math.abs(place.anchor.lat)<=90&&Math.abs(place.anchor.lon)<=180,'地名坐标无效 '+place.id);
+    for(const ref of place.references)check(ref.paragraphId?allTextIds.has(ref.paragraphId):Boolean(geoReview.sources[ref.source]),'地名引用无效 '+place.id);
+  }
+  for(const link of geoReview.eventLinks){
+    check(newIds.has(link.eventId)||legacyEventIds.has(link.eventId),'地名关联事件不存在 '+link.eventId);
+    check(geoPlaces.has(link.placeId)||placeLookup.has(link.placeId),'地名关联地点不存在 '+link.placeId);
+    if(link.map){
+      const place=geoPlaces.get(link.placeId)??placeLookup.get(link.placeId);
+      check(Boolean(place)&&!geoPrimary.has(link.eventId),'主地名不存在或重复 '+link.eventId);
+      geoPrimary.set(link.eventId,place);
+    }
+  }
+  const effectiveMapped=event=>Boolean((geoPrimary.has(event.id)?geoPrimary.get(event.id):placeLookup.get(event.placeId))?.anchor);
   const dated = data.events.filter(event => Number.isInteger(event.time.startYear));
   candidates.push(...findDuplicates([...legacy.events,...dated]).filter(pair => newIds.has(pair.left) || newIds.has(pair.right)));
 
   const primarySubjects = roster.filter(profile => profile.category !== '附传').length;
   const allHistoricalEvents = legacy.events.length + data.events.length;
-  const mapped = data.events.filter(event => event.placeId).length;
+  const mapped = data.events.filter(effectiveMapped).length;
   const stats = {
     volumes:documents.length,
     paragraphs:paragraphs.size,
@@ -174,7 +196,7 @@ export async function verifySgz() {
     allHistoricalEvents,
     eventsWithParagraph:Object.keys(data.existingEvidence).length + data.events.length,
     mappedNewEvents:mapped,
-    mappedHistoricalEvents:mapped + legacy.events.filter(event => placeLookup.get(event.placeId)?.anchor).length,
+    mappedHistoricalEvents:mapped + legacy.events.filter(effectiveMapped).length,
     unmappedNewEvents:data.events.length-mapped,
     sequenceEvents:data.events.filter(event => event.time.precision === 'sequence').length,
     unknownTimeEvents:data.events.filter(event => event.time.precision === 'unknown').length,
@@ -198,7 +220,7 @@ export async function verifySgz() {
       id:profile.id,personId:profile.personId,name:profile.name,volume:profile.volume,sectionId:profile.sectionId,
       status:coveredSections.has(profile.sectionId) ? '已有部分段落事件' : '待初提'
     })),
-    unmappedEvents:data.events.filter(event => !event.placeId).map(event => ({
+    unmappedEvents:data.events.filter(event => !effectiveMapped(event)).map(event => ({
       id:event.id,title:event.title,locations:event.locations
     })),
     unresolvedActors:[...unresolvedActors].map(([name,ids]) => ({name,events:[...ids]})),

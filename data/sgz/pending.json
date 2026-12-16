@@ -22,7 +22,7 @@
       "name": "曹叡",
       "volume": 3,
       "sectionId": "sgz-v03-s00",
-      "status": "待初提"
+      "status": "已有部分段落事件"
     },
     {
       "id": "sgz-b04-01",
@@ -2206,7 +2206,7 @@
       "name": "刘封",
       "volume": 40,
       "sectionId": "sgz-v40-s01",
-      "status": "待初提"
+      "status": "已有部分段落事件"
     },
     {
       "id": "sgz-b40-02",
@@ -2582,7 +2582,7 @@
       "name": "孙休",
       "volume": 48,
       "sectionId": "sgz-v48-s02",
-      "status": "待初提"
+      "status": "已有部分段落事件"
     },
     {
       "id": "sgz-b48-03",
@@ -2590,7 +2590,7 @@
       "name": "孙皓",
       "volume": 48,
       "sectionId": "sgz-v48-s03",
-      "status": "待初提"
+      "status": "已有部分段落事件"
     },
     {
       "id": "sgz-b49-01",
@@ -3495,18 +3495,6 @@
       ]
     },
     {
-      "id": "sgz-cao-cao-dunqiu",
-      "title": "曹操迁顿丘令",
-      "locations": [
-        {
-          "name": "顿丘",
-          "role": "辖地",
-          "placeId": null,
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
       "id": "sgz-cao-cao-jinan",
       "title": "曹操任济南相并奏免属县长吏",
       "locations": [
@@ -3531,18 +3519,6 @@
         {
           "name": "乡里",
           "role": "到达",
-          "placeId": null,
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
-      "id": "sgz-cao-pi-born",
-      "title": "曹丕生于谯",
-      "locations": [
-        {
-          "name": "谯",
-          "role": "现场",
           "placeId": null,
           "precision": "unknown"
         }
@@ -3579,42 +3555,6 @@
       "id": "sgz-sun-quan-receives-wu",
       "title": "曹魏遣邢贞封孙权为吴王",
       "locations": []
-    },
-    {
-      "id": "sgz-cao-pi-guard-guangling",
-      "title": "曹丕冬至广陵故城临江观兵",
-      "locations": [
-        {
-          "name": "谯",
-          "role": "出发",
-          "placeId": null,
-          "precision": "unknown"
-        },
-        {
-          "name": "涡水",
-          "role": "途经",
-          "placeId": null,
-          "precision": "unknown"
-        },
-        {
-          "name": "淮水",
-          "role": "途经",
-          "placeId": null,
-          "precision": "unknown"
-        },
-        {
-          "name": "徐",
-          "role": "途经",
-          "placeId": null,
-          "precision": "unknown"
-        },
-        {
-          "name": "广陵故城",
-          "role": "到达",
-          "placeId": null,
-          "precision": "unknown"
-        }
-      ]
     },
     {
       "id": "sgz-cao-pi-burial",
@@ -3750,30 +3690,6 @@
       "locations": []
     },
     {
-      "id": "sgz-li-yan-jiangzhou",
-      "title": "李严由永安回江州并筑城",
-      "locations": [
-        {
-          "name": "永安",
-          "role": "出发",
-          "placeId": "yongan",
-          "precision": "historical-region"
-        },
-        {
-          "name": "江州",
-          "role": "到达",
-          "placeId": null,
-          "precision": "unknown"
-        },
-        {
-          "name": "江州",
-          "role": "现场",
-          "placeId": null,
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
       "id": "sgz-chen-shi-wudu",
       "title": "陈式攻取武都、阴平",
       "locations": [
@@ -3839,30 +3755,6 @@
       ]
     },
     {
-      "id": "sgz-li-yan-demoted",
-      "title": "李严被废徙梓潼",
-      "locations": [
-        {
-          "name": "梓潼郡",
-          "role": "到达",
-          "placeId": null,
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
-      "id": "sgz-yang-yi-exiled",
-      "title": "杨仪被废徙汉嘉",
-      "locations": [
-        {
-          "name": "汉嘉郡",
-          "role": "到达",
-          "placeId": null,
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
       "id": "sgz-jiang-wan-general",
       "title": "蒋琬升大将军",
       "locations": []
@@ -3893,18 +3785,6 @@
       "id": "sgz-jiang-wan-dies",
       "title": "蒋琬去世",
       "locations": []
-    },
-    {
-      "id": "sgz-fei-yi-killed",
-      "title": "费祎在汉寿遇害",
-      "locations": [
-        {
-          "name": "汉寿",
-          "role": "现场",
-          "placeId": null,
-          "precision": "unknown"
-        }
-      ]
     },
     {
       "id": "sgz-shu-posthumous-honors",
@@ -4745,48 +4625,6 @@
       ]
     },
     {
-      "id": "sgz-cao-cao-dongjun-191",
-      "title": "袁绍表曹操为东郡太守，治东武阳",
-      "locations": [
-        {
-          "name": "东郡",
-          "role": "辖地",
-          "placeId": null,
-          "precision": "unknown"
-        },
-        {
-          "name": "东武阳",
-          "role": "任所",
-          "placeId": null,
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
-      "id": "sgz-cao-cao-stations-dunqiu",
-      "title": "曹操驻军顿丘，于毒等攻东武阳",
-      "locations": [
-        {
-          "name": "顿丘",
-          "role": "现场",
-          "placeId": null,
-          "precision": "unknown"
-        },
-        {
-          "name": "东武阳",
-          "role": "述及",
-          "placeId": null,
-          "precision": "unknown"
-        },
-        {
-          "name": "内黄",
-          "role": "述及",
-          "placeId": null,
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
       "id": "sgz-tao-qian-stations-fagan",
       "title": "陶谦屯发干以逼袁绍",
       "locations": [
@@ -4851,6 +4689,90 @@
           "precision": "unknown"
         }
       ]
+    },
+    {
+      "id": "sgz-cao-cao-chenliu-189",
+      "title": "曹操到陈留散家财聚集义兵",
+      "locations": [
+        {
+          "name": "陈留",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-mengjin-214",
+      "title": "曹操到孟津",
+      "locations": [
+        {
+          "name": "孟津",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-pi-shaoling-canal-225",
+      "title": "曹丕到召陵疏通讨虏渠",
+      "locations": [
+        {
+          "name": "召陵",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-rui-mobei-233",
+      "title": "曹叡到摩陂观龙并改元",
+      "locations": [
+        {
+          "name": "摩陂",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-liu-shan-guanban-236",
+      "title": "刘禅到湔登观坂观汶水",
+      "locations": [
+        {
+          "name": "湔",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "觀坂",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "汶水",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-sun-xiu-hulin-252",
+      "title": "孙休受封后居于虎林",
+      "locations": [
+        {
+          "name": "虎林",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
     }
   ],
   "unresolvedActors": [
@@ -4893,7 +4815,8 @@
     {
       "name": "吴班",
       "events": [
-        "sgz-liubei-launches-eastern-campaign"
+        "sgz-liubei-launches-eastern-campaign",
+        "sgz-wu-ban-feng-xi-zigui-221"
       ]
     },
     {
@@ -5023,6 +4946,18 @@
       "name": "于毒",
       "events": [
         "sgz-cao-cao-stations-dunqiu"
+      ]
+    },
+    {
+      "name": "董朝",
+      "events": [
+        "sgz-dong-chao-yangxian-276"
+      ]
+    },
+    {
+      "name": "周处",
+      "events": [
+        "sgz-dong-chao-yangxian-276"
       ]
     },
     {

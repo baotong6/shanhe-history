@@ -55,7 +55,7 @@ export function mountSearch(catalog, choose) {
   scope.onclick = () => {
     const active = scope.getAttribute('aria-pressed') !== 'true';
     scope.setAttribute('aria-pressed', String(active));
-    input.placeholder = active ? '搜索《三国志》古地名' : '搜索地名、人物或事件';
+    input.placeholder = active ? '搜索全部历史地名' : '搜索地名、人物或事件';
     input.setAttribute('aria-label', input.placeholder);
     input.focus();
     render();
