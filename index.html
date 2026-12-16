@@ -39,6 +39,13 @@
         <div class="title-row"><h1 id="explore-title">三国纪事</h1><button id="close-explore" class="icon-button subtle" type="button" aria-label="收起探索面板" title="收起探索面板"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#panel"></use></svg></button></div>
         <div class="filters" id="source-filters" aria-label="史料筛选"></div>
         <label class="category-label" for="category">事件类型<select id="category"><option value="">全部类型</option></select></label>
+        <details class="extra-filters" id="extra-filters">
+          <summary>政权、人物与区域</summary>
+          <label class="category-label" for="polity">政权<select id="polity"><option value="">全部政权</option></select></label>
+          <label class="category-label" for="person-filter">人物<select id="person-filter"><option value="">全部人物</option></select></label>
+          <label class="category-label" for="region">区域<select id="region"><option value="">全部区域</option></select></label>
+          <button class="text-button" id="clear-facets" type="button">清除筛选</button>
+        </details>
       </div>
       <div class="list-heading"><span id="event-list-label">历史记录</span><span id="event-count" aria-live="polite"></span></div>
       <div id="event-list" aria-labelledby="event-list-label"></div>
@@ -99,10 +106,19 @@
     <form method="dialog"><button class="icon-button subtle dialog-close" aria-label="关闭地图与史料"><svg class="icon"><use href="./assets/icons.svg#close"></use></svg></button></form>
     <div class="eyebrow">千古舆图 · ChronoAtlas</div>
     <h2 id="about-title">地图与史料</h2>
-    <p>当前收录公元 184—280 年的三国示例。现代底图可放大至街道和乡镇级，历史记录的覆盖以地图标记和事件索引为准。</p>
+    <p id="catalog-about">数据库收录公元 184—280 年的三国史事。现代底图可放大至街道和乡镇级。</p>
     <p>地图上的古地名关联现代区域。一处古地名可以对应多个候选地点，详情会列出定位精度和争议。文学演义按作品内容收录，并在条目中单独标明。</p>
     <p>地形与河流来自 Natural Earth，街道底图来自 OpenStreetMap。页面使用现代地理底图，历史疆域尚未收录。</p>
     <a href="./docs/data_sources.md">数据来源与授权 ↗</a>
+    <details class="chapter-index">
+      <summary>《三国演义》章回索引</summary>
+      <ol id="chapter-list"></ol>
+    </details>
+  </dialog>
+  <dialog id="comparison" aria-labelledby="comparison-title">
+    <form method="dialog"><button class="icon-button subtle dialog-close" aria-label="关闭对照"><svg class="icon"><use href="./assets/icons.svg#close"></use></svg></button></form>
+    <h2 id="comparison-title">正史与演义对读</h2>
+    <div id="comparison-content"></div>
   </dialog>
 </body>
 </html>

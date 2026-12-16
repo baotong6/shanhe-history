@@ -4,7 +4,8 @@ import {mountSearch} from './search/view.js';
 import {matchesTime} from './timeline/model.js';
 import {mountTimeline} from './timeline/view.js';
 import {byId, element, icon} from './utils/dom.js';
-import {isLiterary, loadCatalog, SOURCE_TYPES, yearText} from './utils/catalog.js';
+import {isLiterary, loadCatalog, yearText} from './utils/catalog.js';
+import {eventHref} from './utils/links.js';
 
 async function start() {
   const catalog = await loadCatalog();
@@ -13,11 +14,19 @@ async function start() {
   const detail = byId('detail');
   const about = byId('about');
   const category = byId('category');
+  const polity = byId('polity');
+  const personFilter = byId('person-filter');
+  const region = byId('region');
+  const facets = [category, polity, personFilter, region];
   const types = byId('source-filters');
+  const params = new URLSearchParams(location.search);
+  const linked = catalog.eventIndex.get(params.get('event'));
+  const linkedPerson = catalog.personIndex.get(params.get('person'));
   let sourceType = '';
   let shown = catalog.events;
   let time;
-  let selection = mobile.matches ? null : {kind:'event', data:catalog.events.find(event => event.id === 'battle-red-cliffs')};
+  let selection = linked ? {kind:'event', data:linked} : linkedPerson ? {kind:'person', data:linkedPerson} :
+    mobile.matches ? null : {kind:'event', data:catalog.eventIndex.get('battle-red-cliffs')};
 
   const map = mountMap({
     modern:catalog.modern,
@@ -67,10 +76,15 @@ async function start() {
 
   function applyFilters() {
     shown = catalog.events.filter(event => matchesTime(event, time) &&
-      (!sourceType || event.sourceType === sourceType) && (!category.value || event.category === category.value));
+      (!sourceType || event.kind === sourceType) && (!category.value || event.category === category.value) &&
+      (!polity.value || event.polityIds.includes(polity.value)) &&
+      (!personFilter.value || event.personIds.includes(personFilter.value)) &&
+      (!region.value || event.place.region === region.value));
     const list = byId('event-list');
     list.replaceChildren();
-    byId('event-count').textContent = `${shown.length} 条 · ${new Set(shown.map(event => event.placeId)).size} 地`;
+    const mapped = new Set(shown.filter(event => event.place.anchor).map(event => event.placeId)).size;
+    const unlocated = new Set(shown.filter(event => !event.place.anchor).map(event => event.placeId)).size;
+    byId('event-count').textContent = `${shown.length} 条 · ${mapped} 地${unlocated ? ` · ${unlocated} 地待定位` : ''}`;
     if (!shown.length) list.append(element('p','empty','当前筛选条件下暂无记录。'));
     for (const event of shown) {
       const row = element('button', `event-row${isLiterary(event) ? ' is-literary' : ''}`);
@@ -89,9 +103,8 @@ async function start() {
     refreshMap();
   }
 
-  const sourceOptions = ['', ...SOURCE_TYPES.filter(type => catalog.events.some(event => event.sourceType === type))];
-  for (const type of sourceOptions) {
-    const button = element('button', 'filter', type || '全部史料');
+  for (const [type,label] of [['','全部史料'],['historical','历史文献'],['literary','文学演义']]) {
+    const button = element('button', 'filter', label);
     button.type = 'button';
     button.dataset.sourceType = type;
     button.onclick = () => {
@@ -100,10 +113,28 @@ async function start() {
     };
     types.append(button);
   }
-  for (const type of new Set(catalog.events.map(event => event.category))) {
-    category.append(element('option','',type));
+  function fillOptions(select, options) {
+    for (const [id,label] of options) {
+      const option = element('option','',label);
+      option.value = id;
+      select.append(option);
+    }
+    select.onchange = applyFilters;
   }
-  category.onchange = applyFilters;
+  const identicalOptions = values => [...new Set(values)].map(value => [value,value]);
+  fillOptions(category, identicalOptions(catalog.events.map(event => event.category)));
+  fillOptions(region, identicalOptions(catalog.places.map(place => place.region)));
+  fillOptions(polity, catalog.polities.map(value => [value.id,value.label]));
+  fillOptions(personFilter, [...catalog.people].sort((a,b) => a.name.localeCompare(b.name,'zh-CN')).map(value => [value.id,value.name]));
+  byId('clear-facets').onclick = () => {
+    for (const facet of facets) facet.value = '';
+    sourceType = '';
+    applyFilters();
+  };
+  if (linkedPerson) {
+    personFilter.value = linkedPerson.id;
+    byId('extra-filters').open = true;
+  }
 
   const timeline = mountTimeline(catalog, state => {
     time = state;
@@ -114,7 +145,7 @@ async function start() {
   function allowResult(predicate) {
     if (shown.some(predicate) || !catalog.events.some(predicate)) return;
     sourceType = '';
-    category.value = '';
+    for (const facet of facets) facet.value = '';
     timeline.reset();
   }
 
@@ -156,7 +187,25 @@ async function start() {
     byId('map').focus({preventScroll:true});
   };
   byId('open-about').onclick = () => about.showModal();
+  byId('catalog-about').textContent = `公元 184—280 年目前收录 ${catalog.historicalEvents.length} 条历史事件与 ${catalog.stories.length} 条文学故事。现代底图可放大至街道和乡镇级。`;
+  for (const chapter of catalog.chapters) {
+    const row = element('li');
+    const link = element('a','',chapter.reference.label.replace('《三国演义》',''));
+    link.href = chapter.reference.url;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    row.append(link);
+    const tales = catalog.stories.filter(story => story.citations.some(citation => citation.sourceId === chapter.sourceId));
+    for (const story of tales) {
+      const detailLink = element('a','chapter-story',story.title);
+      detailLink.href = eventHref(story.id);
+      row.append(detailLink);
+    }
+    byId('chapter-list').append(row);
+  }
   map.resetOverview();
+  if (linked) map.focusPlace(linked.place);
+  if (linkedPerson) map.fitPlaces(shown.filter(event => !isLiterary(event)).map(event => event.place));
 }
 
 start().catch(error => {

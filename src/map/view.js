@@ -40,6 +40,7 @@ export function mountMap({modern, onPlace, onCluster, onEmpty, boundaryProvider}
   });
   const labels = L.layerGroup().addTo(map);
   const markers = L.layerGroup().addTo(map);
+  const trajectories = L.layerGroup().addTo(map);
   const boundaryLayer = L.geoJSON(null, {interactive:false, style:{color:'#aacc9d', weight:1.5, fillOpacity:.07}}).addTo(map);
   let mode = 'auto';
   let visible = [];
@@ -149,6 +150,7 @@ export function mountMap({modern, onPlace, onCluster, onEmpty, boundaryProvider}
     markers.clearLayers();
     const byPlace = new Map();
     for (const event of visible) {
+      if (!event.place.anchor) continue;
       const entry = byPlace.get(event.placeId);
       if (entry) entry.events.push(event);
       else byPlace.set(event.placeId, {place:event.place, events:[event]});
@@ -160,13 +162,17 @@ export function mountMap({modern, onPlace, onCluster, onEmpty, boundaryProvider}
         return {...group, x, y};
       });
     const groups = clusterPoints(points, map.getZoom() < 7 ? 47 : 32);
+    const usedLabels = [];
+    const overlaps = (a,b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
+    groups.sort((a,b) => Number(b.items.some(item => item.place.id === selected)) -
+      Number(a.items.some(item => item.place.id === selected)));
     for (const group of groups) {
       const places = group.items;
       const picked = places.find(item => item.place.id === selected);
       const anchor = picked ?? places[0];
       const point = [anchor.place.anchor.lat, anchor.place.anchor.lon];
       if (places.length > 1) {
-        const title = `${places.length} 处历史地点`;
+        const title = `${places.length} 处历史地点，${places.reduce((n,item) => n + item.events.length, 0)} 条记录`;
         const marker = L.marker(point, {
           icon:L.divIcon({className:'cluster', html:element('span','cluster-body',places.length), iconSize:[32,32]}),
           title, alt:title, zIndexOffset:picked ? 100 : 0,
@@ -182,6 +188,8 @@ export function mountMap({modern, onPlace, onCluster, onEmpty, boundaryProvider}
       const literary = anchor.events.every(isLiterary);
       const name = anchor.place.ancientName;
       const title = `${name}，${anchor.events.length} 条记录`;
+      const zoom = map.getZoom();
+      const label = zoom >= 8 && anchor.events.length > 1 ? `${name} · ${anchor.events.length}` : name;
       const marker = L.marker(point, {
         icon:L.divIcon({
           className:`marker${literary ? ' literary' : ''}${picked ? ' selected' : ''}`,
@@ -189,7 +197,12 @@ export function mountMap({modern, onPlace, onCluster, onEmpty, boundaryProvider}
         }),
         title, alt:title, zIndexOffset:picked ? 1000 : 0,
       }).addTo(markers);
-      marker.bindTooltip(name, {permanent:!!picked || map.getZoom() >= 6, direction:'right', offset:[12,0], className:'history-label'});
+      const labelBox = {left:anchor.x+19, right:anchor.x+33+label.length*11, top:anchor.y-12, bottom:anchor.y+12};
+      const coversMarker = groups.some(other => other !== group && other.items.some(item =>
+        overlaps(labelBox, {left:item.x-10,right:item.x+10,top:item.y-10,bottom:item.y+10})));
+      const permanent = !!picked || (zoom >= 6 && !coversMarker && !usedLabels.some(box => overlaps(box,labelBox)));
+      if (permanent) usedLabels.push(labelBox);
+      marker.bindTooltip(label, {permanent, direction:'right', offset:[12,0], className:'history-label'});
       marker.on('click', () => onPlace(anchor.place, anchor.events));
     }
     activeGroup = byPlace;
@@ -204,15 +217,15 @@ export function mountMap({modern, onPlace, onCluster, onEmpty, boundaryProvider}
   function focusPoint(latlng, zoom) {
     const size = map.getSize();
     const detail = byId('detail');
-    const offset = size.x >= 620 && !detail.hidden ? [-(detail.offsetWidth + 65) / 3, 0] :
-      size.x < 620 ? [0, -Math.min(90, size.y * .2)] : [0, 0];
+    const offset = size.x >= 620 && detail && !detail.hidden ? [-(detail.offsetWidth + 65) / 3, 0] :
+      size.x < 620 && detail ? [0, -Math.min(90, size.y * .2)] : [0, 0];
     const center = map.unproject(map.project(latlng, zoom).subtract(offset), zoom);
     map.setView(center, zoom, {animate:!reduced});
   }
 
   function fit(bounds, animate = false) {
     const detail = byId('detail');
-    const right = map.getSize().x >= 700 && !detail.hidden ? detail.offsetWidth + 75 : 20;
+    const right = map.getSize().x >= 700 && detail && !detail.hidden ? detail.offsetWidth + 75 : 20;
     map.fitBounds(bounds, {paddingTopLeft:[22,25], paddingBottomRight:[right,36], animate:animate && !reduced});
   }
 
@@ -252,7 +265,8 @@ export function mountMap({modern, onPlace, onCluster, onEmpty, boundaryProvider}
   byId('zoom-in').onclick = () => map.zoomIn();
   byId('zoom-out').onclick = () => map.zoomOut();
   byId('home-map').onclick = () => fit(NATIONAL, true);
-  byId('locate-map').onclick = () => map.locate({timeout:8000, maximumAge:60000});
+  const locate = byId('locate-map');
+  if (locate) locate.onclick = () => map.locate({timeout:8000, maximumAge:60000});
   byId('toggle-layers').onclick = () => {
     const picker = byId('layer-picker');
     picker.hidden = !picker.hidden;
@@ -281,6 +295,7 @@ export function mountMap({modern, onPlace, onCluster, onEmpty, boundaryProvider}
     },
     focusPlace(place) {
       clearSelectionPoint();
+      if (!place.anchor) return;
       focusPoint([place.anchor.lat, place.anchor.lon], Math.max(8, map.getZoom()));
     },
     focusModern(place) {
@@ -288,6 +303,19 @@ export function mountMap({modern, onPlace, onCluster, onEmpty, boundaryProvider}
       focusPoint([place.lat, place.lon], place.zoom);
     },
     clearSelectionPoint,
+    setTrajectory(segments) {
+      trajectories.clearLayers();
+      for (const segment of segments) L.polyline(segment.map(point => [point.lat,point.lon]), {
+        interactive:false, color:'#e2b47e', weight:2, opacity:.82, dashArray:'5 6', className:'activity-route',
+      }).addTo(trajectories);
+    },
+    fitPlaces(places) {
+      const bounds = [...new Map(places.filter(place => place.anchor).map(place => [
+        place.id, [place.anchor.lat, place.anchor.lon],
+      ])).values()];
+      if (bounds.length === 1) focusPoint(bounds[0], 7);
+      if (bounds.length > 1) fit(bounds);
+    },
     resetOverview: () => fit(FOCUS),
   };
 }

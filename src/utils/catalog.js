@@ -2,7 +2,19 @@ export const SOURCE_TYPES = [
   '正史', '其他历史文献', '地方志', '野史与笔记', '文学演义', '民间传说',
 ];
 
-export const isLiterary = event => ['文学演义', '民间传说'].includes(event.sourceType);
+export const DATASETS = {
+  events: 'events/three-kingdoms',
+  places: 'places/three-kingdoms',
+  modern: 'geography/modern-places',
+  people: 'people/three-kingdoms',
+  periods: 'dynasties/periods',
+  polities: 'dynasties/polities',
+  sources: 'sources/three-kingdoms',
+  literature: 'literature/three-kingdoms',
+  relationships: 'relationships/three-kingdoms',
+};
+
+export const isLiterary = event => event.kind === 'literary';
 
 export function yearText(year) {
   return year < 0 ? `前${-year}` : String(year);
@@ -14,33 +26,86 @@ export function dateText({startYear, endYear, precision}) {
   return precision === 'approximate' ? `约 ${start} 年` : `${start} 年`;
 }
 
-export function createCatalog({events, places, modern, people, periods}) {
-  const byKey = items => new Map(items.map(item => [item.id, item]));
-  const placeIndex = byKey(places);
-  const personIndex = byKey(people);
-  const periodIndex = byKey(periods);
+const byId = items => new Map(items.map(item => [item.id, item]));
+
+function groupBy(items, getKey) {
+  const groups = new Map();
+  for (const item of items) {
+    const key = getKey(item);
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(item);
+  }
+  return groups;
+}
+
+export function createCatalog({events, places, modern, people, periods, polities, sources, literature, relationships}) {
+  const placeIndex = byId(places);
+  const personIndex = byId(people);
+  const periodIndex = byId(periods);
+  const polityIndex = byId(polities);
+  const works = byId(sources.works);
+  const documents = byId(sources.documents);
+  function resolveCitation(citation) {
+    const document = documents.get(citation.sourceId);
+    const work = works.get(document.workId);
+    return {
+      ...citation, url:document.url, workTitle:work.title, sourceType:work.kind,
+      label:`《${work.title}》${document.label}`,
+    };
+  }
+  const participantsBySubject = groupBy(relationships.participations, edge => edge.subjectId);
+  function resolveEvent(event, kind) {
+    const participations = (participantsBySubject.get(event.id) ?? []).map(edge => ({
+      ...edge, person:personIndex.get(edge.personId),
+    }));
+    const references = event.citations.map(resolveCitation);
+    return {
+      ...event, kind, participations, references,
+      sourceType:references[0].sourceType,
+      place:placeIndex.get(event.placeId),
+      period:periodIndex.get(event.periodId),
+      people:participations.map(edge => edge.person),
+      personIds:participations.map(edge => edge.personId),
+      polities:event.polityIds.map(id => polityIndex.get(id)),
+      accounts:event.accounts?.map(account => ({...account, references:account.citations.map(resolveCitation)})) ?? [],
+    };
+  }
+
+  const historicalEvents = events.map(event => resolveEvent(event, 'historical'));
+  const stories = literature.stories.map(story => resolveEvent(story, 'literary'));
+  const records = [...historicalEvents, ...stories].sort((a,b) => a.time.startYear - b.time.startYear);
+  const eventIndex = byId(records);
+  const eventsByPerson = new Map();
+  for (const event of records) {
+    for (const person of event.people) {
+      if (!eventsByPerson.has(person.id)) eventsByPerson.set(person.id, []);
+      eventsByPerson.get(person.id).push(event);
+    }
+  }
+  const parallels = new Map();
+  for (const pair of literature.parallels) {
+    const comparison = {...pair, historical:eventIndex.get(pair.historicalEventId),
+      literary:eventIndex.get(pair.storyId), references:(pair.citations ?? []).map(resolveCitation)};
+    for (const key of [pair.historicalEventId, pair.storyId]) {
+      if (!parallels.has(key)) parallels.set(key, []);
+      parallels.get(key).push(comparison);
+    }
+  }
   return {
-    places, modern, people, periods,
-    events: events.map(event => ({
-      ...event,
-      place: placeIndex.get(event.placeId),
-      people: event.personIds.map(id => personIndex.get(id)),
-      period: periodIndex.get(event.periodId),
+    places, modern, people, periods, polities, historicalEvents, stories, events:records, eventIndex, personIndex, parallels,
+    eventsByPerson,
+    relationships:relationships.relationships.map(edge => ({
+      ...edge, references:edge.citations.map(resolveCitation),
     })),
+    chapters:literature.chapters.map(chapter => ({...chapter, reference:resolveCitation(chapter)})),
+    resolveCitation,
   };
 }
 
 export async function loadCatalog() {
-  const files = {
-    events: 'events/three-kingdoms',
-    places: 'geography/historical-places',
-    modern: 'geography/modern-places',
-    people: 'people/three-kingdoms',
-    periods: 'dynasties/periods',
-  };
-  const entries = await Promise.all(Object.entries(files).map(async ([key, file]) => {
+  const entries = await Promise.all(Object.entries(DATASETS).map(async ([key, file]) => {
     const response = await fetch(new URL(`../../data/${file}.json`, import.meta.url));
-    if (!response.ok) throw new Error(`${file}: HTTP ${response.status}`);
+    if (!response.ok) throw new Error(`${file} HTTP ${response.status}`);
     return [key, await response.json()];
   }));
   return createCatalog(Object.fromEntries(entries));

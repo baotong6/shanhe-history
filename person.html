@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111d1b">
+  <meta name="description" content="千古舆图的人物档案、生平时间轴与活动地点。">
+  <title>人物档案 · 千古舆图 · ChronoAtlas</title>
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="./src/styles.css">
+  <script defer src="./assets/vendor/leaflet/leaflet.js"></script>
+  <script type="module" src="./src/person.js"></script>
+</head>
+<body>
+  <header class="topbar profile-topbar">
+    <a class="brand" href="./" aria-label="千古舆图 · ChronoAtlas">
+      <img src="./assets/mark.svg" width="36" height="36" alt="">
+      <span><strong>千古舆图</strong><small>CHRONOATLAS</small></span>
+    </a>
+    <nav class="top-actions" aria-label="主导航">
+      <a class="nav-button current" href="./"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#compass"></use></svg>探索地图</a>
+    </nav>
+  </header>
+  <main id="profile" class="profile-layout" hidden>
+    <article class="profile-copy">
+      <header class="profile-intro">
+        <p class="eyebrow">人物档案</p>
+        <h1 id="person-name"></h1>
+        <p id="person-aliases" class="profile-muted"></p>
+        <p id="person-bio"></p>
+        <div id="person-sources"></div>
+        <a id="person-atlas" class="nav-button current" href="./">在地图中筛选此人 ↗</a>
+      </header>
+      <section class="detail-section" id="person-timeline" aria-labelledby="life-title">
+        <h2 id="life-title">生平时间轴</h2>
+        <p id="life-range" class="profile-muted"></p>
+        <ol id="person-events" class="life-events"></ol>
+      </section>
+      <section class="detail-section" id="person-relations" aria-labelledby="relation-title" hidden>
+        <h2 id="relation-title">人物关系</h2>
+        <ul id="relations-list"></ul>
+      </section>
+      <section class="detail-section" id="person-literature" aria-labelledby="story-title" hidden>
+        <h2 id="story-title">文学中的人物</h2>
+        <ul id="literature-list"></ul>
+      </section>
+    </article>
+    <section class="profile-geography" aria-labelledby="activity-title">
+      <h2 id="activity-title">活动地点与轨迹</h2>
+      <p id="activity-summary" class="profile-muted"></p>
+      <section class="map-stage profile-map" aria-label="人物活动地图">
+        <div id="map" aria-label="人物活动地点和连线"></div>
+        <div class="map-caption"><span class="map-indicator"></span><span id="map-level">区域概览</span><span class="caption-divider"></span><span id="map-style">现代地形</span></div>
+        <div id="map-notice" role="status" hidden></div>
+        <div class="map-tools" aria-label="地图工具">
+          <div class="tool-group">
+            <button id="zoom-in" class="icon-button" type="button" aria-label="放大" title="放大"><svg class="icon"><use href="./assets/icons.svg#plus"></use></svg></button>
+            <button id="zoom-out" class="icon-button" type="button" aria-label="缩小" title="缩小"><svg class="icon"><use href="./assets/icons.svg#minus"></use></svg></button>
+          </div>
+          <button id="home-map" class="icon-button" type="button" aria-label="返回全部活动地点" title="返回全部活动地点"><svg class="icon"><use href="./assets/icons.svg#target"></use></svg></button>
+          <button id="toggle-layers" class="icon-button" type="button" aria-label="切换底图" aria-controls="layer-picker" aria-expanded="false" title="切换底图"><svg class="icon"><use href="./assets/icons.svg#layers"></use></svg></button>
+          <fieldset id="layer-picker" class="popover" hidden>
+            <legend>底图</legend>
+            <label><input type="radio" name="map-layer" value="auto" checked> 地形与街道</label>
+            <label><input type="radio" name="map-layer" value="relief"> 离线地形</label>
+            <label><input type="radio" name="map-layer" value="streets"> 现代街道</label>
+          </fieldset>
+        </div>
+      </section>
+      <p class="activity-key"><span aria-hidden="true"></span>虚线连接史料可定位、先后可判定的活动地点。沿途路线及停靠地点待考。</p>
+      <section id="activity-selection" class="detail-section" aria-live="polite" hidden>
+        <h3 id="activity-selection-title"></h3>
+        <ul id="activity-links"></ul>
+      </section>
+    </section>
+  </main>
+  <p id="profile-error" class="empty profile-error" role="alert" hidden></p>
+  <noscript>请启用 JavaScript 以浏览人物档案。</noscript>
+</body>
+</html>

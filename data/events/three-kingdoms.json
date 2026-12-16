@@ -1,38 +1,5 @@
 [
   {
-    "id": "peach-oath",
-    "title": "桃园三结义",
-    "summary": "《三国演义》开篇写刘备、关羽、张飞在桃园结义，从此共同投身乱世。",
-    "detail": "《三国演义》开篇写刘备、关羽、张飞在桃园结义，从此共同投身乱世。正史记载三人关系亲密，但没有明确记载桃园结义仪式。",
-    "time": {
-      "startYear": 184,
-      "endYear": 184,
-      "precision": "approximate",
-      "kind": "event"
-    },
-    "periodId": "late-han",
-    "placeId": "zhuojun",
-    "geography": {
-      "precision": "literary",
-      "note": "文学故事；涿州为传统关联区域，桃园确址不明。"
-    },
-    "personIds": [
-      "person-1",
-      "person-2",
-      "person-3"
-    ],
-    "category": "文学故事",
-    "sourceType": "文学演义",
-    "primarySource": "《三国演义》第一回",
-    "references": [
-      {
-        "label": "《三国演义》第一回",
-        "url": "https://zh.wikisource.org/wiki/三國演義/第001回"
-      }
-    ],
-    "reviewStatus": "示例 · 待专题考证"
-  },
-  {
     "id": "liu-bei-zhuo",
     "title": "刘备在乡里聚众",
     "summary": "东汉末年，刘备在乡里招集人众，关羽和张飞随之活动。",
@@ -49,25 +16,22 @@
       "precision": "regional",
       "note": "以现代涿州市区作大致参照。"
     },
-    "personIds": [
-      "person-1",
-      "person-2",
-      "person-3"
-    ],
     "category": "人物活动",
-    "sourceType": "正史",
-    "primarySource": "《三国志》卷32、36",
-    "references": [
+    "reviewStatus": "原典定位",
+    "citations": [
       {
-        "label": "《三国志》卷32、36",
-        "url": "https://zh.wikisource.org/wiki/三國志/卷36"
+        "sourceId": "sgz-36",
+        "locator": "《关羽传》关羽、张飞从先主"
       },
       {
-        "label": "《三国志》卷32《先主传》",
-        "url": "https://zh.wikisource.org/wiki/三國志/卷32"
+        "sourceId": "sgz-32",
+        "locator": "《先主传》先主合徒众"
       }
     ],
-    "reviewStatus": "示例 · 待专题考证"
+    "polityIds": [
+      "han",
+      "liu-bei"
+    ]
   },
   {
     "id": "yellow-turbans",
@@ -86,19 +50,451 @@
       "precision": "regional",
       "note": "巨鹿是张角籍贯所系的历史地名。坐标用于区域索引，黄巾起事分布多地。"
     },
-    "personIds": [
-      "person-13"
-    ],
     "category": "战事",
-    "sourceType": "正史",
-    "primarySource": "《后汉书》卷71《皇甫嵩朱儁列传》",
-    "references": [
+    "reviewStatus": "原典定位",
+    "citations": [
       {
-        "label": "《后汉书》卷71《皇甫嵩朱儁列传》",
-        "url": "https://zh.wikisource.org/wiki/後漢書/卷71"
+        "sourceId": "hhs-71",
+        "locator": "《皇甫嵩朱儁列传》张角兴太平道、三十六方"
       }
     ],
-    "reviewStatus": "示例 · 待专题考证"
+    "polityIds": [
+      "han",
+      "yellow-turbans"
+    ]
+  },
+  {
+    "id": "huangfu-changshe",
+    "title": "皇甫嵩解长社之围",
+    "summary": "波才围困长社，皇甫嵩乘夜与风势解围。",
+    "detail": "朱儁先为波才所败，皇甫嵩退保长社。起火后守军出击，适逢曹操率援军到来，汉军合击波才。",
+    "time": {
+      "startYear": 184,
+      "endYear": 184,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "changshe",
+    "geography": {
+      "precision": "regional",
+      "note": "颍川郡长社县区域，围城位置缺乏可确认的坐标。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "han",
+      "yellow-turbans"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-58",
+        "locator": "中平元年 · 長社"
+      },
+      {
+        "sourceId": "hhs-71",
+        "locator": "《皇甫嵩朱儁列传》黄巾战事段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "huangfu-guangzong",
+    "title": "皇甫嵩攻取广宗",
+    "summary": "张角病死后，皇甫嵩在广宗击败张梁。",
+    "detail": "张梁仍率众抵抗。皇甫嵩先休兵观察，随后在清晨发起攻击，张梁战死。此处广宗以古县大致所在标注。",
+    "time": {
+      "startYear": 184,
+      "endYear": 184,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "guangzong",
+    "geography": {
+      "precision": "regional",
+      "note": "汉代广宗县与今同名县辖境不同，坐标仅指其关联区域。 县治数据库候选与项目区域中心存在明显差异，需复核县治、县域与实际事件地点。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "han",
+      "yellow-turbans"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-58",
+        "locator": "中平元年 · 張角弟梁戰於廣宗"
+      },
+      {
+        "sourceId": "hhs-71",
+        "locator": "《皇甫嵩朱儁列传》黄巾战事段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "zhu-jun-wan",
+    "title": "朱儁攻克宛城",
+    "summary": "东汉军攻下南阳黄巾据守的宛城。",
+    "detail": "南阳黄巾在张曼成之后由赵弘、韩忠等率领。朱儁先后与这些部众交战，攻城记录涉及数次不同战斗。",
+    "time": {
+      "startYear": 184,
+      "endYear": 184,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "wan",
+    "geography": {
+      "precision": "regional",
+      "note": "以汉代南阳郡治区域标示。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "han",
+      "yellow-turbans"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-58",
+        "locator": "中平元年 · 宛"
+      },
+      {
+        "sourceId": "hhs-71",
+        "locator": "《皇甫嵩朱儁列传》黄巾战事段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "liu-yan-yi",
+    "title": "刘焉任益州牧",
+    "summary": "东汉朝廷任刘焉为益州牧。",
+    "detail": "州牧任命强化地方长官统辖。刘焉入益州后处理刺史郤俭遇害所致的局势，后来治于绵竹。地图标示其早期治理中心。",
+    "time": {
+      "startYear": 188,
+      "endYear": 188,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "mianzhu",
+    "geography": {
+      "precision": "regional",
+      "note": "汉代绵竹旧县候选区域，与现代绵竹市中心分列。 县治数据库候选与项目区域中心存在明显差异，需复核县治、县域与实际事件地点。"
+    },
+    "category": "政局",
+    "polityIds": [
+      "han",
+      "liu-yan"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-59",
+        "locator": "中平五年 · 劉焉"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "ling-di-dies",
+    "title": "汉灵帝去世",
+    "summary": "汉灵帝在洛阳去世，刘辩继位。",
+    "detail": "刘辩即位后，何太后临朝，何进与袁隗参预政事。皇位继承使宫廷内外的权力较量公开化。",
+    "time": {
+      "startYear": 189,
+      "endYear": 189,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "luoyang",
+    "geography": {
+      "precision": "regional",
+      "note": "锚点以汉魏洛阳故城区域参照，未将宫殿与城门推定为同一点。"
+    },
+    "category": "人物生平",
+    "polityIds": [
+      "han"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-59",
+        "locator": "中平六年 · 帝崩"
+      },
+      {
+        "sourceId": "hhs-9",
+        "locator": "《孝献帝纪》纪首追述灵帝末年、少帝与献帝相继即位"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "he-jin-killed",
+    "title": "何进在宫中遇害",
+    "summary": "何进与宦官集团冲突，在宫中被杀。",
+    "detail": "何进谋除宦官的消息外泄。何进入宫后，张让等设伏，袁绍、袁术参与随后对宦官的攻击。宫禁内具体点位未标示。",
+    "time": {
+      "startYear": 189,
+      "endYear": 189,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "luoyang",
+    "geography": {
+      "precision": "regional",
+      "note": "锚点以汉魏洛阳故城区域参照，未将宫殿与城门推定为同一点。"
+    },
+    "category": "政局",
+    "polityIds": [
+      "han"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-59",
+        "locator": "中平六年 · 何進"
+      },
+      {
+        "sourceId": "hhs-9",
+        "locator": "《孝献帝纪》纪首追述灵帝末年、少帝与献帝相继即位"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "dong-zhuo-deposition",
+    "title": "董卓废少帝立刘协",
+    "summary": "董卓废黜刘辩，立陈留王刘协。",
+    "detail": "董卓在朝廷召集公卿，推动更立皇帝。刘辩被降为弘农王，刘协即位，是为汉献帝。",
+    "time": {
+      "startYear": 189,
+      "endYear": 189,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "luoyang",
+    "geography": {
+      "precision": "regional",
+      "note": "锚点以汉魏洛阳故城区域参照，未将宫殿与城门推定为同一点。"
+    },
+    "category": "政局",
+    "polityIds": [
+      "han",
+      "dong-zhuo"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-59",
+        "locator": "中平六年 · 弘農王"
+      },
+      {
+        "sourceId": "hhs-9",
+        "locator": "《孝献帝纪》纪首追述灵帝末年、少帝与献帝相继即位"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "guandong-coalition",
+    "title": "关东诸军起兵讨董卓",
+    "summary": "多路州郡军起兵，推袁绍为盟主。",
+    "detail": "各军分驻河内、酸枣、鲁阳等地，号称讨董。酸枣是若干部队的集结地，地图点只对应这一支会合。",
+    "time": {
+      "startYear": 190,
+      "endYear": 190,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "suanzao",
+    "geography": {
+      "precision": "regional",
+      "note": "酸枣旧县关联区域，关东联军其他驻地分布多处。"
+    },
+    "category": "政局",
+    "polityIds": [
+      "han",
+      "dong-zhuo",
+      "guandong"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-59",
+        "locator": "初平元年 · 酸棗"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "cao-cao-xingyang",
+    "title": "曹操在荥阳遭徐荣击败",
+    "summary": "曹操自酸枣一带西进，在荥阳汴水遭遇董卓部将徐荣。",
+    "detail": "曹军战败，曹操受伤；曹洪帮助曹操脱险。坐标用于古荥阳与汴水一带的区域索引。",
+    "time": {
+      "startYear": 190,
+      "endYear": 190,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "xingyang",
+    "geography": {
+      "precision": "regional",
+      "note": "旧荥阳县与汴水故道的区域性参照。 县治数据库候选与项目区域中心存在明显差异，需复核县治、县域与实际事件地点。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "dong-zhuo",
+      "guandong"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-59",
+        "locator": "初平元年 · 滎陽汴水"
+      },
+      {
+        "sourceId": "sgz-1",
+        "locator": "《武帝纪》对应年军事与政局段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "dong-zhuo-capital",
+    "title": "董卓迁都长安",
+    "summary": "董卓迫使汉廷由洛阳迁往长安。",
+    "detail": "献帝与官署西迁，洛阳居民也被驱徙。董卓后来焚毁洛阳的宫室、市里等处，迁都点以汉长安城区域标示。",
+    "time": {
+      "startYear": 190,
+      "endYear": 190,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "changan",
+    "geography": {
+      "precision": "regional",
+      "note": "以汉长安城遗址区为索引，对应汉末的长安。"
+    },
+    "category": "政局",
+    "polityIds": [
+      "han",
+      "dong-zhuo"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-59",
+        "locator": "初平元年 · 雒陽"
+      },
+      {
+        "sourceId": "hhs-9",
+        "locator": "《孝献帝纪》迁长安、东归与还洛阳"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "yuan-shao-jizhou",
+    "title": "袁绍接掌冀州",
+    "summary": "韩馥让出冀州，袁绍取得州政。",
+    "detail": "公孙瓒的军事压力与袁绍一方的游说促使韩馥交出州牧权力。邺是冀州治所索引，坐标以今临漳邺城遗址一带参照。",
+    "time": {
+      "startYear": 191,
+      "endYear": 191,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "ye",
+    "geography": {
+      "precision": "regional",
+      "note": "邺城与冀州统治中心的区域参照，城址南北阶段需分辨。"
+    },
+    "category": "政局",
+    "polityIds": [
+      "yuan-shao",
+      "han"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-60",
+        "locator": "初平二年 · 韓馥"
+      },
+      {
+        "sourceId": "sgz-6",
+        "locator": "《袁绍传》及《袁术传》"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "sunjian-luoyang",
+    "title": "孙坚进入洛阳",
+    "summary": "孙坚击退董卓军的阻击，进入洛阳。",
+    "detail": "在阳人之战后，孙坚所部继续北进，进入洛阳并处理宗庙陵寝相关事务。史籍中关于传国玺的记载另有传承。",
+    "time": {
+      "startYear": 191,
+      "endYear": 191,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "luoyang",
+    "geography": {
+      "precision": "regional",
+      "note": "锚点以汉魏洛阳故城区域参照，未将宫殿与城门推定为同一点。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "dong-zhuo",
+      "guandong"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-60",
+        "locator": "初平二年 · 陽人"
+      },
+      {
+        "sourceId": "sgz-46",
+        "locator": "《孙破虏传》及《孙讨逆传》孙坚、孙策战事"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "sun-jian-yangren",
+    "title": "孙坚在阳人击败胡轸、吕布所部",
+    "summary": "孙坚整军屯阳人，击退胡轸与吕布率领的董卓部队。",
+    "detail": "《资治通鉴》将华雄被斩记在孙坚阳人取胜之后，未记关羽参加本战。阳人聚的具体旧址仍需核对。",
+    "time": {
+      "startYear": 191,
+      "endYear": 191,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "yangren",
+    "geography": {
+      "precision": "regional",
+      "note": "阳人聚的常见关联地区，古代聚落及战场确址待考。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "dong-zhuo",
+      "guandong"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-60",
+        "locator": "初平二年 · 陽人"
+      },
+      {
+        "sourceId": "sgz-46",
+        "locator": "《孙破虏传》及《孙讨逆传》孙坚、孙策战事"
+      }
+    ],
+    "reviewStatus": "原典定位"
   },
   {
     "id": "liu-bei-pingyuan",
@@ -117,21 +513,157 @@
       "precision": "regional",
       "note": "约192年前后；现代县城参照，未定位东汉治所。"
     },
-    "personIds": [
-      "person-1",
-      "person-2",
-      "person-3"
-    ],
     "category": "人物活动",
-    "sourceType": "正史",
-    "primarySource": "《三国志》卷32《先主传》",
-    "references": [
+    "reviewStatus": "原典定位",
+    "citations": [
       {
-        "label": "《三国志》卷32《先主传》",
-        "url": "https://zh.wikisource.org/wiki/三國志/卷32"
+        "sourceId": "sgz-32",
+        "locator": "《先主传》为平原令，后领平原相"
       }
     ],
-    "reviewStatus": "示例 · 待专题考证"
+    "polityIds": [
+      "han",
+      "liu-bei"
+    ]
+  },
+  {
+    "id": "dong-zhuo-killed",
+    "title": "董卓在长安被杀",
+    "summary": "王允与吕布谋诛董卓，董卓在长安宫门附近被杀。",
+    "detail": "李肃奉命守候，董卓入朝时遭袭，吕布奉诏参与行事。事件推动了长安权力重组。",
+    "time": {
+      "startYear": 192,
+      "endYear": 192,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "changan",
+    "geography": {
+      "precision": "regional",
+      "note": "以汉长安城遗址区为索引，对应汉末的长安。"
+    },
+    "category": "政局",
+    "polityIds": [
+      "han",
+      "dong-zhuo"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-60",
+        "locator": "初平三年 · 李肅"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "li-jue-changan",
+    "title": "李傕、郭汜攻陷长安",
+    "summary": "董卓余部返回长安，击破守军并控制朝廷。",
+    "detail": "贾诩建议李傕等集合部众向长安进兵。吕布失守出走，王允随后被杀，献帝仍在长安。",
+    "time": {
+      "startYear": 192,
+      "endYear": 192,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "changan",
+    "geography": {
+      "precision": "regional",
+      "note": "以汉长安城遗址区为索引，对应汉末的长安。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "han",
+      "dong-zhuo"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-60",
+        "locator": "初平三年 · 賈詡"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "cao-cao-qingzhou",
+    "title": "曹操受降青州黄巾",
+    "summary": "曹操与进入兖州的青州黄巾交战，随后受降其众。",
+    "detail": "鲍信在交战中死去；曹操继续追击并收编部分降众，号青州兵。地图以寿张交战地区为索引，受降过程跨多个地点。",
+    "time": {
+      "startYear": 192,
+      "endYear": 192,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "shouzhang",
+    "geography": {
+      "precision": "regional",
+      "note": "汉末寿张治所及战线待核，此处为黄河下游相关区域。 县治数据库候选与项目区域中心存在明显差异，需复核县治、县域与实际事件地点。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "cao-cao",
+      "yellow-turbans"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-60",
+        "locator": "初平三年 · 壽張"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "cao-cao-xuzhou",
+    "title": "曹操首次攻陶谦",
+    "summary": "曹操攻入徐州，与陶谦军交战。",
+    "detail": "此次攻势扩及彭城等处，史书记录战事造成严重的人员伤亡。此条采用州域索引，相关记载对屠杀范围与时间的编排有别。",
+    "time": {
+      "startYear": 193,
+      "endYear": 193,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "xuzhou",
+    "geography": {
+      "precision": "regional",
+      "note": "区域索引待专题考证"
+    },
+    "category": "战事",
+    "polityIds": [
+      "cao-cao",
+      "tao-qian"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-60",
+        "locator": "初平四年 · 陶謙"
+      }
+    ],
+    "reviewStatus": "史料存异",
+    "accounts": [
+      {
+        "description": "通鉴在初平四年记曹操举兵攻陶谦及平民死伤。《武帝纪》及裴注把曹嵩遇害和两次进攻分段叙述，裴注所引《世语》《吴书》对父亲遇害经过和责任有不同说法。",
+        "citations": [
+          {
+            "sourceId": "zt-60",
+            "locator": "初平四年，曹操攻陶谦、彭城等地"
+          },
+          {
+            "sourceId": "sgz-1",
+            "locator": "《武帝纪》初平四年及兴平元年"
+          },
+          {
+            "sourceId": "pei-1",
+            "locator": "《武帝纪》兴平元年下注引《世语》《吴书》"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "liu-bei-xuzhou",
@@ -150,25 +682,152 @@
       "precision": "regional",
       "note": "徐州为历史行政区域，此处采用现代徐州市作区域参照，非当时州治精确位置。"
     },
-    "personIds": [
-      "person-1",
-      "person-4",
-      "person-5"
-    ],
     "category": "政局",
-    "sourceType": "正史",
-    "primarySource": "《三国志》卷32《先主传》",
-    "references": [
+    "reviewStatus": "原典定位",
+    "citations": [
       {
-        "label": "《三国志》卷32《先主传》",
-        "url": "https://zh.wikisource.org/wiki/三國志/卷32"
+        "sourceId": "sgz-32",
+        "locator": "《先主传》陶谦病笃、先主领徐州"
       }
     ],
-    "reviewStatus": "示例 · 待专题考证"
+    "polityIds": [
+      "han",
+      "liu-bei",
+      "tao-qian"
+    ]
+  },
+  {
+    "id": "lu-bu-puyang",
+    "title": "曹操与吕布争濮阳",
+    "summary": "张邈等迎吕布入兖州，曹操回军争夺濮阳。",
+    "detail": "曹操自徐州撤回，与吕布在濮阳一带交战。双方相持之后因饥荒等原因各自退兵，兖州争夺仍继续。",
+    "time": {
+      "startYear": 194,
+      "endYear": 194,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "puyang",
+    "geography": {
+      "precision": "regional",
+      "note": "古东郡治濮阳与现代城区范围不同。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "cao-cao",
+      "lu-bu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-61",
+        "locator": "興平元年 · 張邈"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "ma-teng-changan",
+    "title": "马腾、韩遂进兵长安近郊",
+    "summary": "马腾与李傕一方决裂，韩遂与马腾联合进攻。",
+    "detail": "争夺发生于长安及其近郊，李傕一方击退马腾等。长安锚点索引本次军事行动所围绕的地区。",
+    "time": {
+      "startYear": 194,
+      "endYear": 194,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "changan",
+    "geography": {
+      "precision": "regional",
+      "note": "以汉长安城遗址区为索引，对应汉末的长安。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "han",
+      "dong-zhuo",
+      "ma-han"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-61",
+        "locator": "興平元年 · 馬騰"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "xian-di-eastward",
+    "title": "汉献帝离开长安",
+    "summary": "李傕、郭汜交攻后，汉献帝开始东归。",
+    "detail": "朝廷在战乱中先后移动，杨奉、董承等护送。出发地点与下一个驻节地点分别收录，地图仅标示离开长安这一环节。",
+    "time": {
+      "startYear": 195,
+      "endYear": 195,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "changan",
+    "geography": {
+      "precision": "regional",
+      "note": "以汉长安城遗址区为索引，对应汉末的长安。"
+    },
+    "category": "政局",
+    "polityIds": [
+      "han",
+      "dong-zhuo"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-61",
+        "locator": "興平二年 · 悔令車駕東"
+      },
+      {
+        "sourceId": "hhs-9",
+        "locator": "《孝献帝纪》迁长安、东归与还洛阳"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "sunce-qu-a",
+    "title": "孙策击走刘繇",
+    "summary": "孙策渡江进攻刘繇所部并推进至曲阿。",
+    "detail": "孙策从江北渡江，攻占据点后击败刘繇。曲阿为此次攻势所指的核心地区，现代地图用丹阳一带参照。",
+    "time": {
+      "startYear": 195,
+      "endYear": 195,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "qua",
+    "geography": {
+      "precision": "regional",
+      "note": "汉末曲阿县域参照。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "sun-ce",
+      "liu-yao"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-61",
+        "locator": "興平二年 · 孫策"
+      },
+      {
+        "sourceId": "sgz-46",
+        "locator": "《孙破虏传》及《孙讨逆传》孙坚、孙策战事"
+      }
+    ],
+    "reviewStatus": "原典定位"
   },
   {
     "id": "han-court-in-xu",
-    "title": "东汉朝廷迁许",
+    "title": "东汉朝廷驻许",
     "summary": "曹操迎汉献帝至许县，东汉朝廷此后以许为都。",
     "detail": "建安元年，曹操迎接辗转回到洛阳的汉献帝，随后迁都许县。许是当时东汉的都城，直至建安末年曹丕代汉。",
     "time": {
@@ -183,24 +842,134 @@
       "precision": "regional",
       "note": "坐标指向许昌市建安区一带，用于索引汉魏许都；宫城范围待专题考证。"
     },
-    "personIds": [
-      "person-6",
-      "liu-xie"
-    ],
     "category": "政局",
-    "sourceType": "正史",
-    "primarySource": "《后汉书》卷9《孝献帝纪》；《三国志》卷1《武帝纪》",
-    "references": [
+    "reviewStatus": "原典定位",
+    "citations": [
       {
-        "label": "《后汉书》卷9《孝献帝纪》",
-        "url": "https://zh.wikisource.org/wiki/後漢書/卷9"
+        "sourceId": "hhs-9",
+        "locator": "《孝献帝纪》建安元年车驾迁许"
       },
       {
-        "label": "《三国志》卷1《武帝纪》",
-        "url": "https://zh.wikisource.org/wiki/三國志/卷01"
+        "sourceId": "sgz-1",
+        "locator": "《武帝纪》建安元年，奉天子都许"
       }
     ],
-    "reviewStatus": "示例 · 待专题考证"
+    "polityIds": [
+      "han",
+      "cao-cao"
+    ]
+  },
+  {
+    "id": "xian-di-luoyang",
+    "title": "汉献帝返回洛阳",
+    "summary": "东归途中的献帝返回残破的洛阳。",
+    "detail": "献帝在安邑等地停留后到洛阳，朝廷官署与物资供应困难。此事发生在后来曹操迎帝迁许之前。",
+    "time": {
+      "startYear": 196,
+      "endYear": 196,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "luoyang",
+    "geography": {
+      "precision": "regional",
+      "note": "锚点以汉魏洛阳故城区域参照，未将宫殿与城门推定为同一点。"
+    },
+    "category": "政局",
+    "polityIds": [
+      "han"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-62",
+        "locator": "建安元年 · 車駕至雒陽"
+      },
+      {
+        "sourceId": "hhs-9",
+        "locator": "《孝献帝纪》迁长安、东归与还洛阳"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "yuan-shu-claim",
+    "title": "袁术在寿春称帝",
+    "summary": "袁术在淮南自立，通鉴记其自称仲家。",
+    "detail": "袁术自称帝并设置官属，与汉廷所主张的政治秩序对立。寿春用于标识其政权中心。",
+    "time": {
+      "startYear": 197,
+      "endYear": 197,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "shouchun",
+    "geography": {
+      "precision": "regional",
+      "note": "以寿春古城区域为索引，未区分各时期城界。"
+    },
+    "category": "政局",
+    "polityIds": [
+      "yuan-shu",
+      "han"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-62",
+        "locator": "建安二年 · 袁術稱帝於壽春"
+      },
+      {
+        "sourceId": "sgz-6",
+        "locator": "《袁绍传》及《袁术传》"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "zhang-xiu-wan",
+    "title": "张绣在宛反击曹操",
+    "summary": "张绣降而复叛，曹操在宛遭袭。",
+    "detail": "曹操撤出时负伤，曹昂和典韦在这一战程中死亡。有关曹操与张绣决裂的原因，正史正文及注引材料可分别考察。",
+    "time": {
+      "startYear": 197,
+      "endYear": 197,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "wan",
+    "geography": {
+      "precision": "regional",
+      "note": "以汉代南阳郡治区域标示。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "cao-cao",
+      "zhang-xiu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-62",
+        "locator": "建安二年 · 張繡"
+      }
+    ],
+    "reviewStatus": "史料存异",
+    "accounts": [
+      {
+        "description": "《武帝纪》正文记张绣降而复反，未详其动机。《资治通鉴》还叙述曹操纳张济之妻及赠金给胡车儿，联系到张绣的怨恨与疑惧。",
+        "citations": [
+          {
+            "sourceId": "zt-62",
+            "locator": "建安二年正月，张绣复反"
+          },
+          {
+            "sourceId": "sgz-1",
+            "locator": "《武帝纪》建安二年，張繡降，旣而悔之，復反"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "battle-xiapi",
@@ -219,21 +988,489 @@
       "precision": "regional",
       "note": "古邳附近区域参照，非战场边界。"
     },
-    "personIds": [
-      "person-6",
-      "person-1",
-      "person-7"
-    ],
     "category": "战事",
-    "sourceType": "正史",
-    "primarySource": "《三国志》卷32《先主传》",
-    "references": [
+    "reviewStatus": "原典定位",
+    "citations": [
       {
-        "label": "《三国志》卷32《先主传》",
-        "url": "https://zh.wikisource.org/wiki/三國志/卷32"
+        "sourceId": "sgz-32",
+        "locator": "《先主传》先主与曹公围吕布于下邳"
       }
     ],
-    "reviewStatus": "示例 · 待专题考证"
+    "polityIds": [
+      "cao-cao",
+      "liu-bei",
+      "lu-bu"
+    ]
+  },
+  {
+    "id": "sunce-wancheng",
+    "title": "孙策击破祖郎",
+    "summary": "孙策在丹阳郡继续扩张，祖郎被俘。",
+    "detail": "孙策进攻丹阳郡陵阳一带的祖郎所部，接纳其投降。陵阳旧县的具体范围待核。",
+    "time": {
+      "startYear": 198,
+      "endYear": 198,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "jingxian",
+    "geography": {
+      "precision": "regional",
+      "note": "为汉代陵阳县区域候选，现代行政界与县域不同。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "sun-ce",
+      "liu-yao"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-62",
+        "locator": "建安三年 · 祖郎"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "yuan-shao-yijing",
+    "title": "袁绍攻破易京",
+    "summary": "袁绍攻破易京，公孙瓒败亡。",
+    "detail": "公孙瓒退守易京，军粮、援兵和外围据点渐失。易京失守后，袁绍取得河北更广范围的控制。",
+    "time": {
+      "startYear": 199,
+      "endYear": 199,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "yijing",
+    "geography": {
+      "precision": "regional",
+      "note": "公孙瓒堡垒群位置以关联区域展示。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "yuan-shao",
+      "gongsun-zan"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-63",
+        "locator": "建安四年 · 京中"
+      },
+      {
+        "sourceId": "sgz-6",
+        "locator": "《袁绍传》及《袁术传》"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "yuan-shu-dies",
+    "title": "袁术在江亭一带去世",
+    "summary": "袁术北走受阻，退至江亭病死。",
+    "detail": "袁术原拟投奔袁绍；刘备等受命拦截，其北上未成。江亭的精确位置待考，地图仅标示寿春周边地区。",
+    "time": {
+      "startYear": 199,
+      "endYear": 199,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "jiangting",
+    "geography": {
+      "precision": "unknown",
+      "note": "文献所载袁术临终处，当前缺可靠点位。"
+    },
+    "category": "人物生平",
+    "polityIds": [
+      "yuan-shu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-63",
+        "locator": "建安四年 · 袁術"
+      },
+      {
+        "sourceId": "sgz-6",
+        "locator": "《袁绍传》及《袁术传》"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "sunce-lujiang",
+    "title": "孙策攻取皖城",
+    "summary": "刘勋离开皖城时，孙策趁机攻取其据点。",
+    "detail": "孙策利用刘勋出兵的时机转攻皖城，随后接收部分俘获人口。古皖城位置以今潜山一带参照。",
+    "time": {
+      "startYear": 199,
+      "endYear": 199,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "wancheng",
+    "geography": {
+      "precision": "regional",
+      "note": "古皖县治所参照，城址范围与现代县界不同。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "sun-ce",
+      "liu-xun"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-63",
+        "locator": "建安四年 · 劉勳"
+      },
+      {
+        "sourceId": "sgz-46",
+        "locator": "《孙破虏传》及《孙讨逆传》孙坚、孙策战事"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "dong-cheng-plot",
+    "title": "董承谋曹操事败",
+    "summary": "许都发生董承等谋除曹操案。",
+    "detail": "董承、王服、种辑等被诛。史籍对于谋划涉及的参与者及宫廷背景有不同叙述，本条聚焦案件告发与处置。",
+    "time": {
+      "startYear": 200,
+      "endYear": 200,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "xu",
+    "geography": {
+      "precision": "regional",
+      "note": "区域索引待专题考证"
+    },
+    "category": "政局",
+    "polityIds": [
+      "han",
+      "cao-cao"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-63",
+        "locator": "建安五年 · 董承"
+      }
+    ],
+    "reviewStatus": "史料存异",
+    "accounts": [
+      {
+        "description": "《先主传》说董承自称受献帝密诏，裴注在董承称谓下注明与皇室的亲属关系。《后汉书·孝献帝纪》记谋诛曹操及案发处死。条目保留这一差别。",
+        "citations": [
+          {
+            "sourceId": "sgz-32",
+            "locator": "《先主传》辭受帝衣帶中密詔"
+          },
+          {
+            "sourceId": "hhs-9",
+            "locator": "《孝献帝纪》建安五年正月"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "guan-yu-boma",
+    "title": "关羽在白马斩颜良",
+    "summary": "曹操救援白马，关羽突击袁绍军并斩颜良。",
+    "detail": "荀攸建议先在延津作声势，以分散袁绍注意，再率部迅速进至白马解围。条目索引白马之战，独立于其后官渡相持。",
+    "time": {
+      "startYear": 200,
+      "endYear": 200,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "boma",
+    "geography": {
+      "precision": "regional",
+      "note": "黄河故道和白马津范围改变，坐标为古县及河渡候选区域。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "cao-cao",
+      "yuan-shao"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-63",
+        "locator": "建安五年 · 白馬"
+      },
+      {
+        "sourceId": "sgz-36",
+        "locator": "《关羽传》《张飞传》《黄忠传》对应人物段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "cao-cao-guandu",
+    "title": "曹操在官渡击败袁绍",
+    "summary": "曹操与袁绍在官渡相持，曹军最终击破袁绍主力。",
+    "detail": "袁绍的主要储粮点乌巢受袭后，前线攻守形势改变。张郃等降曹，袁绍撤回河北。锚点以官渡区域为索引。",
+    "time": {
+      "startYear": 200,
+      "endYear": 200,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "guandu",
+    "geography": {
+      "precision": "regional",
+      "note": "以官渡古战场相关区域为索引，前线与乌巢分别为不同地点。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "cao-cao",
+      "yuan-shao"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-63",
+        "locator": "建安五年 · 官渡"
+      },
+      {
+        "sourceId": "sgz-1",
+        "locator": "《武帝纪》对应年军事与政局段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "sun-ce-dies",
+    "title": "孙策遇刺后去世",
+    "summary": "孙策遭许贡故吏袭击，受伤后去世，孙权接掌其部。",
+    "detail": "通鉴将遭袭背景记在丹徒候运粮时。孙策受伤后处置后事，孙权在张昭、周瑜等的支持下承继政务与军队。锚点为丹徒旧县区域参照。",
+    "time": {
+      "startYear": 200,
+      "endYear": 200,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "dantu",
+    "geography": {
+      "precision": "regional",
+      "note": "丹徒旧县区域，未精确定位孙策遭袭的具体地点。"
+    },
+    "category": "人物生平",
+    "polityIds": [
+      "sun-ce",
+      "wu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-63",
+        "locator": "建安五年 · 許貢"
+      },
+      {
+        "sourceId": "sgz-46",
+        "locator": "《孙破虏传》及《孙讨逆传》孙坚、孙策战事"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "liu-bei-xinye",
+    "title": "刘备依刘表驻新野",
+    "summary": "刘备由汝南退入荆州，刘表使其屯驻新野。",
+    "detail": "曹操进兵汝南后，刘备投向刘表。刘表提供兵员并令其驻防新野，形成荆州北部戒备的一环。",
+    "time": {
+      "startYear": 201,
+      "endYear": 201,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "xinye",
+    "geography": {
+      "precision": "regional",
+      "note": "古新野县区域参照。"
+    },
+    "category": "人物活动",
+    "polityIds": [
+      "liu-bei",
+      "liu-biao",
+      "cao-cao"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-64",
+        "locator": "建安六年 · 劉表"
+      },
+      {
+        "sourceId": "sgz-32",
+        "locator": "《先主传》荆州、新野、入蜀与永安诸段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "yuan-shao-dies",
+    "title": "袁绍病亡",
+    "summary": "袁绍死后，其子袁谭、袁尚一方争夺继承权。",
+    "detail": "袁绍生前未能平息继承分歧，审配等拥立袁尚。邺是其统治中心的区域索引。",
+    "time": {
+      "startYear": 202,
+      "endYear": 202,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "ye",
+    "geography": {
+      "precision": "regional",
+      "note": "邺城与冀州统治中心的区域参照，城址南北阶段需分辨。"
+    },
+    "category": "人物生平",
+    "polityIds": [
+      "yuan-shao"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-64",
+        "locator": "建安七年 · 袁紹自軍敗慚憤"
+      },
+      {
+        "sourceId": "sgz-6",
+        "locator": "《袁绍传》及《袁术传》"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "cao-cao-liyang",
+    "title": "曹操进攻黎阳袁氏军",
+    "summary": "曹操在黎阳继续进攻袁谭、袁尚。",
+    "detail": "曹、袁两军在黄河以北相持。袁氏兄弟退而守邺后，曹操转变部署，其后兄弟公开决裂。",
+    "time": {
+      "startYear": 203,
+      "endYear": 203,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "liyang",
+    "geography": {
+      "precision": "regional",
+      "note": "汉代黎阳处黄河以北，地貌与河道今昔不同。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "cao-cao",
+      "yuan-shao"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-64",
+        "locator": "建安八年 · 黎陽"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "cao-cao-ye",
+    "title": "曹操攻克邺城",
+    "summary": "曹操围邺，袁尚援救失败，城内守军最终溃败。",
+    "detail": "审配守邺，城陷后被杀。曹操控制邺城及冀州重要资源，使此地后来成为曹氏政权的核心之一。",
+    "time": {
+      "startYear": 204,
+      "endYear": 204,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "ye",
+    "geography": {
+      "precision": "regional",
+      "note": "邺城与冀州统治中心的区域参照，城址南北阶段需分辨。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "cao-cao",
+      "yuan-shao"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-64",
+        "locator": "建安九年 · 鄴"
+      },
+      {
+        "sourceId": "sgz-1",
+        "locator": "《武帝纪》对应年军事与政局段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "yuan-tan-nanpi",
+    "title": "曹操破南皮，袁谭败亡",
+    "summary": "曹操在南皮击败袁谭。",
+    "detail": "曹操与袁谭先前因对付袁尚而暂时联合，随后再度交战。南皮失守后，袁谭被杀。",
+    "time": {
+      "startYear": 205,
+      "endYear": 205,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "nanpi",
+    "geography": {
+      "precision": "regional",
+      "note": "古南皮县范围参照，未确定交战地块。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "cao-cao",
+      "yuan-shao"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-64",
+        "locator": "建安十年 · 南皮"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "cao-cao-huguan",
+    "title": "曹操攻陷壶关",
+    "summary": "高干据壶关抵抗，曹军围攻后取得该地。",
+    "detail": "高干此前降曹，后起兵反叛。壶关失守后，高干逃走，最终被杀。地图指向上党古壶关地区。",
+    "time": {
+      "startYear": 206,
+      "endYear": 206,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "huguan",
+    "geography": {
+      "precision": "regional",
+      "note": "上党汉代壶关相关区域，古今县治有迁移。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "cao-cao",
+      "yuan-shao"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-65",
+        "locator": "建安十一年 · 壺關"
+      }
+    ],
+    "reviewStatus": "原典定位"
   },
   {
     "id": "liu-bei-visits-zhuge",
@@ -252,58 +1489,101 @@
       "precision": "regional",
       "note": "传统隆中关联地点，具体故居及历史地理问题仍有争论。"
     },
-    "personIds": [
-      "person-1",
-      "person-8"
-    ],
     "category": "人物活动",
-    "sourceType": "正史",
-    "primarySource": "《三国志》卷35《诸葛亮传》",
-    "references": [
+    "reviewStatus": "史料存异",
+    "citations": [
       {
-        "label": "《三国志》卷35《诸葛亮传》",
-        "url": "https://zh.wikisource.org/wiki/三國志/卷35"
+        "sourceId": "sgz-35",
+        "locator": "《诸葛亮传》徐庶荐亮、凡三往乃见"
       }
     ],
-    "reviewStatus": "示例 · 待专题考证"
+    "polityIds": [
+      "liu-bei"
+    ],
+    "accounts": [
+      {
+        "description": "陈寿正文记刘备往访三次。《魏略》及《九州春秋》所传叙事由诸葛亮先往访刘备。裴松之以《出师表》的自述评议后说。",
+        "citations": [
+          {
+            "sourceId": "sgz-35",
+            "locator": "《诸葛亮传》凡三往乃见"
+          },
+          {
+            "sourceId": "pei-35",
+            "locator": "《诸葛亮传》注引《魏略》《九州春秋》及裴松之案"
+          }
+        ]
+      }
+    ]
   },
   {
-    "id": "three-visits",
-    "title": "三顾茅庐",
-    "summary": "小说将刘备三次访问诸葛亮的经历展开为富有戏剧性的故事，借冬雪、访贤和等待突出刘备求贤的诚意。",
-    "detail": "小说将刘备三次访问诸葛亮的经历展开为富有戏剧性的故事，借冬雪、访贤和等待突出刘备求贤的诚意。小说情节不应与史实细节等同。",
+    "id": "cao-cao-bailang",
+    "title": "曹操在白狼山击破乌桓",
+    "summary": "曹军北征，在白狼山一带与乌桓军相遇并获胜。",
+    "detail": "田畴为曹军向导，张辽参与突击，蹋顿败死。袁尚、袁熙退往辽东。白狼山具体对应有争议，此处仅标辽西范围。",
     "time": {
       "startYear": 207,
       "endYear": 207,
-      "precision": "approximate",
+      "precision": "exact",
       "kind": "event"
     },
     "periodId": "late-han",
-    "placeId": "longzhong",
+    "placeId": "bailang",
     "geography": {
-      "precision": "literary",
-      "note": "小说关联区域；坐标为示意。"
+      "precision": "regional",
+      "note": "据柳城、白狼山作战叙事作辽西区域索引，山址有不同说法。"
     },
-    "personIds": [
-      "person-1",
-      "person-8",
-      "person-2",
-      "person-3"
+    "category": "战事",
+    "polityIds": [
+      "cao-cao",
+      "wuhuan",
+      "yuan-shao"
     ],
-    "category": "文学故事",
-    "sourceType": "文学演义",
-    "primarySource": "《三国演义》第37—38回",
-    "references": [
+    "citations": [
       {
-        "label": "《三国演义》第37—38回",
-        "url": "https://zh.wikisource.org/wiki/三國演義/第037回"
+        "sourceId": "zt-65",
+        "locator": "建安十二年 · 白狼山"
       },
       {
-        "label": "《三国演义》第38回",
-        "url": "https://zh.wikisource.org/wiki/三國演義/第038回"
+        "sourceId": "sgz-1",
+        "locator": "《武帝纪》对应年军事与政局段"
       }
     ],
-    "reviewStatus": "示例 · 待专题考证"
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "gongsun-kang-yuan",
+    "title": "公孙康杀袁尚、袁熙",
+    "summary": "袁尚、袁熙投奔辽东，公孙康将二人杀死。",
+    "detail": "公孙康掌握辽东，担忧袁氏兄弟到来后夺其地。他将二人首级送给曹操。地图取辽东郡治襄平一带为索引。",
+    "time": {
+      "startYear": 207,
+      "endYear": 207,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "xiangping",
+    "geography": {
+      "precision": "regional",
+      "note": "以汉魏辽东郡治范围示意。"
+    },
+    "category": "政局",
+    "polityIds": [
+      "gongsun",
+      "yuan-shao"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-65",
+        "locator": "建安十二年 · 公孫康"
+      },
+      {
+        "sourceId": "sgz-6",
+        "locator": "《袁绍传》及《袁术传》"
+      }
+    ],
+    "reviewStatus": "原典定位"
   },
   {
     "id": "battle-changban",
@@ -322,58 +1602,22 @@
       "precision": "regional",
       "note": "当阳区域参照，非战场确址。"
     },
-    "personIds": [
-      "person-1",
-      "person-9",
-      "person-3"
-    ],
     "category": "战事",
-    "sourceType": "正史",
-    "primarySource": "《三国志》卷32、36",
-    "references": [
+    "reviewStatus": "原典定位",
+    "citations": [
       {
-        "label": "《三国志》卷32、36",
-        "url": "https://zh.wikisource.org/wiki/三國志/卷32"
+        "sourceId": "sgz-32",
+        "locator": "《先主传》追及于当阳之长坂"
       },
       {
-        "label": "《三国志》卷36",
-        "url": "https://zh.wikisource.org/wiki/三國志/卷36"
+        "sourceId": "sgz-36",
+        "locator": "《赵云传》保护甘夫人及后主"
       }
     ],
-    "reviewStatus": "示例 · 待专题考证"
-  },
-  {
-    "id": "borrow-arrows",
-    "title": "草船借箭",
-    "summary": "小说描写诸葛亮借助江上大雾，用草船获得大量箭矢。",
-    "detail": "小说描写诸葛亮借助江上大雾，用草船获得大量箭矢。这是文学名场面；不能据此认定诸葛亮在这一地点实施过同样事件。",
-    "time": {
-      "startYear": 208,
-      "endYear": 208,
-      "precision": "approximate",
-      "kind": "event"
-    },
-    "periodId": "late-han",
-    "placeId": "red-cliffs",
-    "geography": {
-      "precision": "literary",
-      "note": "仅为赤壁故事的区域性地图索引。"
-    },
-    "personIds": [
-      "person-8",
-      "person-10",
-      "person-11"
-    ],
-    "category": "文学故事",
-    "sourceType": "文学演义",
-    "primarySource": "《三国演义》第46回",
-    "references": [
-      {
-        "label": "《三国演义》第46回",
-        "url": "https://zh.wikisource.org/wiki/三國演義/第046回"
-      }
-    ],
-    "reviewStatus": "示例 · 待专题考证"
+    "polityIds": [
+      "cao-cao",
+      "liu-bei"
+    ]
   },
   {
     "id": "battle-red-cliffs",
@@ -392,26 +1636,854 @@
       "precision": "regional",
       "note": "传统赤壁战场关联区域，古战场具体范围存在争议。"
     },
-    "personIds": [
-      "person-1",
-      "person-12",
-      "person-10",
-      "person-6"
-    ],
     "category": "战事",
-    "sourceType": "正史",
-    "primarySource": "《三国志》卷47《吴主传》、卷54《周瑜传》",
-    "references": [
+    "reviewStatus": "史料存异",
+    "citations": [
       {
-        "label": "《三国志》卷47《吴主传》",
-        "url": "https://zh.wikisource.org/wiki/三國志/卷47"
+        "sourceId": "sgz-47",
+        "locator": "《吴主传》建安十三年，遇于赤壁"
       },
       {
-        "label": "《三国志》卷54《周瑜传》",
-        "url": "https://zh.wikisource.org/wiki/三國志/卷54"
+        "sourceId": "sgz-54",
+        "locator": "《周瑜传》赤壁相遇与黄盖火攻"
       }
     ],
-    "reviewStatus": "示例 · 待专题考证"
+    "polityIds": [
+      "cao-cao",
+      "liu-bei",
+      "wu"
+    ],
+    "accounts": [
+      {
+        "description": "《周瑜传》写黄盖诈降火攻并导致曹军败退。裴注引《江表传》保存曹操致孙权书的另一说法，曹操自称因疫病自行烧船退兵。",
+        "citations": [
+          {
+            "sourceId": "sgz-54",
+            "locator": "《周瑜传》黄盖火攻"
+          },
+          {
+            "sourceId": "pei-54",
+            "locator": "注引《江表传》曹公與權書曰孤燒船自退"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cao-cao-prime-minister",
+    "title": "曹操任汉丞相",
+    "summary": "汉廷改置丞相和御史大夫，曹操出任丞相。",
+    "detail": "建安十三年，朝廷改置丞相与御史大夫。曹操由此前的司空进入新设丞相职位，许都为制度变更的朝廷所在地索引。",
+    "time": {
+      "startYear": 208,
+      "endYear": 208,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "xu",
+    "geography": {
+      "precision": "regional",
+      "note": "区域索引待专题考证"
+    },
+    "category": "政局",
+    "polityIds": [
+      "han",
+      "cao-cao"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-65",
+        "locator": "建安十三年 · 曹操"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "liu-cong-surrenders",
+    "title": "刘琮向曹操投降",
+    "summary": "刘表死后，继掌荆州的刘琮向南下的曹操投降。",
+    "detail": "曹军逼近之际，荆州部分官员劝刘琮归降，刘备则另行南走。襄阳是荆州政权核心区域的索引。",
+    "time": {
+      "startYear": 208,
+      "endYear": 208,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "xiangyang",
+    "geography": {
+      "precision": "regional",
+      "note": "汉水南岸古城区域，与樊城分列。"
+    },
+    "category": "政局",
+    "polityIds": [
+      "liu-biao",
+      "cao-cao"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-65",
+        "locator": "建安十三年 · 劉表"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "zhou-yu-jiangling",
+    "title": "周瑜取江陵",
+    "summary": "周瑜等持续争夺南郡，曹仁最终退离江陵。",
+    "detail": "赤壁战后，孙权所部与曹军争夺南郡据点。周瑜受伤仍参与军务，曹仁撤退后，周瑜领南郡太守。坐标标示江陵旧城区域。",
+    "time": {
+      "startYear": 209,
+      "endYear": 209,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "jiangling",
+    "geography": {
+      "precision": "regional",
+      "note": "历史江陵为南郡治所，此锚点不等同于今江陵县县治。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "wu",
+      "cao-cao"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-66",
+        "locator": "建安十四年 · 周瑜"
+      },
+      {
+        "sourceId": "sgz-54",
+        "locator": "《周瑜传》《鲁肃传》《吕蒙传》对应人物段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "zhou-yu-dies",
+    "title": "周瑜病逝于巴丘",
+    "summary": "周瑜为新的军事行动返回江陵途中，病逝于巴丘。",
+    "detail": "孙权原已听取周瑜关于西进的计划，周瑜去世后，鲁肃承担其部分军务。此处巴丘采用今岳阳一带作候选区域。",
+    "time": {
+      "startYear": 210,
+      "endYear": 210,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "baqiu",
+    "geography": {
+      "precision": "regional",
+      "note": "周瑜传所记巴丘的关联区域，需与江南其他巴丘地名区分。"
+    },
+    "category": "人物生平",
+    "polityIds": [
+      "wu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-66",
+        "locator": "建安十五年 · 周瑜"
+      },
+      {
+        "sourceId": "sgz-54",
+        "locator": "《周瑜传》《鲁肃传》《吕蒙传》对应人物段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "cao-cao-tongguan",
+    "title": "曹操击破马超、韩遂",
+    "summary": "曹军与关中部众在潼关及渭水附近交战。",
+    "detail": "双方相持期间，曹操采纳贾诩的离间建议，再以兵力击破马超、韩遂等。潼关只是该战程的一个重要节点。",
+    "time": {
+      "startYear": 211,
+      "endYear": 211,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "tongguan",
+    "geography": {
+      "precision": "regional",
+      "note": "使用河谷与关隘一带为索引，历代关门位置变动。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "cao-cao",
+      "ma-han"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-66",
+        "locator": "建安十六年 · 潼關"
+      },
+      {
+        "sourceId": "sgz-1",
+        "locator": "《武帝纪》对应年军事与政局段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "liu-bei-enter-yi",
+    "title": "刘备入益州会刘璋",
+    "summary": "刘璋邀请刘备入益州协助对付张鲁，双方在涪县会面。",
+    "detail": "法正、张松参与促成此行。刘备随后驻于葭萌，刘璋回成都。涪县参照今绵阳一带。",
+    "time": {
+      "startYear": 211,
+      "endYear": 211,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "fu-county",
+    "geography": {
+      "precision": "regional",
+      "note": "汉代涪县区域参照，未定位会面地点。"
+    },
+    "category": "政局",
+    "polityIds": [
+      "liu-bei",
+      "liu-zhang"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-66",
+        "locator": "建安十六年 · 劉璋"
+      },
+      {
+        "sourceId": "sgz-32",
+        "locator": "《先主传》荆州、新野、入蜀与永安诸段"
+      },
+      {
+        "sourceId": "sgz-37",
+        "locator": "《庞统传》《法正传》入蜀与围雒段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "liu-bei-break-liuzhang",
+    "title": "刘备与刘璋决裂",
+    "summary": "张松密谋泄露后，刘备在葭萌一带转而攻向刘璋。",
+    "detail": "刘璋诛张松并断绝往来，刘备处置杨怀、高沛，进据关隘后向蜀中推进。锚点用于起兵一环的区域索引。",
+    "time": {
+      "startYear": 212,
+      "endYear": 212,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "jiameng",
+    "geography": {
+      "precision": "regional",
+      "note": "沿嘉陵江的古葭萌县区域参照。"
+    },
+    "category": "政局",
+    "polityIds": [
+      "liu-bei",
+      "liu-zhang"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-66",
+        "locator": "建安十七年 · 張松"
+      },
+      {
+        "sourceId": "sgz-32",
+        "locator": "《先主传》荆州、新野、入蜀与永安诸段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "cao-cao-duke-wei",
+    "title": "曹操受封魏公",
+    "summary": "汉廷封曹操为魏公，并赐九锡。",
+    "detail": "魏国以邺为中心，设立国官。此条地图点用于标示魏国政治中心，朝廷颁命环节与邺不同地。",
+    "time": {
+      "startYear": 213,
+      "endYear": 213,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "ye",
+    "geography": {
+      "precision": "regional",
+      "note": "邺城与冀州统治中心的区域参照，城址南北阶段需分辨。"
+    },
+    "category": "政局",
+    "polityIds": [
+      "han",
+      "cao-cao"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-66",
+        "locator": "建安十八年 · 封曹操為魏公"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "sunquan-ruxu",
+    "title": "孙权在濡须抵御曹军",
+    "summary": "曹军进至濡须，孙权据守濡须一带。",
+    "detail": "曹军俘获吴军一部，但未能突破整个防区，随后退兵。条目标识濡须水入江一带的水陆防务区域。",
+    "time": {
+      "startYear": 213,
+      "endYear": 213,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "ruxu",
+    "geography": {
+      "precision": "regional",
+      "note": "以濡须水相关水道为区域索引，古水口和坞址待核。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "wu",
+      "cao-cao"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-66",
+        "locator": "建安十八年 · 濡須"
+      },
+      {
+        "sourceId": "sgz-47",
+        "locator": "《吴主传》对应年段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "liu-zhang-surrenders",
+    "title": "刘璋出降，刘备入成都",
+    "summary": "刘备围成都，刘璋最终出降。",
+    "detail": "持续作战后，刘璋接受劝降。刘备接收成都，益州统治重心也随之转移。",
+    "time": {
+      "startYear": 214,
+      "endYear": 214,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "chengdu",
+    "geography": {
+      "precision": "regional",
+      "note": "区域索引待专题考证"
+    },
+    "category": "政局",
+    "polityIds": [
+      "liu-bei",
+      "liu-zhang"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-67",
+        "locator": "建安十九年 · 劉璋"
+      },
+      {
+        "sourceId": "sgz-32",
+        "locator": "《先主传》荆州、新野、入蜀与永安诸段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "pang-tong-dies",
+    "title": "庞统在攻雒时中箭身亡",
+    "summary": "刘备军围攻雒县时，庞统中箭身亡。",
+    "detail": "事件见庞统传及通鉴的建安十九年叙述。雒县以今广汉附近为区域参照，具体中箭地点待考。",
+    "time": {
+      "startYear": 214,
+      "endYear": 214,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "luo-county",
+    "geography": {
+      "precision": "regional",
+      "note": "汉末雒县区域参照，不能精确定位围城各点。"
+    },
+    "category": "人物生平",
+    "polityIds": [
+      "liu-bei",
+      "liu-zhang"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-67",
+        "locator": "建安十九年 · 龐統"
+      },
+      {
+        "sourceId": "sgz-37",
+        "locator": "《庞统传》《法正传》入蜀与围雒段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "sunquan-wan",
+    "title": "孙权攻取皖城",
+    "summary": "孙权攻破曹军控制的皖城，俘获朱光。",
+    "detail": "吕蒙建议迅速进攻，甘宁等参加攻城。攻城结束后孙权军在长江北岸获得一处重要据点。",
+    "time": {
+      "startYear": 214,
+      "endYear": 214,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "wancheng",
+    "geography": {
+      "precision": "regional",
+      "note": "古皖县治所参照，城址范围与现代县界不同。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "wu",
+      "cao-cao"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-67",
+        "locator": "建安十九年 · 朱光"
+      },
+      {
+        "sourceId": "sgz-47",
+        "locator": "《吴主传》对应年段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "xiangshui-agreement",
+    "title": "刘备、孙权以湘水为界分领荆州",
+    "summary": "双方在荆州相持后议和，以湘水为主要划界参照。",
+    "detail": "协议涉及江夏、长沙、桂阳及南郡、武陵、零陵等地。湘水锚点只指示约定所据河流，边界图形待可靠资料支持。",
+    "time": {
+      "startYear": 215,
+      "endYear": 215,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "xiang-river",
+    "geography": {
+      "precision": "regional",
+      "note": "河流在地图中用代表点提示，协议边界未绘制。"
+    },
+    "category": "政局",
+    "polityIds": [
+      "liu-bei",
+      "wu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-67",
+        "locator": "建安二十年 · 湘水"
+      },
+      {
+        "sourceId": "sgz-54",
+        "locator": "《周瑜传》《鲁肃传》《吕蒙传》对应人物段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "cao-cao-yangping",
+    "title": "曹操攻克阳平关",
+    "summary": "曹操进入汉中，击破张鲁一方的阳平关守军。",
+    "detail": "张鲁先退入巴中，从降曹。古阳平关位置所用为今勉县一带的候选地区，与后世同名关需要区别。",
+    "time": {
+      "startYear": 215,
+      "endYear": 215,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "yangping",
+    "geography": {
+      "precision": "regional",
+      "note": "以汉末守关地点的常见候选范围标示，区别今宁强同名镇。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "cao-cao",
+      "zhang-lu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-67",
+        "locator": "建安二十年 · 至陽平張魯"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "zhang-liao-hefei",
+    "title": "张辽在合肥击退孙权",
+    "summary": "孙权攻合肥，张辽等凭守军抵拒。",
+    "detail": "张辽率军突击，吴兵退军时又遭袭，孙权脱险。合肥锚点仅索引当时合肥城与逍遥津附近战事。",
+    "time": {
+      "startYear": 215,
+      "endYear": 215,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "hefei",
+    "geography": {
+      "precision": "regional",
+      "note": "标示汉末旧城相关范围，与魏明帝时的合肥新城分列。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "wu",
+      "cao-cao"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-67",
+        "locator": "建安二十年 · 合肥"
+      },
+      {
+        "sourceId": "sgz-47",
+        "locator": "《吴主传》对应年段"
+      },
+      {
+        "sourceId": "sgz-17",
+        "locator": "《张辽传》《张郃传》对应人物段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "cao-cao-king-wei",
+    "title": "曹操进封魏王",
+    "summary": "汉廷进曹操爵位为魏王。",
+    "detail": "该封爵承接魏公时期已建立的国制。以邺作为魏国政治中心参照，未标作正式诏命颁布地点。",
+    "time": {
+      "startYear": 216,
+      "endYear": 216,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "ye",
+    "geography": {
+      "precision": "regional",
+      "note": "邺城与冀州统治中心的区域参照，城址南北阶段需分辨。"
+    },
+    "category": "政局",
+    "polityIds": [
+      "han",
+      "cao-cao"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-67",
+        "locator": "建安二十一年 · 進魏公操爵為王"
+      },
+      {
+        "sourceId": "sgz-1",
+        "locator": "《武帝纪》对应年军事与政局段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "geng-ji-xu",
+    "title": "耿纪等在许都起事",
+    "summary": "耿纪、金祎等在许都率众袭击王必。",
+    "detail": "王必负伤后与曹军方面合力镇压，耿纪等被诛。事件反映汉末许都仍有反对曹氏的力量。",
+    "time": {
+      "startYear": 218,
+      "endYear": 218,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "xu",
+    "geography": {
+      "precision": "regional",
+      "note": "区域索引待专题考证"
+    },
+    "category": "政局",
+    "polityIds": [
+      "han",
+      "cao-cao"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-68",
+        "locator": "建安二十三年 · 吉邈等率其黨"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "huang-zhong-dingjun",
+    "title": "黄忠在定军山击杀夏侯渊",
+    "summary": "汉中争夺中，黄忠击破夏侯渊部，夏侯渊战死。",
+    "detail": "刘备渡沔水，依山列营。黄忠在法正判断战机后发动进攻。标记为定军山区域，确切阵地待定。",
+    "time": {
+      "startYear": 219,
+      "endYear": 219,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "dingjun",
+    "geography": {
+      "precision": "regional",
+      "note": "以具名山体作定位参照，战场营垒不从山名推定。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "liu-bei",
+      "cao-cao"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-68",
+        "locator": "建安二十四年 · 定軍山"
+      },
+      {
+        "sourceId": "sgz-36",
+        "locator": "《关羽传》《张飞传》《黄忠传》对应人物段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "liu-bei-hanzhong-king",
+    "title": "刘备称汉中王",
+    "summary": "刘备在沔阳接受汉中王名号。",
+    "detail": "群臣上表推戴，并在沔阳设坛。刘备称王后回成都，汉中由留守部将负责防务。",
+    "time": {
+      "startYear": 219,
+      "endYear": 219,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "mianyang",
+    "geography": {
+      "precision": "regional",
+      "note": "汉中郡沔阳县，以今勉县附近作区域索引。"
+    },
+    "category": "政局",
+    "polityIds": [
+      "liu-bei"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-68",
+        "locator": "建安二十四年 · 漢中王"
+      },
+      {
+        "sourceId": "sgz-32",
+        "locator": "《先主传》荆州、新野、入蜀与永安诸段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "guan-yu-fancheng",
+    "title": "关羽围樊城，于禁投降",
+    "summary": "关羽围攻樊城，汉水暴涨使于禁所部受困，于禁投降。",
+    "detail": "庞德被擒后遭杀，曹仁仍守樊城。此条专记樊城之围及援军遭洪水的阶段。",
+    "time": {
+      "startYear": 219,
+      "endYear": 219,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "fancheng",
+    "geography": {
+      "precision": "regional",
+      "note": "以汉水北岸古城相关地区定位。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "liu-bei",
+      "cao-cao"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-68",
+        "locator": "建安二十四年 · 樊"
+      },
+      {
+        "sourceId": "sgz-36",
+        "locator": "《关羽传》《张飞传》《黄忠传》对应人物段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "lu-meng-jiangling",
+    "title": "吕蒙袭取江陵",
+    "summary": "孙权遣吕蒙袭取关羽后方，江陵守将糜芳出降。",
+    "detail": "吴军此前夺取公安，随后控制江陵并安抚城中军民。事件与关羽被擒分开，地点也各自记录。",
+    "time": {
+      "startYear": 219,
+      "endYear": 219,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "jiangling",
+    "geography": {
+      "precision": "regional",
+      "note": "历史江陵为南郡治所，此锚点不等同于今江陵县县治。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "wu",
+      "liu-bei"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-68",
+        "locator": "建安二十四年 · 呂蒙"
+      },
+      {
+        "sourceId": "sgz-54",
+        "locator": "《周瑜传》《鲁肃传》《吕蒙传》对应人物段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "guan-yu-captured",
+    "title": "关羽撤离麦城后被擒杀",
+    "summary": "关羽失去江陵后撤退，被吴军擒杀。",
+    "detail": "《三国志·关羽传》记在临沮斩关羽父子，《资治通鉴》则记潘璋部下马忠在章乡擒获。地名层级及擒获、处决是否同地，都需另外核对。",
+    "time": {
+      "startYear": 219,
+      "endYear": 219,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "linju",
+    "geography": {
+      "precision": "unknown",
+      "note": "《三国志》《资治通鉴》所记地名有别，具体地理关系待核，暂不投点。"
+    },
+    "category": "人物生平",
+    "polityIds": [
+      "wu",
+      "liu-bei"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-68",
+        "locator": "建安二十四年 · 馬忠獲羽及其子平於章鄉"
+      },
+      {
+        "sourceId": "sgz-36",
+        "locator": "《关羽传》《张飞传》《黄忠传》对应人物段"
+      }
+    ],
+    "reviewStatus": "史料存异",
+    "accounts": [
+      {
+        "description": "《关羽传》称斩关羽及关平于临沮。《吴主传》与《资治通鉴》把擒获写在章乡，通鉴并记随后斩杀。是否同地暂不判定。",
+        "citations": [
+          {
+            "sourceId": "sgz-36",
+            "locator": "《关羽传》斬羽及子平於臨沮"
+          },
+          {
+            "sourceId": "sgz-47",
+            "locator": "《吴主传》马忠获关羽于章乡"
+          },
+          {
+            "sourceId": "zt-68",
+            "locator": "建安二十四年十二月 · 馬忠獲羽及其子平於章鄉"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cao-cao-dies",
+    "title": "曹操在洛阳去世",
+    "summary": "曹操在洛阳去世，曹丕继任魏王。",
+    "detail": "在魏国及汉廷并存之际，曹丕继承曹氏政治、军事权力。曹操的去世地点与葬地分开处理。",
+    "time": {
+      "startYear": 220,
+      "endYear": 220,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "luoyang",
+    "geography": {
+      "precision": "regional",
+      "note": "锚点以汉魏洛阳故城区域参照，未将宫殿与城门推定为同一点。"
+    },
+    "category": "人物生平",
+    "polityIds": [
+      "cao-cao"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-69",
+        "locator": "黃初元年 · 武王至洛陽"
+      },
+      {
+        "sourceId": "sgz-1",
+        "locator": "《武帝纪》对应年军事与政局段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "cao-pi-abdication",
+    "title": "曹丕受禅建魏",
+    "summary": "汉献帝禅位后，曹丕即皇帝位，改元黄初。",
+    "detail": "通鉴记曹丕在繁阳设坛，刘协随后被封为山阳公。地理标识取颍川繁阳相关区域，受禅坛确址仍需考订。",
+    "time": {
+      "startYear": 220,
+      "endYear": 220,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "fanyang-terrace",
+    "geography": {
+      "precision": "unknown",
+      "note": "确切坐标暂缺。繁阳受禅地点与后世同名行政地应区分。"
+    },
+    "category": "政局",
+    "polityIds": [
+      "han",
+      "wei"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-69",
+        "locator": "黃初元年 · 詔冊禪位于魏王"
+      }
+    ],
+    "reviewStatus": "原典定位"
   },
   {
     "id": "liu-bei-enthroned",
@@ -430,20 +2502,17 @@
       "precision": "regional",
       "note": "现代成都市区参照，非即位仪式精确地点。"
     },
-    "personIds": [
-      "person-1",
-      "person-8"
-    ],
     "category": "政局",
-    "sourceType": "正史",
-    "primarySource": "《三国志》卷32《先主传》",
-    "references": [
+    "reviewStatus": "原典定位",
+    "citations": [
       {
-        "label": "《三国志》卷32《先主传》",
-        "url": "https://zh.wikisource.org/wiki/三國志/卷32"
+        "sourceId": "sgz-32",
+        "locator": "《先主传》即皇帝位于成都武担之南"
       }
     ],
-    "reviewStatus": "示例 · 待专题考证"
+    "polityIds": [
+      "shu"
+    ]
   },
   {
     "id": "sun-quan-e",
@@ -462,19 +2531,247 @@
       "precision": "regional",
       "note": "现代鄂州市区参照。"
     },
-    "personIds": [
-      "person-12"
-    ],
     "category": "政局",
-    "sourceType": "正史",
-    "primarySource": "《三国志》卷47《吴主传》",
-    "references": [
+    "reviewStatus": "原典定位",
+    "citations": [
       {
-        "label": "《三国志》卷47《吴主传》",
-        "url": "https://zh.wikisource.org/wiki/三國志/卷47"
+        "sourceId": "sgz-47",
+        "locator": "《吴主传》自公安都鄂、改名武昌"
       }
     ],
-    "reviewStatus": "示例 · 待专题考证"
+    "polityIds": [
+      "wu"
+    ]
+  },
+  {
+    "id": "zhang-fei-killed",
+    "title": "张飞在阆中遇害",
+    "summary": "刘备准备东征时，张飞在阆中被部下杀害。",
+    "detail": "张飞原拟率军与刘备会合。部下作案后前往孙权方面。凶手姓名在不同文献与整理本存在写法差异。",
+    "time": {
+      "startYear": 221,
+      "endYear": 221,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "langzhong",
+    "geography": {
+      "precision": "regional",
+      "note": "候选区域用于索引汉末阆中，张飞遇害地址未知。"
+    },
+    "category": "人物生平",
+    "polityIds": [
+      "shu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-69",
+        "locator": "文帝二年 · 閬中"
+      },
+      {
+        "sourceId": "sgz-36",
+        "locator": "《关羽传》《张飞传》《黄忠传》对应人物段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "lu-xun-yiling",
+    "title": "陆逊在夷陵、猇亭一带击败刘备",
+    "summary": "刘备自三峡东进，以陆逊为主将的吴军最终击破蜀军营垒。",
+    "detail": "两军相持数月后，陆逊集中发动攻击。蜀军损失严重，刘备向西撤入永安。古战场为沿江多点范围。",
+    "time": {
+      "startYear": 222,
+      "endYear": 222,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "yiling",
+    "geography": {
+      "precision": "regional",
+      "note": "古战场由多个营地与水陆行动点组成，地图点为区域参照。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "wu",
+      "shu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-69",
+        "locator": "文帝三年 · 陸遜"
+      },
+      {
+        "sourceId": "sgz-47",
+        "locator": "《吴主传》对应年段"
+      },
+      {
+        "sourceId": "sgz-58",
+        "locator": "《陆逊传》《陆抗传》对应人物段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "cao-pi-wu",
+    "title": "曹魏三路攻吴",
+    "summary": "魏吴关系破裂后，曹丕遣军分路攻吴。",
+    "detail": "曹真等围攻江陵，与洞口、濡须方向的行动同时推进。江陵代表围城重点之一，其他分路留待独立定位。",
+    "time": {
+      "startYear": 222,
+      "endYear": 222,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "jiangling",
+    "geography": {
+      "precision": "regional",
+      "note": "历史江陵为南郡治所，此锚点不等同于今江陵县县治。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "wei",
+      "wu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-69",
+        "locator": "文帝三年 · 曹休"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "liu-bei-yongan",
+    "title": "刘备在永安托孤后去世",
+    "summary": "刘备病重时在永安交付后事，随后去世。",
+    "detail": "刘备召诸葛亮自成都来，与李严同受遗命。刘禅继位后的蜀汉朝廷继续以成都为都。",
+    "time": {
+      "startYear": 223,
+      "endYear": 223,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "yongan",
+    "geography": {
+      "precision": "regional",
+      "note": "旧鱼复及三国永安相关区域，宫址确切对应待核。"
+    },
+    "category": "人物生平",
+    "polityIds": [
+      "shu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-70",
+        "locator": "黃初四年 · 永安"
+      },
+      {
+        "sourceId": "sgz-32",
+        "locator": "《先主传》荆州、新野、入蜀与永安诸段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "deng-zhi-wu",
+    "title": "邓芝出使孙权以修复吴蜀关系",
+    "summary": "蜀汉遣邓芝出使孙权政权，推动恢复双方往来。",
+    "detail": "刘备去世以后，吴蜀在战争余波中重新接触。邓芝向孙权陈述共同应对魏国的利益，随后又有吴方使节往来。",
+    "time": {
+      "startYear": 223,
+      "endYear": 223,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "wuchang",
+    "geography": {
+      "precision": "regional",
+      "note": "区域索引待专题考证"
+    },
+    "category": "外交",
+    "polityIds": [
+      "shu",
+      "wu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-70",
+        "locator": "黃初四年 · 鄧芝"
+      },
+      {
+        "sourceId": "sgz-45",
+        "locator": "《邓芝传》使吴；兴势之战另见《王平传》"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "zhuge-nanzhong",
+    "title": "诸葛亮南征南中",
+    "summary": "诸葛亮于建兴三年率军南下，平定蜀汉南部若干郡的反叛。",
+    "detail": "南征后蜀汉调整南中治理。关于孟获事迹与擒纵细节，传世材料层次不同，本条未把后世文学的细节记为确认事实。",
+    "time": {
+      "startYear": 225,
+      "endYear": 225,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "nanzhong",
+    "geography": {
+      "precision": "regional",
+      "note": "跨郡大区域锚点，各地行动和路线不可由这一个点推断。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "shu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-70",
+        "locator": "黃初六年 · 南中"
+      },
+      {
+        "sourceId": "sgz-35",
+        "locator": "《诸葛亮传》建兴三年、六年、十二年段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "cao-pi-dies",
+    "title": "曹丕去世，曹叡即位",
+    "summary": "魏文帝病重安排辅政，死后曹叡即位。",
+    "detail": "曹真、陈群、司马懿等参预受命。洛阳为魏都，条目以宫城所在城市范围为索引。",
+    "time": {
+      "startYear": 226,
+      "endYear": 226,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "luoyang",
+    "geography": {
+      "precision": "regional",
+      "note": "锚点以汉魏洛阳故城区域参照，未将宫殿与城门推定为同一点。"
+    },
+    "category": "人物生平",
+    "polityIds": [
+      "wei"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-70",
+        "locator": "黃初七年 · 乃立叡為太子"
+      }
+    ],
+    "reviewStatus": "原典定位"
   },
   {
     "id": "zhuge-hanzhong",
@@ -493,19 +2790,146 @@
       "precision": "regional",
       "note": "汉中盆地的区域参照。驻军、出征与回师分别涉及多个地点。"
     },
-    "personIds": [
-      "person-8"
-    ],
     "category": "战事",
-    "sourceType": "正史",
-    "primarySource": "《三国志》卷35《诸葛亮传》",
-    "references": [
+    "reviewStatus": "原典定位",
+    "citations": [
       {
-        "label": "《三国志》卷35《诸葛亮传》",
-        "url": "https://zh.wikisource.org/wiki/三國志/卷35"
+        "sourceId": "sgz-35",
+        "locator": "《诸葛亮传》建兴五年北驻汉中与历次北伐"
       }
     ],
-    "reviewStatus": "示例 · 待专题考证"
+    "polityIds": [
+      "shu",
+      "wei"
+    ]
+  },
+  {
+    "id": "meng-da-contact",
+    "title": "孟达与诸葛亮联络",
+    "summary": "驻新城一带的孟达与蜀汉方面联络，考虑脱离魏国。",
+    "detail": "孟达此前由蜀降魏。诸葛亮希望借边郡的变动分散魏国兵力，司马懿察知之后迅速对新城出兵。",
+    "time": {
+      "startYear": 227,
+      "endYear": 227,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "shangyong",
+    "geography": {
+      "precision": "regional",
+      "note": "以汉魏上庸旧县为索引，不能由新城郡名推定围城确址。 县治数据库候选与项目区域中心存在明显差异，需复核县治、县域与实际事件地点。"
+    },
+    "category": "政局",
+    "polityIds": [
+      "shu",
+      "wei"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-70",
+        "locator": "太和元年 · 孟達"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "sima-yi-meng-da",
+    "title": "司马懿攻破孟达所守新城",
+    "summary": "司马懿急行到新城郡，围破孟达守城。",
+    "detail": "司马懿急行围攻新城，十余日后城破，孟达被杀。地点采用上庸旧县区域索引。",
+    "time": {
+      "startYear": 228,
+      "endYear": 228,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "shangyong",
+    "geography": {
+      "precision": "regional",
+      "note": "以汉魏上庸旧县为索引，不能由新城郡名推定围城确址。 县治数据库候选与项目区域中心存在明显差异，需复核县治、县域与实际事件地点。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "wei",
+      "shu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-71",
+        "locator": "太和二年 · 司馬懿攻新城"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "street-pavilion",
+    "title": "张郃在街亭击败马谡",
+    "summary": "诸葛亮第一次大规模北伐时，马谡在街亭败于张郃。",
+    "detail": "马谡率军离开易取水的通道屯于山地，王平一部得以收拢败兵。蜀军撤出，街亭确址仍有不同意见。",
+    "time": {
+      "startYear": 228,
+      "endYear": 228,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "jieting",
+    "geography": {
+      "precision": "regional",
+      "note": "陇城一带为常见候选，保留其他定位可能。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "wei",
+      "shu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-71",
+        "locator": "太和二年 · 街亭"
+      },
+      {
+        "sourceId": "sgz-35",
+        "locator": "《诸葛亮传》建兴三年、六年、十二年段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "cao-xiu-shiting",
+    "title": "陆逊在石亭击败曹休",
+    "summary": "周鲂诈降引曹休进兵，吴军在石亭一带击败魏军。",
+    "detail": "陆逊统领诸军，朱桓、全琮参与合击。战地通常置于今皖江附近，地图定位为区域参照。",
+    "time": {
+      "startYear": 228,
+      "endYear": 228,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "shiting",
+    "geography": {
+      "precision": "regional",
+      "note": "仅标皖江战事关联区域，石亭具体点位待核。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "wei",
+      "wu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-71",
+        "locator": "太和二年 · 石亭"
+      },
+      {
+        "sourceId": "sgz-58",
+        "locator": "《陆逊传》《陆抗传》对应人物段"
+      }
+    ],
+    "reviewStatus": "原典定位"
   },
   {
     "id": "sun-quan-jianye",
@@ -524,19 +2948,748 @@
       "precision": "regional",
       "note": "现代南京主城区参照。"
     },
-    "personIds": [
-      "person-12"
-    ],
     "category": "政局",
-    "sourceType": "正史",
-    "primarySource": "《三国志》卷47《吴主传》",
-    "references": [
+    "reviewStatus": "原典定位",
+    "citations": [
       {
-        "label": "《三国志》卷47《吴主传》",
-        "url": "https://zh.wikisource.org/wiki/三國志/卷47"
+        "sourceId": "sgz-47",
+        "locator": "《吴主传》黄龙元年，迁都建业"
       }
     ],
-    "reviewStatus": "示例 · 待专题考证"
+    "polityIds": [
+      "wu"
+    ]
+  },
+  {
+    "id": "sun-quan-enthroned",
+    "title": "孙权在武昌称帝",
+    "summary": "孙权在武昌即皇帝位，改元黄龙。",
+    "detail": "称帝发生于武昌。孙权此后迁都建业，属于同年内地点不同的另一项政治事件。",
+    "time": {
+      "startYear": 229,
+      "endYear": 229,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "wuchang",
+    "geography": {
+      "precision": "regional",
+      "note": "区域索引待专题考证"
+    },
+    "category": "政局",
+    "polityIds": [
+      "wu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-71",
+        "locator": "太和三年 · 武昌"
+      },
+      {
+        "sourceId": "sgz-47",
+        "locator": "《吴主传》对应年段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "wu-yizhou-expedition",
+    "title": "孙权遣卫温、诸葛直出海",
+    "summary": "孙权遣将领率船队寻访夷洲、亶洲。",
+    "detail": "史书记次年船队从夷洲返回并带回人口。出航港址和夷洲对应地均有待考，本条锚点索引发布命令的都城。",
+    "time": {
+      "startYear": 230,
+      "endYear": 230,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "jianye",
+    "geography": {
+      "precision": "regional",
+      "note": "区域索引待专题考证"
+    },
+    "category": "航海",
+    "polityIds": [
+      "wu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-71",
+        "locator": "太和四年 · 衛溫諸葛直"
+      },
+      {
+        "sourceId": "sgz-47",
+        "locator": "《吴主传》对应年段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "zhang-he-death",
+    "title": "张郃在木门遭射身亡",
+    "summary": "诸葛亮撤军时，魏将张郃追击，在木门一带中箭死亡。",
+    "detail": "史籍对张郃追击的指挥经过有不同详略。地图点为今甘肃天水南部山区的参照，木门道位置有待核定。",
+    "time": {
+      "startYear": 231,
+      "endYear": 231,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "mumen",
+    "geography": {
+      "precision": "regional",
+      "note": "为天水南部山道的范围性参照，木门道具体走向待核。"
+    },
+    "category": "人物生平",
+    "polityIds": [
+      "wei",
+      "shu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-72",
+        "locator": "太和五年 · 木門"
+      },
+      {
+        "sourceId": "sgz-17",
+        "locator": "《张辽传》《张郃传》对应人物段"
+      }
+    ],
+    "reviewStatus": "史料存异",
+    "accounts": [
+      {
+        "description": "《张郃传》正文记张郃追至木门中箭，裴注所引《魏略》另记张郃反对追击、司马懿不从。",
+        "citations": [
+          {
+            "sourceId": "sgz-17",
+            "locator": "《张郃传》郃追至木門"
+          },
+          {
+            "sourceId": "pei-17",
+            "locator": "《张郃传》注引《魏略》歸軍勿追"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zhuge-wuzhang",
+    "title": "诸葛亮病逝于五丈原",
+    "summary": "诸葛亮出斜谷后与魏军长期相持，病逝于前线。",
+    "detail": "蜀军随后退兵，杨仪等处理撤军事宜。地图锚点指向五丈原台地附近，营垒位置以区域处理。",
+    "time": {
+      "startYear": 234,
+      "endYear": 234,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "wuzhang",
+    "geography": {
+      "precision": "regional",
+      "note": "台地参照，营垒及诸葛亮去世点不作确址。"
+    },
+    "category": "人物生平",
+    "polityIds": [
+      "wei",
+      "shu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-72",
+        "locator": "青龍二年 · 五丈原"
+      },
+      {
+        "sourceId": "sgz-35",
+        "locator": "《诸葛亮传》建兴三年、六年、十二年段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "sun-quan-xincheng",
+    "title": "孙权进围合肥新城",
+    "summary": "吴军进攻魏军另筑的合肥新城，魏军守御。",
+    "detail": "魏明帝计划亲自驰援，满宠等参与防守，孙权最终撤兵。此地与建安年间的旧合肥城分列。",
+    "time": {
+      "startYear": 234,
+      "endYear": 234,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "hefei-new",
+    "geography": {
+      "precision": "regional",
+      "note": "取现存三国新城遗址所在区域，城围细节另行考证。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "wei",
+      "wu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-72",
+        "locator": "青龍二年 · 合肥新城"
+      },
+      {
+        "sourceId": "sgz-47",
+        "locator": "《吴主传》对应年段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "wei-yan-death",
+    "title": "魏延与杨仪交争后被杀",
+    "summary": "蜀军北伐退兵期间魏延与杨仪争执，魏延被马岱追杀。",
+    "detail": "诸葛亮去世后，两方互相指控。魏延败后向汉中方向逃走，其最终被追及的确址仍待专考。",
+    "time": {
+      "startYear": 234,
+      "endYear": 234,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "hanzhong",
+    "geography": {
+      "precision": "regional",
+      "note": "区域索引待专题考证"
+    },
+    "category": "政局",
+    "polityIds": [
+      "shu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-72",
+        "locator": "青龍二年 · 馬岱"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "sima-yi-liaodong",
+    "title": "司马懿攻克襄平",
+    "summary": "曹魏出兵辽东，攻破公孙渊控制的襄平。",
+    "detail": "城中粮尽后公孙渊突围，途中被杀。襄平作为辽东军政中心的区域可定位在今辽阳附近。",
+    "time": {
+      "startYear": 238,
+      "endYear": 238,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "xiangping",
+    "geography": {
+      "precision": "regional",
+      "note": "以汉魏辽东郡治范围示意。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "wei",
+      "gongsun"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-74",
+        "locator": "下景初二年 · 襄平"
+      },
+      {
+        "sourceId": "sgz-3",
+        "locator": "《明帝纪》景初二、三年段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "cao-rui-dies",
+    "title": "曹叡去世，曹芳继位",
+    "summary": "魏明帝去世，曹芳继位，曹爽与司马懿受遗诏辅政。",
+    "detail": "曹叡病重期间辅政安排数次变动，最终曹爽与司马懿进入权力核心。这一安排影响后来魏廷政局。",
+    "time": {
+      "startYear": 239,
+      "endYear": 239,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "luoyang",
+    "geography": {
+      "precision": "regional",
+      "note": "锚点以汉魏洛阳故城区域参照，未将宫殿与城门推定为同一点。"
+    },
+    "category": "人物生平",
+    "polityIds": [
+      "wei"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-74",
+        "locator": "下景初三年 · 曹爽"
+      },
+      {
+        "sourceId": "sgz-3",
+        "locator": "《明帝纪》景初二、三年段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "wu-invades-fan",
+    "title": "朱然围樊城，司马懿解围",
+    "summary": "吴军多路攻魏，朱然围樊城，司马懿率军应对。",
+    "detail": "魏军进至樊城地区，吴军撤离。此战与建安末年关羽围樊是不同年代的事件。",
+    "time": {
+      "startYear": 241,
+      "endYear": 241,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "fancheng",
+    "geography": {
+      "precision": "regional",
+      "note": "以汉水北岸古城相关地区定位。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "wu",
+      "wei"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-74",
+        "locator": "下正始二年 · 朱然圍樊"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "cao-shuang-xingshi",
+    "title": "曹爽攻蜀受阻于兴势",
+    "summary": "曹爽率魏军自关中攻汉中，蜀将王平在兴势组织守备。",
+    "detail": "魏军补给和山道行军困难，费祎率援军抵达后魏军撤退。兴势以今洋县北部区域参照。",
+    "time": {
+      "startYear": 244,
+      "endYear": 244,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "xingshi",
+    "geography": {
+      "precision": "regional",
+      "note": "山道与防守据点范围有待考证。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "wei",
+      "shu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-74",
+        "locator": "下正始五年 · 興勢"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "gaopingling",
+    "title": "司马懿发动高平陵之变",
+    "summary": "曹芳与曹爽出城谒高平陵期间，司马懿在洛阳控制朝廷。",
+    "detail": "司马懿向太后方面请命并控制城门等关键地点。曹爽放弃抵抗后被诛。标记定位洛阳城内的政变一方，陵区属于另一地点。",
+    "time": {
+      "startYear": 249,
+      "endYear": 249,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "luoyang",
+    "geography": {
+      "precision": "regional",
+      "note": "锚点以汉魏洛阳故城区域参照，未将宫殿与城门推定为同一点。"
+    },
+    "category": "政局",
+    "polityIds": [
+      "wei"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-75",
+        "locator": "嘉平元年 · 高平陵"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "wang-ling",
+    "title": "王凌谋立曹彪失败",
+    "summary": "王凌等谋另立楚王曹彪，司马懿出兵后王凌归降。",
+    "detail": "王凌原镇淮南，计划未成便被揭发，随后自杀，曹彪亦被迫死。条目标记寿春这个淮南军政中心。",
+    "time": {
+      "startYear": 251,
+      "endYear": 251,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "shouchun",
+    "geography": {
+      "precision": "regional",
+      "note": "以寿春古城区域为索引，未区分各时期城界。"
+    },
+    "category": "政局",
+    "polityIds": [
+      "wei"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-75",
+        "locator": "嘉平三年 · 王凌"
+      },
+      {
+        "sourceId": "sgz-28",
+        "locator": "《王凌传》《毌丘俭传》《诸葛诞传》对应人物段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "sun-quan-dies",
+    "title": "孙权去世，孙亮继位",
+    "summary": "孙权去世后，孙亮继承东吴皇位。",
+    "detail": "孙权病重期间安排诸葛恪等辅佐年幼的孙亮。遗命执行过程中，孙弘与诸葛恪发生冲突。",
+    "time": {
+      "startYear": 252,
+      "endYear": 252,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "jianye",
+    "geography": {
+      "precision": "regional",
+      "note": "区域索引待专题考证"
+    },
+    "category": "人物生平",
+    "polityIds": [
+      "wu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-75",
+        "locator": "嘉平四年 · 吳主殂"
+      },
+      {
+        "sourceId": "sgz-47",
+        "locator": "《吴主传》对应年段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "dongxing",
+    "title": "诸葛恪在东兴击退魏军",
+    "summary": "魏军攻东兴，吴援军在堤坝与山地之间击败来军。",
+    "detail": "丁奉参与前锋突击，魏军撤离时遭受损失。锚点索引巢湖东侧东兴防区。",
+    "time": {
+      "startYear": 252,
+      "endYear": 252,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "dongxing",
+    "geography": {
+      "precision": "regional",
+      "note": "东兴堤防及战事区域，水道工程位置待考。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "wu",
+      "wei"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-75",
+        "locator": "嘉平四年 · 東興"
+      },
+      {
+        "sourceId": "sgz-48",
+        "locator": "《三嗣主传》孙亮、孙休与孙皓对应年段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "zhuge-ke-assassinated",
+    "title": "诸葛恪在建业被孙峻杀死",
+    "summary": "吴廷权力斗争中，孙峻在宫中设伏杀诸葛恪。",
+    "detail": "诸葛恪在大举攻魏失败后威望下降，孙峻与孙亮方面联系并在宴会时动手。",
+    "time": {
+      "startYear": 253,
+      "endYear": 253,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "jianye",
+    "geography": {
+      "precision": "regional",
+      "note": "区域索引待专题考证"
+    },
+    "category": "政局",
+    "polityIds": [
+      "wu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-76",
+        "locator": "嘉平五年 · 孫峻"
+      },
+      {
+        "sourceId": "sgz-48",
+        "locator": "《三嗣主传》孙亮、孙休与孙皓对应年段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "cao-fang-deposed",
+    "title": "魏廷废曹芳、立曹髦",
+    "summary": "司马师主导废黜曹芳，改立高贵乡公曹髦。",
+    "detail": "曹芳被降为齐王。朝廷在选择继承人时，郭太后参与交涉，曹髦随后即位。",
+    "time": {
+      "startYear": 254,
+      "endYear": 254,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "luoyang",
+    "geography": {
+      "precision": "regional",
+      "note": "锚点以汉魏洛阳故城区域参照，未将宫殿与城门推定为同一点。"
+    },
+    "category": "政局",
+    "polityIds": [
+      "wei"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-76",
+        "locator": "正元元年 · 高貴鄉公"
+      },
+      {
+        "sourceId": "sgz-4",
+        "locator": "《三少帝纪》曹芳废立及曹髦遇害段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "wu-qiu-rebellion",
+    "title": "毌丘俭、文钦起兵",
+    "summary": "毌丘俭与文钦在淮南起兵，司马师率魏军镇压。",
+    "detail": "起事者以寿春为据点，随后在项县等地交战。毌丘俭败死，文钦逃往东吴。",
+    "time": {
+      "startYear": 255,
+      "endYear": 255,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "shouchun",
+    "geography": {
+      "precision": "regional",
+      "note": "以寿春古城区域为索引，未区分各时期城界。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "wei"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-76",
+        "locator": "正元二年 · 毌丘儉"
+      },
+      {
+        "sourceId": "sgz-28",
+        "locator": "《王凌传》《毌丘俭传》《诸葛诞传》对应人物段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "jiang-wei-taoxi",
+    "title": "姜维在洮西击败王经",
+    "summary": "姜维北出，在洮水以西击败雍州刺史王经。",
+    "detail": "王经退守狄道，陈泰等率军救援，姜维随后解围。战场坐标索引洮河中游一带。",
+    "time": {
+      "startYear": 255,
+      "endYear": 255,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "taoxi",
+    "geography": {
+      "precision": "regional",
+      "note": "指洮水中游作战区域，不代表战线走向。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "shu",
+      "wei"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-76",
+        "locator": "正元二年 · 王經"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "zhuge-dan-rises",
+    "title": "诸葛诞据寿春反抗司马昭",
+    "summary": "诸葛诞拒绝朝廷征召，据寿春起兵并向吴求援。",
+    "detail": "吴军入城协助防守，魏军包围寿春。事件仅标起事阶段，次年城破另立记录。",
+    "time": {
+      "startYear": 257,
+      "endYear": 257,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "shouchun",
+    "geography": {
+      "precision": "regional",
+      "note": "以寿春古城区域为索引，未区分各时期城界。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "wei",
+      "wu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-77",
+        "locator": "甘露二年 · 諸葛誕"
+      },
+      {
+        "sourceId": "sgz-28",
+        "locator": "《王凌传》《毌丘俭传》《诸葛诞传》对应人物段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "zhuge-dan-defeated",
+    "title": "司马昭攻下寿春",
+    "summary": "寿春久围粮乏，司马昭军攻破城防。",
+    "detail": "诸葛诞与文钦交恶，文鸯出降。城陷后诸葛诞被杀，部分吴援军归降，淮南起事结束。",
+    "time": {
+      "startYear": 258,
+      "endYear": 258,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "shouchun",
+    "geography": {
+      "precision": "regional",
+      "note": "以寿春古城区域为索引，未区分各时期城界。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "wei",
+      "wu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-77",
+        "locator": "甘露三年 · 諸葛誕"
+      },
+      {
+        "sourceId": "sgz-28",
+        "locator": "《王凌传》《毌丘俭传》《诸葛诞传》对应人物段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "sun-liang-deposed",
+    "title": "孙綝废孙亮、立孙休",
+    "summary": "孙亮谋除孙綝失败，孙綝废孙亮并改立孙休。",
+    "detail": "孙亮被废为会稽王，琅邪王孙休随后进入建业即位。孙綝在此后不久被孙休诛杀。",
+    "time": {
+      "startYear": 258,
+      "endYear": 258,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "jianye",
+    "geography": {
+      "precision": "regional",
+      "note": "区域索引待专题考证"
+    },
+    "category": "政局",
+    "polityIds": [
+      "wu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-77",
+        "locator": "甘露三年 · 會稽王亮"
+      },
+      {
+        "sourceId": "sgz-48",
+        "locator": "《三嗣主传》孙亮、孙休与孙皓对应年段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "cao-mao-killed",
+    "title": "曹髦出宫讨司马昭遇害",
+    "summary": "曹髦试图率宫中人员讨司马昭，在洛阳被成济杀死。",
+    "detail": "曹髦事前召见王经等人。出宫途中其部众受到阻截，贾充部下成济动手。曹奂后来被立为帝。",
+    "time": {
+      "startYear": 260,
+      "endYear": 260,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "luoyang",
+    "geography": {
+      "precision": "regional",
+      "note": "锚点以汉魏洛阳故城区域参照，未将宫殿与城门推定为同一点。"
+    },
+    "category": "政局",
+    "polityIds": [
+      "wei"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-77",
+        "locator": "景元元年 · 賈充"
+      },
+      {
+        "sourceId": "sgz-4",
+        "locator": "《三少帝纪》曹芳废立及曹髦遇害段"
+      }
+    ],
+    "reviewStatus": "原典定位"
   },
   {
     "id": "fall-of-shu",
@@ -555,21 +3708,347 @@
       "precision": "regional",
       "note": "标记指向成都城所在地区。"
     },
-    "personIds": [
-      "person-14",
-      "person-15",
-      "person-16"
-    ],
     "category": "政局",
-    "sourceType": "正史",
-    "primarySource": "《三国志》卷33《后主传》",
-    "references": [
+    "reviewStatus": "原典定位",
+    "citations": [
       {
-        "label": "《三国志》卷33《后主传》",
-        "url": "https://zh.wikisource.org/wiki/三國志/卷33"
+        "sourceId": "sgz-33",
+        "locator": "《后主传》炎兴元年，依谯周策降邓艾"
       }
     ],
-    "reviewStatus": "示例 · 待专题考证"
+    "polityIds": [
+      "shu",
+      "wei"
+    ]
+  },
+  {
+    "id": "zhong-hui-jiange",
+    "title": "钟会进至剑阁与姜维相持",
+    "summary": "钟会进兵汉中后，姜维等退保剑阁并抵拒魏军。",
+    "detail": "钟会因剑阁险要与粮运问题，未能迅速突破。邓艾改走阴平方向，另一路行动改变成都局势。",
+    "time": {
+      "startYear": 263,
+      "endYear": 263,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "jiange",
+    "geography": {
+      "precision": "regional",
+      "note": "用于索引剑阁道路及险关区域，具体战线未绘制。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "wei",
+      "shu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-78",
+        "locator": "景元四年 · 劍閣"
+      },
+      {
+        "sourceId": "sgz-28",
+        "locator": "《邓艾传》《钟会传》景元四年至咸熙元年段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "deng-ai-mianzhu",
+    "title": "邓艾在绵竹击败诸葛瞻",
+    "summary": "邓艾经阴平入蜀，在绵竹击败诸葛瞻军。",
+    "detail": "诸葛瞻此前驻涪，后退至绵竹。此次战败使魏军逼近成都，诸葛瞻与其子诸葛尚死亡。锚点指汉代绵竹旧城候选区域。",
+    "time": {
+      "startYear": 263,
+      "endYear": 263,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "mianzhu",
+    "geography": {
+      "precision": "regional",
+      "note": "汉代绵竹旧县候选区域，与现代绵竹市中心分列。 县治数据库候选与项目区域中心存在明显差异，需复核县治、县域与实际事件地点。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "wei",
+      "shu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-78",
+        "locator": "景元四年 · 綿竹"
+      },
+      {
+        "sourceId": "sgz-28",
+        "locator": "《邓艾传》《钟会传》景元四年至咸熙元年段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "chengdu-mutiny",
+    "title": "钟会、姜维事败于成都",
+    "summary": "灭蜀后钟会在成都控制部分将领，军中发生变乱。",
+    "detail": "邓艾此前被拘。钟会谋起兵，姜维与之合作，魏军部众攻破钟会所在，钟会与姜维被杀。",
+    "time": {
+      "startYear": 264,
+      "endYear": 264,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "chengdu",
+    "geography": {
+      "precision": "regional",
+      "note": "区域索引待专题考证"
+    },
+    "category": "政局",
+    "polityIds": [
+      "wei",
+      "shu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-78",
+        "locator": "咸熙元年 · 會至成都"
+      },
+      {
+        "sourceId": "sgz-28",
+        "locator": "《邓艾传》《钟会传》景元四年至咸熙元年段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "sun-hao-accession",
+    "title": "孙皓在孙休死后即位",
+    "summary": "孙休去世，吴廷改迎孙皓继位。",
+    "detail": "濮阳兴、张布等参与拥立。因蜀汉覆亡和交州动荡，部分吴臣倾向立年长者。",
+    "time": {
+      "startYear": 264,
+      "endYear": 264,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "jianye",
+    "geography": {
+      "precision": "regional",
+      "note": "区域索引待专题考证"
+    },
+    "category": "政局",
+    "polityIds": [
+      "wu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-78",
+        "locator": "咸熙元年 · 濮陽興"
+      },
+      {
+        "sourceId": "sgz-48",
+        "locator": "《三嗣主传》孙亮、孙休与孙皓对应年段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "sima-zhao-dies",
+    "title": "司马昭在洛阳去世",
+    "summary": "晋王司马昭去世，其子司马炎继承晋王位。",
+    "detail": "司马昭在魏廷长期掌权，受封晋王。司马炎先继承晋国，随后推进禅代。",
+    "time": {
+      "startYear": 265,
+      "endYear": 265,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "luoyang",
+    "geography": {
+      "precision": "regional",
+      "note": "锚点以汉魏洛阳故城区域参照，未将宫殿与城门推定为同一点。"
+    },
+    "category": "人物生平",
+    "polityIds": [
+      "wei",
+      "jin"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-79",
+        "locator": "上之上泰始元年 · 文王卒"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "sima-yan-accession",
+    "title": "司马炎受禅建立西晋",
+    "summary": "曹奂禅位，司马炎即皇帝位，改元泰始。",
+    "detail": "司马氏由魏末辅政及封国转为皇朝，曹奂被封陈留王。此条按《资治通鉴》泰始元年标题编年归入265年，相关农历月日换算公历在266年初。",
+    "time": {
+      "startYear": 265,
+      "endYear": 265,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "luoyang",
+    "geography": {
+      "precision": "regional",
+      "note": "锚点以汉魏洛阳故城区域参照，未将宫殿与城门推定为同一点。"
+    },
+    "category": "政局",
+    "polityIds": [
+      "wei",
+      "jin"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-79",
+        "locator": "上之上泰始元年 · 卽皇帝位大赦改元"
+      },
+      {
+        "sourceId": "js-3",
+        "locator": "《武帝纪》泰始禅代及咸宁、太康伐吴诸段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "sun-hao-capital-returns",
+    "title": "孙皓由武昌还都建业",
+    "summary": "孙皓结束迁都武昌的尝试，回到建业。",
+    "detail": "东吴短期迁都武昌导致长江运输与供给承压。陆凯曾进谏，回都后的主要朝廷驻地仍在建业。",
+    "time": {
+      "startYear": 266,
+      "endYear": 266,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "jin-transition",
+    "placeId": "jianye",
+    "geography": {
+      "precision": "regional",
+      "note": "区域索引待专题考证"
+    },
+    "category": "政局",
+    "polityIds": [
+      "wu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-79",
+        "locator": "上之上泰始二年 · 建業"
+      },
+      {
+        "sourceId": "sgz-48",
+        "locator": "《三嗣主传》孙亮、孙休与孙皓对应年段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "bu-chan-xiling",
+    "title": "陆抗攻克西陵",
+    "summary": "步阐以西陵降晋，陆抗率吴军围攻并抵御晋援军。",
+    "detail": "陆抗一面围城，一面应对杨肇等部，最终攻下西陵并处置步阐。位置采用今宜昌沿江区域作为索引。",
+    "time": {
+      "startYear": 272,
+      "endYear": 272,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "jin-transition",
+    "placeId": "xiling",
+    "geography": {
+      "precision": "regional",
+      "note": "东吴西陵防区覆盖沿江多处，与夷陵战场索引各有侧重。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "wu",
+      "jin"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-79",
+        "locator": "上之上泰始八年 · 西陵督歩闡"
+      },
+      {
+        "sourceId": "sgz-58",
+        "locator": "《陆逊传》《陆抗传》对应人物段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "yang-hu-dies",
+    "title": "羊祜去世前荐杜预",
+    "summary": "羊祜病重，向晋武帝建议由杜预承担荆州军务。",
+    "detail": "羊祜此前镇守襄阳并多次建议伐吴。荐人发生于其晚年入朝、病重的背景下，地图采用洛阳朝廷作索引。",
+    "time": {
+      "startYear": 278,
+      "endYear": 278,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "jin-transition",
+    "placeId": "luoyang",
+    "geography": {
+      "precision": "regional",
+      "note": "锚点以汉魏洛阳故城区域参照，未将宫殿与城门推定为同一点。"
+    },
+    "category": "人物生平",
+    "polityIds": [
+      "jin"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-80",
+        "locator": "上之下咸寧四年 · 羊祜"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "jin-invasion-orders",
+    "title": "晋廷下令多路伐吴",
+    "summary": "晋武帝下令由水陆多路进攻东吴。",
+    "detail": "王濬自巴蜀沿江东下，杜预、王浑等分道进军。地图点标示中央下达部署的洛阳，与各军随后战场不同。",
+    "time": {
+      "startYear": 279,
+      "endYear": 279,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "jin-transition",
+    "placeId": "luoyang",
+    "geography": {
+      "precision": "regional",
+      "note": "锚点以汉魏洛阳故城区域参照，未将宫殿与城门推定为同一点。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "jin",
+      "wu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-80",
+        "locator": "上之下咸寧五年 · 王濬"
+      },
+      {
+        "sourceId": "js-3",
+        "locator": "《武帝纪》泰始禅代及咸宁、太康伐吴诸段"
+      }
+    ],
+    "reviewStatus": "原典定位"
   },
   {
     "id": "fall-of-wu",
@@ -588,19 +4067,85 @@
       "precision": "regional",
       "note": "标记取现代南京主城区作为建业的区域参照。"
     },
-    "personIds": [
-      "person-17",
-      "person-18"
-    ],
     "category": "政局",
-    "sourceType": "正史",
-    "primarySource": "《晋书》卷42《王濬传》",
-    "references": [
+    "reviewStatus": "原典定位",
+    "citations": [
       {
-        "label": "《晋书》卷42《王濬传》",
-        "url": "https://zh.wikisource.org/wiki/晉書/卷042"
+        "sourceId": "js-42",
+        "locator": "《王濬传》入石头、孙皓请降"
       }
     ],
-    "reviewStatus": "示例 · 待专题考证"
+    "polityIds": [
+      "jin",
+      "wu"
+    ]
+  },
+  {
+    "id": "jin-jiangling",
+    "title": "杜预攻取江陵",
+    "summary": "西晋伐吴期间，杜预军攻克江陵，并取得附近州郡归附。",
+    "detail": "江陵是长江中游的重要节点。该地失守后，吴国西部防线迅速瓦解。事件区别于王濬后来进入建业。",
+    "time": {
+      "startYear": 280,
+      "endYear": 280,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "jin-transition",
+    "placeId": "jiangling",
+    "geography": {
+      "precision": "regional",
+      "note": "历史江陵为南郡治所，此锚点不等同于今江陵县县治。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "jin",
+      "wu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-81",
+        "locator": "中太康元年 · 杜預"
+      },
+      {
+        "sourceId": "js-3",
+        "locator": "《武帝纪》泰始禅代及咸宁、太康伐吴诸段"
+      }
+    ],
+    "reviewStatus": "原典定位"
+  },
+  {
+    "id": "wang-jun-xiling",
+    "title": "王濬水军拔西陵",
+    "summary": "晋军自蜀顺江而下，攻取吴国西陵防区。",
+    "detail": "王濬、唐彬所率军在长江西段推进，西陵失守为继续东下创造条件。地图取峡口及沿江地区为索引。",
+    "time": {
+      "startYear": 280,
+      "endYear": 280,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "jin-transition",
+    "placeId": "xiling",
+    "geography": {
+      "precision": "regional",
+      "note": "东吴西陵防区覆盖沿江多处，与夷陵战场索引各有侧重。"
+    },
+    "category": "战事",
+    "polityIds": [
+      "jin",
+      "wu"
+    ],
+    "citations": [
+      {
+        "sourceId": "zt-81",
+        "locator": "中太康元年 · 王濬"
+      },
+      {
+        "sourceId": "js-42",
+        "locator": "《王濬传》水军东下拔丹杨、西陵诸城"
+      }
+    ],
+    "reviewStatus": "原典定位"
   }
 ]

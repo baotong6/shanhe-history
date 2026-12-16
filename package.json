@@ -1,7 +1,7 @@
 {
   "name": "chronoatlas",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
-  "scripts": {"test": "node --test", "start": "python3 -m http.server 8000"}
+  "scripts": {"test": "node --test", "validate:data": "node scripts/validate-data.js", "start": "python3 -m http.server 8000"}
 }
