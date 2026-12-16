@@ -39,6 +39,8 @@ a:hover { text-decoration: underline; }
 .search form:focus-within { border-color: #749080; }
 .search input { min-width: 0; flex: 1; background: none; border: 0; outline: none; cursor: text; color: var(--text); }
 .search input::placeholder { color: var(--muted); font-size: 13px; }
+#ancient-search { flex: 0 0 auto; }
+.marker.gazetteer .marker-body::after { border-radius: 2px; transform: rotate(45deg); background: #d8b97f; }
 kbd { font: 11px var(--sans); border: 1px solid #506055; border-radius: 4px; padding: 0 6px; }
 .top-actions { display: flex; justify-content: flex-end; align-items: center; gap: 8px; }
 .nav-button {

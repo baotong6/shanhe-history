@@ -8,10 +8,10 @@
       "sourceOrder": 1000202,
       "reviewStatus": "原文定位，待专题复核",
       "time": {
-        "precision": "sequence",
-        "startYear": null,
-        "endYear": null,
-        "original": "年二十"
+        "precision": "range",
+        "startYear": 174,
+        "endYear": 183,
+        "original": "据本纪年二十、建安二十五年卒年六十六及黄巾起前的叙事顺序推定宽区间"
       },
       "participants": [
         {
@@ -36,7 +36,7 @@
         "layer": "body",
         "quote": "年二十，舉孝廉爲郎，除洛陽北部尉"
       },
-      "summary": "《武帝纪》记曹操二十岁时举孝廉为郎，后任洛阳北部尉。此处保留原书记龄。"
+      "summary": "《武帝纪》记曹操二十岁时举孝廉为郎，后任洛阳北部尉。公元区间依据卷一记龄与仕历顺序估计。"
     },
     {
       "id": "sgz-cao-cao-dunqiu",
@@ -46,10 +46,10 @@
       "sourceOrder": 1000203,
       "reviewStatus": "原文定位，待专题复核",
       "time": {
-        "precision": "sequence",
-        "startYear": null,
-        "endYear": null,
-        "original": "迁"
+        "precision": "range",
+        "startYear": 174,
+        "endYear": 183,
+        "original": "据前任记龄与本纪叙事顺序推定，具体任年待考"
       },
       "participants": [
         {
@@ -74,7 +74,7 @@
         "layer": "body",
         "quote": "遷頓丘令"
       },
-      "summary": "曹操在出任洛阳北部尉之后迁任顿丘令，原段未记具体年份。"
+      "summary": "曹操在出任洛阳北部尉之后迁任顿丘令，转任议郎后，本纪接记中平元年黄巾起。按传记顺序给出宽区间。"
     },
     {
       "id": "sgz-cao-cao-jinan",
@@ -5718,6 +5718,358 @@
         "quote": "王伉亦封亭侯，為永昌太守"
       },
       "summary": "王伉在参与守境后获封亭侯，出任永昌太守。"
+    },
+    {
+      "id": "sgz-cao-cao-native-qiao",
+      "category": "人物生平",
+      "title": "《武帝纪》记曹操为沛国谯人",
+      "placeId": null,
+      "sourceOrder": 1000264,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "籍贯记载，无确切时间"
+      },
+      "participants": [
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "籍贯",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "谯",
+          "role": "籍贯",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "沛国",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 1,
+        "paragraphId": "sgz-v01-p0001",
+        "sectionId": "sgz-v01-s00",
+        "layer": "body",
+        "quote": "沛國譙人也"
+      },
+      "summary": "《武帝纪》以沛国谯记曹操籍贯，正文未明言其出生地点。"
+    },
+    {
+      "id": "sgz-black-mountain-puyang",
+      "category": "战事",
+      "title": "曹操在濮阳击破白绕",
+      "placeId": "puyang",
+      "sourceOrder": 1001666,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 191,
+        "endYear": 191,
+        "polityId": "han",
+        "era": "初平",
+        "eraYear": 2,
+        "original": "初平二年"
+      },
+      "participants": [
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "领兵",
+          "presence": "attested"
+        },
+        {
+          "name": "白绕",
+          "personId": null,
+          "role": "交战",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "濮阳",
+          "role": "现场",
+          "placeId": "puyang",
+          "precision": "historical-region"
+        },
+        {
+          "name": "东郡",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "魏郡",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 1,
+        "paragraphId": "sgz-v01-p0015",
+        "sectionId": "sgz-v01-s00",
+        "layer": "body",
+        "quote": "擊白繞於濮陽，破之"
+      },
+      "summary": "于毒、白绕等攻掠魏郡及东郡。曹操引兵入东郡，在濮阳击败白绕。"
+    },
+    {
+      "id": "sgz-cao-cao-dongjun-191",
+      "category": "任官",
+      "title": "袁绍表曹操为东郡太守，治东武阳",
+      "placeId": null,
+      "sourceOrder": 1001667,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 191,
+        "endYear": 191,
+        "polityId": "han",
+        "era": "初平",
+        "eraYear": 2,
+        "original": "初平二年"
+      },
+      "participants": [
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "受任",
+          "presence": "unspecified"
+        },
+        {
+          "name": "袁绍",
+          "personId": "p-0030",
+          "role": "上表",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "东郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "东武阳",
+          "role": "任所",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 1,
+        "paragraphId": "sgz-v01-p0015",
+        "sectionId": "sgz-v01-s00",
+        "layer": "body",
+        "quote": "袁紹因表太祖爲東郡太守，治東武陽"
+      },
+      "summary": "濮阳击破白绕后，袁绍上表荐曹操为东郡太守。东武阳为任所，东郡为辖区。"
+    },
+    {
+      "id": "sgz-cao-cao-stations-dunqiu",
+      "category": "战事",
+      "title": "曹操驻军顿丘，于毒等攻东武阳",
+      "placeId": null,
+      "sourceOrder": 1001768,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 192,
+        "endYear": 192,
+        "polityId": "han",
+        "era": "初平",
+        "eraYear": 3,
+        "original": "初平三年春"
+      },
+      "participants": [
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "驻军",
+          "presence": "attested"
+        },
+        {
+          "name": "于毒",
+          "personId": null,
+          "role": "进攻",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "顿丘",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "东武阳",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "内黄",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 1,
+        "paragraphId": "sgz-v01-p0016",
+        "sectionId": "sgz-v01-s00",
+        "layer": "body",
+        "quote": "太祖軍頓丘，毒等攻東武陽"
+      },
+      "summary": "曹操驻军顿丘，于毒等进攻东武阳。曹操转攻其本屯，于毒撤回，史文随后另记曹操在内黄交战。"
+    },
+    {
+      "id": "sgz-tao-qian-stations-fagan",
+      "category": "战事",
+      "title": "陶谦屯发干以逼袁绍",
+      "placeId": null,
+      "sourceOrder": 1002069,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 192,
+        "endYear": 192,
+        "polityId": "han",
+        "era": "初平",
+        "eraYear": 3,
+        "original": "初平三年"
+      },
+      "participants": [
+        {
+          "name": "陶谦",
+          "personId": "person-4",
+          "role": "驻军",
+          "presence": "attested"
+        },
+        {
+          "name": "袁绍",
+          "personId": "p-0030",
+          "role": "受攻",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "联合袁绍",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "发干",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "高唐",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "平原",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 1,
+        "paragraphId": "sgz-v01-p0019",
+        "sectionId": "sgz-v01-s00",
+        "layer": "body",
+        "quote": "陶謙屯發干，以逼紹"
+      },
+      "summary": "公孙瓒、袁术与袁绍对抗时，多处同时屯兵。陶谦屯发干。"
+    },
+    {
+      "id": "sgz-wei-transfers-four-counties",
+      "category": "政局",
+      "title": "卫国、顿丘、东武阳、发干改隶魏郡",
+      "placeId": null,
+      "sourceOrder": 1008071,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 212,
+        "endYear": 212,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 17,
+        "original": "建安十七年正月",
+        "month": "正月"
+      },
+      "participants": [
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "本纪所记时期",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "东郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "魏郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "卫国",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "顿丘",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "东武阳",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "发干",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 1,
+        "paragraphId": "sgz-v01-p0079",
+        "sectionId": "sgz-v01-s00",
+        "layer": "body",
+        "quote": "東郡之衞國、頓丘、東武陽、發干"
+      },
+      "summary": "《武帝纪》载建安十七年划多郡属县以益魏郡，原东郡的卫国、顿丘、东武阳、发干同批改隶。"
     }
   ],
   "existingEvidence": {
@@ -7641,6 +7993,104 @@
           "quote": "西陵督步闡據城以叛"
         },
         "summary": "步阐据西陵降晋，陆抗遣军先至西陵，并筑围防备西晋援军。"
+      }
+    ],
+    "guandong-coalition": [
+      {
+        "time": {
+          "precision": "exact",
+          "startYear": 190,
+          "endYear": 190,
+          "polityId": "han",
+          "era": "初平",
+          "eraYear": 1,
+          "original": "初平元年"
+        },
+        "participants": [
+          {
+            "name": "曹操",
+            "personId": "person-6",
+            "role": "到达",
+            "presence": "attested"
+          },
+          {
+            "name": "张邈",
+            "personId": "p-0033",
+            "role": "同盟",
+            "presence": "unspecified"
+          }
+        ],
+        "locations": [
+          {
+            "name": "酸枣",
+            "role": "到达",
+            "placeId": "suanzao",
+            "precision": "historical-region"
+          }
+        ],
+        "citation": {
+          "volume": 1,
+          "paragraphId": "sgz-v01-p0008",
+          "sectionId": "sgz-v01-s00",
+          "layer": "body",
+          "quote": "太祖到酸棗"
+        },
+        "summary": "曹操到酸枣，见当时各军集聚。本纪分别记录诸军驻地。"
+      }
+    ],
+    "lu-bu-puyang": [
+      {
+        "time": {
+          "precision": "exact",
+          "startYear": 194,
+          "endYear": 194,
+          "polityId": "han",
+          "era": "兴平",
+          "eraYear": 1,
+          "original": "兴平元年"
+        },
+        "participants": [
+          {
+            "name": "曹操",
+            "personId": "person-6",
+            "role": "交战",
+            "presence": "attested"
+          },
+          {
+            "name": "吕布",
+            "personId": "person-7",
+            "role": "屯驻",
+            "presence": "attested"
+          }
+        ],
+        "locations": [
+          {
+            "name": "濮阳",
+            "role": "现场",
+            "placeId": "puyang",
+            "precision": "historical-region"
+          },
+          {
+            "name": "鄄城",
+            "role": "述及",
+            "placeId": null,
+            "precision": "unknown"
+          },
+          {
+            "name": "东平",
+            "role": "述及",
+            "placeId": null,
+            "precision": "unknown"
+          }
+        ],
+        "citation": {
+          "volume": 1,
+          "paragraphId": "sgz-v01-p0024",
+          "sectionId": "sgz-v01-s00",
+          "layer": "body",
+          "quote": "攻鄄城不能下，西屯濮陽"
+        },
+        "summary": "吕布未能攻下鄄城，转向濮阳屯兵，曹操遂进军交战。"
       }
     ]
   }

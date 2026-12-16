@@ -14,7 +14,7 @@ export function mountTimeline(catalog, onChange) {
   const track = byId('time-track');
   const yearNumber = value => Number(value) || 1;
   const position = year => (year - first) / (last - first) * 100;
-  const ticks = [first, 200, 220, 240, 260, last].filter(year => year >= first && year <= last);
+  const ticks = [first, 184, 200, 220, 240, 260, last].filter(year => year >= first && year <= last);
   let periodId = '';
   let timer;
 

@@ -1,4 +1,5 @@
 import {addSgz, readSgz} from './sgz.js';
+import {loadGazetteer} from './gazetteer.js';
 
 export const SOURCE_TYPES = [
   '正史', '其他历史文献', '地方志', '野史与笔记', '文学演义', '民间传说',
@@ -115,5 +116,5 @@ export async function loadCatalog() {
   const sourceFiles = Promise.all(
     ['manifest','profiles','events','profile-evidence','section-review','relationships'].map(readSgz));
   const [entries, source] = await Promise.all([datasets,sourceFiles]);
-  return addSgz(createCatalog(Object.fromEntries(entries)), ...source);
+  return loadGazetteer(addSgz(createCatalog(Object.fromEntries(entries)), ...source));
 }

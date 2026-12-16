@@ -7,6 +7,7 @@ export function mountSearch(catalog, choose) {
   const form = byId('search-form');
   const input = byId('query');
   const popup = byId('search-results');
+  const scope = byId('ancient-search');
   let options = [];
   let items = [];
 
@@ -22,7 +23,8 @@ export function mountSearch(catalog, choose) {
   }
 
   function render() {
-    items = searchCatalog(catalog, input.value.trim());
+    const ancientOnly = scope.getAttribute('aria-pressed') === 'true';
+    items = searchCatalog(catalog, input.value.trim(), ancientOnly);
     popup.replaceChildren();
     options = items.map(item => {
       const button = element('button','search-result');
@@ -41,7 +43,7 @@ export function mountSearch(catalog, choose) {
       link.href = `https://www.openstreetmap.org/search?query=${encodeURIComponent(input.value.trim())}`;
       link.target = '_blank';
       link.rel = 'noopener noreferrer';
-      message.append(link);
+      if (!ancientOnly) message.append(link);
       popup.append(message);
     }
     popup.hidden = !hasQuery;
@@ -50,6 +52,14 @@ export function mountSearch(catalog, choose) {
 
   input.oninput = render;
   input.onfocus = render;
+  scope.onclick = () => {
+    const active = scope.getAttribute('aria-pressed') !== 'true';
+    scope.setAttribute('aria-pressed', String(active));
+    input.placeholder = active ? '搜索《三国志》古地名' : '搜索地名、人物或事件';
+    input.setAttribute('aria-label', input.placeholder);
+    input.focus();
+    render();
+  };
   form.onsubmit = event => {
     event.preventDefault();
     if (items.length) select(items[0]);

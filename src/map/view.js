@@ -16,7 +16,7 @@ const FEATURES = [
   {name:'南 海', lat:19.2, lon:115.1, min:3, max:8, water:true},
 ];
 
-export function mountMap({modern, onPlace, onCluster, onEmpty, boundaryProvider}) {
+export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onEmpty, boundaryProvider}) {
   const L = globalThis.L;
   const map = L.map('map', {
     minZoom: 3, maxZoom: 18, zoomSnap: 0.25, zoomDelta: 1,
@@ -45,6 +45,7 @@ export function mountMap({modern, onPlace, onCluster, onEmpty, boundaryProvider}
   let mode = 'auto';
   let visible = [];
   let selected = '';
+  let activeTime;
   let selectionMarker;
   let tileErrors = 0;
   let tileLoads = 0;
@@ -155,6 +156,13 @@ export function mountMap({modern, onPlace, onCluster, onEmpty, boundaryProvider}
       if (entry) entry.events.push(event);
       else byPlace.set(event.placeId, {place:event.place, events:[event]});
     }
+    const showHistory = byId('historical-places-layer')?.checked;
+    for (const place of historicalPlaces) {
+      if (!place.anchor || byPlace.has(place.id)) continue;
+      const validity = place.gazetteer.valid;
+      const inTime = !activeTime || !validity || validity[0] <= activeTime.end && validity[1] >= activeTime.start;
+      if (place.id === selected || showHistory && inTime) byPlace.set(place.id, {place, events:[]});
+    }
     const paddedBounds = map.getBounds().pad(.17);
     const points = [...byPlace.values()].filter(group => paddedBounds.contains([group.place.anchor.lat, group.place.anchor.lon]))
       .map(group => {
@@ -185,14 +193,15 @@ export function mountMap({modern, onPlace, onCluster, onEmpty, boundaryProvider}
         if (picked) marker.bindTooltip(anchor.place.ancientName, {permanent:true, direction:'right', offset:[15,0], className:'history-label'});
         continue;
       }
-      const literary = anchor.events.every(isLiterary);
+      const gazetteer = !anchor.events.length;
+      const literary = !gazetteer && anchor.events.every(isLiterary);
       const name = anchor.place.ancientName;
-      const title = `${name}，${anchor.events.length} 条记录`;
+      const title = gazetteer ? `${name}，历史地名` : `${name}，${anchor.events.length} 条记录`;
       const zoom = map.getZoom();
       const label = zoom >= 8 && anchor.events.length > 1 ? `${name} · ${anchor.events.length}` : name;
       const marker = L.marker(point, {
         icon:L.divIcon({
-          className:`marker${literary ? ' literary' : ''}${picked ? ' selected' : ''}`,
+          className:`marker${gazetteer ? ' gazetteer' : literary ? ' literary' : ''}${picked ? ' selected' : ''}`,
           html:element('span','marker-body'), iconSize:[26,26],
         }),
         title, alt:title, zIndexOffset:picked ? 1000 : 0,
@@ -273,6 +282,10 @@ export function mountMap({modern, onPlace, onCluster, onEmpty, boundaryProvider}
     byId('toggle-layers').setAttribute('aria-expanded', String(!picker.hidden));
   };
   byId('layer-picker').onchange = event => {
+    if (event.target.id === 'historical-places-layer') {
+      updateView();
+      return;
+    }
     mode = event.target.value;
     syncBasemap();
     drawLabels();
@@ -289,6 +302,7 @@ export function mountMap({modern, onPlace, onCluster, onEmpty, boundaryProvider}
       updateView();
     },
     setTime(time) {
+      activeTime = time;
       boundaryLayer.clearLayers();
       const boundaries = boundaryProvider?.(time);
       if (boundaries) boundaryLayer.addData(boundaries);

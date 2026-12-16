@@ -4,6 +4,7 @@ import {personHref} from '../utils/links.js';
 import {openComparison} from './comparison.js';
 import {referenceList} from './references.js';
 import {geographyRole} from '../utils/sgz.js';
+import {gazetteerReference, placeHref} from '../utils/gazetteer.js';
 
 const PRECISION = {regional:'区域定位', approximate:'近似点位', exact:'经考证点位', literary:'文学关联区域', unknown:'位置待考'};
 const TIME_KINDS = {event:'发生', duration:'持续', activity:'活动'};
@@ -46,6 +47,61 @@ function placeDetails(geography, catalog, place) {
   }
 }
 
+function placeLink(place, text) {
+  const link = element('a','',text ?? place.ancientName);
+  link.href = placeHref(place.id);
+  return link;
+}
+
+function renderGazetteer(content, place, catalog, choose) {
+  const gaz = place.gazetteer;
+  if (gaz) {
+    const history = section('历史沿革');
+    for (const paragraph of gaz.history) history.append(element('p','',paragraph));
+    history.append(referenceList(gaz.sources));
+    content.append(history);
+    if (gaz.modern.length) {
+      const comparison = section('古今地名对照');
+      comparison.append(referenceList(gaz.modern.map(item => ({label:item.name,url:item.url,locator:item.note}))));
+      content.append(comparison);
+    }
+  }
+  if (place.mentions) {
+    const mention = place.mentions;
+    const block = section('《三国志》地名提及');
+    const disclosure = element('details');
+    disclosure.append(element('summary','',`正文 ${mention.bodyCount} 段 · 裴注 ${mention.annotationCount} 段`),
+      element('p','','按字形检出的提及，可能包含同名或异代地点。'));
+    disclosure.append(referenceList([...mention.bodyRefs,...mention.annotationRefs].map(ref => gazetteerReference(ref))));
+    block.append(disclosure);
+    content.append(block);
+  }
+  const records = [...(catalog.gazetteer.recordsByPlace.get(place.id)?.values() ?? [])];
+  if (!records.length) {
+    content.append(element('p','','此地点暂无已关联的历史事件或文学记录。'));
+    return;
+  }
+  const persons = new Map(records.filter(row => !isLiterary(row.event))
+    .flatMap(row => row.event.people.map(person => [person.id,person])));
+  if (persons.size) {
+    const people = section('相关人物');
+    const links = element('div','detail-people');
+    for (const person of persons.values()) {
+      const link = element('a','',person.name);
+      link.href = personHref(person.id);
+      links.append(link);
+    }
+    people.append(links);
+    content.append(people);
+  }
+  const events = section(`全部关联记录（${records.length}）`);
+  for (const row of records) {
+    events.append(...eventButtons([row.event],choose),
+      element('p','profile-muted',[...row.roles].map(geographyRole).join(' · ')));
+  }
+  content.append(events);
+}
+
 function renderEvent(content, event, related, choose, catalog) {
   heading(content, event.place.ancientName, event.title);
   const meta = element('div','detail-meta');
@@ -72,6 +128,19 @@ function renderEvent(content, event, related, choose, catalog) {
   const geography = section(PRECISION[event.geography.precision]);
   geography.append(element('p','',event.geography.note));
   placeDetails(geography, catalog, event.place);
+  const gazetteerLinks = catalog.gazetteer.linksByEvent.get(event.id) ?? [];
+  if (event.place.gazetteer && !gazetteerLinks.some(({place}) => place.id === event.placeId)) {
+    geography.append(placeLink(event.place, `查看地名 · ${event.place.ancientName}`));
+  }
+  if (gazetteerLinks.length) {
+    const links = element('ul');
+    for (const {place,role} of gazetteerLinks) {
+      const row = element('li');
+      row.append(placeLink(place,`${role} · ${place.ancientName}`));
+      links.append(row);
+    }
+    geography.append(links);
+  }
   const locations = [...new Map((event.originalEvidence ?? []).flatMap(item => item.locations)
     .map(location => [`${location.role}|${location.name}`,location])).values()];
   if (locations.length) {
@@ -158,9 +227,22 @@ export function renderDetail(selection, catalog, shown, choose) {
     content.append(link);
   }
   if (kind === 'ancient') {
-    content.append(element('p','',data.geographyStatus));
+    if (data.gazetteer) content.append(element('p','',data.gazetteer.kind));
+    if (data.gazetteer?.anchor) content.append(element('p','',`${data.gazetteer.anchor.label}，古代地理实体确址待考。`));
+    if (data.geographyStatus) content.append(element('p','',data.geographyStatus));
     if (!data.anchor) content.append(element('p','', '此地坐标待考。'));
     placeDetails(content, catalog, data);
+    renderGazetteer(content,data,catalog,choose);
+    return;
+  }
+  if (kind === 'cluster') {
+    const list = element('ul','reference-list');
+    for (const place of data) {
+      const row = element('li');
+      row.append(placeLink(place));
+      list.append(row);
+    }
+    content.append(list);
   }
   if (visible.length) {
     content.append(...eventButtons(visible, choose));

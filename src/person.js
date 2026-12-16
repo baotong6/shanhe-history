@@ -4,6 +4,7 @@ import {getActivities, getTrajectory} from './utils/activities.js';
 import {dateText, isLiterary, loadCatalog} from './utils/catalog.js';
 import {byId, element} from './utils/dom.js';
 import {eventHref, personHref} from './utils/links.js';
+import {placeHref} from './utils/gazetteer.js';
 import {biographyHref, paragraphHref} from './utils/sgz.js';
 
 const eventLink = event => {
@@ -116,9 +117,16 @@ async function start() {
     const row = element('li');
     const copy = element('div','life-copy');
     copy.append(eventLink(event), element('span','profile-muted',event.place.ancientName));
+    for (const {place,role} of catalog.gazetteer.linksByEvent.get(event.id) ?? []) {
+      const location = element('a','profile-muted',`${role} · ${place.ancientName}`);
+      location.href = placeHref(place.id);
+      copy.append(location);
+    }
     const roles = event.participations.find(edge => edge.personId === person.id)?.roles;
     if (roles?.length) copy.append(element('span','profile-muted',roles.join(' · ')));
-    if (event.time.startYear === null && event.time.original) copy.append(element('span','profile-muted',event.time.original));
+    if (['range','unknown','sequence'].includes(event.time.precision) && event.time.original) {
+      copy.append(element('span','profile-muted',event.time.original));
+    }
     row.append(element('time','',dateText(event.time)), copy);
     if (activityIds.has(event.id)) {
       const locate = element('button','text-button life-location','定位');

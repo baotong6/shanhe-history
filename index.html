@@ -23,7 +23,7 @@
       <form id="search-form" role="search">
         <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#search"></use></svg>
         <input id="query" type="search" autocomplete="off" aria-label="搜索地名、人物或事件" aria-controls="search-results" aria-expanded="false" placeholder="搜索地名、人物或事件">
-        <kbd title="按 / 聚焦搜索">/</kbd>
+        <button id="ancient-search" class="filter" type="button" aria-pressed="false">古地名</button>
       </form>
       <div id="search-results" class="popover" hidden></div>
     </div>
@@ -36,7 +36,7 @@
   <main class="atlas">
     <aside id="explore" aria-labelledby="explore-title">
       <div class="explore-head">
-        <div class="eyebrow"><span class="short-rule"></span> 公元 184—280 年</div>
+        <div class="eyebrow" id="atlas-years"></div>
         <div class="title-row"><h1 id="explore-title">三国纪事</h1><button id="close-explore" class="icon-button subtle" type="button" aria-label="收起探索面板" title="收起探索面板"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#panel"></use></svg></button></div>
         <div class="filters" id="source-filters" aria-label="史料筛选"></div>
         <label class="category-label" for="category">事件类型<select id="category"><option value="">全部类型</option></select></label>
@@ -64,10 +64,11 @@
         <button id="locate-map" class="icon-button" type="button" aria-label="定位到当前位置" title="定位到当前位置"><svg class="icon"><use href="./assets/icons.svg#locate"></use></svg></button>
         <button id="toggle-layers" class="icon-button" type="button" aria-label="切换底图" aria-controls="layer-picker" aria-expanded="false" title="切换底图"><svg class="icon"><use href="./assets/icons.svg#layers"></use></svg></button>
         <fieldset id="layer-picker" class="popover" hidden>
-          <legend>底图</legend>
+          <legend>地图图层</legend>
           <label><input type="radio" name="map-layer" value="auto" checked> 地形与街道</label>
           <label><input type="radio" name="map-layer" value="relief"> 离线地形</label>
           <label><input type="radio" name="map-layer" value="streets"> 现代街道</label>
+          <label><input type="checkbox" id="historical-places-layer"> 历史地名（含无史事地点）</label>
         </fieldset>
       </div>
       <div id="map-legend" aria-label="地图图例"><span><i class="legend-dot"></i>历史地点</span><span><i class="legend-dot literary"></i>文学故事</span><span><i class="legend-region"></i>区域定位</span></div>

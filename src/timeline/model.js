@@ -1,5 +1,6 @@
 export function matchesTime(event, {mode, start, end, periodId}) {
   const {startYear, endYear} = event.time;
+  if (!Number.isInteger(startYear) || !Number.isInteger(endYear)) return false;
   if (periodId && event.periodId !== periodId) return false;
   return startYear <= end && (mode === 'through' || endYear >= start);
 }

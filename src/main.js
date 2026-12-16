@@ -22,14 +22,18 @@ async function start() {
   const params = new URLSearchParams(location.search);
   const linked = catalog.eventIndex.get(params.get('event'));
   const linkedPerson = catalog.personIndex.get(params.get('person'));
+  const linkedPlace = catalog.gazetteer.places.get(params.get('place'));
   let sourceType = '';
   let shown = catalog.events;
   let time;
   let selection = linked ? {kind:'event', data:linked} : linkedPerson ? {kind:'person', data:linkedPerson} :
-    mobile.matches ? null : {kind:'event', data:catalog.eventIndex.get('battle-red-cliffs')};
+    linkedPlace ? {kind:'ancient', data:linkedPlace} : mobile.matches ? null :
+      {kind:'event', data:catalog.eventIndex.get('battle-red-cliffs')};
+  byId('atlas-years').textContent = `公元 ${catalog.periods[0].startYear}—${catalog.periods.at(-1).endYear} 年`;
 
   const map = mountMap({
     modern:catalog.modern,
+    historicalPlaces:catalog.gazetteer.reviewed,
     onPlace(place, events) {
       if (events.length === 1) chooseEvent(events[0]);
       else select('ancient', place);
@@ -205,6 +209,7 @@ async function start() {
   }
   map.resetOverview();
   if (linked) map.focusPlace(linked.place);
+  if (linkedPlace) map.focusPlace(linkedPlace);
   if (linkedPerson) map.fitPlaces(shown.filter(event => !isLiterary(event)).map(event => event.place));
 }
 

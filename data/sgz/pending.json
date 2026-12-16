@@ -4725,6 +4725,132 @@
           "precision": "unknown"
         }
       ]
+    },
+    {
+      "id": "sgz-cao-cao-native-qiao",
+      "title": "《武帝纪》记曹操为沛国谯人",
+      "locations": [
+        {
+          "name": "谯",
+          "role": "籍贯",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "沛国",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-dongjun-191",
+      "title": "袁绍表曹操为东郡太守，治东武阳",
+      "locations": [
+        {
+          "name": "东郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "东武阳",
+          "role": "任所",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-cao-stations-dunqiu",
+      "title": "曹操驻军顿丘，于毒等攻东武阳",
+      "locations": [
+        {
+          "name": "顿丘",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "东武阳",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "内黄",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-tao-qian-stations-fagan",
+      "title": "陶谦屯发干以逼袁绍",
+      "locations": [
+        {
+          "name": "发干",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "高唐",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "平原",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-wei-transfers-four-counties",
+      "title": "卫国、顿丘、东武阳、发干改隶魏郡",
+      "locations": [
+        {
+          "name": "东郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "魏郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "卫国",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "顿丘",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "东武阳",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "发干",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
     }
   ],
   "unresolvedActors": [
@@ -4885,6 +5011,18 @@
       "name": "吕祥",
       "events": [
         "sgz-lu-kai-killed"
+      ]
+    },
+    {
+      "name": "白绕",
+      "events": [
+        "sgz-black-mountain-puyang"
+      ]
+    },
+    {
+      "name": "于毒",
+      "events": [
+        "sgz-cao-cao-stations-dunqiu"
       ]
     },
     {

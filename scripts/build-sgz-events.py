@@ -28,10 +28,11 @@ def time_value(value, eras):
         return {'precision':'unknown' if value[0]=='U' else 'sequence',
                 'startYear':None,'endYear':None,'original':value[2:]}
     if value.startswith('R:'):
-        first,last = map(int,value[2:].split('-'))
+        years, _, original = value[2:].partition('/')
+        first,last = map(int,years.split('-'))
         if first>last:
             raise ValueError('Reversed date range')
-        return {'precision':'range','startYear':first,'endYear':last,'original':value[2:]}
+        return {'precision':'range','startYear':first,'endYear':last,'original':original or years}
     if value.startswith('A:'):
         y,label = value[2:].split('/',1)
         return {'precision':'approximate','startYear':int(y),'endYear':int(y),'original':label}

@@ -1,0 +1,1128 @@
+{
+  "sources": {
+    "han": {
+      "label": "《汉书》卷28 地理志",
+      "url": "https://zh.wikisource.org/wiki/漢書/卷028上"
+    },
+    "hh110": {
+      "label": "《续汉书·郡国志二》豫州、冀州",
+      "url": "https://zh.wikisource.org/wiki/後漢書_(維基文庫點校本)/卷110"
+    },
+    "hh111": {
+      "label": "《续汉书·郡国志三》兖州、徐州",
+      "url": "https://zh.wikisource.org/wiki/後漢書_(維基文庫點校本)/卷111"
+    },
+    "jin14": {
+      "label": "《晋书》卷14 地理志上",
+      "url": "https://zh.wikisource.org/wiki/晉書_(維基文庫點校本)/卷014"
+    },
+    "fyd16": {
+      "label": "《读史方舆纪要》卷16 大名府",
+      "url": "https://zh.wikisource.org/wiki/讀史方輿紀要/卷十六"
+    },
+    "fyd34": {
+      "label": "《读史方舆纪要》卷34 东昌府",
+      "url": "https://zh.wikisource.org/wiki/讀史方輿紀要/卷三十四"
+    },
+    "fyd47": {
+      "label": "《读史方舆纪要》卷47 开封府",
+      "url": "https://zh.wikisource.org/wiki/讀史方輿紀要/卷四十七"
+    }
+  },
+  "places": [
+    {
+      "id": "dunqiu",
+      "name": "顿丘",
+      "kind": "历史县",
+      "aliases": [
+        "頓丘",
+        "顿丘县",
+        "頓丘縣"
+      ],
+      "history": [
+        "东汉属兖州东郡。曹操迁顿丘令，初平三年又驻军顿丘。建安十七年（212）划入魏郡。",
+        "西晋泰始二年（266）置顿丘郡。郡、县是两个行政层级。清代《读史方舆纪要》区分汉代故城与隋唐复置后的治所。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0002",
+          "locator": "遷頓丘令"
+        },
+        {
+          "paragraphId": "sgz-v01-p0016",
+          "locator": "三年春，太祖軍頓丘"
+        },
+        {
+          "paragraphId": "sgz-v01-p0079",
+          "locator": "划入魏郡"
+        },
+        {
+          "source": "hh111",
+          "locator": "东郡·顿丘"
+        },
+        {
+          "source": "jin14",
+          "locator": "司州·顿丘郡"
+        },
+        {
+          "source": "fyd16",
+          "locator": "清丰·顿丘城"
+        }
+      ],
+      "modern": [
+        {
+          "name": "河南省清丰县",
+          "url": "https://en.wikipedia.org/wiki/Qingfeng_County",
+          "lat": 35.885,
+          "lon": 115.104,
+          "note": "现代行政区参考点"
+        }
+      ],
+      "anchor": {
+        "lat": 35.885,
+        "lon": 115.104,
+        "label": "现代区域参照"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "region": "中原",
+      "precision": "regional"
+    },
+    {
+      "id": "dongjun",
+      "name": "东郡",
+      "kind": "历史郡",
+      "aliases": [
+        "東郡"
+      ],
+      "history": [
+        "两汉设东郡。曹操曾被征为东郡太守而未赴任，初平二年（191）袁绍另表曹操为东郡太守，治东武阳。",
+        "建安十七年（212），卫国、顿丘、东武阳、发干自东郡划入魏郡。西晋地理志记废东郡置顿丘郡，并另分濮阳国。郡界留待考证。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0003",
+          "locator": "东郡太守不就"
+        },
+        {
+          "paragraphId": "sgz-v01-p0015",
+          "locator": "引兵入东郡及治东武阳"
+        },
+        {
+          "paragraphId": "sgz-v01-p0079",
+          "locator": "划出四县"
+        },
+        {
+          "source": "han",
+          "locator": "东郡"
+        },
+        {
+          "source": "hh111",
+          "locator": "兖州·东郡"
+        },
+        {
+          "source": "jin14",
+          "locator": "司州、兖州"
+        }
+      ],
+      "modern": [
+        {
+          "name": "河南省濮阳市",
+          "url": "https://en.wikipedia.org/wiki/Puyang",
+          "lat": 35.7627,
+          "lon": 115.0292,
+          "note": "现代行政区参考点"
+        },
+        {
+          "name": "山东省莘县",
+          "url": "https://en.wikipedia.org/wiki/Shen_County",
+          "lat": 36.234,
+          "lon": 115.671,
+          "note": "现代行政区参考点"
+        }
+      ],
+      "anchor": null,
+      "valid": null,
+      "region": "中原",
+      "precision": "unknown"
+    },
+    {
+      "id": "dongwuyang",
+      "name": "东武阳",
+      "kind": "历史县",
+      "aliases": [
+        "東武陽",
+        "东武阳县",
+        "東武陽縣"
+      ],
+      "history": [
+        "东汉属东郡。初平二年（191）《武帝纪》记曹操任东郡太守并治东武阳，次年于毒等攻东武阳。212 年划入魏郡。",
+        "汉末县治存在不同时间段。史料追考在今莘县及朝城一带，当前地图使用莘县区域参照。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0015",
+          "locator": "治東武陽"
+        },
+        {
+          "paragraphId": "sgz-v01-p0016",
+          "locator": "毒等攻東武陽"
+        },
+        {
+          "paragraphId": "sgz-v01-p0079",
+          "locator": "划入魏郡"
+        },
+        {
+          "source": "hh111",
+          "locator": "东郡·东武阳"
+        },
+        {
+          "source": "fyd34",
+          "locator": "朝城县·东武阳城"
+        }
+      ],
+      "modern": [
+        {
+          "name": "山东省莘县",
+          "url": "https://en.wikipedia.org/wiki/Shen_County",
+          "lat": 36.234,
+          "lon": 115.671,
+          "note": "现代行政区参考点"
+        }
+      ],
+      "anchor": {
+        "lat": 36.234,
+        "lon": 115.671,
+        "label": "现代区域参照"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "region": "中原",
+      "precision": "regional"
+    },
+    {
+      "id": "puyang",
+      "name": "濮阳",
+      "kind": "历史县",
+      "aliases": [
+        "濮阳县",
+        "濮陽",
+        "濮陽縣"
+      ],
+      "history": [
+        "两汉为东郡属县。初平二年（191）曹操在濮阳击白绕，兴平元年（194）曹操与吕布再战于濮阳。",
+        "《晋书》另记西晋所置濮阳国。县、国及现代濮阳市的范围各异。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0015",
+          "locator": "擊白繞於濮陽"
+        },
+        {
+          "paragraphId": "sgz-v01-p0024",
+          "locator": "呂布屯濮陽"
+        },
+        {
+          "source": "hh111",
+          "locator": "东郡·濮阳"
+        },
+        {
+          "source": "jin14",
+          "locator": "兖州·濮阳国"
+        }
+      ],
+      "modern": [
+        {
+          "name": "河南省濮阳市",
+          "url": "https://en.wikipedia.org/wiki/Puyang",
+          "lat": 35.7627,
+          "lon": 115.0292,
+          "note": "现代行政区参考点"
+        }
+      ],
+      "anchor": null,
+      "valid": [
+        150,
+        280
+      ],
+      "region": "中原",
+      "precision": "regional"
+    },
+    {
+      "id": "weiguo-dongjun",
+      "name": "卫国",
+      "kind": "县级封国",
+      "aliases": [
+        "衛國",
+        "衞國",
+        "卫国县",
+        "衛國縣",
+        "畔观",
+        "畔觀"
+      ],
+      "history": [
+        "《郡国志》所列东郡卫公国与先秦卫国是不同的行政实体。212 年与顿丘等划入魏郡。",
+        "清代方志将卫国故城与观城沿革联系起来。候选所指与今县界需要继续核对。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0079",
+          "locator": "東郡之衞國"
+        },
+        {
+          "source": "hh111",
+          "locator": "东郡·衞公國"
+        },
+        {
+          "source": "fyd34",
+          "locator": "观城县·观城"
+        }
+      ],
+      "modern": [
+        {
+          "name": "河南省清丰县",
+          "url": "https://en.wikipedia.org/wiki/Qingfeng_County",
+          "lat": 35.885,
+          "lon": 115.104,
+          "note": "现代行政区参考点"
+        },
+        {
+          "name": "山东省莘县",
+          "url": "https://en.wikipedia.org/wiki/Shen_County",
+          "lat": 36.234,
+          "lon": 115.671,
+          "note": "现代行政区参考点"
+        }
+      ],
+      "anchor": null,
+      "valid": null,
+      "region": "中原",
+      "precision": "unknown"
+    },
+    {
+      "id": "fagan",
+      "name": "发干",
+      "kind": "历史县",
+      "aliases": [
+        "發干",
+        "發幹",
+        "发干县",
+        "發干縣",
+        "發幹縣"
+      ],
+      "history": [
+        "东汉属东郡。曹操初平三年纪事记陶谦屯发干。212 年划入魏郡，《晋书》地理志另载其属阳平郡。",
+        "《读史方舆纪要》把发干故城放在明代东阿县西南；古今县界与县治变动较多，公开地图保留待定。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0019",
+          "locator": "陶謙屯發干"
+        },
+        {
+          "paragraphId": "sgz-v01-p0079",
+          "locator": "划入魏郡"
+        },
+        {
+          "source": "hh111",
+          "locator": "东郡·发干"
+        },
+        {
+          "source": "jin14",
+          "locator": "阳平郡·发干"
+        },
+        {
+          "source": "fyd34",
+          "locator": "东阿县·发干城"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "valid": null,
+      "region": "中原",
+      "precision": "unknown"
+    },
+    {
+      "id": "qiao-county",
+      "name": "谯县",
+      "kind": "历史县",
+      "aliases": [
+        "谯",
+        "譙",
+        "譙縣"
+      ],
+      "history": [
+        "《汉书》列谯于沛郡，《续汉书·郡国志》列于沛国。《武帝纪》以「沛國譙人」记曹操籍贯；《文帝纪》记曹丕生于谯。",
+        "现代参照为安徽亳州一带。籍贯和出生可以分别关联。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0001",
+          "locator": "沛國譙人"
+        },
+        {
+          "paragraphId": "sgz-v02-p0001",
+          "locator": "生于譙"
+        },
+        {
+          "source": "han",
+          "locator": "沛郡·谯"
+        },
+        {
+          "source": "hh110",
+          "locator": "沛国·谯"
+        }
+      ],
+      "modern": [
+        {
+          "name": "安徽省亳州市",
+          "url": "https://en.wikipedia.org/wiki/Bozhou",
+          "lat": 33.8463,
+          "lon": 115.7786,
+          "note": "现代行政区参考点"
+        }
+      ],
+      "anchor": {
+        "lat": 33.8463,
+        "lon": 115.7786,
+        "label": "现代区域参照"
+      },
+      "valid": [
+        150,
+        280
+      ],
+      "region": "中原",
+      "precision": "regional"
+    },
+    {
+      "id": "pei-state",
+      "name": "沛国",
+      "kind": "历史郡级封国",
+      "aliases": [
+        "沛國"
+      ],
+      "history": [
+        "《汉书》称沛郡，东汉《续汉书·郡国志》称沛国并列谯为其属县。",
+        "西晋地理志载沛国所领县，另见沛县。沛国、沛县与曹操籍贯所指的谯县分开记录。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0001",
+          "locator": "沛國譙人"
+        },
+        {
+          "source": "han",
+          "locator": "沛郡属县"
+        },
+        {
+          "source": "hh110",
+          "locator": "豫州·沛国"
+        },
+        {
+          "source": "jin14",
+          "locator": "豫州·沛国"
+        }
+      ],
+      "modern": [
+        {
+          "name": "安徽省淮北市一带",
+          "url": "https://en.wikipedia.org/wiki/Huaibei",
+          "lat": 33.956,
+          "lon": 116.798,
+          "note": "用于近现代地名对照"
+        },
+        {
+          "name": "江苏省沛县",
+          "url": "https://en.wikipedia.org/wiki/Pei_County",
+          "lat": 34.716,
+          "lon": 116.919,
+          "note": "现代同名县参照"
+        }
+      ],
+      "anchor": null,
+      "valid": null,
+      "region": "中原",
+      "precision": "unknown"
+    },
+    {
+      "id": "liyang",
+      "name": "黎阳",
+      "kind": "历史县",
+      "aliases": [
+        "黎陽",
+        "黎阳县",
+        "黎陽縣"
+      ],
+      "history": [
+        "《续汉书·郡国志二》将黎阳列于魏郡。袁绍北至黎阳以渡河，曹操后来在同一地区与袁谭、袁尚交战。",
+        "本条采用河南浚县一带区域参照。其他时期的同名县需按上下文消歧。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0047",
+          "locator": "袁绍引兵至黎阳"
+        },
+        {
+          "paragraphId": "sgz-v01-p0055",
+          "locator": "公征之，連戰"
+        },
+        {
+          "source": "hh110",
+          "locator": "魏郡·黎阳"
+        },
+        {
+          "source": "jin14",
+          "locator": "魏郡·黎阳"
+        }
+      ],
+      "modern": [
+        {
+          "name": "河南省浚县",
+          "url": "https://en.wikipedia.org/wiki/Xun_County",
+          "lat": 35.67611,
+          "lon": 114.55,
+          "note": "现代行政区参考点"
+        }
+      ],
+      "anchor": null,
+      "valid": [
+        150,
+        280
+      ],
+      "region": "河北与河东",
+      "precision": "regional"
+    },
+    {
+      "id": "suanzao",
+      "name": "酸枣",
+      "kind": "历史县",
+      "aliases": [
+        "酸棗",
+        "酸枣县",
+        "酸棗縣"
+      ],
+      "history": [
+        "两汉属陈留郡。初平元年（190）张邈等军屯酸枣。《读史方舆纪要》记酸枣与后来的延津县关系，并另记酸枣故城。",
+        "旧库地图点为区域索引。黄河改道与县治变迁需要进一步核对。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v01-p0007",
+          "locator": "邈、岱、瑁、遺屯酸棗"
+        },
+        {
+          "paragraphId": "sgz-v01-p0008",
+          "locator": "太祖到酸棗"
+        },
+        {
+          "source": "han",
+          "locator": "陈留郡·酸枣"
+        },
+        {
+          "source": "hh111",
+          "locator": "陈留郡·酸枣"
+        },
+        {
+          "source": "fyd47",
+          "locator": "延津县·酸枣城"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "valid": [
+        150,
+        280
+      ],
+      "region": "中原",
+      "precision": "regional"
+    }
+  ],
+  "cases": [
+    {
+      "name": "顿丘",
+      "year": 175,
+      "aliases": [
+        "顿丘县"
+      ],
+      "layer": "county",
+      "types": [
+        "县"
+      ],
+      "context": [
+        "东郡"
+      ]
+    },
+    {
+      "name": "东郡",
+      "year": 191,
+      "aliases": [],
+      "layer": "prefecture",
+      "types": [
+        "郡"
+      ],
+      "context": [
+        "兖州"
+      ]
+    },
+    {
+      "name": "东武阳",
+      "year": 190,
+      "aliases": [
+        "东武阳县"
+      ],
+      "layer": "county",
+      "types": [
+        "县"
+      ],
+      "context": [
+        "东郡"
+      ]
+    },
+    {
+      "name": "东武阳",
+      "year": 191,
+      "aliases": [
+        "东武阳县"
+      ],
+      "layer": "county",
+      "types": [
+        "县"
+      ],
+      "context": [
+        "东郡"
+      ]
+    },
+    {
+      "name": "东武阳",
+      "year": 212,
+      "aliases": [
+        "东武阳县"
+      ],
+      "layer": "county",
+      "types": [
+        "县"
+      ],
+      "context": [
+        "魏郡"
+      ]
+    },
+    {
+      "name": "濮阳",
+      "year": 194,
+      "aliases": [
+        "濮阳县"
+      ],
+      "layer": "county",
+      "types": [
+        "县"
+      ],
+      "context": [
+        "东郡"
+      ]
+    },
+    {
+      "name": "卫国",
+      "year": 212,
+      "aliases": [
+        "卫国县"
+      ],
+      "layer": "county",
+      "types": [
+        "国",
+        "公国"
+      ],
+      "context": [
+        "魏郡"
+      ]
+    },
+    {
+      "name": "发干",
+      "year": 192,
+      "aliases": [
+        "发干县"
+      ],
+      "layer": "county",
+      "types": [
+        "县"
+      ],
+      "context": [
+        "东郡"
+      ]
+    },
+    {
+      "name": "谯县",
+      "year": 187,
+      "aliases": [
+        "谯"
+      ],
+      "layer": "county",
+      "types": [
+        "县"
+      ],
+      "context": [
+        "沛国"
+      ]
+    },
+    {
+      "name": "沛国",
+      "year": 175,
+      "aliases": [],
+      "layer": "prefecture",
+      "types": [
+        "国",
+        "侯国"
+      ],
+      "context": [
+        "豫州"
+      ]
+    },
+    {
+      "name": "沛国",
+      "year": 265,
+      "aliases": [],
+      "layer": "prefecture",
+      "types": [
+        "国",
+        "侯国"
+      ],
+      "context": [
+        "豫州"
+      ]
+    },
+    {
+      "name": "黎阳",
+      "year": 203,
+      "aliases": [
+        "黎阳县"
+      ],
+      "layer": "county",
+      "types": [
+        "县"
+      ],
+      "context": [
+        "魏郡"
+      ],
+      "modernContains": "浚县"
+    },
+    {
+      "name": "黎阳",
+      "year": 212,
+      "aliases": [
+        "黎阳县"
+      ],
+      "layer": "county",
+      "types": [
+        "县"
+      ],
+      "context": [
+        "魏郡"
+      ],
+      "modernContains": "浚县"
+    },
+    {
+      "name": "酸枣",
+      "year": 190,
+      "aliases": [
+        "酸枣县"
+      ],
+      "layer": "county",
+      "types": [
+        "县"
+      ],
+      "context": [
+        "陈留郡"
+      ]
+    }
+  ],
+  "parents": [
+    {
+      "place": "东武阳县",
+      "parent": "东郡",
+      "first": 150,
+      "last": 211
+    },
+    {
+      "place": "东武阳县",
+      "parent": "魏郡",
+      "first": 212,
+      "last": 220
+    },
+    {
+      "place": "顿丘县",
+      "parent": "东郡",
+      "first": 150,
+      "last": 211
+    },
+    {
+      "place": "顿丘县",
+      "parent": "魏郡",
+      "first": 212,
+      "last": 220
+    },
+    {
+      "place": "卫国",
+      "parent": "东郡",
+      "first": 150,
+      "last": 211
+    },
+    {
+      "place": "卫国",
+      "parent": "魏郡",
+      "first": 212,
+      "last": 220
+    },
+    {
+      "place": "发干县",
+      "parent": "东郡",
+      "first": 150,
+      "last": 211
+    },
+    {
+      "place": "发干县",
+      "parent": "魏郡",
+      "first": 212,
+      "last": 220
+    },
+    {
+      "place": "酸枣县",
+      "parent": "陈留郡",
+      "first": 150,
+      "last": 219
+    },
+    {
+      "place": "黎阳县",
+      "parent": "魏郡",
+      "first": 150,
+      "last": 265
+    },
+    {
+      "place": "濮阳县",
+      "parent": "东郡",
+      "first": 150,
+      "last": 219
+    },
+    {
+      "place": "谯县",
+      "parent": "沛国",
+      "first": 150,
+      "last": 195
+    },
+    {
+      "place": "东郡",
+      "parent": "兖州",
+      "first": 150,
+      "last": 219
+    },
+    {
+      "place": "沛国",
+      "parent": "豫州",
+      "first": 150,
+      "last": 280
+    }
+  ],
+  "eventLinks": [
+    {
+      "eventId": "sgz-cao-cao-dunqiu",
+      "placeId": "dunqiu",
+      "role": "任职辖地",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-declines-dongjun",
+      "placeId": "dongjun",
+      "role": "未赴任的辖地"
+    },
+    {
+      "eventId": "sgz-cao-cao-dongjun-191",
+      "placeId": "dongjun",
+      "role": "任职辖地"
+    },
+    {
+      "eventId": "sgz-cao-cao-dongjun-191",
+      "placeId": "dongwuyang",
+      "role": "太守任所",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-stations-dunqiu",
+      "placeId": "dunqiu",
+      "role": "驻地",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-stations-dunqiu",
+      "placeId": "dongwuyang",
+      "role": "对方进攻地点"
+    },
+    {
+      "eventId": "sgz-black-mountain-puyang",
+      "placeId": "dongjun",
+      "role": "作战辖区"
+    },
+    {
+      "eventId": "sgz-tao-qian-stations-fagan",
+      "placeId": "fagan",
+      "role": "驻地",
+      "map": true
+    },
+    {
+      "eventId": "sgz-wei-transfers-four-counties",
+      "placeId": "dongjun",
+      "role": "原辖郡"
+    },
+    {
+      "eventId": "sgz-wei-transfers-four-counties",
+      "placeId": "dunqiu",
+      "role": "改隶"
+    },
+    {
+      "eventId": "sgz-wei-transfers-four-counties",
+      "placeId": "dongwuyang",
+      "role": "改隶"
+    },
+    {
+      "eventId": "sgz-wei-transfers-four-counties",
+      "placeId": "weiguo-dongjun",
+      "role": "改隶"
+    },
+    {
+      "eventId": "sgz-wei-transfers-four-counties",
+      "placeId": "fagan",
+      "role": "改隶"
+    },
+    {
+      "eventId": "sgz-cao-pi-born",
+      "placeId": "qiao-county",
+      "role": "出生地",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-cao-native-qiao",
+      "placeId": "qiao-county",
+      "role": "籍贯"
+    },
+    {
+      "eventId": "sgz-cao-cao-native-qiao",
+      "placeId": "pei-state",
+      "role": "籍贯所属郡国"
+    }
+  ],
+  "lexicon": [
+    "長江",
+    "大江",
+    "江水",
+    "黃河",
+    "河水",
+    "河濟",
+    "濟水",
+    "淮水",
+    "淮河",
+    "長淮",
+    "泗水",
+    "汶水",
+    "漢水",
+    "沔水",
+    "沮水",
+    "漳水",
+    "淇水",
+    "沁水",
+    "渭水",
+    "洛水",
+    "汝水",
+    "潁水",
+    "睢水",
+    "渦水",
+    "漯水",
+    "魏水",
+    "洮水",
+    "涪水",
+    "涇水",
+    "湘水",
+    "沅水",
+    "資水",
+    "澧水",
+    "梁水",
+    "鄱水",
+    "贛水",
+    "湘江",
+    "洞庭湖",
+    "彭蠡",
+    "彭蠡澤",
+    "震澤",
+    "太湖",
+    "雷澤",
+    "大野澤",
+    "鉅野澤",
+    "洪澤",
+    "烏巢澤",
+    "芍陂",
+    "召陵陂",
+    "龍陂",
+    "鵠鳴山",
+    "太行",
+    "太行山",
+    "秦嶺",
+    "終南山",
+    "華山",
+    "泰山",
+    "嵩山",
+    "衡山",
+    "庐山",
+    "井陘",
+    "飛狐",
+    "陰山",
+    "祁山",
+    "岐山",
+    "岑山",
+    "褒斜谷",
+    "褒谷",
+    "斜谷",
+    "子午谷",
+    "武陵山",
+    "九嶷山",
+    "南山",
+    "北山",
+    "銅山",
+    "定軍山",
+    "天蕩山",
+    "赤壁",
+    "烏林",
+    "烏巢",
+    "官渡",
+    "夏口",
+    "樊口",
+    "石亭",
+    "石頭城",
+    "夷陵",
+    "猇亭",
+    "濡須口",
+    "濡須",
+    "濡須塢",
+    "皖口",
+    "湘口",
+    "溳口",
+    "谷口",
+    "江口",
+    "歷口",
+    "湓口",
+    "陸口",
+    "皖城",
+    "牛渚",
+    "梅渚",
+    "西陵峽",
+    "三峽",
+    "江關",
+    "武關",
+    "潼關",
+    "函谷關",
+    "陽平關",
+    "壺關",
+    "劍閣",
+    "劍門",
+    "洛口",
+    "孟津",
+    "延津",
+    "白馬津",
+    "蒲津",
+    "倉亭津",
+    "派河",
+    "北津",
+    "陽津",
+    "臨晉津",
+    "高陵津",
+    "黎陽津",
+    "牛渚磯",
+    "界橋",
+    "長坂",
+    "長阪",
+    "白帝城",
+    "夏口城",
+    "西城",
+    "麥城",
+    "土山",
+    "田橫島",
+    "夷洲",
+    "夷州",
+    "亶洲",
+    "馬韓",
+    "辰韓",
+    "弁韓",
+    "倭國",
+    "狗邪韓國",
+    "對馬國",
+    "伊都國",
+    "奴國",
+    "不彌國",
+    "邪馬壹國",
+    "邪馬臺國",
+    "居巢",
+    "郿塢",
+    "陳倉道",
+    "街亭",
+    "雒谷",
+    "駱谷",
+    "子午道",
+    "箕谷",
+    "木門",
+    "青泥",
+    "界休",
+    "白狼山",
+    "白檀山",
+    "盧龍塞",
+    "盧龍",
+    "古北口",
+    "遼水",
+    "小遼水",
+    "大遼水",
+    "鴨綠水",
+    "滏水",
+    "白溝",
+    "清河",
+    "淇河",
+    "黎水",
+    "濮水",
+    "漢津",
+    "滑臺",
+    "敖倉",
+    "成皐",
+    "成臯",
+    "虎牢",
+    "汴水",
+    "浚儀渠",
+    "鴻溝",
+    "平陰津",
+    "平皋",
+    "大谷",
+    "太谷",
+    "轘轅",
+    "伊闕",
+    "廬江",
+    "江都",
+    "魚復",
+    "褒中",
+    "陽安關",
+    "陽安口",
+    "繁陽亭",
+    "亭口",
+    "白沙亭",
+    "瓜步",
+    "牛頭山",
+    "皋亭山",
+    "甘寧塢",
+    "歷陽",
+    "白沙",
+    "江乘",
+    "新亭",
+    "沔口",
+    "西塞山",
+    "巴丘",
+    "邳水",
+    "赤石城",
+    "太平谷",
+    "沙羡"
+  ]
+}
