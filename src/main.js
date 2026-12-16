@@ -168,6 +168,12 @@ async function start() {
       const copy = element('span');
       copy.append(element('strong','',event.title), element('small','',`${event.place.ancientName} · ${event.sourceType}`));
       const year = element('time','',`${event.time.precision === 'approximate' ? '≈' : ''}${yearText(event.time.startYear)}`);
+      if (event.time.inferredWindow && event.time.startYear !== event.time.endYear) {
+        year.textContent = `${yearText(event.time.startYear)}—\n${yearText(event.time.endYear)}`;
+        year.style.whiteSpace = 'pre-line';
+        year.title = event.time.original;
+        copy.append(element('small','', '推定在此区间内发生'));
+      }
       row.append(year, copy, icon('chevron'));
       row.onclick = () => chooseEvent(event, true);
       list.append(row);

@@ -27,12 +27,12 @@ def time_value(value, eras):
     if value.startswith(('U:','S:')):
         return {'precision':'unknown' if value[0]=='U' else 'sequence',
                 'startYear':None,'endYear':None,'original':value[2:]}
-    if value.startswith('R:'):
+    if value.startswith(('R:', 'I:')):
         years, _, original = value[2:].partition('/')
         first,last = map(int,years.split('-'))
         if first>last:
             raise ValueError('Reversed date range')
-        return {'precision':'range','startYear':first,'endYear':last,'original':original or years}
+        return {**({'inferredWindow':True} if value.startswith('I:') else {}),'precision':'range','startYear':first,'endYear':last,'original':original or years}
     if value.startswith('A:'):
         y,label = value[2:].split('/',1)
         return {'precision':'approximate','startYear':int(y),'endYear':int(y),'original':label}

@@ -216,6 +216,7 @@ select { min-width: 0; background: #1c2b27; border: 1px solid var(--border); bor
 .time-event { position: absolute; width: 5px; height: 5px; margin-left: -2.5px; background: var(--green); border-radius: 50%; }
 .time-event.literary { background: var(--gold); }
 .time-span { margin-left: 0; height: 3px; top: 5px; background: #abc2a2; opacity: .8; }
+.time-span.estimated-window { opacity: .48; background: repeating-linear-gradient(90deg, #abc2a2 0 2px, transparent 2px 5px); }
 .time-span.activity { background: repeating-linear-gradient(90deg, #abc2a2 0 4px, transparent 4px 7px); }
 .scrubber input { pointer-events: none; appearance: none; position: absolute; inset: 0 -8px; width: calc(100% + 16px); height: 24px; margin: 0; background: transparent; }
 .scrubber input:focus-visible { outline-offset: -3px; z-index: 1; }

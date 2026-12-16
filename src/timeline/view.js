@@ -47,6 +47,7 @@ export function mountTimeline(catalog, onChange) {
   for (const event of catalog.events) {
     const length = position(event.time.endYear) - position(event.time.startYear);
     const dot = element('i', `time-event${isLiterary(event) ? ' literary' : ''}${length > 0 ? ` time-span ${event.time.kind}` : ''}`);
+    if (event.time.inferredWindow) dot.classList.add('estimated-window');
     dot.style.left = `${position(event.time.startYear)}%`;
     if (length > 0) dot.style.width = `${length}%`;
     byId('time-events').append(dot);

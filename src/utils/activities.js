@@ -19,7 +19,7 @@ export function getTrajectory(activities) {
     const group = years.get(startYear);
     group.places.set(event.placeId, event.place);
     group.latest = Math.max(group.latest, endYear);
-    group.uncertain ||= precision === 'approximate';
+    group.uncertain ||= precision === 'approximate' || Boolean((event.activityTime ?? event.time).inferredWindow);
   }
   const ordered = [...years.values()].sort((a,b) => a.year - b.year);
   const segments = [];
