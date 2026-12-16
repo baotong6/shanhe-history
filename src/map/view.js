@@ -260,8 +260,7 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
     }).filter(item => item.distance < 20000 && item.pixels <= 20).sort((a, b) => a.distance - b.distance)[0];
     if (nearby) onPlace(nearby.group.place, nearby.group.events);
     else {
-      onEmpty(latlng);
-      showPoint(latlng);
+      if (onEmpty(latlng) !== false) showPoint(latlng);
     }
   });
   map.on('locationfound', event => {

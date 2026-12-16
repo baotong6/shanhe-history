@@ -3,6 +3,7 @@ import {mountMap} from './map/view.js';
 import {mountSearch} from './search/view.js';
 import {matchesTime} from './timeline/model.js';
 import {mountTimeline} from './timeline/view.js';
+import {historyStages} from './timeline/stages.js';
 import {byId, element, icon} from './utils/dom.js';
 import {isLiterary, loadCatalog, yearText} from './utils/catalog.js';
 import {eventHref} from './utils/links.js';
@@ -33,8 +34,14 @@ async function start() {
   let shown = catalog.events;
   let time;
   let selection = linked ? {kind:'event', data:linked} : linkedPerson ? {kind:'person', data:linkedPerson} :
-    linkedPlace ? {kind:'ancient', data:linkedPlace} : mobile.matches ? null :
-      {kind:'event', data:catalog.eventIndex.get('battle-red-cliffs')};
+    linkedPlace ? {kind:'ancient', data:linkedPlace} : null;
+  const activeStage = historyStages.find(stage => stage.available);
+  const corpusNav = byId('stage-source-nav');
+  corpusNav.hidden = !activeStage?.source;
+  if (activeStage?.source) {
+    corpusNav.textContent = activeStage.source.label;
+    corpusNav.href = activeStage.source.href;
+  }
   byId('atlas-years').textContent = `公元 ${catalog.periods[0].startYear}—${catalog.periods.at(-1).endYear} 年`;
 
   const map = mountMap({
@@ -45,7 +52,11 @@ async function start() {
       else select('ancient', place);
     },
     onCluster(groups) { select('cluster', groups.map(group => group.place)); },
-    onEmpty({lat, lng}, name) { select('point', {lat, lon:lng, name}); },
+    onEmpty({lat, lng}, name) {
+      if (name) { select('point', {lat, lon:lng, name}); return; }
+      select(null);
+      return false;
+    },
   });
 
   function refreshDetail() {

@@ -1,6 +1,6 @@
 // Explicitly allowlist only the public resources used by the app. Do not
 // precache directories, local research imports, or third-party map tiles.
-export const CACHE_VERSION = 'v1';
+export const CACHE_VERSION = 'v2';
 export const SHELL = [
   'index.html','person.html','sgz.html','offline.html','manifest.webmanifest',
   'assets/mark.svg','assets/icons.svg','assets/map/relief.webp','assets/map/world.webp',
@@ -44,7 +44,7 @@ export function publicCacheKey(requestUrl, scopeUrl) {
 // need no extra version bump or build step.
 export const UPDATE_RESOURCES = [
   'index.html','person.html','sgz.html','manifest.webmanifest','src/main.js',
-  'src/styles.css','src/person.js','src/corpus.js','src/timeline/view.js','src/timeline/stages.js','data/sgz/events.json',
+  'src/styles.css','src/person.js','src/corpus.js','src/map/view.js','src/timeline/view.js','src/timeline/stages.js','data/sgz/events.json',
   'data/sgz/coverage.json','data/gazetteer/review.json','data/places/three-kingdoms.json',
 ];
 
