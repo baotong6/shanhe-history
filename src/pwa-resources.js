@@ -12,7 +12,7 @@ export const SHELL = [
   'src/styles.css','src/pwa.js','src/pwa-resources.js','src/main.js','src/person.js','src/corpus.js',
   'src/components/comparison.js','src/components/detail.js','src/components/references.js',
   'src/map/clustering.js','src/map/view.js','src/search/index.js','src/search/view.js',
-  'src/timeline/model.js','src/timeline/view.js',
+  'src/timeline/model.js','src/timeline/view.js','src/timeline/stages.js',
   'src/utils/activities.js','src/utils/administrative.js','src/utils/catalog.js','src/utils/chgis.js',
   'src/utils/dom.js','src/utils/gazetteer.js','src/utils/links.js','src/utils/sgz.js',
   'data/dynasties/periods.json','data/dynasties/polities.json','data/events/three-kingdoms.json',
@@ -44,7 +44,7 @@ export function publicCacheKey(requestUrl, scopeUrl) {
 // need no extra version bump or build step.
 export const UPDATE_RESOURCES = [
   'index.html','person.html','sgz.html','manifest.webmanifest','src/main.js',
-  'src/styles.css','src/person.js','src/corpus.js','data/sgz/events.json',
+  'src/styles.css','src/person.js','src/corpus.js','src/timeline/view.js','src/timeline/stages.js','data/sgz/events.json',
   'data/sgz/coverage.json','data/gazetteer/review.json','data/places/three-kingdoms.json',
 ];
 

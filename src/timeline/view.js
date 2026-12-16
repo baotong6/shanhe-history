@@ -1,5 +1,6 @@
 import {byId, element, icon} from '../utils/dom.js';
 import {isLiterary, yearText} from '../utils/catalog.js';
+import {historyStages, stageRange} from './stages.js';
 import {nearestHandle, nextPlaybackYear} from './model.js';
 
 export function mountTimeline(catalog, onChange) {
@@ -17,6 +18,35 @@ export function mountTimeline(catalog, onChange) {
   const ticks = [first, 184, 200, 220, 240, 260, last].filter(year => year >= first && year <= last);
   let periodId = '';
   let timer;
+  const toggle = byId('history-toggle');
+  const overview = byId('history-overview');
+  const local = byId('local-timeline');
+  const options = mode.closest('.time-options');
+  let overviewOpen = false;
+  function showOverview(open) {
+    stop();
+    overviewOpen = open;
+    overview.hidden = !open;
+    local.hidden = open;
+    options.hidden = open;
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.textContent = open ? '返回三国 ↙' : '历史总览 ↗';
+    if (open) byId('year-display').textContent = '中国历史 · 前770—1912年';
+    else update();
+  }
+  toggle.onclick = () => showOverview(!overviewOpen);
+  for (const stage of historyStages) {
+    const button = element('button', 'history-stage');
+    button.type = 'button';
+    button.disabled = !stage.available;
+    button.title = `${stage.label} · ${stageRange(stage)}${stage.available ? '' : ' · 待建设'}`;
+    button.append(element('strong', '', stage.label), element('small', '', stageRange(stage)), element('small', 'stage-status', stage.available ? '当前开放' : '待建设'));
+    if (stage.available) button.onclick = () => { showOverview(false); toggle.focus(); };
+    byId('history-stages').append(button);
+  }
+  overview.addEventListener('keydown', event => {
+    if (event.key === 'Escape') { showOverview(false); toggle.focus(); }
+  });
 
   for (const range of [start, end]) {
     range.min = first;
@@ -63,7 +93,7 @@ export function mountTimeline(catalog, onChange) {
     start.setAttribute('aria-valuetext', yearText(lower));
     end.setAttribute('aria-valuetext', yearText(upper));
     track.style.background = `linear-gradient(90deg, #576a5c ${low}%, #a4c49b ${low}% ${high}%, #576a5c ${high}%)`;
-    byId('year-display').textContent = lower === upper ? `公元 ${yearText(upper)} 年` :
+    if (!overviewOpen) byId('year-display').textContent = lower === upper ? `公元 ${yearText(upper)} 年` :
       mode.value === 'through' ? `截至 ${yearText(upper)} 年` : `公元 ${yearText(lower)} — ${yearText(upper)} 年`;
     for (const button of periods.children) button.setAttribute('aria-pressed', String(button.dataset.period === periodId));
     onChange({mode: mode.value, start: lower, end: upper, periodId});

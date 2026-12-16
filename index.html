@@ -106,7 +106,7 @@
     </section>
     <section class="timeline" aria-labelledby="timeline-title">
       <div class="timeline-header">
-        <h2 id="timeline-title"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#clock"></use></svg> 历史时间轴</h2>
+        <h2 id="timeline-title"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#clock"></use></svg> 历史时间轴 <button id="history-toggle" class="text-button history-toggle" type="button" aria-expanded="false" aria-controls="history-overview">历史总览 ↗</button></h2>
         <output id="year-display">公元 184 — 280 年</output>
         <div class="time-options">
           <label class="sr-only" for="time-mode">时间筛选方式</label>
@@ -114,7 +114,7 @@
           <button id="reset-time" type="button" class="text-button">全时段</button>
         </div>
       </div>
-      <div class="timeline-body">
+      <div class="timeline-body" id="local-timeline">
         <button id="play" class="icon-button play" type="button" aria-label="播放时间轴" title="播放时间轴"></button>
         <div class="timeline-scale">
           <div id="periods" class="periods" aria-label="朝代与时期"></div>
@@ -126,6 +126,10 @@
           </div>
           <div id="year-ticks" class="year-ticks" aria-hidden="true"></div>
         </div>
+      </div>
+      <div id="history-overview" hidden>
+        <div id="history-stages" class="history-stages" aria-label="历史阶段"></div>
+        <div class="history-note">选择已开放的历史阶段 · 灰色阶段待建设 · 各阶段为预设浏览范围</div>
       </div>
     </section>
   </main>
