@@ -1,0 +1,606 @@
+[
+  {
+    "id": "peach-oath",
+    "title": "桃园三结义",
+    "summary": "《三国演义》开篇写刘备、关羽、张飞在桃园结义，从此共同投身乱世。",
+    "detail": "《三国演义》开篇写刘备、关羽、张飞在桃园结义，从此共同投身乱世。正史记载三人关系亲密，但没有明确记载桃园结义仪式。",
+    "time": {
+      "startYear": 184,
+      "endYear": 184,
+      "precision": "approximate",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "zhuojun",
+    "geography": {
+      "precision": "literary",
+      "note": "文学故事；涿州为传统关联区域，桃园确址不明。"
+    },
+    "personIds": [
+      "person-1",
+      "person-2",
+      "person-3"
+    ],
+    "category": "文学故事",
+    "sourceType": "文学演义",
+    "primarySource": "《三国演义》第一回",
+    "references": [
+      {
+        "label": "《三国演义》第一回",
+        "url": "https://zh.wikisource.org/wiki/三國演義/第001回"
+      }
+    ],
+    "reviewStatus": "示例 · 待专题考证"
+  },
+  {
+    "id": "liu-bei-zhuo",
+    "title": "刘备在乡里聚众",
+    "summary": "东汉末年，刘备在乡里招集人众，关羽和张飞随之活动。",
+    "detail": "东汉末年，刘备在乡里招集人众，关羽和张飞随之活动。陈寿记录三人亲密如兄弟，这是后世桃园结义故事的重要历史背景。",
+    "time": {
+      "startYear": 184,
+      "endYear": 184,
+      "precision": "approximate",
+      "kind": "activity"
+    },
+    "periodId": "late-han",
+    "placeId": "zhuojun",
+    "geography": {
+      "precision": "regional",
+      "note": "以现代涿州市区作大致参照。"
+    },
+    "personIds": [
+      "person-1",
+      "person-2",
+      "person-3"
+    ],
+    "category": "人物活动",
+    "sourceType": "正史",
+    "primarySource": "《三国志》卷32、36",
+    "references": [
+      {
+        "label": "《三国志》卷32、36",
+        "url": "https://zh.wikisource.org/wiki/三國志/卷36"
+      },
+      {
+        "label": "《三国志》卷32《先主传》",
+        "url": "https://zh.wikisource.org/wiki/三國志/卷32"
+      }
+    ],
+    "reviewStatus": "示例 · 待专题考证"
+  },
+  {
+    "id": "yellow-turbans",
+    "title": "黄巾起事",
+    "summary": "巨鹿人张角以太平道聚集信众。",
+    "detail": "巨鹿人张角以太平道聚集信众。中平元年，黄巾在多个地区起事，东汉朝廷派兵镇压。",
+    "time": {
+      "startYear": 184,
+      "endYear": 184,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "julu",
+    "geography": {
+      "precision": "regional",
+      "note": "巨鹿是张角籍贯所系的历史地名。坐标用于区域索引，黄巾起事分布多地。"
+    },
+    "personIds": [
+      "person-13"
+    ],
+    "category": "战事",
+    "sourceType": "正史",
+    "primarySource": "《后汉书》卷71《皇甫嵩朱儁列传》",
+    "references": [
+      {
+        "label": "《后汉书》卷71《皇甫嵩朱儁列传》",
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷71"
+      }
+    ],
+    "reviewStatus": "示例 · 待专题考证"
+  },
+  {
+    "id": "liu-bei-pingyuan",
+    "title": "刘备任平原令、平原相",
+    "summary": "刘备受公孙瓒集团支持，因军功代理平原令，后来领平原相。",
+    "detail": "刘备受公孙瓒集团支持，因军功代理平原令，后来领平原相。这是他早年取得地方行政地位的重要经历。关羽、张飞在其麾下分别掌管部众。",
+    "time": {
+      "startYear": 192,
+      "endYear": 192,
+      "precision": "approximate",
+      "kind": "activity"
+    },
+    "periodId": "late-han",
+    "placeId": "pingyuan",
+    "geography": {
+      "precision": "regional",
+      "note": "约192年前后；现代县城参照，未定位东汉治所。"
+    },
+    "personIds": [
+      "person-1",
+      "person-2",
+      "person-3"
+    ],
+    "category": "人物活动",
+    "sourceType": "正史",
+    "primarySource": "《三国志》卷32《先主传》",
+    "references": [
+      {
+        "label": "《三国志》卷32《先主传》",
+        "url": "https://zh.wikisource.org/wiki/三國志/卷32"
+      }
+    ],
+    "reviewStatus": "示例 · 待专题考证"
+  },
+  {
+    "id": "liu-bei-xuzhou",
+    "title": "刘备领徐州",
+    "summary": "陶谦死后，徐州当地人士推举刘备接掌徐州。",
+    "detail": "陶谦死后，徐州当地人士推举刘备接掌徐州。这使刘备从依附其他势力的小规模集团转向拥有地方政治基础的诸侯。",
+    "time": {
+      "startYear": 194,
+      "endYear": 194,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "xuzhou",
+    "geography": {
+      "precision": "regional",
+      "note": "徐州为历史行政区域，此处采用现代徐州市作区域参照，非当时州治精确位置。"
+    },
+    "personIds": [
+      "person-1",
+      "person-4",
+      "person-5"
+    ],
+    "category": "政局",
+    "sourceType": "正史",
+    "primarySource": "《三国志》卷32《先主传》",
+    "references": [
+      {
+        "label": "《三国志》卷32《先主传》",
+        "url": "https://zh.wikisource.org/wiki/三國志/卷32"
+      }
+    ],
+    "reviewStatus": "示例 · 待专题考证"
+  },
+  {
+    "id": "han-court-in-xu",
+    "title": "东汉朝廷迁许",
+    "summary": "曹操迎汉献帝至许县，东汉朝廷此后以许为都。",
+    "detail": "建安元年，曹操迎接辗转回到洛阳的汉献帝，随后迁都许县。许是当时东汉的都城，直至建安末年曹丕代汉。",
+    "time": {
+      "startYear": 196,
+      "endYear": 220,
+      "precision": "range",
+      "kind": "duration"
+    },
+    "periodId": "late-han",
+    "placeId": "xu",
+    "geography": {
+      "precision": "regional",
+      "note": "坐标指向许昌市建安区一带，用于索引汉魏许都；宫城范围待专题考证。"
+    },
+    "personIds": [
+      "person-6",
+      "liu-xie"
+    ],
+    "category": "政局",
+    "sourceType": "正史",
+    "primarySource": "《后汉书》卷9《孝献帝纪》；《三国志》卷1《武帝纪》",
+    "references": [
+      {
+        "label": "《后汉书》卷9《孝献帝纪》",
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷9"
+      },
+      {
+        "label": "《三国志》卷1《武帝纪》",
+        "url": "https://zh.wikisource.org/wiki/三國志/卷01"
+      }
+    ],
+    "reviewStatus": "示例 · 待专题考证"
+  },
+  {
+    "id": "battle-xiapi",
+    "title": "曹操与刘备攻下邳",
+    "summary": "曹操与刘备联合对付吕布，下邳之战后吕布势力覆亡。",
+    "detail": "曹操与刘备联合对付吕布，下邳之战后吕布势力覆亡。此后刘备与曹操的关系经历新的变化。",
+    "time": {
+      "startYear": 198,
+      "endYear": 198,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "xiapi",
+    "geography": {
+      "precision": "regional",
+      "note": "古邳附近区域参照，非战场边界。"
+    },
+    "personIds": [
+      "person-6",
+      "person-1",
+      "person-7"
+    ],
+    "category": "战事",
+    "sourceType": "正史",
+    "primarySource": "《三国志》卷32《先主传》",
+    "references": [
+      {
+        "label": "《三国志》卷32《先主传》",
+        "url": "https://zh.wikisource.org/wiki/三國志/卷32"
+      }
+    ],
+    "reviewStatus": "示例 · 待专题考证"
+  },
+  {
+    "id": "liu-bei-visits-zhuge",
+    "title": "刘备访诸葛亮",
+    "summary": "刘备多次拜访诸葛亮。",
+    "detail": "刘备多次拜访诸葛亮。诸葛亮从天下形势出发，提出立足荆、益两州，并与孙权合作的方略。后世称之为隆中对。",
+    "time": {
+      "startYear": 207,
+      "endYear": 207,
+      "precision": "approximate",
+      "kind": "activity"
+    },
+    "periodId": "late-han",
+    "placeId": "longzhong",
+    "geography": {
+      "precision": "regional",
+      "note": "传统隆中关联地点，具体故居及历史地理问题仍有争论。"
+    },
+    "personIds": [
+      "person-1",
+      "person-8"
+    ],
+    "category": "人物活动",
+    "sourceType": "正史",
+    "primarySource": "《三国志》卷35《诸葛亮传》",
+    "references": [
+      {
+        "label": "《三国志》卷35《诸葛亮传》",
+        "url": "https://zh.wikisource.org/wiki/三國志/卷35"
+      }
+    ],
+    "reviewStatus": "示例 · 待专题考证"
+  },
+  {
+    "id": "three-visits",
+    "title": "三顾茅庐",
+    "summary": "小说将刘备三次访问诸葛亮的经历展开为富有戏剧性的故事，借冬雪、访贤和等待突出刘备求贤的诚意。",
+    "detail": "小说将刘备三次访问诸葛亮的经历展开为富有戏剧性的故事，借冬雪、访贤和等待突出刘备求贤的诚意。小说情节不应与史实细节等同。",
+    "time": {
+      "startYear": 207,
+      "endYear": 207,
+      "precision": "approximate",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "longzhong",
+    "geography": {
+      "precision": "literary",
+      "note": "小说关联区域；坐标为示意。"
+    },
+    "personIds": [
+      "person-1",
+      "person-8",
+      "person-2",
+      "person-3"
+    ],
+    "category": "文学故事",
+    "sourceType": "文学演义",
+    "primarySource": "《三国演义》第37—38回",
+    "references": [
+      {
+        "label": "《三国演义》第37—38回",
+        "url": "https://zh.wikisource.org/wiki/三國演義/第037回"
+      },
+      {
+        "label": "《三国演义》第38回",
+        "url": "https://zh.wikisource.org/wiki/三國演義/第038回"
+      }
+    ],
+    "reviewStatus": "示例 · 待专题考证"
+  },
+  {
+    "id": "battle-changban",
+    "title": "刘备败走长坂",
+    "summary": "曹操南下荆州，刘备撤离。",
+    "detail": "曹操南下荆州，刘备撤离。在当阳长坂遭遇曹军追击，赵云保护幼主及甘夫人，张飞也参与掩护撤离。",
+    "time": {
+      "startYear": 208,
+      "endYear": 208,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "changban",
+    "geography": {
+      "precision": "regional",
+      "note": "当阳区域参照，非战场确址。"
+    },
+    "personIds": [
+      "person-1",
+      "person-9",
+      "person-3"
+    ],
+    "category": "战事",
+    "sourceType": "正史",
+    "primarySource": "《三国志》卷32、36",
+    "references": [
+      {
+        "label": "《三国志》卷32、36",
+        "url": "https://zh.wikisource.org/wiki/三國志/卷32"
+      },
+      {
+        "label": "《三国志》卷36",
+        "url": "https://zh.wikisource.org/wiki/三國志/卷36"
+      }
+    ],
+    "reviewStatus": "示例 · 待专题考证"
+  },
+  {
+    "id": "borrow-arrows",
+    "title": "草船借箭",
+    "summary": "小说描写诸葛亮借助江上大雾，用草船获得大量箭矢。",
+    "detail": "小说描写诸葛亮借助江上大雾，用草船获得大量箭矢。这是文学名场面；不能据此认定诸葛亮在这一地点实施过同样事件。",
+    "time": {
+      "startYear": 208,
+      "endYear": 208,
+      "precision": "approximate",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "red-cliffs",
+    "geography": {
+      "precision": "literary",
+      "note": "仅为赤壁故事的区域性地图索引。"
+    },
+    "personIds": [
+      "person-8",
+      "person-10",
+      "person-11"
+    ],
+    "category": "文学故事",
+    "sourceType": "文学演义",
+    "primarySource": "《三国演义》第46回",
+    "references": [
+      {
+        "label": "《三国演义》第46回",
+        "url": "https://zh.wikisource.org/wiki/三國演義/第046回"
+      }
+    ],
+    "reviewStatus": "示例 · 待专题考证"
+  },
+  {
+    "id": "battle-red-cliffs",
+    "title": "孙刘联合抗曹",
+    "summary": "孙刘联军在长江中游阻击曹操南下。",
+    "detail": "建安十三年，曹操进军荆州后沿江东下。孙权遣周瑜、程普等与刘备合兵，在赤壁一带抵御曹军；曹军失利北撤。战事改变了长江中游的力量格局，并为此后的政权分立创造条件。",
+    "time": {
+      "startYear": 208,
+      "endYear": 208,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "late-han",
+    "placeId": "red-cliffs",
+    "geography": {
+      "precision": "regional",
+      "note": "传统赤壁战场关联区域，古战场具体范围存在争议。"
+    },
+    "personIds": [
+      "person-1",
+      "person-12",
+      "person-10",
+      "person-6"
+    ],
+    "category": "战事",
+    "sourceType": "正史",
+    "primarySource": "《三国志》卷47《吴主传》、卷54《周瑜传》",
+    "references": [
+      {
+        "label": "《三国志》卷47《吴主传》",
+        "url": "https://zh.wikisource.org/wiki/三國志/卷47"
+      },
+      {
+        "label": "《三国志》卷54《周瑜传》",
+        "url": "https://zh.wikisource.org/wiki/三國志/卷54"
+      }
+    ],
+    "reviewStatus": "示例 · 待专题考证"
+  },
+  {
+    "id": "liu-bei-enthroned",
+    "title": "刘备称帝",
+    "summary": "曹丕代汉之后，刘备在成都称帝，建立延续汉朝名义的政权，后世称为蜀汉。",
+    "detail": "曹丕代汉之后，刘备在成都称帝，建立延续汉朝名义的政权，后世称为蜀汉。",
+    "time": {
+      "startYear": 221,
+      "endYear": 221,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "chengdu",
+    "geography": {
+      "precision": "regional",
+      "note": "现代成都市区参照，非即位仪式精确地点。"
+    },
+    "personIds": [
+      "person-1",
+      "person-8"
+    ],
+    "category": "政局",
+    "sourceType": "正史",
+    "primarySource": "《三国志》卷32《先主传》",
+    "references": [
+      {
+        "label": "《三国志》卷32《先主传》",
+        "url": "https://zh.wikisource.org/wiki/三國志/卷32"
+      }
+    ],
+    "reviewStatus": "示例 · 待专题考证"
+  },
+  {
+    "id": "sun-quan-e",
+    "title": "孙权迁都鄂县",
+    "summary": "孙权将政治中心迁至鄂县并改名武昌。",
+    "detail": "孙权将政治中心迁至鄂县并改名武昌。这里的历史武昌与今天武汉市武昌区不应直接混同。",
+    "time": {
+      "startYear": 221,
+      "endYear": 221,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "wuchang",
+    "geography": {
+      "precision": "regional",
+      "note": "现代鄂州市区参照。"
+    },
+    "personIds": [
+      "person-12"
+    ],
+    "category": "政局",
+    "sourceType": "正史",
+    "primarySource": "《三国志》卷47《吴主传》",
+    "references": [
+      {
+        "label": "《三国志》卷47《吴主传》",
+        "url": "https://zh.wikisource.org/wiki/三國志/卷47"
+      }
+    ],
+    "reviewStatus": "示例 · 待专题考证"
+  },
+  {
+    "id": "zhuge-hanzhong",
+    "title": "诸葛亮驻军汉中",
+    "summary": "建兴五年，诸葛亮率军驻汉中。",
+    "detail": "建兴五年，诸葛亮率军驻汉中。此后他以汉中为北伐的主要后方基地，其间曾多次领兵出征。",
+    "time": {
+      "startYear": 227,
+      "endYear": 234,
+      "precision": "range",
+      "kind": "activity"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "hanzhong",
+    "geography": {
+      "precision": "regional",
+      "note": "汉中盆地的区域参照。驻军、出征与回师分别涉及多个地点。"
+    },
+    "personIds": [
+      "person-8"
+    ],
+    "category": "战事",
+    "sourceType": "正史",
+    "primarySource": "《三国志》卷35《诸葛亮传》",
+    "references": [
+      {
+        "label": "《三国志》卷35《诸葛亮传》",
+        "url": "https://zh.wikisource.org/wiki/三國志/卷35"
+      }
+    ],
+    "reviewStatus": "示例 · 待专题考证"
+  },
+  {
+    "id": "sun-quan-jianye",
+    "title": "孙权迁都建业",
+    "summary": "孙权称帝后，将都城迁至建业。",
+    "detail": "孙权称帝后，将都城迁至建业。长江下游的建业成为东吴政权的重要政治中心。",
+    "time": {
+      "startYear": 229,
+      "endYear": 229,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "jianye",
+    "geography": {
+      "precision": "regional",
+      "note": "现代南京主城区参照。"
+    },
+    "personIds": [
+      "person-12"
+    ],
+    "category": "政局",
+    "sourceType": "正史",
+    "primarySource": "《三国志》卷47《吴主传》",
+    "references": [
+      {
+        "label": "《三国志》卷47《吴主传》",
+        "url": "https://zh.wikisource.org/wiki/三國志/卷47"
+      }
+    ],
+    "reviewStatus": "示例 · 待专题考证"
+  },
+  {
+    "id": "fall-of-shu",
+    "title": "刘禅降魏",
+    "summary": "邓艾由阴平进军并突破蜀汉防御。",
+    "detail": "邓艾由阴平进军并突破蜀汉防御。刘禅采纳谯周的意见，向魏军投降，蜀汉政权终结。",
+    "time": {
+      "startYear": 263,
+      "endYear": 263,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "three-kingdoms",
+    "placeId": "chengdu",
+    "geography": {
+      "precision": "regional",
+      "note": "标记指向成都城所在地区。"
+    },
+    "personIds": [
+      "person-14",
+      "person-15",
+      "person-16"
+    ],
+    "category": "政局",
+    "sourceType": "正史",
+    "primarySource": "《三国志》卷33《后主传》",
+    "references": [
+      {
+        "label": "《三国志》卷33《后主传》",
+        "url": "https://zh.wikisource.org/wiki/三國志/卷33"
+      }
+    ],
+    "reviewStatus": "示例 · 待专题考证"
+  },
+  {
+    "id": "fall-of-wu",
+    "title": "晋灭吴",
+    "summary": "西晋水军沿长江东下进入建业，吴主孙皓向晋军投降。",
+    "detail": "西晋水军沿长江东下进入建业，吴主孙皓向晋军投降。吴亡后，长期分立的局面暂告结束。",
+    "time": {
+      "startYear": 280,
+      "endYear": 280,
+      "precision": "exact",
+      "kind": "event"
+    },
+    "periodId": "jin-transition",
+    "placeId": "jianye",
+    "geography": {
+      "precision": "regional",
+      "note": "标记取现代南京主城区作为建业的区域参照。"
+    },
+    "personIds": [
+      "person-17",
+      "person-18"
+    ],
+    "category": "政局",
+    "sourceType": "正史",
+    "primarySource": "《晋书》卷42《王濬传》",
+    "references": [
+      {
+        "label": "《晋书》卷42《王濬传》",
+        "url": "https://zh.wikisource.org/wiki/晉書/卷042"
+      }
+    ],
+    "reviewStatus": "示例 · 待专题考证"
+  }
+]

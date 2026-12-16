@@ -1,0 +1,564 @@
+[
+  {
+    "name": "北京",
+    "aliases": [
+      "北京市"
+    ],
+    "lat": 39.9,
+    "lon": 116.4,
+    "zoom": 11,
+    "labelZoom": 4
+  },
+  {
+    "name": "天津",
+    "aliases": [
+      "天津市"
+    ],
+    "lat": 39.13,
+    "lon": 117.2,
+    "zoom": 11,
+    "labelZoom": 6
+  },
+  {
+    "name": "上海",
+    "aliases": [
+      "上海市"
+    ],
+    "lat": 31.23,
+    "lon": 121.47,
+    "zoom": 11,
+    "labelZoom": 4
+  },
+  {
+    "name": "重庆",
+    "aliases": [
+      "重庆市"
+    ],
+    "lat": 29.56,
+    "lon": 106.55,
+    "zoom": 11,
+    "labelZoom": 6
+  },
+  {
+    "name": "成都",
+    "aliases": [
+      "四川",
+      "四川省",
+      "成都市"
+    ],
+    "lat": 30.66,
+    "lon": 104.07,
+    "zoom": 11,
+    "labelZoom": 5,
+    "historicalPlaceIds": [
+      "chengdu"
+    ]
+  },
+  {
+    "name": "武汉",
+    "aliases": [
+      "湖北",
+      "湖北省",
+      "武汉市"
+    ],
+    "lat": 30.59,
+    "lon": 114.3,
+    "zoom": 11,
+    "labelZoom": 5
+  },
+  {
+    "name": "南京",
+    "aliases": [
+      "江苏",
+      "江苏省",
+      "南京市"
+    ],
+    "lat": 32.06,
+    "lon": 118.79,
+    "zoom": 11,
+    "labelZoom": 5,
+    "historicalPlaceIds": [
+      "jianye"
+    ]
+  },
+  {
+    "name": "西安",
+    "aliases": [
+      "陕西",
+      "陕西省",
+      "西安市"
+    ],
+    "lat": 34.27,
+    "lon": 108.94,
+    "zoom": 11,
+    "labelZoom": 5
+  },
+  {
+    "name": "杭州",
+    "aliases": [
+      "浙江",
+      "浙江省",
+      "杭州市"
+    ],
+    "lat": 30.27,
+    "lon": 120.16,
+    "zoom": 11,
+    "labelZoom": 5
+  },
+  {
+    "name": "广州",
+    "aliases": [
+      "广东",
+      "广东省",
+      "广州市"
+    ],
+    "lat": 23.13,
+    "lon": 113.26,
+    "zoom": 11,
+    "labelZoom": 4
+  },
+  {
+    "name": "济南",
+    "aliases": [
+      "山东",
+      "山东省",
+      "济南市"
+    ],
+    "lat": 36.65,
+    "lon": 117.12,
+    "zoom": 11,
+    "labelZoom": 5
+  },
+  {
+    "name": "太原",
+    "aliases": [
+      "山西",
+      "山西省",
+      "太原市"
+    ],
+    "lat": 37.87,
+    "lon": 112.55,
+    "zoom": 11,
+    "labelZoom": 5
+  },
+  {
+    "name": "郑州",
+    "aliases": [
+      "河南",
+      "河南省",
+      "郑州市"
+    ],
+    "lat": 34.75,
+    "lon": 113.63,
+    "zoom": 11,
+    "labelZoom": 6
+  },
+  {
+    "name": "洛阳",
+    "aliases": [
+      "洛阳市"
+    ],
+    "lat": 34.62,
+    "lon": 112.45,
+    "zoom": 11,
+    "labelZoom": 6
+  },
+  {
+    "name": "石家庄",
+    "aliases": [
+      "河北",
+      "河北省",
+      "石家庄市"
+    ],
+    "lat": 38.04,
+    "lon": 114.51,
+    "zoom": 11,
+    "labelZoom": 6
+  },
+  {
+    "name": "合肥",
+    "aliases": [
+      "安徽",
+      "安徽省",
+      "合肥市"
+    ],
+    "lat": 31.82,
+    "lon": 117.23,
+    "zoom": 11,
+    "labelZoom": 6
+  },
+  {
+    "name": "南昌",
+    "aliases": [
+      "江西",
+      "江西省",
+      "南昌市"
+    ],
+    "lat": 28.68,
+    "lon": 115.86,
+    "zoom": 11,
+    "labelZoom": 5
+  },
+  {
+    "name": "长沙",
+    "aliases": [
+      "湖南",
+      "湖南省",
+      "长沙市"
+    ],
+    "lat": 28.23,
+    "lon": 112.94,
+    "zoom": 11,
+    "labelZoom": 5
+  },
+  {
+    "name": "福州",
+    "aliases": [
+      "福建",
+      "福建省",
+      "福州市"
+    ],
+    "lat": 26.08,
+    "lon": 119.3,
+    "zoom": 11,
+    "labelZoom": 5
+  },
+  {
+    "name": "南宁",
+    "aliases": [
+      "广西",
+      "广西壮族自治区"
+    ],
+    "lat": 22.82,
+    "lon": 108.32,
+    "zoom": 11,
+    "labelZoom": 5
+  },
+  {
+    "name": "海口",
+    "aliases": [
+      "海南",
+      "海南省"
+    ],
+    "lat": 20.04,
+    "lon": 110.2,
+    "zoom": 11,
+    "labelZoom": 5
+  },
+  {
+    "name": "贵阳",
+    "aliases": [
+      "贵州",
+      "贵州省"
+    ],
+    "lat": 26.65,
+    "lon": 106.63,
+    "zoom": 11,
+    "labelZoom": 5
+  },
+  {
+    "name": "昆明",
+    "aliases": [
+      "云南",
+      "云南省"
+    ],
+    "lat": 25.04,
+    "lon": 102.71,
+    "zoom": 11,
+    "labelZoom": 5
+  },
+  {
+    "name": "兰州",
+    "aliases": [
+      "甘肃",
+      "甘肃省"
+    ],
+    "lat": 36.06,
+    "lon": 103.83,
+    "zoom": 11,
+    "labelZoom": 5
+  },
+  {
+    "name": "西宁",
+    "aliases": [
+      "青海",
+      "青海省"
+    ],
+    "lat": 36.62,
+    "lon": 101.78,
+    "zoom": 11,
+    "labelZoom": 5
+  },
+  {
+    "name": "银川",
+    "aliases": [
+      "宁夏",
+      "宁夏回族自治区"
+    ],
+    "lat": 38.49,
+    "lon": 106.23,
+    "zoom": 11,
+    "labelZoom": 6
+  },
+  {
+    "name": "拉萨",
+    "aliases": [
+      "西藏",
+      "西藏自治区"
+    ],
+    "lat": 29.65,
+    "lon": 91.14,
+    "zoom": 11,
+    "labelZoom": 4
+  },
+  {
+    "name": "乌鲁木齐",
+    "aliases": [
+      "新疆",
+      "新疆维吾尔自治区"
+    ],
+    "lat": 43.83,
+    "lon": 87.62,
+    "zoom": 11,
+    "labelZoom": 4
+  },
+  {
+    "name": "呼和浩特",
+    "aliases": [
+      "内蒙古",
+      "内蒙古自治区"
+    ],
+    "lat": 40.84,
+    "lon": 111.75,
+    "zoom": 11,
+    "labelZoom": 5
+  },
+  {
+    "name": "沈阳",
+    "aliases": [
+      "辽宁",
+      "辽宁省"
+    ],
+    "lat": 41.8,
+    "lon": 123.43,
+    "zoom": 11,
+    "labelZoom": 5
+  },
+  {
+    "name": "长春",
+    "aliases": [
+      "吉林",
+      "吉林省"
+    ],
+    "lat": 43.82,
+    "lon": 125.32,
+    "zoom": 11,
+    "labelZoom": 6
+  },
+  {
+    "name": "哈尔滨",
+    "aliases": [
+      "黑龙江",
+      "黑龙江省"
+    ],
+    "lat": 45.75,
+    "lon": 126.64,
+    "zoom": 11,
+    "labelZoom": 4
+  },
+  {
+    "name": "台北",
+    "aliases": [
+      "台湾",
+      "臺北",
+      "臺灣"
+    ],
+    "lat": 25.04,
+    "lon": 121.56,
+    "zoom": 11,
+    "labelZoom": 5
+  },
+  {
+    "name": "香港",
+    "aliases": [
+      "香港特别行政区"
+    ],
+    "lat": 22.32,
+    "lon": 114.17,
+    "zoom": 11,
+    "labelZoom": 6
+  },
+  {
+    "name": "澳门",
+    "aliases": [
+      "澳门特别行政区"
+    ],
+    "lat": 22.2,
+    "lon": 113.54,
+    "zoom": 11,
+    "labelZoom": 6
+  },
+  {
+    "name": "涿州",
+    "aliases": [
+      "涿州市",
+      "河北涿州"
+    ],
+    "lat": 39.49,
+    "lon": 115.97,
+    "zoom": 12,
+    "labelZoom": 7,
+    "historicalPlaceIds": [
+      "zhuojun"
+    ]
+  },
+  {
+    "name": "平原县",
+    "aliases": [
+      "德州平原",
+      "山东德州平原县"
+    ],
+    "lat": 37.17,
+    "lon": 116.43,
+    "zoom": 12,
+    "labelZoom": 7,
+    "historicalPlaceIds": [
+      "pingyuan"
+    ]
+  },
+  {
+    "name": "徐州",
+    "aliases": [
+      "徐州市",
+      "江苏徐州"
+    ],
+    "lat": 34.21,
+    "lon": 117.28,
+    "zoom": 11,
+    "labelZoom": 6,
+    "historicalPlaceIds": [
+      "xuzhou"
+    ]
+  },
+  {
+    "name": "襄阳",
+    "aliases": [
+      "襄阳市",
+      "湖北襄阳"
+    ],
+    "lat": 32.01,
+    "lon": 112.12,
+    "zoom": 11,
+    "labelZoom": 6,
+    "historicalPlaceIds": [
+      "longzhong"
+    ]
+  },
+  {
+    "name": "鄂州",
+    "aliases": [
+      "鄂州市",
+      "湖北鄂州"
+    ],
+    "lat": 30.39,
+    "lon": 114.89,
+    "zoom": 11,
+    "labelZoom": 7,
+    "historicalPlaceIds": [
+      "wuchang"
+    ]
+  },
+  {
+    "name": "武昌区",
+    "aliases": [
+      "武汉武昌"
+    ],
+    "lat": 30.55,
+    "lon": 114.32,
+    "zoom": 12,
+    "labelZoom": 8
+  },
+  {
+    "name": "赤壁市",
+    "aliases": [
+      "湖北赤壁"
+    ],
+    "lat": 29.72,
+    "lon": 113.9,
+    "zoom": 12,
+    "labelZoom": 7,
+    "historicalPlaceIds": [
+      "red-cliffs"
+    ]
+  },
+  {
+    "name": "南阳",
+    "aliases": [
+      "河南南阳",
+      "卧龙区"
+    ],
+    "lat": 32.99,
+    "lon": 112.53,
+    "zoom": 11,
+    "labelZoom": 6,
+    "historicalPlaceIds": [
+      "longzhong"
+    ]
+  },
+  {
+    "name": "当阳",
+    "aliases": [
+      "当阳市",
+      "湖北当阳"
+    ],
+    "lat": 30.82,
+    "lon": 111.79,
+    "zoom": 12,
+    "labelZoom": 7,
+    "historicalPlaceIds": [
+      "changban"
+    ]
+  },
+  {
+    "name": "古邳镇",
+    "aliases": [
+      "睢宁古邳",
+      "江苏睢宁古邳镇"
+    ],
+    "lat": 34.07,
+    "lon": 117.81,
+    "zoom": 14,
+    "labelZoom": 8,
+    "historicalPlaceIds": [
+      "xiapi"
+    ]
+  },
+  {
+    "name": "汉中",
+    "aliases": [
+      "陕西汉中",
+      "汉中市"
+    ],
+    "lat": 33.07,
+    "lon": 107.03,
+    "zoom": 11,
+    "labelZoom": 6,
+    "historicalPlaceIds": [
+      "hanzhong"
+    ]
+  },
+  {
+    "name": "许昌",
+    "aliases": [
+      "许昌市",
+      "建安区"
+    ],
+    "lat": 34.04,
+    "lon": 113.85,
+    "zoom": 11,
+    "labelZoom": 6,
+    "historicalPlaceIds": [
+      "xu"
+    ]
+  }
+]

@@ -1,0 +1,293 @@
+import {byId, element} from '../utils/dom.js';
+import {isLiterary} from '../utils/catalog.js';
+import {clusterPoints} from './clustering.js';
+
+const NATIONAL = [[17.5, 73], [54, 135]];
+const FOCUS = [[24, 98], [44, 124]];
+const RELIEF_BOUNDS = [[8, 65], [60, 151]];
+const WORLD_BOUNDS = [[-85.05112878, -180], [85.05112878, 180]];
+const FEATURES = [
+  {name:'青 藏 高 原', lat:32.4, lon:89.5, min:3, max:7},
+  {name:'秦 岭', lat:33.9, lon:106.0, min:5, max:8},
+  {name:'太 行 山', lat:37.4, lon:113.1, min:5, max:8},
+  {name:'黄 河', lat:36.0, lon:110.2, min:4, max:8, water:true},
+  {name:'长 江', lat:28.9, lon:109.6, min:4, max:8, water:true},
+  {name:'东 海', lat:28.5, lon:126.5, min:3, max:8, water:true},
+  {name:'南 海', lat:19.2, lon:115.1, min:3, max:8, water:true},
+];
+
+export function mountMap({modern, onPlace, onCluster, onEmpty, boundaryProvider}) {
+  const L = globalThis.L;
+  const map = L.map('map', {
+    minZoom: 3, maxZoom: 18, zoomSnap: 0.25, zoomDelta: 1,
+    zoomControl: false, worldCopyJump: true, doubleClickZoom: true,
+  });
+  map.attributionControl.setPrefix(false);
+  L.control.scale({maxWidth: 105, imperial: false}).addTo(map);
+  map.createPane('world-relief').style.zIndex = 185;
+  map.createPane('relief').style.zIndex = 190;
+  map.createPane('relief-labels').style.zIndex = 515;
+  map.getPane('relief-labels').style.pointerEvents = 'none';
+  L.imageOverlay(new URL('../../assets/map/world.webp', import.meta.url).href, WORLD_BOUNDS, {
+    pane: 'world-relief',
+  }).addTo(map);
+  const relief = L.imageOverlay(new URL('../../assets/map/relief.webp', import.meta.url).href, RELIEF_BOUNDS, {
+    pane: 'relief', attribution: '<a href="https://www.naturalearthdata.com/">Natural Earth</a>',
+  }).addTo(map);
+  const streets = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 18,
+    attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+  });
+  const labels = L.layerGroup().addTo(map);
+  const markers = L.layerGroup().addTo(map);
+  const boundaryLayer = L.geoJSON(null, {interactive:false, style:{color:'#aacc9d', weight:1.5, fillOpacity:.07}}).addTo(map);
+  let mode = 'auto';
+  let visible = [];
+  let selected = '';
+  let selectionMarker;
+  let tileErrors = 0;
+  let tileLoads = 0;
+  let baseStatus = '';
+  let actionStatus = '';
+  let reliefFailed = false;
+  let noticeTimer;
+  let activeGroup = new Map();
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function status() {
+    const notice = byId('map-notice');
+    notice.textContent = actionStatus || baseStatus;
+    notice.hidden = !notice.textContent;
+  }
+
+  function setBaseStatus(text) {
+    baseStatus = text;
+    status();
+  }
+
+  function flash(text) {
+    clearTimeout(noticeTimer);
+    actionStatus = text;
+    status();
+    noticeTimer = setTimeout(() => {
+      actionStatus = '';
+      status();
+    }, 4500);
+  }
+
+  function layerName() {
+    byId('map-style').textContent = map.hasLayer(streets) && tileLoads ? '现代街道' : '现代地形';
+  }
+
+  streets.on('loading', () => {
+    tileErrors = 0;
+    tileLoads = 0;
+  });
+  streets.on('tileload', () => {
+    tileLoads++;
+    layerName();
+  });
+  streets.on('tileerror', () => {
+    tileErrors++;
+    setBaseStatus('街道底图加载失败，仍可浏览本地地形和历史记录。');
+  });
+  streets.on('load', () => {
+    if (!tileErrors) setBaseStatus(reliefFailed ? '本地地形加载失败。' : '');
+    drawLabels();
+  });
+  relief.on('error', () => {
+    reliefFailed = true;
+    setBaseStatus('本地地形加载失败，历史标记仍可浏览。');
+  });
+
+  function syncBasemap() {
+    const zoom = map.getZoom();
+    const bounds = map.getBounds();
+    const span = bounds.getEast() - bounds.getWest();
+    const level = zoom >= 13 ? '乡镇级' : zoom >= 10 ? '县级' : zoom >= 8 ? '市级' :
+      zoom >= 6 ? '省级' : span < 56 ? '区域概览' : '全国视图';
+    byId('map-level').textContent = level;
+    const showStreets = mode === 'streets' || (mode === 'auto' && (zoom >= 7 || !relief.getBounds().contains(map.getCenter())));
+    if (showStreets && !map.hasLayer(streets)) streets.addTo(map);
+    if (!showStreets && map.hasLayer(streets)) {
+      streets.remove();
+      tileLoads = 0;
+      setBaseStatus(reliefFailed ? '本地地形加载失败。' : '');
+    }
+    layerName();
+  }
+
+  function drawLabels() {
+    labels.clearLayers();
+    if (map.hasLayer(streets) && tileLoads && !tileErrors) return;
+    const zoom = map.getZoom();
+    const bounds = map.getBounds();
+    const candidates = [
+      ...FEATURES.filter(item => zoom >= item.min && zoom < item.max),
+      ...modern.filter(item => zoom >= item.labelZoom).sort((a, b) => a.labelZoom - b.labelZoom),
+    ].filter(item => bounds.contains([item.lat, item.lon]));
+    const reserved = [];
+    for (const marker of markers.getLayers()) {
+      const point = map.latLngToContainerPoint(marker.getLatLng());
+      reserved.push({x1:point.x-19, x2:point.x+39, y1:point.y-14, y2:point.y+14});
+    }
+    for (const item of candidates) {
+      const point = map.latLngToContainerPoint([item.lat, item.lon]);
+      const width = item.name.length * (item.min ? 12 : 11) + 12;
+      const box = {x1:point.x-6, x2:point.x+width, y1:point.y-8, y2:point.y+10};
+      if (reserved.some(r => box.x1 < r.x2 && box.x2 > r.x1 && box.y1 < r.y2 && box.y2 > r.y1)) continue;
+      reserved.push(box);
+      const className = item.min ? `geo-label${item.water ? ' water' : ''}` : 'modern-place';
+      L.marker([item.lat, item.lon], {
+        pane:'relief-labels', icon:L.divIcon({className, html:element('span', '', item.name), iconSize:[width,16], iconAnchor:[0,8]}),
+        interactive:false, keyboard:false, alt:'',
+      }).addTo(labels);
+    }
+  }
+
+  function drawMarkers() {
+    markers.clearLayers();
+    const byPlace = new Map();
+    for (const event of visible) {
+      const entry = byPlace.get(event.placeId);
+      if (entry) entry.events.push(event);
+      else byPlace.set(event.placeId, {place:event.place, events:[event]});
+    }
+    const paddedBounds = map.getBounds().pad(.17);
+    const points = [...byPlace.values()].filter(group => paddedBounds.contains([group.place.anchor.lat, group.place.anchor.lon]))
+      .map(group => {
+        const {x, y} = map.latLngToLayerPoint([group.place.anchor.lat, group.place.anchor.lon]);
+        return {...group, x, y};
+      });
+    const groups = clusterPoints(points, map.getZoom() < 7 ? 47 : 32);
+    for (const group of groups) {
+      const places = group.items;
+      const picked = places.find(item => item.place.id === selected);
+      const anchor = picked ?? places[0];
+      const point = [anchor.place.anchor.lat, anchor.place.anchor.lon];
+      if (places.length > 1) {
+        const title = `${places.length} 处历史地点`;
+        const marker = L.marker(point, {
+          icon:L.divIcon({className:'cluster', html:element('span','cluster-body',places.length), iconSize:[32,32]}),
+          title, alt:title, zIndexOffset:picked ? 100 : 0,
+        }).addTo(markers);
+        const zoom = map.getZoom();
+        marker.on('click', () => {
+          onCluster(places);
+          if (zoom < 14) focusPoint(point, Math.min(14, zoom + 1.5));
+        });
+        if (picked) marker.bindTooltip(anchor.place.ancientName, {permanent:true, direction:'right', offset:[15,0], className:'history-label'});
+        continue;
+      }
+      const literary = anchor.events.every(isLiterary);
+      const name = anchor.place.ancientName;
+      const title = `${name}，${anchor.events.length} 条记录`;
+      const marker = L.marker(point, {
+        icon:L.divIcon({
+          className:`marker${literary ? ' literary' : ''}${picked ? ' selected' : ''}`,
+          html:element('span','marker-body'), iconSize:[26,26],
+        }),
+        title, alt:title, zIndexOffset:picked ? 1000 : 0,
+      }).addTo(markers);
+      marker.bindTooltip(name, {permanent:!!picked || map.getZoom() >= 6, direction:'right', offset:[12,0], className:'history-label'});
+      marker.on('click', () => onPlace(anchor.place, anchor.events));
+    }
+    activeGroup = byPlace;
+  }
+
+  function updateView() {
+    syncBasemap();
+    drawMarkers();
+    drawLabels();
+  }
+
+  function focusPoint(latlng, zoom) {
+    const size = map.getSize();
+    const detail = byId('detail');
+    const offset = size.x >= 620 && !detail.hidden ? [-(detail.offsetWidth + 65) / 3, 0] :
+      size.x < 620 ? [0, -Math.min(90, size.y * .2)] : [0, 0];
+    const center = map.unproject(map.project(latlng, zoom).subtract(offset), zoom);
+    map.setView(center, zoom, {animate:!reduced});
+  }
+
+  function fit(bounds, animate = false) {
+    const detail = byId('detail');
+    const right = map.getSize().x >= 700 && !detail.hidden ? detail.offsetWidth + 75 : 20;
+    map.fitBounds(bounds, {paddingTopLeft:[22,25], paddingBottomRight:[right,36], animate:animate && !reduced});
+  }
+
+  function clearSelectionPoint() {
+    selectionMarker?.remove();
+    selectionMarker = undefined;
+  }
+
+  function showPoint(latlng) {
+    clearSelectionPoint();
+    selectionMarker = L.marker(latlng, {
+      icon:L.divIcon({className:'', html:element('span','click-dot'), iconSize:[16,16]}), interactive:false, keyboard:false,
+    }).addTo(map);
+  }
+
+  map.on('moveend', updateView);
+  map.on('click', ({latlng, containerPoint}) => {
+    const nearby = [...activeGroup.values()].map(group => {
+      const {lat, lon} = group.place.anchor;
+      const position = [lat, lon];
+      return {group, distance:map.distance(latlng, position), pixels:map.latLngToContainerPoint(position).distanceTo(containerPoint)};
+    }).filter(item => item.distance < 20000 && item.pixels <= 20).sort((a, b) => a.distance - b.distance)[0];
+    if (nearby) onPlace(nearby.group.place, nearby.group.events);
+    else {
+      onEmpty(latlng);
+      showPoint(latlng);
+    }
+  });
+  map.on('locationfound', event => {
+    onEmpty(event.latlng, '当前位置');
+    showPoint(event.latlng);
+    focusPoint(event.latlng, 13);
+    flash('已定位到当前位置。');
+  });
+  map.on('locationerror', () => flash('无法获取当前位置，请检查浏览器定位权限。'));
+
+  byId('zoom-in').onclick = () => map.zoomIn();
+  byId('zoom-out').onclick = () => map.zoomOut();
+  byId('home-map').onclick = () => fit(NATIONAL, true);
+  byId('locate-map').onclick = () => map.locate({timeout:8000, maximumAge:60000});
+  byId('toggle-layers').onclick = () => {
+    const picker = byId('layer-picker');
+    picker.hidden = !picker.hidden;
+    byId('toggle-layers').setAttribute('aria-expanded', String(!picker.hidden));
+  };
+  byId('layer-picker').onchange = event => {
+    mode = event.target.value;
+    syncBasemap();
+    drawLabels();
+    byId('layer-picker').hidden = true;
+    byId('toggle-layers').setAttribute('aria-expanded', 'false');
+    byId('toggle-layers').focus();
+  };
+  new ResizeObserver(() => map.invalidateSize({pan:false, debounceMoveend:true})).observe(byId('map'));
+  fit(FOCUS);
+  return {
+    setEvents(events, activePlaceId) {
+      visible = events;
+      selected = activePlaceId;
+      updateView();
+    },
+    setTime(time) {
+      boundaryLayer.clearLayers();
+      const boundaries = boundaryProvider?.(time);
+      if (boundaries) boundaryLayer.addData(boundaries);
+    },
+    focusPlace(place) {
+      clearSelectionPoint();
+      focusPoint([place.anchor.lat, place.anchor.lon], Math.max(8, map.getZoom()));
+    },
+    focusModern(place) {
+      showPoint([place.lat, place.lon]);
+      focusPoint([place.lat, place.lon], place.zoom);
+    },
+    clearSelectionPoint,
+    resetOverview: () => fit(FOCUS),
+  };
+}
