@@ -8826,6 +8826,95 @@
           "precision": "unknown"
         }
       ]
+    },
+    {
+      "id": "sgz-quan-cong-shaobei-241",
+      "title": "全琮进攻芍陂",
+      "locations": [
+        {
+          "name": "芍陂",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-zhuge-jin-bu-zhi-zhazhong-241",
+      "title": "诸葛瑾、步骘进攻柤中",
+      "locations": [
+        {
+          "name": "柤中",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-sima-yi-sanzhoukou-241",
+      "title": "司马懿追击吴军至三州口",
+      "locations": [
+        {
+          "name": "三州口",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-wuqiu-jian-huimo-246",
+      "title": "毌丘俭征讨濊貊",
+      "locations": [
+        {
+          "name": "濊貊地区",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-fang-market-246",
+      "title": "曹芳到市场视察",
+      "locations": [
+        {
+          "name": "洛阳市场",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-zhu-ran-zhazhong-246",
+      "title": "朱然进攻柤中",
+      "locations": [
+        {
+          "name": "柤中",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-zhu-ran-zhazhong-return-246",
+      "title": "朱然再次袭击返回柤中的民众",
+      "locations": [
+        {
+          "name": "柤中",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-wang-chang-wuqiu-retreat-252",
+      "title": "毌丘俭、王昶闻东军败而撤退",
+      "locations": []
     }
   ],
   "unresolvedActors": [
@@ -9888,7 +9977,8 @@
     {
       "name": "全端",
       "events": [
-        "sgz-wei-04-49-1"
+        "sgz-wei-04-49-1",
+        "sgz-zhuge-ke-dongxing-build-252"
       ]
     },
     {
@@ -9980,6 +10070,12 @@
       "name": "梅成",
       "events": [
         "sgz-wei-17-r2-12"
+      ]
+    },
+    {
+      "name": "留略",
+      "events": [
+        "sgz-zhuge-ke-dongxing-build-252"
       ]
     },
     {
