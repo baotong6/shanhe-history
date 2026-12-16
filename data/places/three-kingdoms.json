@@ -279,7 +279,13 @@
     "ancientName": "许县",
     "aliases": [
       "许都",
-      "许"
+      "许",
+      "许昌",
+      "許昌",
+      "许昌县",
+      "許昌縣",
+      "许昌宫",
+      "許昌宮"
     ],
     "anchor": {
       "lat": 33.99,
@@ -525,17 +531,28 @@
   {
     "id": "fanyang-terrace",
     "ancientName": "繁阳受禅处",
-    "aliases": [],
-    "anchor": null,
-    "precision": "unknown",
+    "aliases": [
+      "繁阳",
+      "繁陽",
+      "繁阳亭",
+      "受禅台",
+      "繁昌县"
+    ],
+    "anchor": {
+      "lat": 33.87,
+      "lon": 113.8
+    },
+    "precision": "regional",
     "region": "中原",
     "candidates": [
       {
-        "name": "颍川繁阳相关地区",
-        "note": "候选范围，尚无可靠坐标"
+        "name": "河南临颍繁城镇受禅台相关区域",
+        "lat": 33.87,
+        "lon": 113.8,
+        "note": "现代乡镇区域参照，未经判定为220年原始坛址的精确坐标"
       }
     ],
-    "geographyStatus": "确切坐标暂缺。繁阳受禅地点与后世同名行政地应区分。",
+    "geographyStatus": "以河南临颍县繁城镇文物及地方沿革为区域参照，原坛址确切位置仍待考。",
     "evidence": []
   },
   {

@@ -1,14 +1,6 @@
 {
   "biographies": [
     {
-      "id": "sgz-b02-01",
-      "personId": "p-0074",
-      "name": "曹丕",
-      "volume": 2,
-      "sectionId": "sgz-v02-s00",
-      "status": "已有部分段落事件"
-    },
-    {
       "id": "sgz-b03-01",
       "personId": "p-0124",
       "name": "曹叡",
@@ -3520,18 +3512,6 @@
       "locations": []
     },
     {
-      "id": "sgz-liu-xie-shanyang",
-      "title": "汉献帝改封山阳公",
-      "locations": [
-        {
-          "name": "河内山阳邑",
-          "role": "辖地",
-          "placeId": null,
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
       "id": "sgz-sun-quan-receives-wu",
       "title": "曹魏遣邢贞封孙权为吴王",
       "locations": []
@@ -5785,6 +5765,586 @@
       "id": "sgz-hua-xin-censor-217",
       "title": "华歆任御史大夫",
       "locations": []
+    },
+    {
+      "id": "sgz-cao-pi-bian-queen-dowager-220",
+      "title": "曹丕尊卞王后为王太后",
+      "locations": []
+    },
+    {
+      "id": "sgz-jia-xu-hua-xin-wang-lang-220",
+      "title": "曹丕任贾诩为太尉、华歆为相国、王朗为御史大夫",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-pi-officials-institution-220",
+      "title": "曹丕置散骑常侍侍郎并限制宦官职掌",
+      "locations": []
+    },
+    {
+      "id": "sgz-xiahou-dun-general-in-chief-220",
+      "title": "夏侯惇任大将军",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-pi-foreign-envoys-220",
+      "title": "诸国遣使向魏王奉献",
+      "locations": [
+        {
+          "name": "濊貃",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "扶餘",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "焉耆",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "于闐",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-xiahou-dun-dies-220",
+      "title": "大将军夏侯惇去世",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-song-posthumous-dignities-220",
+      "title": "曹嵩获追尊为太王、丁氏为太王后",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-rui-wude-220",
+      "title": "曹叡受封武德侯",
+      "locations": [
+        {
+          "name": "武德",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-zheng-gan-wang-zhao-surrender-220",
+      "title": "冯翊郑甘、王照率众归降",
+      "locations": [
+        {
+          "name": "馮翊",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-pi-east-suburb-220",
+      "title": "曹丕在东郊治兵后南征",
+      "locations": [
+        {
+          "name": "東郊",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-pi-advice-edict-220",
+      "title": "曹丕下令广纳百官规谏",
+      "locations": []
+    },
+    {
+      "id": "sgz-sun-quan-envoy-220",
+      "title": "孙权遣使奉献曹魏",
+      "locations": []
+    },
+    {
+      "id": "sgz-meng-da-surrenders-wei-220",
+      "title": "孟达率所部归降曹魏",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-pi-military-burial-edict-220",
+      "title": "曹丕下令收殓阵亡士卒并送归其家",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-pi-dynastic-honours-220",
+      "title": "曹丕追尊曹嵩、曹操，尊卞氏为皇太后",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-pi-office-reforms-220",
+      "title": "曹丕改定相国、御史大夫等官名",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-pi-huchuquan-investiture-220",
+      "title": "曹魏重授呼厨泉单于印绶",
+      "locations": []
+    },
+    {
+      "id": "sgz-dai-ling-hunting-220",
+      "title": "戴陵因劝谏曹丕少狩猎获罪",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-pi-yuanling-221",
+      "title": "曹丕校猎至汉光武帝原陵",
+      "locations": [
+        {
+          "name": "原陵",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-pi-east-suburb-worship-221",
+      "title": "曹丕在东郊朝日",
+      "locations": [
+        {
+          "name": "東郊",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-pi-recruitment-hsiaolian-221",
+      "title": "曹丕调整郡国察举孝廉制度",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-pi-wei-jun-division-221",
+      "title": "魏郡东、西部分别置阳平郡和广平郡",
+      "locations": [
+        {
+          "name": "魏郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "陽平郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "廣平郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-gongsun-gong-chariots-221",
+      "title": "辽东太守公孙恭加车骑将军",
+      "locations": [
+        {
+          "name": "遼東",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-pi-wuzhu-restore-221",
+      "title": "曹魏恢复使用五铢钱",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-ren-general-in-chief-221",
+      "title": "曹仁由车骑将军升任大将军",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-ren-zheng-gan-221",
+      "title": "曹仁讨平再叛的郑甘",
+      "locations": [
+        {
+          "name": "馮翊",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-pi-sacrifices-221",
+      "title": "曹魏初行五岳四渎祭祀",
+      "locations": [
+        {
+          "name": "五嶽",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "四瀆",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-zhen-empress-dies-221",
+      "title": "甄夫人去世",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-pi-eclipse-three-ministers-221",
+      "title": "曹丕令此后不得以灾异弹劾三公",
+      "locations": []
+    },
+    {
+      "id": "sgz-yu-jin-returns-wei-221",
+      "title": "孙权遣使并送于禁等回魏",
+      "locations": []
+    },
+    {
+      "id": "sgz-yang-biao-guanglu-221",
+      "title": "杨彪获授光禄大夫",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-pi-wuzhu-stop-221",
+      "title": "曹魏因粮价上涨停用五铢钱",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-ren-grand-marshal-221",
+      "title": "曹仁升任大司马",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-pi-selection-age-edict-222",
+      "title": "曹丕下令选才不拘老幼并试用",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-pi-western-regions-222",
+      "title": "魏遣使抚劳西域并置戊己校尉",
+      "locations": [
+        {
+          "name": "鄯善",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "龜茲",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "于闐",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "西域",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-rui-pingyuan-222",
+      "title": "曹叡由齐公进封平原王",
+      "locations": [
+        {
+          "name": "平原",
+          "role": "辖地",
+          "placeId": "pingyuan",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-zhang-eleven-kings-222",
+      "title": "曹丕立弟曹彰等十一人为王",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-lin-hedong-222",
+      "title": "曹霖受封河东王",
+      "locations": [
+        {
+          "name": "河東",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-zhi-juancheng-222",
+      "title": "曹植由鄄城侯进为鄄城王",
+      "locations": [
+        {
+          "name": "鄄城",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-pi-jing-ying-divisions-222",
+      "title": "魏廷改荆州与郢州的行政归属",
+      "locations": [
+        {
+          "name": "荊州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "郢州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-du-ji-jizhou-relief-222",
+      "title": "杜畿奉命赴冀州赈济饥民",
+      "locations": [
+        {
+          "name": "冀州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-huang-quan-surrenders-wei-222",
+      "title": "黄权率部归降曹魏",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-pi-empress-clan-edict-222",
+      "title": "曹丕规定皇太后与后族不得干预朝政",
+      "locations": []
+    },
+    {
+      "id": "sgz-guo-empress-222",
+      "title": "郭氏被立为魏皇后",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-pi-shouyang-plan-222",
+      "title": "曹丕标定首阳山东为寿陵并作终制",
+      "locations": [
+        {
+          "name": "首陽山東",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-pi-feud-edict-223",
+      "title": "曹丕下令禁止私自复仇",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-ren-dies-223",
+      "title": "大司马曹仁去世",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-pi-merit-edict-223",
+      "title": "曹丕下诏广举德才兼备者",
+      "locations": [
+        {
+          "name": "靈芝池",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-jia-xu-dies-223",
+      "title": "太尉贾诩去世",
+      "locations": []
+    },
+    {
+      "id": "sgz-zhong-yao-grand-commandant-223",
+      "title": "钟繇由廷尉任太尉",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-pi-accusation-edict-224",
+      "title": "曹丕限制告发案件范围并惩治诬告",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-pi-court-review-224",
+      "title": "朝会公卿议政听断疑事",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-pi-jizhou-relief-224",
+      "title": "曹丕遣使开仓赈济冀州",
+      "locations": [
+        {
+          "name": "冀州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-pi-ritual-regulations-224",
+      "title": "魏廷以法令禁止非祀典祭祀",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-pi-xu-pei-relief-225",
+      "title": "曹丕遣使巡视许昌至沛郡并救济贫民",
+      "locations": [
+        {
+          "name": "許昌",
+          "role": "辖地",
+          "placeId": "xu",
+          "precision": "historical-region"
+        },
+        {
+          "name": "沛郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-liang-xi-kebineng-225",
+      "title": "并州刺史梁习讨轲比能",
+      "locations": [
+        {
+          "name": "并州",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cai-fang-licheng-225",
+      "title": "蔡方在利成郡起事，徐质遇害",
+      "locations": [
+        {
+          "name": "利成郡",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-ren-fu-duan-zhao-licheng-225",
+      "title": "任福、段昭等讨平利成郡起事",
+      "locations": [
+        {
+          "name": "利成郡",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-jian-dongwuyang-225",
+      "title": "曹鉴受封东武阳王",
+      "locations": [
+        {
+          "name": "東武陽",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-pi-dongxuntai-225",
+      "title": "曹魏修筑东巡台",
+      "locations": [
+        {
+          "name": "東巡臺",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-jian-dies-225",
+      "title": "东武阳王曹鉴去世",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-pi-xuchang-avoided-226",
+      "title": "曹丕原拟巡幸许昌但未入城",
+      "locations": [
+        {
+          "name": "許昌",
+          "role": "计划到达",
+          "placeId": "xu",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-pi-palace-ladies-226",
+      "title": "曹丕病重遣后宫淑媛昭仪以下归家",
+      "locations": []
+    },
+    {
+      "id": "sgz-cao-pi-sacrifice-heaven-221",
+      "title": "曹丕举行郊祀天地、明堂之礼",
+      "locations": [
+        {
+          "name": "明堂",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-cao-pi-royal-rank-rule-222",
+      "title": "魏廷规定诸王庶子封爵等级",
+      "locations": []
     }
   ],
   "unresolvedActors": [
@@ -6059,7 +6619,9 @@
       "name": "曹嵩",
       "events": [
         "sgz-cao-song-qiao",
-        "sgz-cao-song-langya"
+        "sgz-cao-song-langya",
+        "sgz-cao-song-posthumous-dignities-220",
+        "sgz-cao-pi-dynastic-honours-220"
       ]
     },
     {
@@ -6418,7 +6980,8 @@
     {
       "name": "呼厨泉",
       "events": [
-        "sgz-huchuquan-court-216"
+        "sgz-huchuquan-court-216",
+        "sgz-cao-pi-huchuquan-investiture-220"
       ]
     },
     {
@@ -6467,7 +7030,8 @@
     {
       "name": "桥玄",
       "events": [
-        "sgz-cao-cao-bridge-he-recognition"
+        "sgz-cao-cao-bridge-he-recognition",
+        "sgz-cao-pi-liang-225"
       ]
     },
     {
@@ -6510,6 +7074,109 @@
       "name": "尹奉",
       "events": [
         "sgz-ma-chao-hanzhong-214"
+      ]
+    },
+    {
+      "name": "丁氏",
+      "events": [
+        "sgz-cao-song-posthumous-dignities-220"
+      ]
+    },
+    {
+      "name": "郑甘",
+      "events": [
+        "sgz-zheng-gan-wang-zhao-surrender-220",
+        "sgz-cao-ren-zheng-gan-221"
+      ]
+    },
+    {
+      "name": "王照",
+      "events": [
+        "sgz-zheng-gan-wang-zhao-surrender-220"
+      ]
+    },
+    {
+      "name": "黄华",
+      "events": [
+        "sgz-huang-hua-jiuquan-220"
+      ]
+    },
+    {
+      "name": "张进",
+      "events": [
+        "sgz-su-ze-zhangye-220"
+      ]
+    },
+    {
+      "name": "杨仆",
+      "events": [
+        "sgz-yang-pu-hanyang-220"
+      ]
+    },
+    {
+      "name": "戴陵",
+      "events": [
+        "sgz-dai-ling-hunting-220"
+      ]
+    },
+    {
+      "name": "刘秀",
+      "events": [
+        "sgz-cao-pi-yuanling-221"
+      ]
+    },
+    {
+      "name": "孔羡",
+      "events": [
+        "sgz-cao-pi-kong-xian-temple-221"
+      ]
+    },
+    {
+      "name": "孔子",
+      "events": [
+        "sgz-cao-pi-kong-xian-temple-221"
+      ]
+    },
+    {
+      "name": "公孙恭",
+      "events": [
+        "sgz-gongsun-gong-chariots-221"
+      ]
+    },
+    {
+      "name": "杨彪",
+      "events": [
+        "sgz-yang-biao-guanglu-221"
+      ]
+    },
+    {
+      "name": "蔡方",
+      "events": [
+        "sgz-cai-fang-licheng-225"
+      ]
+    },
+    {
+      "name": "徐质（利成太守）",
+      "events": [
+        "sgz-cai-fang-licheng-225"
+      ]
+    },
+    {
+      "name": "任福",
+      "events": [
+        "sgz-ren-fu-duan-zhao-licheng-225"
+      ]
+    },
+    {
+      "name": "段昭",
+      "events": [
+        "sgz-ren-fu-duan-zhao-licheng-225"
+      ]
+    },
+    {
+      "name": "张音",
+      "events": [
+        "cao-pi-abdication"
       ]
     },
     {

@@ -115,6 +115,74 @@
     "gaoling-map": {
       "label": "Mapcarta / OpenStreetMap：曹操高陵遗址博物馆区域",
       "url": "https://mapcarta.com/W1349895070"
+    },
+    "fancheng-official": {
+      "label": "河南政务服务网·临颍县繁城回族镇",
+      "url": "https://www.hnzwfw.gov.cn/411122101000/detail.html"
+    },
+    "fancheng-map": {
+      "label": "繁城镇（临颍县）地理坐标（现代乡镇区域参考）",
+      "url": "https://zh.wikipedia.org/wiki/繁城镇_(临颍县)"
+    },
+    "fancheng-steles": {
+      "label": "梅韻秋：《石中的歷史謊言——從魏上尊號奏到吳天發神讖碑》国立故宫博物院",
+      "url": "https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=2356"
+    },
+    "quli-fangyu": {
+      "label": "《春秋地名考略》卷六 · 繁阳亭",
+      "url": "https://zh.wikisource.org/zh-hans/春秋地名考略_(四庫全書本)/卷06"
+    },
+    "shanyang-archaeology": {
+      "label": "中国国家博物馆《河南焦作白庄M51汉墓发掘简报》",
+      "url": "https://www.chnmuseum.cn/yj/xscg/xslw/201812/t20181224_36336.shtml"
+    },
+    "xudu-archaeology": {
+      "label": "许昌市人民政府·汉魏许都故城遗址考古勘探",
+      "url": "https://www.xuchang.gov.cn/zjxc/005010/20251205/49e3c6e9-df14-4442-a9d5-10c356cc2676.html"
+    },
+    "kong-xian-stele": {
+      "label": "中国孔庙保护协会·三国魏黄初孔羡碑",
+      "url": "https://www.kmbhxh.cn/kmxt/2024-07-08/780.html"
+    },
+    "qufu-chronicle": {
+      "label": "《曲阜市志》·敕修林庙",
+      "url": "https://shandong-chorography.org/database/c8a/section/1/article/78/"
+    },
+    "yuanling-archaeology": {
+      "label": "《邙山东汉五陵考》",
+      "url": "https://m.fx361.com/news/2021/0319/11721929.html"
+    },
+    "yuanling-traditional": {
+      "label": "汉原陵传统位置与异说",
+      "url": "https://zh.wikipedia.org/wiki/漢原陵"
+    },
+    "shouyang-research": {
+      "label": "耿朔：《首阳山小考——兼谈魏文帝首阳陵位置问题》",
+      "url": "https://m-news.artron.net/news/20241229/n1123958.html"
+    },
+    "licheng-chronicle": {
+      "label": "《嘉庆海州直隶州志》卷十·利城郡",
+      "url": "https://www.shidianguji.com/book/NLG312001076314/chapter/1litpqux5skki"
+    },
+    "luoyang-water-classic": {
+      "label": "《水经注》卷十六·谷水（华林园、天渊池、九华台）",
+      "url": "https://ctext.org/text.pl?if=en&node=569259&show=parallel"
+    },
+    "lingyuntai-yuhai": {
+      "label": "《玉海》卷161—162·陵云台",
+      "url": "https://ctext.org/wiki.pl?chapter=476809&if=en&remap=gb"
+    },
+    "lingzhi-sgz-commentary": {
+      "label": "《三国志》魏志文帝纪集解·灵芝池地望",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/NCL-000048622-1_%E4%B8%89%E5%9C%8B%E5%BF%97%28%E4%B8%80%29.pdf#page=176"
+    },
+    "luoyang-taixue": {
+      "label": "丝绸之路世界文化遗产专题·汉魏洛阳城遗址",
+      "url": "https://www.silkroads.org.cn/portal.php?aid=975&mod=topic&topicid=7"
+    },
+    "luoyang-protection": {
+      "label": "洛阳市人大·汉魏故城保护管理条例",
+      "url": "https://lysrd.henanrd.gov.cn/2019/01-10/173791.html"
     }
   },
   "places": [
@@ -3963,6 +4031,825 @@
       ],
       "precision": "regional",
       "region": "河北与河东"
+    },
+    {
+      "id": "sgz-v02-site-jiuquan",
+      "name": "酒泉郡",
+      "kind": "历史郡域或县域参照",
+      "aliases": [
+        "酒泉郡",
+        "酒泉"
+      ],
+      "history": [
+        "酒泉黄华以郡为反叛地域。郡内事发位置未详，不确定是郡治。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v02-p0007",
+          "locator": "酒泉黃華、張掖張進等各執太守以叛"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 酒泉郡；核对 220 年、记录 211885；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今甘肃省酒泉县",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 39.74,
+          "lon": 98.51,
+          "note": "候选区域参照，而非事件确址"
+        }
+      ],
+      "anchor": {
+        "lat": 39.74,
+        "lon": 98.51,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "region": "关陇",
+      "precision": "regional",
+      "valid": [
+        150,
+        280
+      ]
+    },
+    {
+      "id": "sgz-v02-site-zhangye",
+      "name": "张掖郡",
+      "kind": "历史郡域或县域参照",
+      "aliases": [
+        "张掖郡",
+        "張掖郡",
+        "張掖"
+      ],
+      "history": [
+        "张进在张掖郡起事，苏则讨平。郡治及现代城区均不等同具体战场。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v02-p0007",
+          "locator": "金城太守蘇則討進，斬之"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 张掖郡；核对 220 年、记录 211824；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今甘肃省张掖市西北12.5公里黑水国故城",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 38.99,
+          "lon": 100.33,
+          "note": "候选区域参照，而非事件确址"
+        }
+      ],
+      "anchor": {
+        "lat": 38.99,
+        "lon": 100.33,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "region": "关陇",
+      "precision": "regional",
+      "valid": [
+        150,
+        280
+      ]
+    },
+    {
+      "id": "sgz-v02-site-shanyang-henei",
+      "name": "山阳（河内）",
+      "kind": "历史郡域或县域参照",
+      "aliases": [
+        "山阳县",
+        "山陽縣",
+        "山陽",
+        "河内山阳邑",
+        "山陽邑",
+        "山阳"
+      ],
+      "history": [
+        "汉献帝刘协获封河内山阳邑，以山阳为食邑。国家博物馆发掘简报区分食邑山阳和实际居处浊鹿城，故不得把封地当作受封地点或本人居处。与鲁西南山阳郡不同。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v02-p0015",
+          "locator": "以河內之山陽邑萬戶奉漢帝爲山陽公"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 山阳县；核对 220 年、记录 82502；仅用于本史事区域参照"
+        },
+        {
+          "source": "shanyang-archaeology",
+          "locator": "山阳故城与山阳公食邑的考证"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今河南焦作市东墙南山阳城遗址",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 35.25,
+          "lon": 113.3,
+          "note": "候选区域参照，而非事件确址"
+        }
+      ],
+      "anchor": {
+        "lat": 35.25,
+        "lon": 113.3,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "region": "中原",
+      "precision": "regional",
+      "valid": [
+        150,
+        280
+      ]
+    },
+    {
+      "id": "sgz-v02-site-yingchuan-wei",
+      "name": "颍川郡（曹魏）",
+      "kind": "历史郡域或县域参照",
+      "aliases": [
+        "颍川郡",
+        "潁川郡",
+        "潁川"
+      ],
+      "history": [
+        "黄初二年颍川郡免一年田租。CHGIS此前220年截止的郡治记录与221年起的许昌区域记录不同，故用曹魏时段郡域参照（非曹丕在地史事）。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v02-p0017",
+          "locator": "復潁川郡一年田租"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 颍川郡；核对 221 年、记录 210733；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今河南省许昌市东",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 34.05,
+          "lon": 114.03,
+          "note": "候选区域参照，而非事件确址"
+        }
+      ],
+      "anchor": {
+        "lat": 34.05,
+        "lon": 114.03,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "region": "中原",
+      "precision": "regional",
+      "valid": [
+        221,
+        280
+      ]
+    },
+    {
+      "id": "sgz-v02-site-lu-kongtemple",
+      "name": "鲁县孔庙区域",
+      "kind": "历史郡域或县域参照",
+      "aliases": [
+        "鲁县",
+        "魯縣",
+        "魯",
+        "曲阜孔庙",
+        "孔廟",
+        "魯郡舊廟"
+      ],
+      "history": [
+        "文帝命鲁郡修孔庙。今曲阜孔庙保留黄初孔羡碑，碑题为220年而本纪及市志系于221年。古庙地望有历史延续，取古鲁县范围参照，非确定院落或曹丕亲临。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v02-p0018",
+          "locator": "令魯郡脩起舊廟"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 鲁县；核对 221 年、记录 45180；仅用于本史事区域参照"
+        },
+        {
+          "source": "kong-xian-stele",
+          "locator": "黄初元年孔羡碑纪年"
+        },
+        {
+          "source": "qufu-chronicle",
+          "locator": "黄初二年敕修旧庙"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今山东曲阜市",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 35.6,
+          "lon": 116.99,
+          "note": "候选区域参照，而非事件确址"
+        }
+      ],
+      "anchor": {
+        "lat": 35.6,
+        "lon": 116.99,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "region": "中原",
+      "precision": "regional",
+      "valid": [
+        150,
+        280
+      ]
+    },
+    {
+      "id": "sgz-v02-site-xu-county",
+      "name": "徐县",
+      "kind": "历史郡域或县域参照",
+      "aliases": [
+        "徐县",
+        "徐縣",
+        "徐"
+      ],
+      "history": [
+        "曹丕由谯循涡淮后陆行幸徐，从路线与汉魏县名推定为古徐县、今泗洪双沟附近。并非彭城或今徐州市。具体行在及徐县地望仍须专题复核。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v02-p0036",
+          "locator": "帝遂以舟師自譙循渦入淮，從陸道幸徐"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 徐县；核对 225 年、记录 43252；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "安徽泗洪县双沟镇东北",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 33.3,
+          "lon": 118.24,
+          "note": "候选区域参照，而非事件确址"
+        }
+      ],
+      "anchor": {
+        "lat": 33.3,
+        "lon": 118.24,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "region": "淮南",
+      "precision": "regional",
+      "valid": [
+        150,
+        280
+      ]
+    },
+    {
+      "id": "sgz-v02-site-liang-jun",
+      "name": "梁郡（曹魏）",
+      "kind": "历史郡域或县域参照",
+      "aliases": [
+        "梁郡",
+        "梁"
+      ],
+      "history": [
+        "曹丕自谯过梁，遣使祭桥玄。梁郡在曹魏期间存在，按梁郡区域参照，不假定曹丕亲至郡治或桥玄墓，也不贸然消歧卷一杨奉屯梁。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v02-p0036",
+          "locator": "行自譙過梁，遣使以太牢祀故漢太尉橋玄"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "V6 梁郡；核对 225 年、记录 210769；仅用于本史事区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "今河南省商丘县南",
+          "url": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+          "lat": 34.37,
+          "lon": 115.6,
+          "note": "候选区域参照，而非事件确址"
+        }
+      ],
+      "anchor": {
+        "lat": 34.37,
+        "lon": 115.6,
+        "label": "史事区域参照（CHGIS V6 单地核对）"
+      },
+      "region": "中原",
+      "precision": "regional",
+      "valid": [
+        220,
+        280
+      ]
+    },
+    {
+      "id": "fanyang-terrace",
+      "name": "繁阳受禅处",
+      "kind": "历史受禅遗址相关区域",
+      "aliases": [
+        "繁阳",
+        "繁陽",
+        "繁阳亭",
+        "繁陽亭",
+        "受禅台",
+        "受禪臺",
+        "繁昌县",
+        "繁昌縣"
+      ],
+      "history": [
+        "本纪记繁阳设坛及改置繁昌县，临颍繁城镇保留汉魏受禅台、受禅碑。CHGIS V6 繁昌县220年记录坐标存在冲突，改用独立的繁城镇区域坐标；不能认定今台每一处结构均为220年原始遗址。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v02-p0013",
+          "locator": "張音持節奉璽綬禪位"
+        },
+        {
+          "paragraphId": "sgz-v02-p0014",
+          "locator": "乃爲壇於繁陽"
+        },
+        {
+          "paragraphId": "sgz-v02-p0015",
+          "locator": "以潁陰之繁陽亭爲繁昌縣"
+        },
+        {
+          "source": "fancheng-official",
+          "locator": "繁城镇汉魏受禅台、受禅碑"
+        },
+        {
+          "source": "fancheng-steles",
+          "locator": "受禅碑与繁城受禅台"
+        },
+        {
+          "source": "fancheng-map",
+          "locator": "现代繁城镇区域坐标"
+        }
+      ],
+      "modern": [
+        {
+          "name": "河南省临颍县繁城镇",
+          "url": "https://www.hnzwfw.gov.cn/411122101000/detail.html",
+          "lat": 33.87,
+          "lon": 113.8,
+          "note": "现代乡镇范围参照，不是220年坛址精确坐标"
+        }
+      ],
+      "anchor": {
+        "lat": 33.87,
+        "lon": 113.8,
+        "label": "繁城镇区域参照（独立文物与现代地名资料）"
+      },
+      "region": "中原",
+      "precision": "regional",
+      "valid": [
+        220,
+        280
+      ]
+    },
+    {
+      "id": "sgz-v02-site-quli",
+      "name": "曲蠡",
+      "kind": "历史地区（繁阳亭相关区域）",
+      "aliases": [
+        "曲蠡"
+      ],
+      "history": [
+        "清代《春秋地名考略》称繁阳亭在曲蠡。原文先记曹丕行至曲蠡，后记繁阳设坛。曲蠡范围及具体落脚点不明，借繁城区域参照，不等同坛址。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v02-p0012",
+          "locator": "行至曲蠡"
+        },
+        {
+          "paragraphId": "sgz-v02-p0014",
+          "locator": "乃爲壇於繁陽"
+        },
+        {
+          "source": "quli-fangyu",
+          "locator": "曲蠡之繁阳亭"
+        },
+        {
+          "source": "fancheng-official",
+          "locator": "繁阳亭与繁城镇关系"
+        },
+        {
+          "source": "fancheng-map",
+          "locator": "现代乡镇区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "河南省临颍县繁城镇",
+          "url": "https://www.hnzwfw.gov.cn/411122101000/detail.html",
+          "lat": 33.87,
+          "lon": 113.8,
+          "note": "现代乡镇范围参照，不是220年坛址精确坐标"
+        }
+      ],
+      "anchor": {
+        "lat": 33.87,
+        "lon": 113.8,
+        "label": "曲蠡与繁阳亭相关地区粗略参照"
+      },
+      "region": "中原",
+      "precision": "regional",
+      "valid": [
+        220,
+        220
+      ]
+    },
+    {
+      "id": "xu",
+      "name": "许县／许昌",
+      "kind": "历史都城区域",
+      "aliases": [
+        "許縣",
+        "许都",
+        "許都",
+        "许昌",
+        "許昌",
+        "许昌县",
+        "許昌縣",
+        "许昌宫",
+        "許昌宮"
+      ],
+      "history": [
+        "黄初二年改许县为许昌县。汉魏许都故城遗址在今许昌建安区张潘镇附近，继续沿用已有区域点；宫殿确址未明。CHGIS 对应许昌县记录两套坐标有冲突，本批不更改原锚点。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v02-p0017",
+          "locator": "改許縣爲許昌縣"
+        },
+        {
+          "paragraphId": "sgz-v02-p0021",
+          "locator": "行幸許昌宮"
+        },
+        {
+          "paragraphId": "sgz-v02-p0032",
+          "locator": "行自許昌還洛陽宮"
+        },
+        {
+          "source": "xudu-archaeology",
+          "locator": "许都故城遗址位于张潘镇盆李村一带"
+        }
+      ],
+      "modern": [
+        {
+          "name": "许昌市建安区张潘镇一带",
+          "url": "https://www.xuchang.gov.cn/zjxc/005010/20251205/49e3c6e9-df14-4442-a9d5-10c356cc2676.html",
+          "lat": 33.99,
+          "lon": 113.91,
+          "note": "保留此前区域参照，不是遗址勘测坐标"
+        }
+      ],
+      "anchor": {
+        "lat": 33.99,
+        "lon": 113.91,
+        "label": "既有汉魏许都区域参照"
+      },
+      "region": "中原",
+      "precision": "regional",
+      "valid": [
+        150,
+        280
+      ]
+    },
+    {
+      "id": "sgz-v02-site-yuanling",
+      "name": "汉光武帝原陵",
+      "kind": "待考历史地点",
+      "aliases": [
+        "原陵"
+      ],
+      "history": [
+        "传统认定孟津铁谢村刘秀坟，现代考古研究另提出邙山大汉冢等候选。两者不应混为同一陵址，因此本批暂不设锚点。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v02-p0017",
+          "locator": "校獵至原陵，遣使者以太牢祠漢世祖"
+        },
+        {
+          "source": "yuanling-traditional",
+          "locator": "传统铁谢村位置"
+        },
+        {
+          "source": "yuanling-archaeology",
+          "locator": "邙山帝陵归属辨析"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "region": "中原",
+      "precision": "unknown"
+    },
+    {
+      "id": "sgz-v02-site-shouyang",
+      "name": "首阳陵（魏文帝）",
+      "kind": "待考历史地点",
+      "aliases": [
+        "首阳陵",
+        "首陽陵",
+        "首陽山東",
+        "首阳山东"
+      ],
+      "history": [
+        "本纪记首阳山东为寿陵、226年葬首阳陵；近年历史地理研究提出今古首阳山范围不同、墓址未确定。规划与葬事关联同一待考陵域，不使用现代同名山中心。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v02-p0027",
+          "locator": "表首陽山東爲壽陵，作終制"
+        },
+        {
+          "paragraphId": "sgz-v02-p0037",
+          "locator": "葬首陽陵"
+        },
+        {
+          "source": "shouyang-research",
+          "locator": "首阳山古今地望及陵墓位置辨析"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "region": "中原",
+      "precision": "unknown"
+    },
+    {
+      "id": "sgz-v02-site-licheng",
+      "name": "利成郡",
+      "kind": "待考历史地点",
+      "aliases": [
+        "利城郡",
+        "利成",
+        "利城"
+      ],
+      "history": [
+        "利成郡亦作利城郡。CHGIS V6 郡记录止于224年，原文225年仍称利成郡；同期还有临沭和赣榆两个利城县位置候选。保留史事，不任意选郡治或县治。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v02-p0035",
+          "locator": "利成郡兵蔡方等以郡反，殺太守徐質"
+        },
+        {
+          "paragraphId": "sgz-v02-p0035",
+          "locator": "遣屯騎校尉任福、步兵校尉段昭與青州刺史討平之"
+        },
+        {
+          "source": "licheng-chronicle",
+          "locator": "利城郡沿革及蔡方事"
+        },
+        {
+          "source": "chgis-v6-reference",
+          "locator": "利城郡时段和利城县的两个候选需专题核对"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "region": "中原",
+      "precision": "unknown"
+    },
+    {
+      "id": "sgz-v02-site-lingyuntai",
+      "name": "陵云台",
+      "kind": "古城内地物区域参照",
+      "aliases": [
+        "陵雲臺"
+      ],
+      "history": [
+        "《玉海》引《洛阳记》《述征记》记陵云台位于明光殿西，洛阳故城区域可参照；尚非台的具体遗址。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v02-p0020",
+          "locator": "是歲築陵雲臺"
+        },
+        {
+          "source": "lingyuntai-yuhai",
+          "locator": "洛阳地物地望记载"
+        }
+      ],
+      "modern": [
+        {
+          "name": "汉魏洛阳故城区域",
+          "url": "https://lysrd.henanrd.gov.cn/2019/01-10/173791.html",
+          "lat": 34.72,
+          "lon": 112.62,
+          "note": "复用洛阳故城的粗略区域点，非台池精确坐标"
+        }
+      ],
+      "anchor": {
+        "lat": 34.72,
+        "lon": 112.62,
+        "label": "汉魏洛阳故城区域参照（非具体池台址）"
+      },
+      "region": "中原",
+      "precision": "regional",
+      "valid": [
+        220,
+        280
+      ]
+    },
+    {
+      "id": "sgz-v02-site-lingzhipool",
+      "name": "灵芝池",
+      "kind": "古城内地物区域参照",
+      "aliases": [
+        "靈芝池"
+      ],
+      "history": [
+        "史籍集解记灵芝池即九龙池，在洛阳南宫西北隅。仅取洛阳故城区域参照，未确定池址。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v02-p0028",
+          "locator": "是歲，穿靈芝池"
+        },
+        {
+          "source": "lingzhi-sgz-commentary",
+          "locator": "洛阳地物地望记载"
+        }
+      ],
+      "modern": [
+        {
+          "name": "汉魏洛阳故城区域",
+          "url": "https://lysrd.henanrd.gov.cn/2019/01-10/173791.html",
+          "lat": 34.72,
+          "lon": 112.62,
+          "note": "复用洛阳故城的粗略区域点，非台池精确坐标"
+        }
+      ],
+      "anchor": {
+        "lat": 34.72,
+        "lon": 112.62,
+        "label": "汉魏洛阳故城区域参照（非具体池台址）"
+      },
+      "region": "中原",
+      "precision": "regional",
+      "valid": [
+        220,
+        280
+      ]
+    },
+    {
+      "id": "sgz-v02-site-tianyuanpool",
+      "name": "天渊池",
+      "kind": "古城内地物区域参照",
+      "aliases": [
+        "天淵池"
+      ],
+      "history": [
+        "《水经注》谷水篇记天渊池与华林园、九华台的关系，确定汉魏洛阳故城一带语境，池体确址尚未核定。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v02-p0033",
+          "locator": "是歲穿天淵池"
+        },
+        {
+          "source": "luoyang-water-classic",
+          "locator": "洛阳地物地望记载"
+        }
+      ],
+      "modern": [
+        {
+          "name": "汉魏洛阳故城区域",
+          "url": "https://lysrd.henanrd.gov.cn/2019/01-10/173791.html",
+          "lat": 34.72,
+          "lon": 112.62,
+          "note": "复用洛阳故城的粗略区域点，非台池精确坐标"
+        }
+      ],
+      "anchor": {
+        "lat": 34.72,
+        "lon": 112.62,
+        "label": "汉魏洛阳故城区域参照（非具体池台址）"
+      },
+      "region": "中原",
+      "precision": "regional",
+      "valid": [
+        220,
+        280
+      ]
+    },
+    {
+      "id": "sgz-v02-site-dongxuntai",
+      "name": "东巡台",
+      "kind": "待考历史地点",
+      "aliases": [
+        "東巡臺"
+      ],
+      "history": [
+        "本纪于225年九月东巡段记营建，未明确其在徐还是他处。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v02-p0036",
+          "locator": "九月，築東巡臺"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "region": "淮南",
+      "precision": "unknown"
+    },
+    {
+      "id": "sgz-v02-site-jiuhuatai",
+      "name": "九华台",
+      "kind": "古城内地物区域参照",
+      "aliases": [
+        "九華臺"
+      ],
+      "history": [
+        "《水经注》谷水篇记魏文帝九华台位于天渊池中，关联汉魏洛阳城华林园；台址具体位置待考。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v02-p0037",
+          "locator": "三月，築九華臺"
+        },
+        {
+          "source": "luoyang-water-classic",
+          "locator": "洛阳地物地望记载"
+        }
+      ],
+      "modern": [
+        {
+          "name": "汉魏洛阳故城区域",
+          "url": "https://lysrd.henanrd.gov.cn/2019/01-10/173791.html",
+          "lat": 34.72,
+          "lon": 112.62,
+          "note": "复用洛阳故城的粗略区域点，非台池精确坐标"
+        }
+      ],
+      "anchor": {
+        "lat": 34.72,
+        "lon": 112.62,
+        "label": "汉魏洛阳故城区域参照（非具体池台址）"
+      },
+      "region": "中原",
+      "precision": "regional",
+      "valid": [
+        220,
+        280
+      ]
+    },
+    {
+      "id": "sgz-v02-site-taixue",
+      "name": "曹魏太学（洛阳）",
+      "kind": "都城设施区域参照",
+      "aliases": [
+        "太学",
+        "太學",
+        "洛阳太学"
+      ],
+      "history": [
+        "黄初五年曹魏重建太学。汉魏洛阳城遗址专题资料指其沿用东汉太学旧址。采用汉魏洛阳故城区域参照，不假定曹丕亲临或给出精确校址。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v02-p0032",
+          "locator": "立太學，制五經課試之法"
+        },
+        {
+          "source": "luoyang-taixue",
+          "locator": "魏文帝黄初五年重建太学"
+        },
+        {
+          "source": "luoyang-protection",
+          "locator": "汉魏故城保护范围"
+        }
+      ],
+      "modern": [
+        {
+          "name": "汉魏洛阳故城区域",
+          "url": "https://lysrd.henanrd.gov.cn/2019/01-10/173791.html",
+          "lat": 34.72,
+          "lon": 112.62,
+          "note": "继承已有都城区域点，非校址确坐标"
+        }
+      ],
+      "anchor": {
+        "lat": 34.72,
+        "lon": 112.62,
+        "label": "汉魏洛阳故城区域参照"
+      },
+      "valid": [
+        224,
+        280
+      ],
+      "region": "中原",
+      "precision": "regional"
     }
   ],
   "cases": [
@@ -5062,6 +5949,195 @@
       "placeId": "sgz-v01-site-gaoling",
       "role": "寿陵规划区域，祠西原确址待核",
       "map": true
+    },
+    {
+      "eventId": "sgz-huang-hua-jiuquan-220",
+      "placeId": "sgz-v02-site-jiuquan",
+      "role": "事件发生或所涉历史区域，非古郡治确址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-su-ze-zhangye-220",
+      "placeId": "sgz-v02-site-zhangye",
+      "role": "事件发生或所涉历史区域，非古郡治确址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-liu-xie-shanyang",
+      "placeId": "sgz-v02-site-shanyang-henei",
+      "role": "刘协获封的食邑，不是其受封或居住地点",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-pi-yingchuan-relief-221",
+      "placeId": "sgz-v02-site-yingchuan-wei",
+      "role": "田租政令所涉郡域，并非曹丕在地活动",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-pi-kong-xian-temple-221",
+      "placeId": "sgz-v02-site-lu-kongtemple",
+      "role": "孔庙营建及修缮的历史区域，并非曹丕亲临",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-pi-xu-county-225",
+      "placeId": "sgz-v02-site-xu-county",
+      "role": "事件发生或所涉历史区域，非古郡治确址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-pi-liang-225",
+      "placeId": "sgz-v02-site-liang-jun",
+      "role": "事件发生或所涉历史区域，非古郡治确址",
+      "map": true
+    },
+    {
+      "eventId": "cao-pi-abdication",
+      "placeId": "fanyang-terrace",
+      "role": "受禅台相关历史区域，繁城镇参照",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-pi-fanchang-establish-220",
+      "placeId": "fanyang-terrace",
+      "role": "以繁阳亭改置繁昌县的地方行政史事，不作人物亲临证据",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-pi-quli-220",
+      "placeId": "sgz-v02-site-quli",
+      "role": "曲蠡所在的大致历史区域，实际行至点不详",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-pi-xuchang-rename-221",
+      "placeId": "xu",
+      "role": "许县改为许昌的行政沿革，非个人行踪",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-pi-xuchang-avoided-226",
+      "placeId": "xu",
+      "role": "原拟巡幸许昌但未入城"
+    },
+    {
+      "eventId": "sgz-cao-pi-xu-pei-relief-225",
+      "placeId": "xu",
+      "role": "遣使巡察起点所涉区域，非曹丕本人行踪"
+    },
+    {
+      "eventId": "sgz-yang-pu-hanyang-220",
+      "placeId": "sgz-v01-site-hanyang-jun",
+      "role": "归附人群居于汉阳郡，非郡治确址",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-pi-qiao-225",
+      "placeId": "qiao-county",
+      "role": "巡幸谯的县域参照",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-jian-dongwuyang-225",
+      "placeId": "dongwuyang",
+      "role": "封爵所涉东武阳，不证明本人到达"
+    },
+    {
+      "eventId": "sgz-cao-zhi-juancheng-222",
+      "placeId": "sgz-site-juancheng",
+      "role": "封爵所涉鄄城，不证明本人到达"
+    },
+    {
+      "eventId": "sgz-cao-pi-xuchang-225-mar",
+      "placeId": "sgz-site-shaoling",
+      "role": "出发地待核"
+    },
+    {
+      "eventId": "sgz-cao-pi-xu-county-225",
+      "placeId": "qiao-county",
+      "role": "出发地谯"
+    },
+    {
+      "eventId": "sgz-cao-pi-liang-225",
+      "placeId": "qiao-county",
+      "role": "出发地谯"
+    },
+    {
+      "eventId": "sgz-cao-pi-yuanling-221",
+      "placeId": "sgz-v02-site-yuanling",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-pi-shouyang-plan-222",
+      "placeId": "sgz-v02-site-shouyang",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-pi-burial",
+      "placeId": "sgz-v02-site-shouyang",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cai-fang-licheng-225",
+      "placeId": "sgz-v02-site-licheng",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-ren-fu-duan-zhao-licheng-225",
+      "placeId": "sgz-v02-site-licheng",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-pi-lingyun-terrace-221",
+      "placeId": "sgz-v02-site-lingyuntai",
+      "role": "营建所涉洛阳故城区域，具体池台址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-pi-lingzhi-pool-222",
+      "placeId": "sgz-v02-site-lingzhipool",
+      "role": "营建所涉洛阳故城区域，具体池台址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-pi-tianyuan-pool-224",
+      "placeId": "sgz-v02-site-tianyuanpool",
+      "role": "营建所涉洛阳故城区域，具体池台址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-pi-dongxuntai-225",
+      "placeId": "sgz-v02-site-dongxuntai",
+      "role": "原文地点已辨名，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-pi-jiuhua-terrace-226",
+      "placeId": "sgz-v02-site-jiuhuatai",
+      "role": "营建所涉洛阳故城区域，具体池台址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-pi-merit-edict-223",
+      "placeId": "sgz-v02-site-lingzhipool",
+      "role": "诏令缘起叙事提及，非发令地点"
+    },
+    {
+      "eventId": "sgz-cao-pi-taixue-224",
+      "placeId": "sgz-v02-site-taixue",
+      "role": "太学重建历史区域，非曹丕亲临",
+      "map": true
+    },
+    {
+      "eventId": "sgz-cao-pi-guard-guangling",
+      "placeId": "sgz-v02-site-xu-county",
+      "role": "八月经行徐县的推定区域，不是十月观兵地点"
     }
   ],
   "lexicon": [

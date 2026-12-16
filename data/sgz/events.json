@@ -414,8 +414,8 @@
         {
           "name": "曹丕",
           "personId": "p-0074",
-          "role": "随后到访",
-          "presence": "attested"
+          "role": "营建",
+          "presence": "unspecified"
         }
       ],
       "locations": [
@@ -6705,13 +6705,15 @@
       "sourceOrder": 2001287,
       "reviewStatus": "原文定位，待专题复核",
       "time": {
-        "precision": "exact",
+        "precision": "day",
         "startYear": 220,
         "endYear": 220,
         "polityId": "han",
         "era": "延康",
         "eraYear": 1,
-        "original": "延康元年"
+        "original": "延康元年七月甲午",
+        "month": "七月",
+        "day": "甲午"
       },
       "participants": [
         {
@@ -6942,6 +6944,24 @@
         }
       ],
       "locations": [
+        {
+          "name": "蔡水",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "潁水",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "淮水",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        },
         {
           "name": "壽春",
           "role": "现场",
@@ -17408,6 +17428,4115 @@
         "quote": "以軍師華歆爲御史大夫"
       },
       "summary": "魏国任军师华歆为御史大夫。"
+    },
+    {
+      "id": "sgz-cao-pi-bian-queen-dowager-220",
+      "category": "封立",
+      "title": "曹丕尊卞王后为王太后",
+      "placeId": null,
+      "sourceOrder": 2000561,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "han",
+        "era": "延康",
+        "eraYear": 1,
+        "original": "延康元年"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "尊奉",
+          "presence": "unspecified"
+        },
+        {
+          "name": "武宣卞皇后",
+          "personId": "sgz-b05-01",
+          "role": "受尊",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0001",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "尊王后曰王太后"
+      },
+      "summary": "曹丕继魏王位后尊母卞氏为王太后。身份以卷五后妃传核对。"
+    },
+    {
+      "id": "sgz-jia-xu-hua-xin-wang-lang-220",
+      "category": "任官",
+      "title": "曹丕任贾诩为太尉、华歆为相国、王朗为御史大夫",
+      "placeId": null,
+      "sourceOrder": 2000662,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "han",
+        "era": "延康",
+        "eraYear": 1,
+        "original": "延康元年二月壬戌",
+        "month": "二月",
+        "day": "壬戌"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "授官",
+          "presence": "unspecified"
+        },
+        {
+          "name": "贾诩",
+          "personId": "p-0045",
+          "role": "任太尉",
+          "presence": "unspecified"
+        },
+        {
+          "name": "华歆",
+          "personId": "sgz-b13-03",
+          "role": "任相国",
+          "presence": "unspecified"
+        },
+        {
+          "name": "王朗",
+          "personId": "sgz-b13-04",
+          "role": "任御史大夫",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0002",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "以大中大夫賈詡爲太尉，御史大夫華歆爲相國，大理王朗爲御史大夫"
+      },
+      "summary": "延康元年二月壬戌，曹丕调整三名高级官员职务，受任仪式地点未详。"
+    },
+    {
+      "id": "sgz-cao-pi-officials-institution-220",
+      "category": "地方治理",
+      "title": "曹丕置散骑常侍侍郎并限制宦官职掌",
+      "placeId": null,
+      "sourceOrder": 2000663,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "han",
+        "era": "延康",
+        "eraYear": 1,
+        "original": "延康元年二月",
+        "month": "二月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "施行",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0002",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "置散騎常侍、侍郎各四人"
+      },
+      "summary": "曹丕设置散骑常侍、侍郎各四人，限制宦官最高官职，并将金策令文藏于石室。"
+    },
+    {
+      "id": "sgz-xiahou-dun-general-in-chief-220",
+      "category": "任官",
+      "title": "夏侯惇任大将军",
+      "placeId": null,
+      "sourceOrder": 2000864,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "han",
+        "era": "延康",
+        "eraYear": 1,
+        "original": "延康元年三月己卯",
+        "month": "三月",
+        "day": "己卯"
+      },
+      "participants": [
+        {
+          "name": "夏侯惇",
+          "personId": "sgz-b09-01",
+          "role": "受任",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "任命",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0004",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "己卯，以前將軍夏侯惇爲大將軍"
+      },
+      "summary": "夏侯惇从前将军升任大将军。"
+    },
+    {
+      "id": "sgz-cao-pi-foreign-envoys-220",
+      "category": "外交",
+      "title": "诸国遣使向魏王奉献",
+      "placeId": null,
+      "sourceOrder": 2000865,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "han",
+        "era": "延康",
+        "eraYear": 1,
+        "original": "延康元年三月",
+        "month": "三月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "受献",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "濊貃",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "扶餘",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "焉耆",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "于闐",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0004",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "皆各遣使奉獻"
+      },
+      "summary": "濊貃、扶余、焉耆、于阗各遣使来献；原文未载使者姓名、抵达地点，不据各国名虚构曹丕行迹。"
+    },
+    {
+      "id": "sgz-xiahou-dun-dies-220",
+      "category": "死亡",
+      "title": "大将军夏侯惇去世",
+      "placeId": null,
+      "sourceOrder": 2000966,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "han",
+        "era": "延康",
+        "eraYear": 1,
+        "original": "延康元年四月庚午",
+        "month": "四月",
+        "day": "庚午"
+      },
+      "participants": [
+        {
+          "name": "夏侯惇",
+          "personId": "sgz-b09-01",
+          "role": "去世",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0005",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "庚午，大將軍夏侯惇薨"
+      },
+      "summary": "延康元年夏四月庚午，夏侯惇去世。本纪未给出卒地。"
+    },
+    {
+      "id": "sgz-cao-song-posthumous-dignities-220",
+      "category": "封立",
+      "title": "曹嵩获追尊为太王、丁氏为太王后",
+      "placeId": null,
+      "sourceOrder": 2001067,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "han",
+        "era": "延康",
+        "eraYear": 1,
+        "original": "延康元年五月戊寅",
+        "month": "五月",
+        "day": "戊寅"
+      },
+      "participants": [
+        {
+          "name": "刘协",
+          "personId": "liu-xie",
+          "role": "下命",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "奉命",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹嵩",
+          "personId": null,
+          "role": "被追尊",
+          "presence": "unspecified"
+        },
+        {
+          "name": "丁氏",
+          "personId": null,
+          "role": "被追尊",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0006",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "追尊皇祖太尉曰太王，夫人丁氏曰太王后"
+      },
+      "summary": "天子命魏王追尊其祖曹嵩及祖母丁氏，丁氏不是曹操前妻丁夫人。"
+    },
+    {
+      "id": "sgz-cao-rui-wude-220",
+      "category": "封立",
+      "title": "曹叡受封武德侯",
+      "placeId": null,
+      "sourceOrder": 2001068,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "han",
+        "era": "延康",
+        "eraYear": 1,
+        "original": "延康元年五月戊寅",
+        "month": "五月",
+        "day": "戊寅"
+      },
+      "participants": [
+        {
+          "name": "曹叡",
+          "personId": "p-0124",
+          "role": "被封",
+          "presence": "unspecified"
+        },
+        {
+          "name": "刘协",
+          "personId": "liu-xie",
+          "role": "下命",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "武德",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0006",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "封王子叡爲武德侯"
+      },
+      "summary": "曹叡以魏王子身份受封武德侯，不据爵号断言其迁居武德。"
+    },
+    {
+      "id": "sgz-zheng-gan-wang-zhao-surrender-220",
+      "category": "人物活动",
+      "title": "冯翊郑甘、王照率众归降",
+      "placeId": null,
+      "sourceOrder": 2001069,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "han",
+        "era": "延康",
+        "eraYear": 1,
+        "original": "延康元年五月",
+        "month": "五月"
+      },
+      "participants": [
+        {
+          "name": "郑甘",
+          "personId": null,
+          "role": "归降",
+          "presence": "unspecified"
+        },
+        {
+          "name": "王照",
+          "personId": null,
+          "role": "归降",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "封爵",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "馮翊",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0006",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "馮翊山賊鄭甘、王照率衆降，皆封列侯"
+      },
+      "summary": "冯翊地区的郑甘、王照率众归降并获封列侯。降地未明。"
+    },
+    {
+      "id": "sgz-huang-hua-jiuquan-220",
+      "category": "政局",
+      "title": "酒泉黄华反叛后归降",
+      "placeId": null,
+      "sourceOrder": 2001170,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "han",
+        "era": "延康",
+        "eraYear": 1,
+        "original": "延康元年五月叙事段",
+        "month": "五月"
+      },
+      "participants": [
+        {
+          "name": "黄华",
+          "personId": null,
+          "role": "起事及归降",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "酒泉",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0007",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "酒泉黃華、張掖張進等各執太守以叛"
+      },
+      "summary": "酒泉黄华、张掖张进各自拘执太守反叛。黄华后投降，具体降仪地点不详；酒泉仅为起事郡域。"
+    },
+    {
+      "id": "sgz-su-ze-zhangye-220",
+      "category": "战事",
+      "title": "苏则讨平张掖张进",
+      "placeId": null,
+      "sourceOrder": 2001171,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "han",
+        "era": "延康",
+        "eraYear": 1,
+        "original": "延康元年五月叙事段",
+        "month": "五月"
+      },
+      "participants": [
+        {
+          "name": "张进",
+          "personId": null,
+          "role": "起事",
+          "presence": "unspecified"
+        },
+        {
+          "name": "苏则",
+          "personId": "sgz-b16-02",
+          "role": "讨伐",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "張掖",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0007",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "金城太守蘇則討進，斬之"
+      },
+      "summary": "金城太守苏则讨平张进。原文以张掖标识起事地区，不能确定交战点是否为张掖郡治。"
+    },
+    {
+      "id": "sgz-cao-pi-east-suburb-220",
+      "category": "人物活动",
+      "title": "曹丕在东郊治兵后南征",
+      "placeId": null,
+      "sourceOrder": 2001272,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "han",
+        "era": "延康",
+        "eraYear": 1,
+        "original": "延康元年六月辛亥",
+        "month": "六月",
+        "day": "辛亥"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "治兵",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "東郊",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0008",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "治兵于東郊，庚午，遂南征"
+      },
+      "summary": "曹丕先在东郊治兵，后日南征；本段没有明言是哪座城的东郊，暂不投点。"
+    },
+    {
+      "id": "sgz-cao-pi-advice-edict-220",
+      "category": "地方治理",
+      "title": "曹丕下令广纳百官规谏",
+      "placeId": null,
+      "sourceOrder": 2001373,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "han",
+        "era": "延康",
+        "eraYear": 1,
+        "original": "延康元年七月庚辰",
+        "month": "七月",
+        "day": "庚辰"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "发令",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0009",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "百官有司，其務以職盡規諫"
+      },
+      "summary": "曹丕令百官按各自职掌进谏，征询军事、礼制、政务及经学意见。典故地名不作发令地点。"
+    },
+    {
+      "id": "sgz-sun-quan-envoy-220",
+      "category": "外交",
+      "title": "孙权遣使奉献曹魏",
+      "placeId": null,
+      "sourceOrder": 2001474,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "han",
+        "era": "延康",
+        "eraYear": 1,
+        "original": "延康元年秋七月",
+        "month": "七月"
+      },
+      "participants": [
+        {
+          "name": "孙权",
+          "personId": "person-12",
+          "role": "派使",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "受献",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0010",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "孫權遣使奉獻"
+      },
+      "summary": "本纪在秋七月下文记孙权派使奉献，未明使者姓名与受见地。"
+    },
+    {
+      "id": "sgz-meng-da-surrenders-wei-220",
+      "category": "人物活动",
+      "title": "孟达率所部归降曹魏",
+      "placeId": null,
+      "sourceOrder": 2001475,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "han",
+        "era": "延康",
+        "eraYear": 1,
+        "original": "延康元年秋七月",
+        "month": "七月"
+      },
+      "participants": [
+        {
+          "name": "孟达",
+          "personId": "p-0127",
+          "role": "归降",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "受降",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0010",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "蜀將孟達率衆降"
+      },
+      "summary": "《文帝纪》记孟达率众归降魏王；本段没有交代降地，不误用其他年份的上庸活动作降地。"
+    },
+    {
+      "id": "sgz-yang-pu-hanyang-220",
+      "category": "人物活动",
+      "title": "武都氐王杨仆率众迁居汉阳郡",
+      "placeId": null,
+      "sourceOrder": 2001476,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "han",
+        "era": "延康",
+        "eraYear": 1,
+        "original": "延康元年秋七月",
+        "month": "七月"
+      },
+      "participants": [
+        {
+          "name": "杨仆",
+          "personId": null,
+          "role": "内附迁居",
+          "presence": "attested"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "接纳",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "漢陽郡",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "武都",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0010",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "武都氐王楊僕率種人內附，居漢陽郡"
+      },
+      "summary": "武都氐王杨仆率部归附，迁居汉阳郡；居处只知郡域，不以郡治为确址。"
+    },
+    {
+      "id": "sgz-cao-pi-military-burial-edict-220",
+      "category": "地方治理",
+      "title": "曹丕下令收殓阵亡士卒并送归其家",
+      "placeId": null,
+      "sourceOrder": 2001677,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "han",
+        "era": "延康",
+        "eraYear": 1,
+        "original": "延康元年十一月癸卯",
+        "month": "十一月",
+        "day": "癸卯"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "发令",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0012",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "其告郡國給槥櫝殯斂，送致其家，官爲設祭"
+      },
+      "summary": "曹丕令郡国供给殡殓用具、送归阵亡士卒家中并设祭。原本系于冬十一月，受禅纪年顺序待校，不另推日历。"
+    },
+    {
+      "id": "sgz-cao-pi-quli-220",
+      "category": "人物活动",
+      "title": "曹丕巡行抵达曲蠡",
+      "placeId": null,
+      "sourceOrder": 2001678,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "han",
+        "era": "延康",
+        "eraYear": 1,
+        "original": "延康元年十一月丙午",
+        "month": "十一月",
+        "day": "丙午"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "到达",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "曲蠡",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0012",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "丙午，行至曲蠡"
+      },
+      "summary": "本纪原文系于冬十一月；后来册禅于繁阳，清代地理考据把繁阳亭置于曲蠡地区。年月按本纪保留而不改写受禅实际日序，曲蠡具体落脚处待考。"
+    },
+    {
+      "id": "sgz-cao-pi-dynastic-honours-220",
+      "category": "封立",
+      "title": "曹丕追尊曹嵩、曹操，尊卞氏为皇太后",
+      "placeId": null,
+      "sourceOrder": 2001980,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 1,
+        "original": "黄初元年十一月",
+        "month": "十一月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "册尊",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹嵩",
+          "personId": null,
+          "role": "受追尊",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "受追尊",
+          "presence": "unspecified"
+        },
+        {
+          "name": "武宣卞皇后",
+          "personId": "sgz-b05-01",
+          "role": "受尊",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0015",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "追尊皇祖太王曰太皇帝，考武王曰武皇帝，尊王太后曰皇太后"
+      },
+      "summary": "建立魏朝后，曹丕追尊祖父为太皇帝、父为武皇帝、母为皇太后。"
+    },
+    {
+      "id": "sgz-cao-pi-fanchang-establish-220",
+      "category": "地方治理",
+      "title": "曹魏将繁阳亭改置为繁昌县",
+      "placeId": null,
+      "sourceOrder": 2001981,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 1,
+        "original": "黄初元年十一月",
+        "month": "十一月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "改置",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "潁陰之繁陽亭",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "繁昌縣",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0015",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "以潁陰之繁陽亭爲繁昌縣"
+      },
+      "summary": "曹魏新立后将颍阴繁阳亭改置为繁昌县；记录制度所涉地，不作人物亲临证据。"
+    },
+    {
+      "id": "sgz-cao-pi-office-reforms-220",
+      "category": "地方治理",
+      "title": "曹丕改定相国、御史大夫等官名",
+      "placeId": null,
+      "sourceOrder": 2001982,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 1,
+        "original": "黄初元年十一月",
+        "month": "十一月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "施行",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0015",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "改相國爲司徒，御史大夫爲司空"
+      },
+      "summary": "改相国为司徒、御史大夫为司空等，并有多项郡国县邑变更。"
+    },
+    {
+      "id": "sgz-cao-pi-huchuquan-investiture-220",
+      "category": "外交",
+      "title": "曹魏重授呼厨泉单于印绶",
+      "placeId": null,
+      "sourceOrder": 2001983,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 1,
+        "original": "黄初元年十一月",
+        "month": "十一月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "授予",
+          "presence": "unspecified"
+        },
+        {
+          "name": "呼厨泉",
+          "personId": null,
+          "role": "受授",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0015",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "更授匈奴南單于呼廚泉魏璽綬"
+      },
+      "summary": "魏廷改授南单于呼厨泉魏印绶并赐礼物。此为改朝后礼遇，与建安二十一年来朝留魏之事不同。"
+    },
+    {
+      "id": "sgz-cao-pi-luoyang-arrival-220",
+      "category": "人物活动",
+      "title": "曹丕黄初元年巡幸洛阳",
+      "placeId": "luoyang",
+      "sourceOrder": 2001984,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 1,
+        "original": "黄初元年十二月戊午",
+        "month": "十二月",
+        "day": "戊午"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "到达",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "洛陽",
+          "role": "到达",
+          "placeId": "luoyang",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0015",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "戊午幸洛陽"
+      },
+      "summary": "曹魏始建洛阳宫。同月戊午曹丕本人巡幸洛阳；营建与实际到达分别记录。"
+    },
+    {
+      "id": "sgz-dai-ling-hunting-220",
+      "category": "政局",
+      "title": "戴陵因劝谏曹丕少狩猎获罪",
+      "placeId": null,
+      "sourceOrder": 2002085,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 1,
+        "original": "黄初元年"
+      },
+      "participants": [
+        {
+          "name": "戴陵",
+          "personId": null,
+          "role": "劝谏及获罪",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "下处置",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0016",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "長水校尉戴陵諫不宜數行弋獵"
+      },
+      "summary": "长水校尉戴陵劝曹丕减少弋猎次数，曹丕震怒，戴陵减死罪一等。未知劝谏地点。"
+    },
+    {
+      "id": "sgz-cao-pi-yuanling-221",
+      "category": "人物活动",
+      "title": "曹丕校猎至汉光武帝原陵",
+      "placeId": null,
+      "sourceOrder": 2002186,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年正月甲戌",
+        "month": "正月",
+        "day": "甲戌"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "校猎至此",
+          "presence": "attested"
+        },
+        {
+          "name": "刘秀",
+          "personId": null,
+          "role": "被祭",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "原陵",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0017",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "校獵至原陵，遣使者以太牢祠漢世祖"
+      },
+      "summary": "曹丕校猎至原陵，命使者祭祀汉世祖光武帝；使者并非曹丕亲自主持祭祀。"
+    },
+    {
+      "id": "sgz-cao-pi-east-suburb-worship-221",
+      "category": "人物活动",
+      "title": "曹丕在东郊朝日",
+      "placeId": null,
+      "sourceOrder": 2002187,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年正月乙亥",
+        "month": "正月",
+        "day": "乙亥"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "朝日",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "東郊",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0017",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "乙亥，朝日于東郊"
+      },
+      "summary": "本纪记乙亥于东郊朝日；裴松之指出正月记朝日与春分礼制不合，可能脱月。保留原文月日，不臆定郊坛地点。"
+    },
+    {
+      "id": "sgz-cao-pi-recruitment-hsiaolian-221",
+      "category": "地方治理",
+      "title": "曹丕调整郡国察举孝廉制度",
+      "placeId": null,
+      "sourceOrder": 2002188,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年正月",
+        "month": "正月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "立制",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0017",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "初令郡國口滿十萬者，歲察孝廉一人"
+      },
+      "summary": "按郡国人口规定年度察举名额，有特异才行者不受户口要求限制。"
+    },
+    {
+      "id": "sgz-cao-pi-yingchuan-relief-221",
+      "category": "地方治理",
+      "title": "曹丕免除颍川郡一年田租",
+      "placeId": null,
+      "sourceOrder": 2002189,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年正月壬午",
+        "month": "正月",
+        "day": "壬午"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "免租",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "潁川郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0017",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "復潁川郡一年田租"
+      },
+      "summary": "颍川郡田租获免一年。属地方政令，不据此认为曹丕当日在该郡。"
+    },
+    {
+      "id": "sgz-cao-pi-xuchang-rename-221",
+      "category": "地方治理",
+      "title": "许县改名为许昌县",
+      "placeId": null,
+      "sourceOrder": 2002190,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年正月",
+        "month": "正月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "改置",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "許縣",
+          "role": "辖地",
+          "placeId": "xu",
+          "precision": "historical-region"
+        },
+        {
+          "name": "許昌縣",
+          "role": "辖地",
+          "placeId": "xu",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0017",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "改許縣爲許昌縣"
+      },
+      "summary": "同一古城在黄初二年更名为许昌，沿用许县历史区域参照，非另一个现代城市。"
+    },
+    {
+      "id": "sgz-cao-pi-wei-jun-division-221",
+      "category": "地方治理",
+      "title": "魏郡东、西部分别置阳平郡和广平郡",
+      "placeId": null,
+      "sourceOrder": 2002191,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年正月",
+        "month": "正月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "改置",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "魏郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "陽平郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "廣平郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0017",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "以魏郡東部爲陽平郡，西部爲廣平郡"
+      },
+      "summary": "划置阳平郡、广平郡，不把阳平郡与卷一东郡阳平县或汉中阳平关混同。"
+    },
+    {
+      "id": "sgz-cao-pi-kong-xian-temple-221",
+      "category": "地方治理",
+      "title": "曹丕封孔羡为宗圣侯并命鲁郡修孔庙",
+      "placeId": null,
+      "sourceOrder": 2002292,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年正月",
+        "month": "正月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "下诏",
+          "presence": "unspecified"
+        },
+        {
+          "name": "孔羡",
+          "personId": null,
+          "role": "受封",
+          "presence": "unspecified"
+        },
+        {
+          "name": "孔子",
+          "personId": null,
+          "role": "被奉祀",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "魯郡舊廟",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0018",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "令魯郡脩起舊廟"
+      },
+      "summary": "曹丕封议郎孔羡为宗圣侯，命鲁郡修孔庙并建学者居所。《文帝纪》系于黄初二年；曲阜现存孔羡碑题年为黄初元年，保留纪年异说。曹丕、孔羡是否亲临修建地点，原文未明。"
+    },
+    {
+      "id": "sgz-gongsun-gong-chariots-221",
+      "category": "任官",
+      "title": "辽东太守公孙恭加车骑将军",
+      "placeId": null,
+      "sourceOrder": 2002393,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年三月",
+        "month": "三月"
+      },
+      "participants": [
+        {
+          "name": "公孙恭",
+          "personId": null,
+          "role": "受任",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "授官",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "遼東",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0019",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "加遼東太守公孫恭爲車騎將軍"
+      },
+      "summary": "公孙恭以辽东太守身份获加车骑将军，不把辽东郡治视为授官仪式地。"
+    },
+    {
+      "id": "sgz-cao-pi-wuzhu-restore-221",
+      "category": "地方治理",
+      "title": "曹魏恢复使用五铢钱",
+      "placeId": null,
+      "sourceOrder": 2002394,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年三月",
+        "month": "三月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "施行",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0019",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "初復五銖錢"
+      },
+      "summary": "曹魏恢复使用五铢钱，后因谷价上涨于同年十月停止。"
+    },
+    {
+      "id": "sgz-cao-ren-general-in-chief-221",
+      "category": "任官",
+      "title": "曹仁由车骑将军升任大将军",
+      "placeId": null,
+      "sourceOrder": 2002395,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年四月",
+        "month": "四月"
+      },
+      "participants": [
+        {
+          "name": "曹仁",
+          "personId": "p-0076",
+          "role": "受任",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "授官",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0019",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "以車騎將軍曹仁爲大將軍"
+      },
+      "summary": "夏四月，任曹仁为大将军。"
+    },
+    {
+      "id": "sgz-cao-ren-zheng-gan-221",
+      "category": "战事",
+      "title": "曹仁讨平再叛的郑甘",
+      "placeId": null,
+      "sourceOrder": 2002396,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年五月",
+        "month": "五月"
+      },
+      "participants": [
+        {
+          "name": "曹仁",
+          "personId": "p-0076",
+          "role": "出征",
+          "presence": "unspecified"
+        },
+        {
+          "name": "郑甘",
+          "personId": null,
+          "role": "反叛",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "派遣",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "馮翊",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0019",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "鄭甘復叛，遣曹仁討斬之"
+      },
+      "summary": "郑甘于翌年再叛，曹仁奉命讨平；上年所属冯翊地区作为线索，但本次战事地点未详。"
+    },
+    {
+      "id": "sgz-cao-pi-sacrifices-221",
+      "category": "礼制",
+      "title": "曹魏初行五岳四渎祭祀",
+      "placeId": null,
+      "sourceOrder": 2002397,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年六月庚子",
+        "month": "六月",
+        "day": "庚子"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "施行",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "五嶽",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "四瀆",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0019",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "初祀五嶽四瀆，咸秩羣祀"
+      },
+      "summary": "曹魏建立山川祭祀秩序，原文不意味着皇帝亲至诸山川。"
+    },
+    {
+      "id": "sgz-zhen-empress-dies-221",
+      "category": "死亡",
+      "title": "甄夫人去世",
+      "placeId": null,
+      "sourceOrder": 2002398,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年六月丁卯",
+        "month": "六月",
+        "day": "丁卯"
+      },
+      "participants": [
+        {
+          "name": "文昭甄皇后",
+          "personId": "sgz-b05-02",
+          "role": "去世",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0019",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "丁卯，夫人甄氏卒"
+      },
+      "summary": "文帝纪只记甄夫人六月丁卯去世。具体地点及死因留待卷五后妃传补证。"
+    },
+    {
+      "id": "sgz-cao-pi-eclipse-three-ministers-221",
+      "category": "地方治理",
+      "title": "曹丕令此后不得以灾异弹劾三公",
+      "placeId": null,
+      "sourceOrder": 2002399,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年六月戊辰",
+        "month": "六月",
+        "day": "戊辰"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "颁令",
+          "presence": "unspecified"
+        },
+        {
+          "name": "贾诩",
+          "personId": "p-0045",
+          "role": "时任太尉",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0019",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "後有天地之眚，勿復劾三公"
+      },
+      "summary": "日食后有司奏免太尉，曹丕拒绝并下令此后勿因灾异弹劾三公。贾诩此前已任太尉。"
+    },
+    {
+      "id": "sgz-yu-jin-returns-wei-221",
+      "category": "人物活动",
+      "title": "孙权遣使并送于禁等回魏",
+      "placeId": null,
+      "sourceOrder": 2002500,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年八月",
+        "month": "八月"
+      },
+      "participants": [
+        {
+          "name": "于禁",
+          "personId": "p-0105",
+          "role": "归还",
+          "presence": "unspecified"
+        },
+        {
+          "name": "孙权",
+          "personId": "person-12",
+          "role": "遣还",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "受归",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0020",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "孫權遣使奉章，并遣于禁等還"
+      },
+      "summary": "孙权遣使奉章并将于禁等送还曹魏；本纪没有指明归抵城市。"
+    },
+    {
+      "id": "sgz-yang-biao-guanglu-221",
+      "category": "任官",
+      "title": "杨彪获授光禄大夫",
+      "placeId": null,
+      "sourceOrder": 2002501,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年十月",
+        "month": "十月"
+      },
+      "participants": [
+        {
+          "name": "杨彪",
+          "personId": null,
+          "role": "受任",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "授官",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0020",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "授楊彪光祿大夫"
+      },
+      "summary": "黄初二年冬十月杨彪任光禄大夫。"
+    },
+    {
+      "id": "sgz-cao-pi-wuzhu-stop-221",
+      "category": "地方治理",
+      "title": "曹魏因粮价上涨停用五铢钱",
+      "placeId": null,
+      "sourceOrder": 2002502,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年十月",
+        "month": "十月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "施行",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0020",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "以穀貴，罷五銖錢"
+      },
+      "summary": "由于谷物价格高涨，魏廷罢五铢钱，与三月恢复为前后相反的两个政令。"
+    },
+    {
+      "id": "sgz-cao-ren-grand-marshal-221",
+      "category": "任官",
+      "title": "曹仁升任大司马",
+      "placeId": null,
+      "sourceOrder": 2002503,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年十月己卯",
+        "month": "十月",
+        "day": "己卯"
+      },
+      "participants": [
+        {
+          "name": "曹仁",
+          "personId": "p-0076",
+          "role": "受任",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "授官",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0020",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "以大將軍曹仁爲大司馬"
+      },
+      "summary": "曹仁由大将军升任大司马。"
+    },
+    {
+      "id": "sgz-cao-pi-lingyun-terrace-221",
+      "category": "营建",
+      "title": "曹魏修筑陵云台",
+      "placeId": null,
+      "sourceOrder": 2002504,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "营建",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "陵雲臺",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0020",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "是歲築陵雲臺"
+      },
+      "summary": "本纪记当年筑陵云台，未载开工具体月日与遗址位置。"
+    },
+    {
+      "id": "sgz-cao-pi-xuchang-222-jan",
+      "category": "人物活动",
+      "title": "曹丕正月巡幸许昌宫",
+      "placeId": "xu",
+      "sourceOrder": 2002605,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年正月庚午",
+        "month": "正月",
+        "day": "庚午"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "到达",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "許昌宮",
+          "role": "到达",
+          "placeId": "xu",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0021",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "庚午，行幸許昌宮"
+      },
+      "summary": "黄初三年正月曹丕巡幸许昌宫，随后颁布选举人才政令。"
+    },
+    {
+      "id": "sgz-cao-pi-selection-age-edict-222",
+      "category": "地方治理",
+      "title": "曹丕下令选才不拘老幼并试用",
+      "placeId": null,
+      "sourceOrder": 2002606,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年正月",
+        "month": "正月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "颁令",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0021",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "其令郡國所選，勿拘老幼"
+      },
+      "summary": "曹丕令郡国选才不拘年龄，通经术、文法者到任试用，有司纠察不实举荐。"
+    },
+    {
+      "id": "sgz-cao-pi-western-regions-222",
+      "category": "外交",
+      "title": "魏遣使抚劳西域并置戊己校尉",
+      "placeId": null,
+      "sourceOrder": 2002707,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年二月",
+        "month": "二月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "遣使",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "鄯善",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "龜茲",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "于闐",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "西域",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0022",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "是後西域遂通，置戊己校尉"
+      },
+      "summary": "西域诸国遣使来献，魏廷遣使抚劳，后来设置戊己校尉；驻地及具体设置日期仅据这段未详。"
+    },
+    {
+      "id": "sgz-cao-rui-pingyuan-222",
+      "category": "封立",
+      "title": "曹叡由齐公进封平原王",
+      "placeId": null,
+      "sourceOrder": 2002808,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年三月乙丑",
+        "month": "三月",
+        "day": "乙丑"
+      },
+      "participants": [
+        {
+          "name": "曹叡",
+          "personId": "p-0124",
+          "role": "受封",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "册立",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "平原",
+          "role": "辖地",
+          "placeId": "pingyuan",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0023",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "立齊公叡爲平原王"
+      },
+      "summary": "曹叡于黄初三年三月受封平原王，不推断实际到平原县城。"
+    },
+    {
+      "id": "sgz-cao-zhang-eleven-kings-222",
+      "category": "封立",
+      "title": "曹丕立弟曹彰等十一人为王",
+      "placeId": null,
+      "sourceOrder": 2002809,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年三月乙丑",
+        "month": "三月",
+        "day": "乙丑"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "册立",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹彰",
+          "personId": "sgz-b19-01",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0023",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "帝弟鄢陵公彰等十一人皆爲王"
+      },
+      "summary": "曹丕封十一名弟辈为王，原文仅在此列曹彰，不补造其余姓名或封地。"
+    },
+    {
+      "id": "sgz-cao-lin-hedong-222",
+      "category": "封立",
+      "title": "曹霖受封河东王",
+      "placeId": null,
+      "sourceOrder": 2002810,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年三月甲戌",
+        "month": "三月",
+        "day": "甲戌"
+      },
+      "participants": [
+        {
+          "name": "曹霖",
+          "personId": "sgz-b20-25",
+          "role": "受封",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "册立",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "河東",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0023",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "立皇子霖爲河東王"
+      },
+      "summary": "曹丕立皇子曹霖为河东王，封国是册立所涉地，不等同亲临。"
+    },
+    {
+      "id": "sgz-cao-zhi-juancheng-222",
+      "category": "封立",
+      "title": "曹植由鄄城侯进为鄄城王",
+      "placeId": null,
+      "sourceOrder": 2002811,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年四月戊申",
+        "month": "四月",
+        "day": "戊申"
+      },
+      "participants": [
+        {
+          "name": "曹植",
+          "personId": "sgz-b19-02",
+          "role": "受封",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "册立",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "鄄城",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0023",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "立鄄城侯植爲鄄城王"
+      },
+      "summary": "曹植进封鄄城王，不能从受封信息单独确定其实际居处。"
+    },
+    {
+      "id": "sgz-cao-pi-xuchang-222-apr",
+      "category": "人物活动",
+      "title": "曹丕由襄邑巡行后还许昌宫",
+      "placeId": "xu",
+      "sourceOrder": 2002812,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年四月癸亥",
+        "month": "四月",
+        "day": "癸亥"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "返回",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "許昌宮",
+          "role": "到达",
+          "placeId": "xu",
+          "precision": "historical-region"
+        },
+        {
+          "name": "襄邑",
+          "role": "出发",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0023",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "癸亥，行還許昌宮"
+      },
+      "summary": "三月曹丕巡幸襄邑，四月还许昌宫。"
+    },
+    {
+      "id": "sgz-cao-pi-jing-ying-divisions-222",
+      "category": "地方治理",
+      "title": "魏廷改荆州与郢州的行政归属",
+      "placeId": null,
+      "sourceOrder": 2002813,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年五月",
+        "month": "五月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "改置",
+          "presence": "unspecified"
+        },
+        {
+          "name": "孙权",
+          "personId": "person-12",
+          "role": "领牧",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "荊州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "郢州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0023",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "荊州江北諸郡爲郢州"
+      },
+      "summary": "魏廷因孙权领牧而调整荆、扬、江表诸郡与荆州江北诸郡的名义行政区划，未推定魏实际控制所有地盘。"
+    },
+    {
+      "id": "sgz-du-ji-jizhou-relief-222",
+      "category": "地方治理",
+      "title": "杜畿奉命赴冀州赈济饥民",
+      "placeId": null,
+      "sourceOrder": 2003015,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年七月",
+        "month": "七月"
+      },
+      "participants": [
+        {
+          "name": "杜畿",
+          "personId": "sgz-b16-03",
+          "role": "奉使赈济",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "派遣",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "冀州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0025",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "使尚書杜畿持節開倉廩以振之"
+      },
+      "summary": "冀州大蝗、民饥，曹丕遣尚书杜畿持节开仓救济；州内具体仓廪与行止未明。"
+    },
+    {
+      "id": "sgz-huang-quan-surrenders-wei-222",
+      "category": "人物活动",
+      "title": "黄权率部归降曹魏",
+      "placeId": null,
+      "sourceOrder": 2003016,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年八月",
+        "month": "八月"
+      },
+      "participants": [
+        {
+          "name": "黄权",
+          "personId": "sgz-b43-01",
+          "role": "归降",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "受降",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0025",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "蜀大將黃權率衆降"
+      },
+      "summary": "夷陵战后黄权率众降魏；本纪未明确归降地点，留待卷43黄权传互校。"
+    },
+    {
+      "id": "sgz-cao-pi-empress-clan-edict-222",
+      "category": "地方治理",
+      "title": "曹丕规定皇太后与后族不得干预朝政",
+      "placeId": null,
+      "sourceOrder": 2003117,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年九月甲午",
+        "month": "九月",
+        "day": "甲午"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "颁令",
+          "presence": "unspecified"
+        },
+        {
+          "name": "武宣卞皇后",
+          "personId": "sgz-b05-01",
+          "role": "制度相关",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0026",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "羣臣不得奏事太后，后族之家不得當輔政之任"
+      },
+      "summary": "曹丕发布限制后族辅政、受爵的命令，非特定家族实地活动。"
+    },
+    {
+      "id": "sgz-guo-empress-222",
+      "category": "封立",
+      "title": "郭氏被立为魏皇后",
+      "placeId": null,
+      "sourceOrder": 2003118,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年九月庚子",
+        "month": "九月",
+        "day": "庚子"
+      },
+      "participants": [
+        {
+          "name": "文德郭皇后",
+          "personId": "sgz-b05-03",
+          "role": "被立",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "册立",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0026",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "立皇后郭氏"
+      },
+      "summary": "曹丕立郭氏为皇后，身份与卷五文德郭皇后传对应。册立地点未详。"
+    },
+    {
+      "id": "sgz-cao-pi-shouyang-plan-222",
+      "category": "营建",
+      "title": "曹丕标定首阳山东为寿陵并作终制",
+      "placeId": null,
+      "sourceOrder": 2003219,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年十月甲子",
+        "month": "十月",
+        "day": "甲子"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "定制",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "首陽山東",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0027",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "表首陽山東爲壽陵，作終制"
+      },
+      "summary": "曹丕确定寿陵范围并立从简安葬的终制；本纪没有说明其亲临勘地，陵寝确址也尚须考证。"
+    },
+    {
+      "id": "sgz-cao-pi-lingzhi-pool-222",
+      "category": "营建",
+      "title": "曹魏开凿灵芝池",
+      "placeId": null,
+      "sourceOrder": 2003321,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "营建",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "靈芝池",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0028",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "是歲，穿靈芝池"
+      },
+      "summary": "本纪记当年凿池，地点留专题考证，不依据后世同名园林坐标。"
+    },
+    {
+      "id": "sgz-cao-pi-feud-edict-223",
+      "category": "地方治理",
+      "title": "曹丕下令禁止私自复仇",
+      "placeId": null,
+      "sourceOrder": 2003422,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 223,
+        "endYear": 223,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 4,
+        "original": "黄初四年正月",
+        "month": "正月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "颁令",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0029",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "敢有私復讎者皆族之"
+      },
+      "summary": "魏廷下令禁止私自复仇并规定严厉处罚。原文在宛巡行段，但未明颁令具体场所。"
+    },
+    {
+      "id": "sgz-cao-pi-nanxuntai-wan-223",
+      "category": "营建",
+      "title": "曹魏于宛修筑南巡台",
+      "placeId": "wan",
+      "sourceOrder": 2003423,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 223,
+        "endYear": 223,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 4,
+        "original": "黄初四年正月",
+        "month": "正月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "营建",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "宛",
+          "role": "现场",
+          "placeId": "wan",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0029",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "築南巡臺于宛"
+      },
+      "summary": "曹魏于宛修建南巡台。只能定位宛城所在区域，不能将旧宫或现代城中某一处直接认作台址。"
+    },
+    {
+      "id": "sgz-cao-ren-dies-223",
+      "category": "死亡",
+      "title": "大司马曹仁去世",
+      "placeId": null,
+      "sourceOrder": 2003424,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 223,
+        "endYear": 223,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 4,
+        "original": "黄初四年三月丁未",
+        "month": "三月",
+        "day": "丁未"
+      },
+      "participants": [
+        {
+          "name": "曹仁",
+          "personId": "p-0076",
+          "role": "去世",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0029",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "丁未，大司馬曹仁薨"
+      },
+      "summary": "黄初四年三月丁未，曹仁去世。本纪无明确卒地。"
+    },
+    {
+      "id": "sgz-cao-pi-merit-edict-223",
+      "category": "地方治理",
+      "title": "曹丕下诏广举德才兼备者",
+      "placeId": null,
+      "sourceOrder": 2003525,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 223,
+        "endYear": 223,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 4,
+        "original": "黄初四年五月",
+        "month": "五月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "颁令",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "靈芝池",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0030",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "其博舉天下儁德茂才、獨行君子"
+      },
+      "summary": "本纪将求贤诏缘起系于灵芝池鸟集叙事；仅记录政令，不把典故或祥异作为确定人物行踪。"
+    },
+    {
+      "id": "sgz-cao-zhang-dies-capital-223",
+      "category": "死亡",
+      "title": "任城王曹彰在京都去世",
+      "placeId": "luoyang",
+      "sourceOrder": 2003626,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 223,
+        "endYear": 223,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 4,
+        "original": "黄初四年六月甲戌",
+        "month": "六月",
+        "day": "甲戌"
+      },
+      "participants": [
+        {
+          "name": "曹彰",
+          "personId": "sgz-b19-01",
+          "role": "去世",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "京都",
+          "role": "现场",
+          "placeId": "luoyang",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0031",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "六月甲戌，任城王彰薨于京都"
+      },
+      "summary": "曹彰六月甲戌薨于京都。结合三月曹丕还洛阳宫的同卷语境，以汉魏洛阳城区域为参照，非具体宫殿。"
+    },
+    {
+      "id": "sgz-jia-xu-dies-223",
+      "category": "死亡",
+      "title": "太尉贾诩去世",
+      "placeId": null,
+      "sourceOrder": 2003627,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 223,
+        "endYear": 223,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 4,
+        "original": "黄初四年六月甲申",
+        "month": "六月",
+        "day": "甲申"
+      },
+      "participants": [
+        {
+          "name": "贾诩",
+          "personId": "p-0045",
+          "role": "去世",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0031",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "甲申，太尉賈詡薨"
+      },
+      "summary": "贾诩六月甲申去世。本纪未给出卒地，不因与曹彰卒年同段而定位于京都。"
+    },
+    {
+      "id": "sgz-zhong-yao-grand-commandant-223",
+      "category": "任官",
+      "title": "钟繇由廷尉任太尉",
+      "placeId": null,
+      "sourceOrder": 2003628,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 223,
+        "endYear": 223,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 4,
+        "original": "黄初四年八月丁卯",
+        "month": "八月",
+        "day": "丁卯"
+      },
+      "participants": [
+        {
+          "name": "钟繇",
+          "personId": "sgz-b13-01",
+          "role": "受任",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "授官",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0031",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "以廷尉鍾繇爲太尉"
+      },
+      "summary": "太尉贾诩去世后，曹丕于八月任钟繇为太尉。"
+    },
+    {
+      "id": "sgz-cao-pi-xuchang-223-sep",
+      "category": "人物活动",
+      "title": "曹丕九月巡幸许昌宫",
+      "placeId": "xu",
+      "sourceOrder": 2003629,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 223,
+        "endYear": 223,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 4,
+        "original": "黄初四年九月甲辰",
+        "month": "九月",
+        "day": "甲辰"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "到达",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "許昌宮",
+          "role": "到达",
+          "placeId": "xu",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0031",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "九月甲辰，行幸許昌宮"
+      },
+      "summary": "曹丕荥阳校猎并向东巡行后，于九月到达许昌宫。"
+    },
+    {
+      "id": "sgz-cao-pi-accusation-edict-224",
+      "category": "地方治理",
+      "title": "曹丕限制告发案件范围并惩治诬告",
+      "placeId": null,
+      "sourceOrder": 2003730,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 224,
+        "endYear": 224,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 5,
+        "original": "黄初五年正月",
+        "month": "正月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "颁令",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0032",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "初令謀反大逆乃得相告，其餘皆勿聽治"
+      },
+      "summary": "魏廷限制相告案件，规定妄告者反坐。"
+    },
+    {
+      "id": "sgz-cao-pi-luoyang-224-mar",
+      "category": "人物活动",
+      "title": "曹丕三月由许昌还洛阳宫",
+      "placeId": "luoyang",
+      "sourceOrder": 2003731,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 224,
+        "endYear": 224,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 5,
+        "original": "黄初五年三月",
+        "month": "三月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "返回",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "許昌",
+          "role": "出发",
+          "placeId": "xu",
+          "precision": "historical-region"
+        },
+        {
+          "name": "洛陽宮",
+          "role": "到达",
+          "placeId": "luoyang",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0032",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "行自許昌還洛陽宮"
+      },
+      "summary": "黄初五年三月，曹丕从许昌返回洛阳宫。"
+    },
+    {
+      "id": "sgz-cao-pi-taixue-224",
+      "category": "地方治理",
+      "title": "曹魏兴立太学并制定五经考试法",
+      "placeId": null,
+      "sourceOrder": 2003732,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 224,
+        "endYear": 224,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 5,
+        "original": "黄初五年四月",
+        "month": "四月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "立制",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "太學",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0032",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "立太學，制五經課試之法，置春秋穀梁博士"
+      },
+      "summary": "曹魏立太学，订五经课试办法并设春秋谷梁博士。按同段都城语境关联洛阳区域，原文未指出具体校址。"
+    },
+    {
+      "id": "sgz-cao-pi-court-review-224",
+      "category": "地方治理",
+      "title": "朝会公卿议政听断疑事",
+      "placeId": null,
+      "sourceOrder": 2003733,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 224,
+        "endYear": 224,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 5,
+        "original": "黄初五年五月",
+        "month": "五月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "听议",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0032",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "有司以公卿朝朔望日，因奏疑事"
+      },
+      "summary": "有司利用公卿朔望朝会奏报疑难政事，听断大政、讨论得失。"
+    },
+    {
+      "id": "sgz-cao-pi-xuchang-224-jul",
+      "category": "人物活动",
+      "title": "曹丕七月东巡巡幸许昌宫",
+      "placeId": "xu",
+      "sourceOrder": 2003734,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 224,
+        "endYear": 224,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 5,
+        "original": "黄初五年七月",
+        "month": "七月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "到达",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "許昌宮",
+          "role": "到达",
+          "placeId": "xu",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0032",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "秋七月，行東巡，幸許昌宮"
+      },
+      "summary": "黄初五年秋七月曹丕向东巡行，至许昌宫。"
+    },
+    {
+      "id": "sgz-cao-pi-xuchang-224-oct",
+      "category": "人物活动",
+      "title": "曹丕自广陵东巡后还许昌宫",
+      "placeId": "xu",
+      "sourceOrder": 2003735,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 224,
+        "endYear": 224,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 5,
+        "original": "黄初五年十月",
+        "month": "十月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "返回",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "許昌宮",
+          "role": "到达",
+          "placeId": "xu",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0032",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "行還許昌宮"
+      },
+      "summary": "曹丕八月幸寿春、九月至广陵，十月返许昌宫。"
+    },
+    {
+      "id": "sgz-cao-pi-jizhou-relief-224",
+      "category": "地方治理",
+      "title": "曹丕遣使开仓赈济冀州",
+      "placeId": null,
+      "sourceOrder": 2003736,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 224,
+        "endYear": 224,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 5,
+        "original": "黄初五年十一月庚寅",
+        "month": "十一月",
+        "day": "庚寅"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "遣使",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "冀州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0032",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "以冀州饑，遣使者開倉廩振之"
+      },
+      "summary": "冀州再遭饥荒，曹丕遣使开仓救济，未给具体行程及救济地点。"
+    },
+    {
+      "id": "sgz-cao-pi-ritual-regulations-224",
+      "category": "地方治理",
+      "title": "魏廷以法令禁止非祀典祭祀",
+      "placeId": null,
+      "sourceOrder": 2003837,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 224,
+        "endYear": 224,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 5,
+        "original": "黄初五年十二月",
+        "month": "十二月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "颁令",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0033",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "其敢設非祀之祭，巫祝之言，皆以執左道論，著于令典"
+      },
+      "summary": "曹丕厘定祭祀范围，将违禁巫祝等行为写入令典。"
+    },
+    {
+      "id": "sgz-cao-pi-tianyuan-pool-224",
+      "category": "营建",
+      "title": "曹魏开凿天渊池",
+      "placeId": null,
+      "sourceOrder": 2003838,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 224,
+        "endYear": 224,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 5,
+        "original": "黄初五年"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "营建",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "天淵池",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0033",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "是歲穿天淵池"
+      },
+      "summary": "本纪记当年凿天渊池，地点需对读都城水系研究，未定具体坐标。"
+    },
+    {
+      "id": "sgz-cao-pi-xu-pei-relief-225",
+      "category": "地方治理",
+      "title": "曹丕遣使巡视许昌至沛郡并救济贫民",
+      "placeId": null,
+      "sourceOrder": 2003939,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 225,
+        "endYear": 225,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 6,
+        "original": "黄初六年二月",
+        "month": "二月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "派遣",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "許昌",
+          "role": "辖地",
+          "placeId": "xu",
+          "precision": "historical-region"
+        },
+        {
+          "name": "沛郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0034",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "遣使者循行許昌以東盡沛郡，問民所疾苦"
+      },
+      "summary": "巡视由使者执行，范围许昌以东至沛郡；不画曹丕本人行迹。"
+    },
+    {
+      "id": "sgz-cao-pi-xuchang-225-mar",
+      "category": "人物活动",
+      "title": "曹丕巡幸召陵后还许昌宫",
+      "placeId": "xu",
+      "sourceOrder": 2003940,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 225,
+        "endYear": 225,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 6,
+        "original": "黄初六年三月乙巳",
+        "month": "三月",
+        "day": "乙巳"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "返回",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "召陵",
+          "role": "出发",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "許昌宮",
+          "role": "到达",
+          "placeId": "xu",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0034",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "乙巳，還許昌宮"
+      },
+      "summary": "曹丕至召陵通讨虏渠后返回许昌宫。"
+    },
+    {
+      "id": "sgz-liang-xi-kebineng-225",
+      "category": "战事",
+      "title": "并州刺史梁习讨轲比能",
+      "placeId": null,
+      "sourceOrder": 2003941,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 225,
+        "endYear": 225,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 6,
+        "original": "黄初六年三月",
+        "month": "三月"
+      },
+      "participants": [
+        {
+          "name": "梁习",
+          "personId": "sgz-b15-04",
+          "role": "出征",
+          "presence": "unspecified"
+        },
+        {
+          "name": "轲比能",
+          "personId": "sgz-b30-01",
+          "role": "参战",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "并州",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0034",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "并州刺史梁習討鮮卑軻比能，大破之"
+      },
+      "summary": "梁习奉职讨鲜卑轲比能；并州仅为其官职辖地，战场未明。"
+    },
+    {
+      "id": "sgz-cao-pi-qiao-225",
+      "category": "人物活动",
+      "title": "曹丕东征途中五月巡幸谯",
+      "placeId": null,
+      "sourceOrder": 2003942,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 225,
+        "endYear": 225,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 6,
+        "original": "黄初六年五月戊申",
+        "month": "五月",
+        "day": "戊申"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "到达",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "譙",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0034",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "五月戊申，幸譙"
+      },
+      "summary": "曹丕三月整治水军东征，五月幸谯，与八月从谯启程是不同时间的行止。"
+    },
+    {
+      "id": "sgz-cai-fang-licheng-225",
+      "category": "政局",
+      "title": "蔡方在利成郡起事，徐质遇害",
+      "placeId": null,
+      "sourceOrder": 2004043,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 225,
+        "endYear": 225,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 6,
+        "original": "黄初六年六月",
+        "month": "六月"
+      },
+      "participants": [
+        {
+          "name": "蔡方",
+          "personId": null,
+          "role": "起事",
+          "presence": "unspecified"
+        },
+        {
+          "name": "徐质（利成太守）",
+          "personId": null,
+          "role": "遇害",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "利成郡",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0035",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "利成郡兵蔡方等以郡反，殺太守徐質"
+      },
+      "summary": "利成郡兵蔡方等反叛，太守徐质遇害。避免将此徐质混同于后期魏将同名者；郡治时段与候选地点有争议。"
+    },
+    {
+      "id": "sgz-ren-fu-duan-zhao-licheng-225",
+      "category": "战事",
+      "title": "任福、段昭等讨平利成郡起事",
+      "placeId": null,
+      "sourceOrder": 2004044,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 225,
+        "endYear": 225,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 6,
+        "original": "黄初六年六月",
+        "month": "六月"
+      },
+      "participants": [
+        {
+          "name": "任福",
+          "personId": null,
+          "role": "受派讨伐",
+          "presence": "unspecified"
+        },
+        {
+          "name": "段昭",
+          "personId": null,
+          "role": "受派讨伐",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "派遣及赦免",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "利成郡",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0035",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "遣屯騎校尉任福、步兵校尉段昭與青州刺史討平之"
+      },
+      "summary": "魏廷遣任福、段昭与青州刺史讨平事变并宽赦胁从者，行动在利成郡范围，具体地点待核。"
+    },
+    {
+      "id": "sgz-cao-jian-dongwuyang-225",
+      "category": "封立",
+      "title": "曹鉴受封东武阳王",
+      "placeId": null,
+      "sourceOrder": 2004145,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 225,
+        "endYear": 225,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 6,
+        "original": "黄初六年七月",
+        "month": "七月"
+      },
+      "participants": [
+        {
+          "name": "曹鉴",
+          "personId": "sgz-b20-24",
+          "role": "受封",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "册立",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "東武陽",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0036",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "立皇子鑒爲東武陽王"
+      },
+      "summary": "皇子曹鉴封东武阳王，原文未记其实际到封地居住。"
+    },
+    {
+      "id": "sgz-cao-pi-xu-county-225",
+      "category": "人物活动",
+      "title": "曹丕由谯经涡、淮抵达徐县一带",
+      "placeId": null,
+      "sourceOrder": 2004146,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 225,
+        "endYear": 225,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 6,
+        "original": "黄初六年八月",
+        "month": "八月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "到达",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "譙",
+          "role": "出发",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "渦水",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "淮水",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "徐",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0036",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "帝遂以舟師自譙循渦入淮，從陸道幸徐"
+      },
+      "summary": "通行路径由谯沿涡淮而后陆行至徐。从水系与县名语境，推定所指为下淮一带徐县，非今徐州市，县址仍需核证。"
+    },
+    {
+      "id": "sgz-cao-pi-dongxuntai-225",
+      "category": "营建",
+      "title": "曹魏修筑东巡台",
+      "placeId": null,
+      "sourceOrder": 2004147,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 225,
+        "endYear": 225,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 6,
+        "original": "黄初六年九月",
+        "month": "九月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "营建",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "東巡臺",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0036",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "九月，築東巡臺"
+      },
+      "summary": "本纪记东巡途中修筑东巡台，但未明确其位于哪个县邑。"
+    },
+    {
+      "id": "sgz-cao-jian-dies-225",
+      "category": "死亡",
+      "title": "东武阳王曹鉴去世",
+      "placeId": null,
+      "sourceOrder": 2004148,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 225,
+        "endYear": 225,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 6,
+        "original": "黄初六年十一月",
+        "month": "十一月"
+      },
+      "participants": [
+        {
+          "name": "曹鉴",
+          "personId": "sgz-b20-24",
+          "role": "去世",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0036",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "東武陽王鑒薨"
+      },
+      "summary": "曹鉴于黄初六年十一月去世，爵号不等于死亡地点。"
+    },
+    {
+      "id": "sgz-cao-pi-liang-225",
+      "category": "人物活动",
+      "title": "曹丕由谯途经梁地并遣使祭桥玄",
+      "placeId": null,
+      "sourceOrder": 2004149,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 225,
+        "endYear": 225,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 6,
+        "original": "黄初六年十二月",
+        "month": "十二月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "途经",
+          "presence": "attested"
+        },
+        {
+          "name": "桥玄",
+          "personId": null,
+          "role": "被祭",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "譙",
+          "role": "出发",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "梁",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0036",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "行自譙過梁，遣使以太牢祀故漢太尉橋玄"
+      },
+      "summary": "曹丕从谯经过梁地，遣使祭前太尉桥玄。梁地按东汉梁国及曹魏梁郡的区域语境考察，不把梁郡治或桥玄墓作曹丕确切祭祀地。"
+    },
+    {
+      "id": "sgz-cao-pi-xuchang-avoided-226",
+      "category": "人物活动",
+      "title": "曹丕原拟巡幸许昌但未入城",
+      "placeId": null,
+      "sourceOrder": 2004250,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 226,
+        "endYear": 226,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 7,
+        "original": "黄初七年正月",
+        "month": "正月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "改变行程",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "許昌",
+          "role": "计划到达",
+          "placeId": "xu",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0037",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "將幸許昌，許昌城南門無故自崩，帝心惡之，遂不入"
+      },
+      "summary": "曹丕因许昌城南门崩塌而不入城。此处是计划目的地，不作为许昌在地活动点。"
+    },
+    {
+      "id": "sgz-cao-pi-luoyang-226-jan",
+      "category": "人物活动",
+      "title": "曹丕正月返回洛阳宫",
+      "placeId": "luoyang",
+      "sourceOrder": 2004251,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 226,
+        "endYear": 226,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 7,
+        "original": "黄初七年正月壬子",
+        "month": "正月",
+        "day": "壬子"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "返回",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "洛陽宮",
+          "role": "到达",
+          "placeId": "luoyang",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0037",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "壬子，行還洛陽宮"
+      },
+      "summary": "曹丕未入许昌后返回洛阳宫。"
+    },
+    {
+      "id": "sgz-cao-pi-jiuhua-terrace-226",
+      "category": "营建",
+      "title": "曹魏修筑九华台",
+      "placeId": null,
+      "sourceOrder": 2004252,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 226,
+        "endYear": 226,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 7,
+        "original": "黄初七年三月",
+        "month": "三月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "营建",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "九華臺",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0037",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "三月，築九華臺"
+      },
+      "summary": "曹丕在最后一年的三月修九华台，未明确台址，待考。"
+    },
+    {
+      "id": "sgz-cao-pi-regency-226",
+      "category": "政局",
+      "title": "曹丕病重召曹真等四臣受遗诏辅政",
+      "placeId": "luoyang",
+      "sourceOrder": 2004253,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 226,
+        "endYear": 226,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 7,
+        "original": "黄初七年五月丙辰",
+        "month": "五月",
+        "day": "丙辰"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "病重托付",
+          "presence": "attested"
+        },
+        {
+          "name": "曹真",
+          "personId": "p-0116",
+          "role": "受遗诏",
+          "presence": "unspecified"
+        },
+        {
+          "name": "陈群",
+          "personId": "p-0125",
+          "role": "受遗诏",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹休",
+          "personId": "p-0118",
+          "role": "受遗诏",
+          "presence": "unspecified"
+        },
+        {
+          "name": "司马懿",
+          "personId": "p-0126",
+          "role": "受遗诏",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "洛陽宮",
+          "role": "现场",
+          "placeId": "luoyang",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0037",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "並受遺詔輔嗣主"
+      },
+      "summary": "曹丕召四大臣受遗诏辅佐继位者。依同段正月还洛阳宫、五月崩嘉福殿之语境定位洛阳宫区域；受诏仪式的具体殿址未明。"
+    },
+    {
+      "id": "sgz-cao-pi-palace-ladies-226",
+      "category": "地方治理",
+      "title": "曹丕病重遣后宫淑媛昭仪以下归家",
+      "placeId": null,
+      "sourceOrder": 2004254,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 226,
+        "endYear": 226,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 7,
+        "original": "黄初七年五月",
+        "month": "五月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "下命",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0037",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "遣後宮淑媛、昭儀已下歸其家"
+      },
+      "summary": "曹丕临终令后宫相关人员归家。各人归处与姓名未列，不任意设置人物或坐标。"
+    },
+    {
+      "id": "sgz-cao-pi-sacrifice-heaven-221",
+      "category": "礼制",
+      "title": "曹丕举行郊祀天地、明堂之礼",
+      "placeId": null,
+      "sourceOrder": 2002255,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年正月",
+        "month": "正月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "行礼",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "明堂",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0017",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "郊祀天地、明堂"
+      },
+      "summary": "黄初二年正月曹丕行祭祀天地、明堂之礼，原文未明确具体坛庙与日期。"
+    },
+    {
+      "id": "sgz-cao-pi-royal-rank-rule-222",
+      "category": "地方治理",
+      "title": "魏廷规定诸王庶子封爵等级",
+      "placeId": null,
+      "sourceOrder": 2002856,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年三月",
+        "month": "三月"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "立制",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 2,
+        "paragraphId": "sgz-v02-p0023",
+        "sectionId": "sgz-v02-s00",
+        "layer": "body",
+        "quote": "初制封王之庶子爲鄉公"
+      },
+      "summary": "曹丕立宗室封爵制度，区分王、嗣王、公之庶子的受封等级。"
     }
   ],
   "existingEvidence": {
@@ -17436,7 +21565,7 @@
             "name": "繁阳",
             "role": "现场",
             "placeId": "fanyang-terrace",
-            "precision": "unknown"
+            "precision": "historical-region"
           }
         ],
         "citation": {
@@ -17447,6 +21576,46 @@
           "quote": "庚午，王升壇即阼"
         },
         "summary": "《文帝纪》记曹丕升繁阳坛即位，其后改元黄初。《资治通鉴》记日为辛未，保留两种干支。"
+      },
+      {
+        "time": {
+          "precision": "exact",
+          "startYear": 220,
+          "endYear": 220,
+          "polityId": "han",
+          "era": "延康",
+          "eraYear": 1,
+          "original": "延康元年"
+        },
+        "participants": [
+          {
+            "name": "刘协",
+            "personId": "liu-xie",
+            "role": "禅让",
+            "presence": "unspecified"
+          },
+          {
+            "name": "张音",
+            "personId": null,
+            "role": "奉使",
+            "presence": "unspecified"
+          },
+          {
+            "name": "曹丕",
+            "personId": "p-0074",
+            "role": "受禅",
+            "presence": "unspecified"
+          }
+        ],
+        "locations": [],
+        "citation": {
+          "volume": 2,
+          "paragraphId": "sgz-v02-p0013",
+          "sectionId": "sgz-v02-s00",
+          "layer": "body",
+          "quote": "使兼御史大夫張音持節奉璽綬禪位"
+        },
+        "summary": "献帝遣兼御史大夫张音奉玺绶、策书，作为繁阳受禅既有事件的补证，不另建重复政权更替事件。"
       }
     ],
     "cao-pi-dies": [
@@ -19536,6 +23705,54 @@
           "quote": "權命遜為大都督、假節"
         },
         "summary": "刘备进入吴国西部边界，孙权任陆逊为大都督抵御蜀军。蜀军自巫峡、建平至夷陵界连续设置营屯。"
+      },
+      {
+        "time": {
+          "precision": "month",
+          "startYear": 222,
+          "endYear": 222,
+          "polityId": "wei",
+          "era": "黄初",
+          "eraYear": 3,
+          "original": "黄初三年閏五月",
+          "month": "閏五月"
+        },
+        "participants": [
+          {
+            "name": "孙权",
+            "personId": "person-12",
+            "role": "统领",
+            "presence": "unspecified"
+          },
+          {
+            "name": "刘备",
+            "personId": "person-1",
+            "role": "参战",
+            "presence": "attested"
+          },
+          {
+            "name": "曹丕",
+            "personId": "p-0074",
+            "role": "闻报评论",
+            "presence": "unspecified"
+          }
+        ],
+        "locations": [
+          {
+            "name": "夷陵",
+            "role": "现场",
+            "placeId": "yiling",
+            "precision": "historical-region"
+          }
+        ],
+        "citation": {
+          "volume": 2,
+          "paragraphId": "sgz-v02-p0024",
+          "sectionId": "sgz-v02-s00",
+          "layer": "body",
+          "quote": "孫權破劉備於夷陵"
+        },
+        "summary": "文帝纪记孙权方胜刘备并记曹丕先后闻报评论；实际战事详见陆逊传，曹丕未亲临夷陵。"
       }
     ],
     "cao-xiu-shiting": [
@@ -21636,6 +25853,56 @@
           "quote": "會靈帝崩，太子即位"
         },
         "summary": "本纪记灵帝崩后太子即位，太后临朝。"
+      }
+    ],
+    "cao-pi-wu": [
+      {
+        "time": {
+          "precision": "month",
+          "startYear": 222,
+          "endYear": 222,
+          "polityId": "wei",
+          "era": "黄初",
+          "eraYear": 3,
+          "original": "黄初三年十月",
+          "month": "十月"
+        },
+        "participants": [
+          {
+            "name": "曹丕",
+            "personId": "p-0074",
+            "role": "南征",
+            "presence": "unspecified"
+          },
+          {
+            "name": "孙权",
+            "personId": "person-12",
+            "role": "拒守",
+            "presence": "unspecified"
+          }
+        ],
+        "locations": [
+          {
+            "name": "許昌",
+            "role": "出发",
+            "placeId": "xu",
+            "precision": "historical-region"
+          },
+          {
+            "name": "江",
+            "role": "现场",
+            "placeId": null,
+            "precision": "unknown"
+          }
+        ],
+        "citation": {
+          "volume": 2,
+          "paragraphId": "sgz-v02-p0028",
+          "sectionId": "sgz-v02-s00",
+          "layer": "body",
+          "quote": "帝自許昌南征，諸軍兵並進"
+        },
+        "summary": "魏吴关系转为敌对后，曹丕自许昌南征，各军并进。江陵仅为旧战事所涉区域，不以此证曹丕在江陵。"
       }
     ]
   }
