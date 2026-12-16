@@ -13,13 +13,22 @@ function link(label,href,external = false) {
   return result;
 }
 
-function originalParagraph(paragraph, evidence) {
+function appendReview(parent, review) {
+  if (!review) return;
+  const details = element('details','segment-review');
+  details.append(element('summary','profile-muted',`精读记录 · ${review.reading} · 地名${review.geography}`),
+    element('p','',review.note));
+  parent.append(details);
+}
+
+function originalParagraph(paragraph, evidence, reviews) {
   const block = element('section','original-paragraph');
   block.id = paragraph.id;
   const label = element('a','paragraph-id',paragraph.id);
   label.href = `#${paragraph.id}`;
   block.append(label);
   if (paragraph.body) block.append(element('p','classical',paragraph.body));
+  appendReview(block, reviews[paragraph.id]);
   if (paragraph.notes.length) {
     const annotations = element('details','original-notes');
     annotations.append(element('summary','',`裴松之注 · ${paragraph.notes.length} 段`));
@@ -27,6 +36,7 @@ function originalParagraph(paragraph, evidence) {
       const text = element('p','classical note-text',note.text);
       text.id = note.id;
       annotations.append(text);
+      appendReview(annotations, reviews[note.id]);
     }
     block.append(annotations);
   }
@@ -63,8 +73,9 @@ async function start() {
   const coveragePromise = readSgz('coverage');
   const requested = new URLSearchParams(location.search);
   const selected = Math.min(65,Math.max(1,parseInt(requested.get('volume'),10) || 1));
-  const [catalog,coverage,volume] = await Promise.all([
+  const [catalog,coverage,volume,progress] = await Promise.all([
     catalogPromise,coveragePromise,readSgz(`corpus/${String(selected).padStart(2,'0')}`),
+    readSgz('audit/reading-progress').catch(() => ({})),
   ]);
   const {profiles,volumes} = catalog.sgz;
   const biography = profiles.find(profile => profile.volume === selected && profile.id === requested.get('bio'));
@@ -118,6 +129,8 @@ async function start() {
     }
   }
   const sectionTitles = new Map(volume.sections.map(section => [section.id,section.title]));
+  const reviews = Object.fromEntries(Object.entries(progress).filter(([, row]) =>
+    String(volume.source.revision) === row.revision));
   const target = byId('paragraphs');
   let previous = '';
   for (const paragraph of volume.paragraphs) {
@@ -126,7 +139,7 @@ async function start() {
       target.append(element('h3','',sectionTitles.get(paragraph.sectionId)));
     }
     previous = paragraph.sectionId;
-    target.append(originalParagraph(paragraph,byParagraph.get(paragraph.id) ?? []));
+    target.append(originalParagraph(paragraph,byParagraph.get(paragraph.id) ?? [],reviews));
   }
 
   const stats = [

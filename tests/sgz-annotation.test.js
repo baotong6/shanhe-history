@@ -19,3 +19,20 @@ test('volume 4 annotation evidence retains exact note and cited work',async()=>{
   }
   assert.equal(event.placeId,null);
 });
+
+test('every volume 4 body and note has its own revision-matched reading decision',async()=>{
+  const [volume,progress,facts] = await Promise.all([
+    read('corpus/04.json'), read('audit/reading-progress.json'), read('events.json'),
+  ]);
+  const ids = volume.paragraphs.flatMap(p => [p.id,...p.notes.map(n => n.id)]);
+  assert.equal(ids.length,117);
+  for(const id of ids){
+    assert.equal(progress[id]?.revision,String(volume.source.revision));
+    assert.equal(progress[id]?.reading,'已精读');
+    assert.ok(progress[id]?.note);
+  }
+  const sources=facts.existingEvidence['cao-mao-killed']
+    .filter(w => w.citation.annotationId==='sgz-v04-p0058-n01')
+    .map(w => w.citation.citedWork);
+  assert.equal(new Set(sources).size,6);
+});

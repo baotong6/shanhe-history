@@ -32,3 +32,5 @@
 - 年号使用政权、年号和序年共同消歧。保留农历与干支原文，支持月、日、年、约略、区间、仅知先后和未知。仅知先后和未知时年份为 `null`，由文献顺序补足档案浏览。没有校历依据时保留原历表述。
 - 将籍贯、辖区、实际现场、出发、到达、途经与文中提及分别记录。事务的封号与辖地不能代替发生地点。地理待考时保留古地名及来源，点位留空。
 - 处理完一批后运行 `python3 scripts/build-sgz-events.py`、`node scripts/validate-sgz.js --write` 和 `node --test`。更新逐卷进度与地理结论。逐段处理进度依据 `section-review.json`，待恢复任务见 `pending.json`。
+
+- 史事统一编号与段注级精读按 README 的「史事编号与全文精读」维护。修改事件、精读登记或地名线索后运行 `python3 scripts/audit-sgz.py` 和 `python3 scripts/audit-sgz.py --check`。人工结论分别写入 `data/sgz/audit/reviews.tsv` 及 `pairs.tsv`，私库查询结果仅在本机核对。

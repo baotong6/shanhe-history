@@ -20,7 +20,7 @@ export const SHELL = [
   'data/people/three-kingdoms.json','data/places/three-kingdoms.json','data/relationships/three-kingdoms.json',
   'data/sources/three-kingdoms.json','data/gazetteer/administrative.json',
   'data/gazetteer/coverage.json','data/gazetteer/mentions.json','data/gazetteer/review.json',
-  'data/sgz/coverage.json','data/sgz/events.json','data/sgz/manifest.json','data/sgz/profiles.json',
+  'data/sgz/coverage.json','data/sgz/audit/reading-progress.json','data/sgz/events.json','data/sgz/manifest.json','data/sgz/profiles.json',
   'data/sgz/profile-evidence.json','data/sgz/relationships.json','data/sgz/section-review.json',
   'data/sgz/corpus/01.json',
 ];
@@ -45,7 +45,7 @@ export function publicCacheKey(requestUrl, scopeUrl) {
 export const UPDATE_RESOURCES = [
   'index.html','person.html','sgz.html','manifest.webmanifest','src/main.js',
   'src/styles.css','src/person.js','src/corpus.js','src/map/view.js','src/timeline/view.js','src/timeline/stages.js','data/sgz/events.json',
-  'data/sgz/coverage.json','data/gazetteer/review.json','data/places/three-kingdoms.json',
+  'data/sgz/coverage.json','data/sgz/audit/reading-progress.json','data/gazetteer/review.json','data/places/three-kingdoms.json',
 ];
 
 export function versionToken(headers) {
