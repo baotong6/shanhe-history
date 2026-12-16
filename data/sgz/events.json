@@ -42250,6 +42250,56 @@
         "quote": "以晃鎮陽平"
       },
       "summary": "徐晃镇守阳平。"
+    },
+    {
+      "id": "sgz-cao-fang-jinyang-gate-241",
+      "category": "人物活动",
+      "title": "曹芳送司马懿出征",
+      "placeId": null,
+      "sourceOrder": 4001806,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 241,
+        "endYear": 241,
+        "polityId": "wei",
+        "era": "正始",
+        "eraYear": 2,
+        "original": "正始二年六月",
+        "month": "六月"
+      },
+      "participants": [
+        {
+          "name": "曹芳",
+          "personId": "p-0140",
+          "role": "送行",
+          "presence": "attested"
+        },
+        {
+          "name": "司马懿",
+          "personId": "p-0126",
+          "role": "出征",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "津阳城门外",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 4,
+        "paragraphId": "sgz-v04-p0007",
+        "sectionId": "sgz-v04-s01",
+        "layer": "annotation",
+        "quote": "六月，督諸軍南征，車駕送津陽城門外",
+        "annotationId": "sgz-v04-p0007-n01",
+        "citedWork": "干宝《晋纪》"
+      },
+      "summary": "裴注引干宝《晋纪》记司马懿六月督军南征，曹芳送至津阳城门外。城门确址待考。"
     }
   ],
   "existingEvidence": {
@@ -47786,6 +47836,50 @@
           "quote": "夏五月，吳將朱然等圍襄陽之樊城，太傅司馬宣王率衆拒之。六月辛丑，退"
         },
         "summary": "朱然围樊城，司马懿解围。"
+      },
+      {
+        "time": {
+          "precision": "month",
+          "startYear": 241,
+          "endYear": 241,
+          "polityId": "wei",
+          "era": "正始",
+          "eraYear": 2,
+          "original": "正始二年五月",
+          "month": "五月"
+        },
+        "participants": [
+          {
+            "name": "朱然",
+            "personId": "p-0114",
+            "role": "围城",
+            "presence": "attested"
+          },
+          {
+            "name": "孙伦",
+            "personId": null,
+            "role": "围城",
+            "presence": "attested"
+          }
+        ],
+        "locations": [
+          {
+            "name": "樊城",
+            "role": "现场",
+            "placeId": "fancheng",
+            "precision": "historical-region"
+          }
+        ],
+        "citation": {
+          "volume": 4,
+          "paragraphId": "sgz-v04-p0007",
+          "sectionId": "sgz-v04-s01",
+          "layer": "annotation",
+          "quote": "朱然、孫倫五萬人圍樊城",
+          "annotationId": "sgz-v04-p0007-n01",
+          "citedWork": "干宝《晋纪》"
+        },
+        "summary": "裴注引干宝《晋纪》补记孙伦参与围樊城，沿用既有战事。"
       }
     ],
     "gaopingling": [

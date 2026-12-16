@@ -73,12 +73,19 @@ def main():
             continue
         try:
             ref,key,category,title,date,person_roles,location_roles,quote,summary = line.split('|')
-            volume,paragraph = map(int,ref.split('.'))
+            address, sep, cited_work = ref.partition("@")
+            parts = list(map(int,address.split(".")))
+            if len(parts) not in (2,3) or any(n < 1 for n in parts):
+                raise ValueError(f"Invalid source address {ref}")
+            volume,paragraph = parts[:2]
+            if (len(parts) == 3) != bool(sep and cited_work.strip()):
+                raise ValueError("Annotation requires an explicit cited work")
             if volume not in volumes:
                 volumes[volume] = load(SGZ/'corpus'/f'{volume:02}.json')
             index = volumes[volume]
             para = index['paragraphs'][paragraph-1]
-            if quote not in para['body']:
+            note = para['notes'][parts[2]-1] if len(parts) == 3 else None
+            if not quote or quote not in (note['text'] if note else para['body']):
                 raise ValueError(f'Quote not in {para["id"]}: {quote}')
             time = time_value(date,eras)
             participants = []
@@ -97,7 +104,9 @@ def main():
                 locations.append({'name':name,'role':kind,'placeId':place_id,
                                   'precision':'historical-region' if place and place['anchor'] else 'unknown'})
             witness = {'volume':volume,'paragraphId':para['id'],'sectionId':para['sectionId'],
-                       'layer':'body','quote':quote}
+                       'layer':'annotation' if note else 'body','quote':quote}
+            if note:
+                witness.update(annotationId=note['id'], citedWork=cited_work.strip())
             core = {'time':time,'participants':participants,'locations':locations,'citation':witness,'summary':summary}
             if key.startswith('='):
                 prior = key[1:]

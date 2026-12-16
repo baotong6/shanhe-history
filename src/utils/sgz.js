@@ -12,9 +12,9 @@ export const biographyHref = profile => `./sgz.html?volume=${profile.volume}&bio
 export function corpusReference(citation, volumes) {
   const volume = volumes.get(citation.volume);
   return {
-    label:`《三国志》卷${citation.volume} · ${volume.title}`,
-    locator:`${citation.paragraphId} · ${citation.quote}`,
-    url:paragraphHref(citation.volume,citation.paragraphId),
+    label:`《三国志》卷${citation.volume} · ${volume.title}${citation.layer === "annotation" ? ` · 裴松之注引${citation.citedWork}` : ""}`,
+    locator:`${citation.annotationId ?? citation.paragraphId} · ${citation.quote}`,
+    url:paragraphHref(citation.volume,citation.annotationId ?? citation.paragraphId),
     editionUrl:volume.source.url,
     workTitle:'三国志',
     sourceType:'正史',

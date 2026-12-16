@@ -94,9 +94,12 @@ export async function verifySgz() {
   function validateWitness(item,eventId) {
     const c = item.citation;
     const p = paragraphs.get(c.paragraphId);
-    check(p && p.sectionId === c.sectionId && c.layer === 'body' && p.body.includes(c.quote) &&
-      c.paragraphId.startsWith(`sgz-v${String(c.volume).padStart(2,'0')}-`),`史事引文不在指定正文 ${eventId}`);
-    const ref = `${eventId}|${c.paragraphId}|${c.quote}`;
+    const note = p?.notes.find(n => n.id === c.annotationId);
+    const validLayer = c.layer === 'body' ? !c.annotationId && p?.body.includes(c.quote) :
+      c.layer === 'annotation' && note?.text.includes(c.quote) && Boolean(c.citedWork?.trim());
+    check(p && p.sectionId === c.sectionId && c.quote && validLayer &&
+      c.paragraphId.startsWith(`sgz-v${String(c.volume).padStart(2,'0')}-`),`史事引文不在指定原文层 ${eventId}`);
+    const ref = `${eventId}|${c.annotationId ?? c.paragraphId}|${c.quote}`;
     check(!byRef.has(ref),`重复史事出处 ${ref}`);
     byRef.set(ref,item);
     coveredSections.add(c.sectionId);

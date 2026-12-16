@@ -36,6 +36,9 @@ function originalParagraph(paragraph, evidence) {
     for (const {event,item} of evidence) {
       const entry = element('div','paragraph-event');
       entry.append(link(event.title,eventHref(event.id)),element('p','',item.summary));
+      if (item.citation.layer === 'annotation') {
+        entry.append(link(`裴松之注引${item.citation.citedWork}`,`#${item.citation.annotationId}`));
+      }
       const date = dateText(item.time);
       entry.append(element('div','profile-muted',item.time.original && !['day','month'].includes(item.time.precision)
         ? `${date} · ${item.time.original}` : date));
@@ -141,12 +144,16 @@ async function start() {
     ['新增史事待专题复核',`${coverage.pendingReviews} 条`],
   ];
   for (const [label,value] of stats) byId('coverage-stats').append(element('dt','',label),element('dd','',value));
+  function revealAnchor() {
   const hash = decodeURIComponent(location.hash.slice(1));
   if (hash) {
     const anchor = document.getElementById(hash);
     if (anchor?.closest('details')) anchor.closest('details').open = true;
     anchor?.scrollIntoView();
   }
+  }
+  revealAnchor();
+  window.addEventListener('hashchange',revealAnchor);
 }
 
 start().catch(error => {
