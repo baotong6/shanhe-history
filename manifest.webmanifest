@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "千古舆图 · ChronoAtlas",
+  "short_name": "千古舆图",
+  "description": "以地理、时间和原典探索中国历史。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111d1b",
+  "theme_color": "#111d1b",
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "./assets/app-icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/app-icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/app-icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "历史地图", "short_name": "历史地图", "url": "./" },
+    { "name": "三国志", "short_name": "三国志", "url": "./sgz.html" }
+  ]
+}

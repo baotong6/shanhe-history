@@ -1,0 +1,57 @@
+// Explicitly allowlist only the public resources used by the app. Do not
+// precache directories, local research imports, or third-party map tiles.
+export const CACHE_VERSION = 'v1';
+export const SHELL = [
+  'index.html','person.html','sgz.html','offline.html','manifest.webmanifest',
+  'assets/mark.svg','assets/icons.svg','assets/map/relief.webp','assets/map/world.webp',
+  'assets/app-icons/icon-192.png','assets/app-icons/icon-512.png',
+  'assets/app-icons/maskable-512.png','assets/app-icons/apple-touch-180.png',
+  'assets/vendor/leaflet/leaflet.css','assets/vendor/leaflet/leaflet.js',
+  'assets/vendor/leaflet/images/layers-2x.png','assets/vendor/leaflet/images/layers.png',
+  'assets/vendor/leaflet/images/marker-icon-2x.png','assets/vendor/leaflet/images/marker-icon.png','assets/vendor/leaflet/images/marker-shadow.png',
+  'src/styles.css','src/pwa.js','src/pwa-resources.js','src/main.js','src/person.js','src/corpus.js',
+  'src/components/comparison.js','src/components/detail.js','src/components/references.js',
+  'src/map/clustering.js','src/map/view.js','src/search/index.js','src/search/view.js',
+  'src/timeline/model.js','src/timeline/view.js',
+  'src/utils/activities.js','src/utils/administrative.js','src/utils/catalog.js','src/utils/chgis.js',
+  'src/utils/dom.js','src/utils/gazetteer.js','src/utils/links.js','src/utils/sgz.js',
+  'data/dynasties/periods.json','data/dynasties/polities.json','data/events/three-kingdoms.json',
+  'data/geography/modern-places.json','data/literature/three-kingdoms.json',
+  'data/people/three-kingdoms.json','data/places/three-kingdoms.json','data/relationships/three-kingdoms.json',
+  'data/sources/three-kingdoms.json','data/gazetteer/administrative.json',
+  'data/gazetteer/coverage.json','data/gazetteer/mentions.json','data/gazetteer/review.json',
+  'data/sgz/coverage.json','data/sgz/events.json','data/sgz/manifest.json','data/sgz/profiles.json',
+  'data/sgz/profile-evidence.json','data/sgz/relationships.json','data/sgz/section-review.json',
+  'data/sgz/corpus/01.json',
+];
+const allowlist = new Set(SHELL);
+const volume = /^data\/sgz\/corpus\/(0[1-9]|[1-5][0-9]|6[0-5])\.json$/;
+
+// Canonical navigation keys ignore event/person/volume query strings because
+// the same static HTML reads the real query and hash from location.
+export function publicCacheKey(requestUrl, scopeUrl) {
+  const request = new URL(requestUrl);
+  const scope = new URL(scopeUrl);
+  if (request.origin !== scope.origin || !request.pathname.startsWith(scope.pathname)) return null;
+  let path = request.pathname.slice(scope.pathname.length);
+  if (!path) path = 'index.html';
+  if (!allowlist.has(path) && !volume.test(path)) return null;
+  return new URL(path, scope).href;
+}
+
+// Cheap HEAD probes detect content changes even when the worker code itself
+// didn't change. In particular, volume additions and corrected geography
+// need no extra version bump or build step.
+export const UPDATE_RESOURCES = [
+  'index.html','person.html','sgz.html','manifest.webmanifest','src/main.js',
+  'src/styles.css','src/person.js','src/corpus.js','data/sgz/events.json',
+  'data/sgz/coverage.json','data/gazetteer/review.json','data/places/three-kingdoms.json',
+];
+
+export function versionToken(headers) {
+  const etag=headers.get('etag');
+  if (etag) return 'etag:'+etag;
+  const time=headers.get('last-modified');
+  if(time) return 'modified:'+time+';size:'+(headers.get('content-length')??'');
+  return null;
+}

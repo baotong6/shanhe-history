@@ -109,7 +109,7 @@ export function createCatalog({events, places, modern, people, periods, polities
 
 export async function loadCatalog() {
   const datasets = Promise.all(Object.entries(DATASETS).map(async ([key, file]) => {
-    const response = await fetch(new URL(`../../data/${file}.json`, import.meta.url));
+    const response = await fetch(new URL(`../../data/${file}.json`, import.meta.url),{cache:"no-cache"});
     if (!response.ok) throw new Error(`${file} HTTP ${response.status}`);
     return [key, await response.json()];
   }));

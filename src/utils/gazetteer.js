@@ -81,7 +81,7 @@ export function addGazetteer(catalog, review, mentions, coverage) {
 
 export async function loadGazetteer(catalog) {
   const [review, mentions, coverage, administrative] = await Promise.all(['review','mentions','coverage','administrative'].map(async key => {
-    const response = await fetch(new URL(key + '.json',base));
+    const response = await fetch(new URL(key + '.json',base),{cache:'no-cache'});
     if (!response.ok) throw new Error(`Gazetteer ${key} HTTP ${response.status}`);
     return response.json();
   }));

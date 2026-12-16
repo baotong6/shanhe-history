@@ -1,7 +1,7 @@
 const root = new URL('../../data/sgz/',import.meta.url);
 
 export async function readSgz(file) {
-  const response = await fetch(new URL(file + '.json',root));
+  const response = await fetch(new URL(file + '.json',root),{cache:'no-cache'});
   if (!response.ok) throw new Error(`${file} HTTP ${response.status}`);
   return response.json();
 }
