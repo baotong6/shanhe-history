@@ -18,7 +18,7 @@ import {readFileSync} from 'node:fs';
 test('only Huai scenes remain, all eight phases ordered and events preserved',()=>{
  const p=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
  const scenes=p.events.filter(e=>e.schematic&&['shaosong-xiacai','shaosong-bagong'].includes(e.placeId));
- assert.equal(p.events.length,211);assert.equal(scenes.length,25);
+ assert.equal(p.events.length,241);assert.equal(scenes.length,25);
  assert.ok(scenes.every(e=>['shaosong-xiacai','shaosong-bagong'].includes(e.placeId)));
  const groups=battleGroups(battleSeries(scenes,scenes[0]));
  assert.equal(groups.length,8);assert.equal(groups.flatMap(g=>g.items).length,25);
@@ -37,4 +37,13 @@ test('Liangshan has four ordered scenes and a fixed frame',()=>{
  const scenes=p.events.filter(e=>e.placeId==='shaosong-liangshan'&&e.schematic).map(e=>({...e,place:p.places.find(a=>a.id===e.placeId)}));
  assert.equal(scenes.length,4);assert.deepEqual(battleSeries(scenes,scenes[0]),scenes);assert.equal(battleGroups(scenes).length,3);
  for(const [i,e] of scenes.entries()){assert.equal(e.schematic.waterStage,i);assert.deepEqual(sharedGeometry(e).bounds,sharedGeometry(scenes[0]).bounds);assert.ok(readFileSync(new URL(`../assets/map/liangshan-${i}.svg`,import.meta.url)).length>0);}
+});
+
+test('汝阳城外战场按照小说章回排序并使用同一示意范围',()=>{
+ const p=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
+ const scenes=p.events.filter(e=>e.placeId==='shaosong-cai-ruyang'&&e.schematic).map(e=>({...e,place:p.places.find(a=>a.id===e.placeId)}));
+ assert.equal(scenes.length,6);
+ assert.deepEqual(battleSeries(scenes,scenes[0]),scenes);
+ assert.deepEqual(scenes.map(e=>e.chapter),[94,94,95,95,96,96]);
+ for(const e of scenes){const g=sharedGeometry(e);assert.deepEqual(g.bounds,sharedGeometry(scenes[0]).bounds);assert.ok(g.river.length>1);assert.ok(e.schematic.note.includes('非实测'));assert.equal(g.routes.length,g.routeSides.length);}
 });
