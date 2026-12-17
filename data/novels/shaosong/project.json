@@ -2048,6 +2048,20 @@
       "volumeChapter": 72,
       "title": "第七十二章 发兵",
       "sourceId": "shaosong-ch-316"
+    },
+    {
+      "number": 317,
+      "volume": 4,
+      "volumeChapter": 73,
+      "title": "第七十三章 连锁",
+      "sourceId": "shaosong-ch-317"
+    },
+    {
+      "number": 318,
+      "volume": 4,
+      "volumeChapter": 74,
+      "title": "第七十四章 恩赐",
+      "sourceId": "shaosong-ch-318"
     }
   ],
   "events": [
@@ -82912,6 +82926,798 @@
         "shaosong-xia",
         "shaosong-song"
       ]
+    },
+    {
+      "id": "shaosong-event-1933",
+      "title": "横山七处战场接战",
+      "summary": "十五日御营后军主力在龙州、洪州、盐州等地与夏军接战，千人以上战场七处，夏军有序退守。",
+      "detail": "十五日御营后军主力在龙州、洪州、盐州等地与夏军接战，千人以上战场七处，夏军有序退守。",
+      "chapter": 317,
+      "time": {
+        "startYear": 1132,
+        "endYear": 1132,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎六年四月十五"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-hengshan",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-317",
+          "locator": "第四卷·第七十三章 连锁"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-xia"
+      ]
+    },
+    {
+      "id": "shaosong-event-1934",
+      "title": "察哥铁门关获悉都城失陷",
+      "summary": "十六日察哥收到灵州求援及兴庆府失陷、国主父子失踪的消息，陷入兴灵与横山之间的抉择。",
+      "detail": "十六日察哥收到灵州求援及兴庆府失陷、国主父子失踪的消息，陷入兴灵与横山之间的抉择。",
+      "chapter": 317,
+      "time": {
+        "startYear": 1132,
+        "endYear": 1132,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎六年四月十六"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-tiemenguan",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-317",
+          "locator": "第四卷·第七十三章 连锁"
+        }
+      ],
+      "polityIds": [
+        "shaosong-xia",
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1935",
+      "title": "铁门关诸将请归救驾",
+      "summary": "兴灵籍军官要求西归，察哥决定继续向灵州进军；横山本地数千军士奉命返回盐州，听仁礼调度。",
+      "detail": "兴灵籍军官要求西归，察哥决定继续向灵州进军；横山本地数千军士奉命返回盐州，听仁礼调度。",
+      "chapter": 317,
+      "time": {
+        "startYear": 1132,
+        "endYear": 1132,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎六年四月十六"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-tiemenguan",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-317",
+          "locator": "第四卷·第七十三章 连锁"
+        }
+      ],
+      "polityIds": [
+        "shaosong-xia"
+      ]
+    },
+    {
+      "id": "shaosong-event-1936",
+      "title": "察哥主力连夜西行",
+      "summary": "察哥率两万余人自铁门关向灵州进发，沿途收拢流散官民，拟会合先发部队后收复兴庆府。",
+      "detail": "察哥率两万余人自铁门关向灵州进发，沿途收拢流散官民，拟会合先发部队后收复兴庆府。",
+      "chapter": 317,
+      "time": {
+        "startYear": 1132,
+        "endYear": 1132,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎六年四月十六"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-tiemenguan",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-317",
+          "locator": "第四卷·第七十三章 连锁"
+        }
+      ],
+      "polityIds": [
+        "shaosong-xia"
+      ]
+    },
+    {
+      "id": "shaosong-event-1937",
+      "title": "夏州合达诸子起兵",
+      "summary": "合达诸子联络契丹部族及旧部，集数千人从夏州向宥州进发，声称营救父亲。",
+      "detail": "合达诸子联络契丹部族及旧部，集数千人从夏州向宥州进发，声称营救父亲。",
+      "chapter": 317,
+      "time": {
+        "startYear": 1132,
+        "endYear": 1132,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎六年四月十七"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-xiazhou",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-317",
+          "locator": "第四卷·第七十三章 连锁"
+        }
+      ],
+      "polityIds": [
+        "shaosong-xia"
+      ]
+    },
+    {
+      "id": "shaosong-event-1938",
+      "title": "仁礼宥州接报失措",
+      "summary": "阿华带回察哥军令，仁礼同时获悉夏州起兵与兴庆府失陷，未能妥善处置。",
+      "detail": "阿华带回察哥军令，仁礼同时获悉夏州起兵与兴庆府失陷，未能妥善处置。",
+      "chapter": 317,
+      "time": {
+        "startYear": 1132,
+        "endYear": 1132,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎六年四月十七"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-youzhou-xia",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-317",
+          "locator": "第四卷·第七十三章 连锁"
+        }
+      ],
+      "polityIds": [
+        "shaosong-xia"
+      ]
+    },
+    {
+      "id": "shaosong-event-1939",
+      "title": "阿华持银牌救出合达",
+      "summary": "阿华持军司银牌从宥州寺庙带出合达，经官署、飞龙院取马后出城向东北夏州方向行进。",
+      "detail": "阿华持军司银牌从宥州寺庙带出合达，经官署、飞龙院取马后出城向东北夏州方向行进。",
+      "chapter": 317,
+      "time": {
+        "startYear": 1132,
+        "endYear": 1132,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎六年四月十七"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-youzhou-xia",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-317",
+          "locator": "第四卷·第七十三章 连锁"
+        }
+      ],
+      "polityIds": [
+        "shaosong-xia"
+      ]
+    },
+    {
+      "id": "shaosong-event-1940",
+      "title": "合达三岔口会合乱军",
+      "summary": "合达在宥州东北三岔口与诸子军队会合，赏赐阿华并下令折返夏州集兵，计划攻击龙州、洪州。",
+      "detail": "合达在宥州东北三岔口与诸子军队会合，赏赐阿华并下令折返夏州集兵，计划攻击龙州、洪州。",
+      "chapter": 317,
+      "time": {
+        "startYear": 1132,
+        "endYear": 1132,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎六年四月十七"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-youzhou-fork",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-317",
+          "locator": "第四卷·第七十三章 连锁"
+        }
+      ],
+      "polityIds": [
+        "shaosong-xia"
+      ]
+    },
+    {
+      "id": "shaosong-event-1941",
+      "title": "盐州反击迫杨政后撤",
+      "summary": "十八日盐州方向夏军反击，杨政仓促后撤；洪州因云哥回援亦陷入相持。",
+      "detail": "十八日盐州方向夏军反击，杨政仓促后撤；洪州因云哥回援亦陷入相持。",
+      "chapter": 317,
+      "time": {
+        "startYear": 1132,
+        "endYear": 1132,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎六年四月十八"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-yanzhou-xia",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-317",
+          "locator": "第四卷·第七十三章 连锁"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-xia"
+      ]
+    },
+    {
+      "id": "shaosong-event-1942",
+      "title": "横山部族转向宋军",
+      "summary": "十九至二十日，兴庆府失陷消息扩散，更多横山部族撤离夏军并携粮马装备投宋。",
+      "detail": "十九至二十日，兴庆府失陷消息扩散，更多横山部族撤离夏军并携粮马装备投宋。",
+      "chapter": 317,
+      "time": {
+        "startYear": 1132,
+        "endYear": 1132,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎六年四月十九至二十"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-hengshan",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-317",
+          "locator": "第四卷·第七十三章 连锁"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-xia"
+      ]
+    },
+    {
+      "id": "shaosong-event-1943",
+      "title": "龙州内应开城",
+      "summary": "二十日晚合达内应打开龙州城门，郭浩与合达合军，随即向西南洪州进军。",
+      "detail": "二十日晚合达内应打开龙州城门，郭浩与合达合军，随即向西南洪州进军。",
+      "chapter": 317,
+      "time": {
+        "startYear": 1132,
+        "endYear": 1132,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎六年四月二十"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-longzhou-xia",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-317",
+          "locator": "第四卷·第七十三章 连锁"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-xia"
+      ]
+    },
+    {
+      "id": "shaosong-event-1944",
+      "title": "洪州弃守与横山断裂",
+      "summary": "嵬名云哥弃洪州而走，洪州、龙州、夏州失陷，吴玠汇合郭浩、合达及蕃部约四万人，拟进逼宥州盐州。",
+      "detail": "嵬名云哥弃洪州而走，洪州、龙州、夏州失陷，吴玠汇合郭浩、合达及蕃部约四万人，拟进逼宥州盐州。",
+      "chapter": 317,
+      "time": {
+        "startYear": 1132,
+        "endYear": 1132,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎六年四月二十至二十一"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-hongzhou-xia",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-317",
+          "locator": "第四卷·第七十三章 连锁"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-xia"
+      ]
+    },
+    {
+      "id": "shaosong-event-1945",
+      "title": "赵玖沿北洛水北上",
+      "summary": "赵玖率解元、岳超七千人过鄜州，经雕阴山大营西转向保安军；呼延通及翟琮、董先另七千人随后。",
+      "detail": "赵玖率解元、岳超七千人过鄜州，经雕阴山大营西转向保安军；呼延通及翟琮、董先另七千人随后。",
+      "chapter": 317,
+      "time": {
+        "startYear": 1132,
+        "endYear": 1132,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎六年四月二十至二十一"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-diaoyin-camp",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-317",
+          "locator": "第四卷·第七十三章 连锁"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1946",
+      "title": "吴玠令合达赴保安军",
+      "summary": "二十一日清早吴玠在洪州大会诸将，假传天子召见令，令合达赴保安军，诸子留军进攻宥州。",
+      "detail": "二十一日清早吴玠在洪州大会诸将，假传天子召见令，令合达赴保安军，诸子留军进攻宥州。",
+      "chapter": 317,
+      "time": {
+        "startYear": 1132,
+        "endYear": 1132,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎六年四月二十一"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-hongzhou-xia",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-317",
+          "locator": "第四卷·第七十三章 连锁"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-xia"
+      ]
+    },
+    {
+      "id": "shaosong-event-1947",
+      "title": "金汤城外赵玖召见合达",
+      "summary": "二十二日赵玖在保安军金汤城外见合达，提出御前班直统制之职；合达恢复萧姓并表示欲归辽。",
+      "detail": "二十二日赵玖在保安军金汤城外见合达，提出御前班直统制之职；合达恢复萧姓并表示欲归辽。",
+      "chapter": 318,
+      "time": {
+        "startYear": 1132,
+        "endYear": 1132,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎六年四月二十二"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-jintang",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-318",
+          "locator": "第四卷·第七十四章 恩赐"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-liao"
+      ]
+    },
+    {
+      "id": "shaosong-event-1948",
+      "title": "合达部众归属交涉",
+      "summary": "赵玖指出横山七州属宋，拒绝合达带走夏州契丹部众；郑知常请斩，合达被拿下。",
+      "detail": "赵玖指出横山七州属宋，拒绝合达带走夏州契丹部众；郑知常请斩，合达被拿下。",
+      "chapter": 318,
+      "time": {
+        "startYear": 1132,
+        "endYear": 1132,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎六年四月二十二"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-jintang",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-318",
+          "locator": "第四卷·第七十四章 恩赐"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-liao"
+      ]
+    },
+    {
+      "id": "shaosong-event-1949",
+      "title": "阿华进谏获任洪州通判",
+      "summary": "阿华以法度、人心与宽仁进谏，胡寅建议留合达性命轻身归辽并任阿华暂领洪州通判，赵玖允准。",
+      "detail": "阿华以法度、人心与宽仁进谏，胡寅建议留合达性命轻身归辽并任阿华暂领洪州通判，赵玖允准。",
+      "chapter": 318,
+      "time": {
+        "startYear": 1132,
+        "endYear": 1132,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎六年四月二十二"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-jintang",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-318",
+          "locator": "第四卷·第七十四章 恩赐"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-liao"
+      ]
+    },
+    {
+      "id": "shaosong-event-1950",
+      "title": "赵玖赐合达赵姓",
+      "summary": "赵玖赐合达赵姓，希望其在耶律大石身侧维系宋辽关系，随后众人入金汤城。",
+      "detail": "赵玖赐合达赵姓，希望其在耶律大石身侧维系宋辽关系，随后众人入金汤城。",
+      "chapter": 318,
+      "time": {
+        "startYear": 1132,
+        "endYear": 1132,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎六年四月二十二"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-jintang",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-318",
+          "locator": "第四卷·第七十四章 恩赐"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-liao"
+      ]
+    },
+    {
+      "id": "shaosong-event-1951",
+      "title": "宥州守军弃城西走",
+      "summary": "二十三日嵬名云哥、嵬名仁礼率宥州守军弃城向西。",
+      "detail": "二十三日嵬名云哥、嵬名仁礼率宥州守军弃城向西。",
+      "chapter": 318,
+      "time": {
+        "startYear": 1132,
+        "endYear": 1132,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎六年四月二十三"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-youzhou-xia",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-318",
+          "locator": "第四卷·第七十四章 恩赐"
+        }
+      ],
+      "polityIds": [
+        "shaosong-xia",
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1952",
+      "title": "吴玠进逼盐州",
+      "summary": "二十四日吴玠大举进逼盐州。",
+      "detail": "二十四日吴玠大举进逼盐州。",
+      "chapter": 318,
+      "time": {
+        "startYear": 1132,
+        "endYear": 1132,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎六年四月二十四"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-yanzhou-xia",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-318",
+          "locator": "第四卷·第七十四章 恩赐"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-xia"
+      ]
+    },
+    {
+      "id": "shaosong-event-1953",
+      "title": "赵合达奉书赴后套",
+      "summary": "岳飞军情经环州转来，称耶律大石北上后套、李乾顺父子可能亦在后套；赵玖遣赵合达持书由盐州经兴庆府赴后套，此为命令而非抵达。",
+      "detail": "岳飞军情经环州转来，称耶律大石北上后套、李乾顺父子可能亦在后套；赵玖遣赵合达持书由盐州经兴庆府赴后套，此为命令而非抵达。",
+      "chapter": 318,
+      "time": {
+        "startYear": 1132,
+        "endYear": 1132,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎六年四月二十四"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-jintang",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-318",
+          "locator": "第四卷·第七十四章 恩赐"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-liao",
+        "shaosong-xia"
+      ]
+    },
+    {
+      "id": "shaosong-event-1954",
+      "title": "察哥灵州会师",
+      "summary": "察哥主力与先发部队在灵州会师。",
+      "detail": "察哥主力与先发部队在灵州会师。",
+      "chapter": 318,
+      "time": {
+        "startYear": 1132,
+        "endYear": 1132,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎六年四月二十四"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-lingzhou",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-318",
+          "locator": "第四卷·第七十四章 恩赐"
+        }
+      ],
+      "polityIds": [
+        "shaosong-xia"
+      ]
+    },
+    {
+      "id": "shaosong-event-1955",
+      "title": "活女闻龙纛消息发兵",
+      "summary": "活女获知赵玖龙纛出现在宋军战线后方，随即向宋军发起攻击。",
+      "detail": "活女获知赵玖龙纛出现在宋军战线后方，随即向宋军发起攻击。",
+      "chapter": 318,
+      "time": {
+        "startYear": 1132,
+        "endYear": 1132,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎六年四月二十四"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-hengshan",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-318",
+          "locator": "第四卷·第七十四章 恩赐"
+        }
+      ],
+      "polityIds": [
+        "shaosong-jin",
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1956",
+      "title": "西辽前锋与蒙兀诸部会师",
+      "summary": "契丹前锋抵达后套，与耶律燕山率领的阴山方向蒙兀诸部会师。",
+      "detail": "契丹前锋抵达后套，与耶律燕山率领的阴山方向蒙兀诸部会师。",
+      "chapter": 318,
+      "time": {
+        "startYear": 1132,
+        "endYear": 1132,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎六年四月二十四"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-houtao",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-318",
+          "locator": "第四卷·第七十四章 恩赐"
+        }
+      ],
+      "polityIds": [
+        "shaosong-liao",
+        "shaosong-mongol"
+      ]
+    },
+    {
+      "id": "shaosong-event-1957",
+      "title": "金军前锋抵达东胜州",
+      "summary": "完颜折合率女真前锋抵达黄河几字形东北拐点东胜州，进入河套边缘。",
+      "detail": "完颜折合率女真前锋抵达黄河几字形东北拐点东胜州，进入河套边缘。",
+      "chapter": 318,
+      "time": {
+        "startYear": 1132,
+        "endYear": 1132,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎六年四月二十四"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-dongsheng",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-318",
+          "locator": "第四卷·第七十四章 恩赐"
+        }
+      ],
+      "polityIds": [
+        "shaosong-jin"
+      ]
     }
   ],
   "people": [
@@ -87898,7 +88704,8 @@
       "id": "shaosong-person-373",
       "name": "嵬名合达",
       "aliases": [
-        "萧合达"
+        "萧合达",
+        "赵合达"
       ],
       "bio": "原名萧合达，西夏夏州都统。",
       "citations": [
@@ -88001,6 +88808,30 @@
         {
           "sourceId": "shaosong-ch-316",
           "locator": "第四卷·第七十二章 发兵"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-382",
+      "name": "阿华",
+      "aliases": [],
+      "bio": "本章相关人物。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-317",
+          "locator": "第四卷·第七十三章 连锁"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-383",
+      "name": "翟琮",
+      "aliases": [],
+      "bio": "本章相关人物。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-317",
+          "locator": "第四卷·第七十三章 连锁"
         }
       ]
     }
@@ -98078,6 +98909,76 @@
       "anchor": {
         "lat": 38.58,
         "lon": 106.3
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "西北",
+      "geographyStatus": "区域参照"
+    },
+    {
+      "id": "shaosong-tiemenguan",
+      "ancientName": "盐州后方铁门关",
+      "aliases": [],
+      "anchor": {
+        "lat": 37.85,
+        "lon": 107.0
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "西北",
+      "geographyStatus": "区域参照"
+    },
+    {
+      "id": "shaosong-youzhou-fork",
+      "ancientName": "宥州东北三岔口",
+      "aliases": [],
+      "anchor": {
+        "lat": 37.92,
+        "lon": 108.1
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "西北",
+      "geographyStatus": "区域参照"
+    },
+    {
+      "id": "shaosong-jintang",
+      "ancientName": "保安军金汤城",
+      "aliases": [],
+      "anchor": {
+        "lat": 36.85,
+        "lon": 108.65
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "西北",
+      "geographyStatus": "区域参照"
+    },
+    {
+      "id": "shaosong-houtao",
+      "ancientName": "后套",
+      "aliases": [],
+      "anchor": {
+        "lat": 40.75,
+        "lon": 107.4
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "西北",
+      "geographyStatus": "区域参照"
+    },
+    {
+      "id": "shaosong-dongsheng",
+      "ancientName": "东胜州",
+      "aliases": [],
+      "anchor": {
+        "lat": 40.0,
+        "lon": 111.1
       },
       "precision": "regional",
       "candidates": [],
@@ -145393,13 +146294,412 @@
       "subjectId": "shaosong-event-1932",
       "presence": "unspecified",
       "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1933--shaosong-person-159",
+      "personId": "shaosong-person-159",
+      "subjectId": "shaosong-event-1933",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1934--shaosong-person-379",
+      "personId": "shaosong-person-379",
+      "subjectId": "shaosong-event-1934",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1935--shaosong-person-379",
+      "personId": "shaosong-person-379",
+      "subjectId": "shaosong-event-1935",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1935--shaosong-person-380",
+      "personId": "shaosong-person-380",
+      "subjectId": "shaosong-event-1935",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1936--shaosong-person-379",
+      "personId": "shaosong-person-379",
+      "subjectId": "shaosong-event-1936",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1937--shaosong-person-373",
+      "personId": "shaosong-person-373",
+      "subjectId": "shaosong-event-1937",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1938--shaosong-person-380",
+      "personId": "shaosong-person-380",
+      "subjectId": "shaosong-event-1938",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1938--shaosong-person-382",
+      "personId": "shaosong-person-382",
+      "subjectId": "shaosong-event-1938",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1939--shaosong-person-382",
+      "personId": "shaosong-person-382",
+      "subjectId": "shaosong-event-1939",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1939--shaosong-person-373",
+      "personId": "shaosong-person-373",
+      "subjectId": "shaosong-event-1939",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1940--shaosong-person-382",
+      "personId": "shaosong-person-382",
+      "subjectId": "shaosong-event-1940",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1940--shaosong-person-373",
+      "personId": "shaosong-person-373",
+      "subjectId": "shaosong-event-1940",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1941--shaosong-person-381",
+      "personId": "shaosong-person-381",
+      "subjectId": "shaosong-event-1941",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1941--shaosong-person-279",
+      "personId": "shaosong-person-279",
+      "subjectId": "shaosong-event-1941",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1941--shaosong-person-159",
+      "personId": "shaosong-person-159",
+      "subjectId": "shaosong-event-1941",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1942--shaosong-person-159",
+      "personId": "shaosong-person-159",
+      "subjectId": "shaosong-event-1942",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1943--shaosong-person-278",
+      "personId": "shaosong-person-278",
+      "subjectId": "shaosong-event-1943",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1943--shaosong-person-373",
+      "personId": "shaosong-person-373",
+      "subjectId": "shaosong-event-1943",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1944--shaosong-person-159",
+      "personId": "shaosong-person-159",
+      "subjectId": "shaosong-event-1944",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1944--shaosong-person-278",
+      "personId": "shaosong-person-278",
+      "subjectId": "shaosong-event-1944",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1944--shaosong-person-373",
+      "personId": "shaosong-person-373",
+      "subjectId": "shaosong-event-1944",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1944--shaosong-person-279",
+      "personId": "shaosong-person-279",
+      "subjectId": "shaosong-event-1944",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1945--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-1945",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1945--shaosong-person-70",
+      "personId": "shaosong-person-70",
+      "subjectId": "shaosong-event-1945",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1945--shaosong-person-68",
+      "personId": "shaosong-person-68",
+      "subjectId": "shaosong-event-1945",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1945--shaosong-person-30",
+      "personId": "shaosong-person-30",
+      "subjectId": "shaosong-event-1945",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1945--shaosong-person-383",
+      "personId": "shaosong-person-383",
+      "subjectId": "shaosong-event-1945",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1945--shaosong-person-372",
+      "personId": "shaosong-person-372",
+      "subjectId": "shaosong-event-1945",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1945--shaosong-person-99",
+      "personId": "shaosong-person-99",
+      "subjectId": "shaosong-event-1945",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1946--shaosong-person-159",
+      "personId": "shaosong-person-159",
+      "subjectId": "shaosong-event-1946",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1946--shaosong-person-373",
+      "personId": "shaosong-person-373",
+      "subjectId": "shaosong-event-1946",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1947--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-1947",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1947--shaosong-person-373",
+      "personId": "shaosong-person-373",
+      "subjectId": "shaosong-event-1947",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1948--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-1948",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1948--shaosong-person-373",
+      "personId": "shaosong-person-373",
+      "subjectId": "shaosong-event-1948",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1948--shaosong-person-308",
+      "personId": "shaosong-person-308",
+      "subjectId": "shaosong-event-1948",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1949--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-1949",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1949--shaosong-person-382",
+      "personId": "shaosong-person-382",
+      "subjectId": "shaosong-event-1949",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1949--shaosong-person-29",
+      "personId": "shaosong-person-29",
+      "subjectId": "shaosong-event-1949",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1949--shaosong-person-373",
+      "personId": "shaosong-person-373",
+      "subjectId": "shaosong-event-1949",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1950--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-1950",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1950--shaosong-person-373",
+      "personId": "shaosong-person-373",
+      "subjectId": "shaosong-event-1950",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1950--shaosong-person-382",
+      "personId": "shaosong-person-382",
+      "subjectId": "shaosong-event-1950",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1951--shaosong-person-279",
+      "personId": "shaosong-person-279",
+      "subjectId": "shaosong-event-1951",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1951--shaosong-person-380",
+      "personId": "shaosong-person-380",
+      "subjectId": "shaosong-event-1951",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1952--shaosong-person-159",
+      "personId": "shaosong-person-159",
+      "subjectId": "shaosong-event-1952",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1953--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-1953",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1953--shaosong-person-373",
+      "personId": "shaosong-person-373",
+      "subjectId": "shaosong-event-1953",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1953--shaosong-person-04",
+      "personId": "shaosong-person-04",
+      "subjectId": "shaosong-event-1953",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1953--shaosong-person-283",
+      "personId": "shaosong-person-283",
+      "subjectId": "shaosong-event-1953",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1953--shaosong-person-277",
+      "personId": "shaosong-person-277",
+      "subjectId": "shaosong-event-1953",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1954--shaosong-person-379",
+      "personId": "shaosong-person-379",
+      "subjectId": "shaosong-event-1954",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1955--shaosong-person-186",
+      "personId": "shaosong-person-186",
+      "subjectId": "shaosong-event-1955",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1955--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-1955",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1956--shaosong-person-374",
+      "personId": "shaosong-person-374",
+      "subjectId": "shaosong-event-1956",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1956--shaosong-person-283",
+      "personId": "shaosong-person-283",
+      "subjectId": "shaosong-event-1956",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1957--shaosong-person-298",
+      "personId": "shaosong-person-298",
+      "subjectId": "shaosong-event-1957",
+      "presence": "unspecified",
+      "context": "literary"
     }
   ],
   "coverage": {
     "volume": 4,
-    "throughChapter": 316,
-    "throughVolumeChapter": 72,
-    "note": "第一卷全86章及第二卷前55章（全局87—141）；保持主地点—子地点双层索引、独立区域示意坐标。南阳首轮砲战胜利后转相持；东京军情、宗泽病况传闻、拟议军令及杜岩出使未执行部分分别记录。重名人物沿用此前消歧规则。 第二卷56—60章（全局142—146）：南阳接援、东营之战、八字军渡河及东京十统制交涉。 第二卷61—65章（全局147—151）：鄢陵会师、杜岩告密、南阳疑兵与赵玖东行、鄢陵接管及夜议。 第二卷66—70章（全局152—156）：长社分兵诱敌、清潩水渡河、龙纛并旗及北段浅滩追击。 第二卷71—75章（全局157—161）：还都东京、宗泽病逝、郑州追击及五河迟滞。 第二卷76—80章（全局162—166）：洛阳合围、黄河撤军、河阴论功整编与三十六将聚义全篇、御营统制直达奏报制度及河阴宴终（第二卷完）。 第三卷1—5章（全局167—171）：战后各军部署、东京朝议与南北死讯、李纲去位与吕颐浩外任、金使折返、刘豫称齐帝、合不勒反金及罪己诏议论。 第三卷6—10章（全局172—176）：吕好问跪谏暂缓罪己诏、岳飞江宁平叛、巴蜀财赋茶马、胡寅万俟卨关西巡察、直罗县狱与吴玠请曲端对质。 第三卷11—15章（全局177—181）：曲端直罗受审、胡寅请留关西、万俟卨与曲端返京、文德殿论齐军战马军额财赋、延福宫御宴及高丽使者来访。 第三卷16—20章（全局182—186）：御营定额、高丽使节、兴元军乱、少林与八陵、流民救助与战时取士、齐军进兵及阳谷交涉。 第三卷21—25章（全局187—191）：吾山北新桥守营、杜彦败亡与李成再攻、阳谷和平阴来援、齐军分兵及阳谷合围、垂拱殿岳飞弹劾。 第三卷26—30章（全局192—196）：阳谷告破、平阴合围与东平大捷、孔彦舟败亡、刘麟被俘、张荣入京建节及御营水军改编。 第三卷31—35章（全局197—201）：关西王燮事、太学生店论、建炎三年恩科殿试及放榜。 第三卷36—40章（全局202—206）：文武弥合、陈规入枢、东京军管、潘吴立贵妃、黄河巡防与小吴埽船情。 第三卷41—45章（全局207—211）：东京通渠、水军出京、小吴埽火攻及水轮子轮战、军饷国债与太学问政。 第三卷46—50章（全局212—216）：前线指挥调整、军械与武学制度、孔氏守节名册、公阁议设、东京民情调查及岳台中秋大祭。 第三卷51—55章（全局217—221）：岳台财政与新青苗法、吕好问请辞封王、西夏便条及陕北秋季战事。 第三卷56—60章（全局222—226）：秦桧献策、余睹投宋、文德殿议策、胡闳休西行及宋辽约兵。 第三卷61—65章（全局227—231）：坊州桥山守寨、金军受挫、长安藏报与军议。 第三卷66—70章（全局232—236）：长安决策、吴玠拜帅、荆姚进军与尧山相持。 第三卷71—75章（全局237—241）：龙门奔援、尧山三翼交锋。 第三卷76—78章（全局242—244，卷终）：尧山决战、韩常被俘、战后赏罚及尧山祭祀。 第四卷1—2章（全局245—246）：临渭交涉、关西度田整军及东归。 第四卷3—5章（全局247—249）：还都东京、高丽外交、宰执人事、郑亿年归宋与万俟卨劝谏、宜佑出生。 第四卷6—8章（全局250—252）：洞庭招安、高益恭北归、秦洪密议、冬日国债及吕府天理论学。 第四卷9—11章（全局253—255）：元日政事、原学论战、张浚南下督师及华容十日约期。 第四卷12—15章（全局256—259）：洞庭湖平叛、钟相杨幺结局、五岳观辨经、气压实验与原学立为官学。 第四卷16—18章（全局260—262）：南岭平叛军令、密札分权、折估钱议政、张府设宴、含芳园扑买、桑林整军及军校构想。 第四卷19—22章（全局263—266）：清算积弊舆论、郑氏兄弟与济南密线、蔡河羊头与东京梦华录、金使议和及文德殿匿名表决。 第四卷23—26章（全局267—270）：朝廷团结与武学、燕京炒栗、金军人事与改革争议、兀术秦桧谋议及合剌继位提议。 第四卷27—29章（全局271—273）：燕京政变、合剌继位与改制军报、岳台阅骑、文武礼序与马政、西夏战略讨论。 第四卷30—33章（全局274—277）：清风楼朝议、金使归还被掳女子、石亭议和条件、秘阁与太学请愿、修图及张赵夜议、虔州军中谈归乡。 第四卷34—36章（全局278—280）：兴国红土岭决战、固石洞平叛、岳飞北归题记、两宫过河及景福宫宴。 第四卷37—40章（全局281—284）：杏林议政、白马津绍宋宣言与二圣安置、胙城议战、京东收复及淄川相遇。 第四卷41—44章（全局285—288）：淄川骑步决战、李成败亡、章丘进军与伪齐覆灭、岳飞归京陛见。 第四卷45—48章（全局289—292）：东线指挥权、御营制度调整、岳台祭祀筹备、公阁构想、东京民情调查及中秋祭祀开场。 第四卷49—52章（全局293—296）：岳台祭祀、仁王问答、公阁设立、财政议论、限息新律及少林青苗贷试办。 第四卷53—57章（全局297—301）：吕好问请辞封王、财政方案通过、西夏便条、陕北秋季战事、秦桧献策及耶律余睹横山折返。 第四卷58—60章（全局302—304）：余睹来降消息传递、文德殿议策、胡闳休分路西行、高昌宋辽约兵及赵玖西征。 第四卷61—63章（全局305—307）：金夏应对、长陵军议、泾渭宴使、横山与泾原攻势及大宁军议。 第四卷64—66章（全局308—310）：黄帝陵军议、蒲津疑兵与外交、中条山伏击、岳飞吴山折返及葫芦河北进、夏州内应。 第四卷67—69章（全局311—313）：金军北调、阴山情报、峡口渡河、唐渠与倚河进军、静州诱敌及兴庆府东南阻击。 第四卷70—72章（全局314—316）：白牛纛覆灭、兴庆府破城、横山诸军发兵与后套争夺。"
+    "throughChapter": 318,
+    "throughVolumeChapter": 74,
+    "note": "第一卷全86章及第二卷前55章（全局87—141）；保持主地点—子地点双层索引、独立区域示意坐标。南阳首轮砲战胜利后转相持；东京军情、宗泽病况传闻、拟议军令及杜岩出使未执行部分分别记录。重名人物沿用此前消歧规则。 第二卷56—60章（全局142—146）：南阳接援、东营之战、八字军渡河及东京十统制交涉。 第二卷61—65章（全局147—151）：鄢陵会师、杜岩告密、南阳疑兵与赵玖东行、鄢陵接管及夜议。 第二卷66—70章（全局152—156）：长社分兵诱敌、清潩水渡河、龙纛并旗及北段浅滩追击。 第二卷71—75章（全局157—161）：还都东京、宗泽病逝、郑州追击及五河迟滞。 第二卷76—80章（全局162—166）：洛阳合围、黄河撤军、河阴论功整编与三十六将聚义全篇、御营统制直达奏报制度及河阴宴终（第二卷完）。 第三卷1—5章（全局167—171）：战后各军部署、东京朝议与南北死讯、李纲去位与吕颐浩外任、金使折返、刘豫称齐帝、合不勒反金及罪己诏议论。 第三卷6—10章（全局172—176）：吕好问跪谏暂缓罪己诏、岳飞江宁平叛、巴蜀财赋茶马、胡寅万俟卨关西巡察、直罗县狱与吴玠请曲端对质。 第三卷11—15章（全局177—181）：曲端直罗受审、胡寅请留关西、万俟卨与曲端返京、文德殿论齐军战马军额财赋、延福宫御宴及高丽使者来访。 第三卷16—20章（全局182—186）：御营定额、高丽使节、兴元军乱、少林与八陵、流民救助与战时取士、齐军进兵及阳谷交涉。 第三卷21—25章（全局187—191）：吾山北新桥守营、杜彦败亡与李成再攻、阳谷和平阴来援、齐军分兵及阳谷合围、垂拱殿岳飞弹劾。 第三卷26—30章（全局192—196）：阳谷告破、平阴合围与东平大捷、孔彦舟败亡、刘麟被俘、张荣入京建节及御营水军改编。 第三卷31—35章（全局197—201）：关西王燮事、太学生店论、建炎三年恩科殿试及放榜。 第三卷36—40章（全局202—206）：文武弥合、陈规入枢、东京军管、潘吴立贵妃、黄河巡防与小吴埽船情。 第三卷41—45章（全局207—211）：东京通渠、水军出京、小吴埽火攻及水轮子轮战、军饷国债与太学问政。 第三卷46—50章（全局212—216）：前线指挥调整、军械与武学制度、孔氏守节名册、公阁议设、东京民情调查及岳台中秋大祭。 第三卷51—55章（全局217—221）：岳台财政与新青苗法、吕好问请辞封王、西夏便条及陕北秋季战事。 第三卷56—60章（全局222—226）：秦桧献策、余睹投宋、文德殿议策、胡闳休西行及宋辽约兵。 第三卷61—65章（全局227—231）：坊州桥山守寨、金军受挫、长安藏报与军议。 第三卷66—70章（全局232—236）：长安决策、吴玠拜帅、荆姚进军与尧山相持。 第三卷71—75章（全局237—241）：龙门奔援、尧山三翼交锋。 第三卷76—78章（全局242—244，卷终）：尧山决战、韩常被俘、战后赏罚及尧山祭祀。 第四卷1—2章（全局245—246）：临渭交涉、关西度田整军及东归。 第四卷3—5章（全局247—249）：还都东京、高丽外交、宰执人事、郑亿年归宋与万俟卨劝谏、宜佑出生。 第四卷6—8章（全局250—252）：洞庭招安、高益恭北归、秦洪密议、冬日国债及吕府天理论学。 第四卷9—11章（全局253—255）：元日政事、原学论战、张浚南下督师及华容十日约期。 第四卷12—15章（全局256—259）：洞庭湖平叛、钟相杨幺结局、五岳观辨经、气压实验与原学立为官学。 第四卷16—18章（全局260—262）：南岭平叛军令、密札分权、折估钱议政、张府设宴、含芳园扑买、桑林整军及军校构想。 第四卷19—22章（全局263—266）：清算积弊舆论、郑氏兄弟与济南密线、蔡河羊头与东京梦华录、金使议和及文德殿匿名表决。 第四卷23—26章（全局267—270）：朝廷团结与武学、燕京炒栗、金军人事与改革争议、兀术秦桧谋议及合剌继位提议。 第四卷27—29章（全局271—273）：燕京政变、合剌继位与改制军报、岳台阅骑、文武礼序与马政、西夏战略讨论。 第四卷30—33章（全局274—277）：清风楼朝议、金使归还被掳女子、石亭议和条件、秘阁与太学请愿、修图及张赵夜议、虔州军中谈归乡。 第四卷34—36章（全局278—280）：兴国红土岭决战、固石洞平叛、岳飞北归题记、两宫过河及景福宫宴。 第四卷37—40章（全局281—284）：杏林议政、白马津绍宋宣言与二圣安置、胙城议战、京东收复及淄川相遇。 第四卷41—44章（全局285—288）：淄川骑步决战、李成败亡、章丘进军与伪齐覆灭、岳飞归京陛见。 第四卷45—48章（全局289—292）：东线指挥权、御营制度调整、岳台祭祀筹备、公阁构想、东京民情调查及中秋祭祀开场。 第四卷49—52章（全局293—296）：岳台祭祀、仁王问答、公阁设立、财政议论、限息新律及少林青苗贷试办。 第四卷53—57章（全局297—301）：吕好问请辞封王、财政方案通过、西夏便条、陕北秋季战事、秦桧献策及耶律余睹横山折返。 第四卷58—60章（全局302—304）：余睹来降消息传递、文德殿议策、胡闳休分路西行、高昌宋辽约兵及赵玖西征。 第四卷61—63章（全局305—307）：金夏应对、长陵军议、泾渭宴使、横山与泾原攻势及大宁军议。 第四卷64—66章（全局308—310）：黄帝陵军议、蒲津疑兵与外交、中条山伏击、岳飞吴山折返及葫芦河北进、夏州内应。 第四卷67—69章（全局311—313）：金军北调、阴山情报、峡口渡河、唐渠与倚河进军、静州诱敌及兴庆府东南阻击。 第四卷70—72章（全局314—316）：白牛纛覆灭、兴庆府破城、横山诸军发兵与后套争夺。 第四卷73—74章（全局317—318）：横山防线崩溃、合达反正与赐姓、灵州会师及后套五方战局。"
   },
   "polities": [
     {
