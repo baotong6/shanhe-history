@@ -17,8 +17,11 @@ export async function verifySgz() {
   const problems = [];
   const check = (test, message) => { if (!test) problems.push(message); };
   const unique = (items,label) => {
-    const output = new Set(items);
-    check(output.size === items.length,`重复 ${label}`);
+    const output = new Set();
+    for (const id of items) {
+      check(!output.has(id),`重复 ${label} ${id}`);
+      output.add(id);
+    }
     return output;
   };
   const paragraphs = new Map();
@@ -78,6 +81,7 @@ export async function verifySgz() {
       paragraphs.get(edge.citation.paragraphId)?.body.includes(edge.citation.quote),
       `人物关系无原文依据 ${edge.id}`);
   }
+  unique(reviews.map(review => review.personId),'逐段状态人物 ID');
   for (const review of reviews) {
     check(profiles.some(p => p.personId === review.personId && p.sectionId === review.sectionId),`逐段状态引用无效 ${review.personId}`);
   }
@@ -158,7 +162,7 @@ export async function verifySgz() {
   // unresolved-location queue even when the reading record retains a null ID.
   const geoReview = JSON.parse(await readFile(new URL('../gazetteer/review.json',root),'utf8'));
   const geoPlaces = new Map(geoReview.places.map(place=>[place.id,place]));
-  check(geoPlaces.size===geoReview.places.length,'地名考证索引 ID 重复');
+  unique(geoReview.places.map(place => place.id),'地名考证索引 ID');
   const geoPrimary = new Map();
   for(const place of geoReview.places){
     if(place.anchor)check(Number.isFinite(place.anchor.lat)&&Number.isFinite(place.anchor.lon)&&
@@ -236,6 +240,12 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   if (process.argv.includes('--write') && !problems.length && !candidates.length) {
     for (const [file,value] of [['coverage',stats],['pending',pending]]) {
       await writeFile(new URL(file+'.json',root),JSON.stringify(value,null,2)+'\n');
+    }
+  }
+  if (process.argv.includes('--check')) {
+    for (const [file,value] of [['coverage',stats],['pending',pending]]) {
+      if (await readFile(new URL(file+'.json',root),'utf8') !== JSON.stringify(value,null,2)+'\n')
+        problems.push(file+'.json 与源数据不一致，请运行 python3 scripts/sgz.py check --write');
     }
   }
   const {perVolume,...totals} = stats;

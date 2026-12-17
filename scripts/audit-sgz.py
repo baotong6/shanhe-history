@@ -82,7 +82,7 @@ def read_catalog():
                 sites[key].add(place.get('placeId') or place['name'])
                 t = witness['time']
                 locations[ref][place['name']].add((t['startYear'], t['endYear']))
-        facts[fid] = dict(event=event, refs=refs, actors=actors[key], sites=sites[key], quotes=quotes[key])
+        facts[fid] = dict(event=event, witnesses=witnesses, refs=refs, actors=actors[key], sites=sites[key], quotes=quotes[key])
     return facts, cited, locations
 
 
@@ -142,7 +142,7 @@ def forms_index(locations):
     return forms
 
 
-def check_places(ref, db, locations, forms):
+def check_places(ref, db, locations, forms, kind=None, limit=10, offset=0):
     # Private results go to the terminal only. Do not copy records into the atlas.
     uri = db.resolve().as_uri() + '?mode=ro'
     with sqlite3.connect(uri, uri=True) as con:
@@ -154,8 +154,14 @@ def check_places(ref, db, locations, forms):
             for start, end in sorted(periods or {(None, None)}, key=str):
                 dated = start is not None and end is not None
                 sql = query + (' AND p.start_year<=? AND p.end_year>=?' if dated else '')
-                rows = con.execute(sql + ' ORDER BY p.start_year,p.record_key', aliases + ([end, start] if dated else [])).fetchall()
-                print(json.dumps(dict(地名=name, 取年=[start, end], 候选数=len(rows), 候选=rows), ensure_ascii=False))
+                params = aliases + ([end, start] if dated else [])
+                if kind:
+                    sql += ' AND p.feature_type=?'
+                    params.append(kind)
+                total = con.execute('SELECT COUNT(*) FROM (' + sql + ')', params).fetchone()[0]
+                rows = con.execute(sql + ' ORDER BY p.start_year,p.record_key LIMIT ? OFFSET ?',
+                                   [*params, limit, offset]).fetchall()
+                print(json.dumps(dict(地名=name, 取年=[start, end], 候选数=total, 起始=offset, 候选=rows), ensure_ascii=False))
     if not locations[ref]:
         print('尚无已索引地名，须对照本段原文检查。')
 
@@ -181,6 +187,33 @@ def review_rows(units, cited, locations):
                ' '.join(sorted(cited[ref])), '、'.join(sorted(locations[ref])), previous, content)
 
 
+def resume_status(checklist):
+    # Volumes 1–3 predate the segment-level workflow; preserve their distinct status.
+    first_volume = 4
+    pending = defaultdict(list)
+    for address, _, _, _, state, *_ in checklist:
+        if state not in ('已精读', '空正文'):
+            pending[int(address[5:7])].append(address)
+    reviewed = {item['personId'] for item in load('sgz/section-review')}
+    missing = defaultdict(list)
+    for profile in load('sgz/profiles'):
+        if profile['personId'] not in reviewed:
+            missing[profile['volume']].append(profile['name'])
+    done = []
+    next_task = None
+    for volume in load('sgz/manifest')['volumes']:
+        n = volume['number']
+        if n < first_volume:
+            continue
+        if not pending[n] and not missing[n]:
+            done.append(n)
+        elif next_task is None:
+            next_task = dict(volume=n, title=volume['title'], revision=volume['source']['revision'],
+                             nextSegment=next(iter(pending[n]), None), pendingSegments=len(pending[n]),
+                             pendingProfiles=missing[n])
+    return dict(earlierBodyReview=[1, 2, 3], segmentReviewComplete=done, next=next_task)
+
+
 def build(check):
     facts, cited, locations = read_catalog()
     forms_index(locations)
@@ -201,6 +234,7 @@ def build(check):
         ledger.append((fid, e['id'], e['title'], e['time']['startYear'], e['time']['endYear'], ' '.join(sorted(f['refs']))))
     checklist = list(review_rows(units, cited, locations))
     files = {
+        'resume.json': json.dumps(resume_status(checklist), ensure_ascii=False, indent=2) + '\n',
         'reading-progress.json': json.dumps({row[0]: {
             'revision': row[1], 'reading': row[4], 'geography': row[5], 'note': row[6]
         } for row in checklist if row[6]}, ensure_ascii=False, indent=2) + '\n',
@@ -229,20 +263,40 @@ def main():
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument('--check', action='store_true')
     mode.add_argument('--places', metavar='段注ID')
-    parser.add_argument('--name', help='单查本段人工发现的古地名')
+    parser.add_argument('--name', help='单查一个古地名')
     parser.add_argument('--year', type=int, help='单查地名时采用的有据年份')
     parser.add_argument('--db', type=Path, default=DEFAULT_DB)
+    parser.add_argument('--type', help='限定 CHGIS 实体类型，如县或侯国')
+    parser.add_argument('--limit', type=int, default=10, help='每个地名和年代区间的返回上限')
+    parser.add_argument('--offset', type=int, default=0)
     args = parser.parse_args()
-    if args.name and not args.places or args.year is not None and (not args.name or not args.year):
-        parser.error('--name 需配合 --places，--year 需配合 --name，纪年跳过零年')
-    if args.places:
-        if args.places not in read_units():
-            parser.error('未知段注地址')
-        _, _, locations = read_catalog()
-        forms = forms_index(locations)
+    if args.year == 0 or args.year is not None and not args.name:
+        parser.error('--year 需配合 --name，纪年跳过零年')
+    if args.limit < 1 or args.offset < 0 or args.check and args.name:
+        parser.error('分页参数或 --check 与地名查询的组合无效')
+    if args.places or args.name:
+        if args.places:
+            import re
+            match = re.fullmatch(r'sgz-v(\d{2})-p\d{4}(?:-n\d{2})?', args.places)
+            if not match or not (DATA / f'sgz/corpus/{match[1]}.json').is_file():
+                parser.error('未知段注地址')
+            paragraphs = load(f'sgz/corpus/{match[1]}')['paragraphs']
+            if not any(args.places in (p['id'], *(n['id'] for n in p['notes'])) for p in paragraphs):
+                parser.error('未知段注地址')
         if args.name:
-            locations[args.places] = {args.name: {(args.year, args.year)}}
-        check_places(args.places, args.db, locations, forms)
+            locations = {args.places: {args.name: {(args.year, args.year)}}}
+            forms = {args.name: {args.name}}
+            for row in load('gazetteer/mentions'):
+                names = {row['name'], *row['forms']}
+                if args.name in names:
+                    forms[args.name].update(names)
+        else:
+            _, _, locations = read_catalog()
+            forms = forms_index(locations)
+        try:
+            check_places(args.places, args.db, locations, forms, args.type, args.limit, args.offset)
+        except sqlite3.Error as error:
+            parser.exit(1, f'地名私库 {args.db}: {error}\n')
     else:
         build(args.check)
 

@@ -144,9 +144,19 @@ def main():
             if dated and all(value == dated[0] for value in dated):
                 record['primaryTime'] = record['time']
                 record['time'] = dated[0]
-    temp = SGZ/'events.tmp'
-    temp.write_text(json.dumps({'events':list(extracted.values()),'existingEvidence':links},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    temp.replace(SGZ/'events.json')
+    output = json.dumps({'events':list(extracted.values()),'existingEvidence':links},ensure_ascii=False,indent=2)+'\n'
+    if sys.argv[1:] == ['--check']:
+        if output.encode() != (SGZ/'events.json').read_bytes():
+            sys.exit('events.json 与 reading.psv 不一致，请运行 python3 scripts/sgz.py check --write')
+    elif not sys.argv[1:]:
+        from tempfile import NamedTemporaryFile
+        with NamedTemporaryFile(dir=SGZ, delete=False) as temp:
+            temp.write(output.encode())
+        path = Path(temp.name)
+        path.chmod(0o644)
+        path.replace(SGZ/'events.json')
+    else:
+        sys.exit('用法：build-sgz-events.py [--check]')
     print(f'{len(extracted)} new events; {len(links)} existing events enriched; '
           f'{sum(len(items) for items in links.values())} existing source links')
 

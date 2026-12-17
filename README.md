@@ -88,25 +88,17 @@ v0.3 沿用原生 ES 模块和 Leaflet 1.9.4。Leaflet 适合本阶段的地形�
 
 [史事台账](data/sgz/audit/facts.tsv) 为每个历史事件提供一个可检索的 F 编号。[全文精读检查表](data/sgz/audit/checklist.tsv) 收录每卷的全部正文段落地址和各条裴注，可用电子表格按篇名、原文层、精读或地名核查状态筛选。[查重表](data/sgz/audit/duplicates.tsv) 列出待判事件对及触发理由。
 
-1. 录入前先在台账中检索题名、人物或事件 ID，然后在精读表筛选段注 ID，看该段已关联哪些史事。F 编号取稳定事件 ID 的 SHA-256 前 12 个十六进制字符，脚本检查碰撞。标题、纪年和证据的订正均可保留原编号。
+1. 先运行 `python3 scripts/sgz.py next` 取得接续段注。用 `python3 scripts/sgz.py read 7 1 2` 这样的命令分段读完整正文和全部裴注。录入前用 `python3 scripts/sgz.py find --person 吕布 --place 长安 --year 192` 交叉查重，也可用 `--source` 查引书或段注 ID。F 编号取稳定事件 ID 的 SHA-256 前 12 个十六进制字符，脚本检查碰撞。标题、纪年和证据的订正均可保留原编号。
 2. 在 `reading.psv` 用 `=事件ID` 给已有史事追加证据。新建史事才分配新的事件 ID。正文与裴注分别取证，裴注注明引书。例如 F-2E5CEF263150「刘备败走长坂」已经关联卷三十二和卷三十六；F-CE35D3DBC44C「朱然围樊城，司马懿解围」同时有卷四正文和注一的出处。
 3. 在 [reviews.tsv](data/sgz/audit/reviews.tsv) 按检查表复制段注 ID 和修订号，填写精读状态（待精读／精读中／已精读）、地名状态（待核／核查中／已核／无地名）及依据。一条正文或一条裴注各占一行；同一地址更新原行。已精读表示已逐句审视全段、核对旧事与可新增史事，并在依据中写明处理结果，包括无可提取史事的理由。已有证据、篇级初提和机器地名命中均保留为线索。地名已核可包含有依据的待定位结论，依据栏逐名记下古称、角色、时代与辖属、取舍及未决问题。
 4. 比对查重候选两侧的原文、人物角色、纪年与地点，在 [pairs.tsv](data/sgz/audit/pairs.tsv) 填两个 F 编号、结论（各自保留／拟合并／存异待考）和依据。也可登记人工发现且未被规则命中的事件对。拟合并由编辑后续处理。程序依据同题、相同引文、人物和地点兼时间相交等线索提示；异名、异年异地与人物缺失仍需人工检索。
-5. 改动阅读底稿后先运行原有构建和校验，再运行下列命令重建台账。前三张表由脚本生成，人工记录保存在上述两个输入表。版本不符、重复决定或悬空地址会报错。
+5. 改动底稿或人工登记后运行 `python3 scripts/sgz.py check --write` 重建并校验派生数据、台账与接续文件。只核对当前文件时运行 `python3 scripts/sgz.py check`。版本不符、重复决定或悬空地址会报错。
 
-```sh
-python3 scripts/build-sgz-events.py
-node scripts/validate-sgz.js --write
-python3 scripts/audit-sgz.py
-python3 scripts/audit-sgz.py --check
-node --test
-```
-
-地名核查可直接读取本机的私有地名 SQLite。下例检查《武帝纪》第二段，再单查某一有据年份。可用 `--db` 指定其他同结构文件。
+地名核查可按段注提取已有线索，也可单查一个古地名，按有据年份、实体类型筛选。可用 `--db` 指定其他同结构的 CHGIS 私库。
 
 ```sh
 python3 scripts/audit-sgz.py --places sgz-v01-p0002
-python3 scripts/audit-sgz.py --places sgz-v01-p0002 --name 顿丘 --year 175
+python3 scripts/audit-sgz.py --name 斥丘 --year 193 --type 县
 ```
 
 查询合并该段的语料地名线索与已录证据地点。已知证据年份用含首尾的区间检索，未知年份保留历代同名候选。终端列依次为本地记录键、名称、类型、起年、止年与坐标一致性。核对时还需区分辖地、到达及实际现场，核查同名、迁治与异说。查询只读私库，结果仅在本机终端显示。
