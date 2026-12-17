@@ -63041,7 +63041,8 @@
             "y": 145,
             "label": "侯丹·斩娄室",
             "side": "song",
-            "kind": "troops"
+            "kind": "person",
+            "detail": "侯丹斩杀完颜娄室，随后亦战死。"
           }
         ],
         "routes": [
@@ -64865,11 +64866,19 @@
       "id": "shaosong-person-44",
       "name": "侯丹",
       "aliases": [],
-      "bio": "《绍宋》小说人物；本档案仅依据已录入章回。",
+      "bio": "《绍宋》小说人物；本档案仅依据已录入章回。 尧山决战中斩杀完颜娄室，随后亦战死。战后尧山神庙供奉侯丹及战死将士。",
       "citations": [
         {
           "sourceId": "shaosong-ch-033",
           "locator": "第三十三章 掼首（下）"
+        },
+        {
+          "sourceId": "shaosong-ch-242",
+          "locator": "第三卷·第七十六章 落雕"
+        },
+        {
+          "sourceId": "shaosong-ch-244",
+          "locator": "第三卷·第七十八章 不忘（下）"
         }
       ]
     },
@@ -112237,7 +112246,7 @@
       "id": "shaosong-event-1383--shaosong-person-44",
       "personId": "shaosong-person-44",
       "subjectId": "shaosong-event-1383",
-      "presence": "unspecified",
+      "presence": "attested",
       "context": "literary"
     },
     {
