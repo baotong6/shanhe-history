@@ -339,6 +339,10 @@ async function start() {
 
   function setExplore(open) {
     explore.hidden = !open;
+    const reopen = byId('reopen-explore');
+    reopen.hidden = open || home;
+    reopen.setAttribute('aria-expanded', String(open));
+    byId('reopen-explore-label').textContent = catalog.world ? '绍宋纪事' : '三国纪事';
     byId('toggle-explore').setAttribute('aria-expanded', String(open));
     if (!open && explore.contains(document.activeElement)) byId('toggle-explore').focus();
   }
@@ -346,7 +350,8 @@ async function start() {
   setExplore(!mobile.matches);
   mobile.onchange = event => setExplore(!home && !event.matches);
   byId('toggle-explore').onclick = () => { if (home) timeline.showOverview(false); else setExplore(explore.hidden); };
-  byId('close-explore').onclick = () => setExplore(false);
+  byId('close-explore').onclick = () => { setExplore(false); if (!byId('reopen-explore').hidden) byId('reopen-explore').focus(); };
+  byId('reopen-explore').onclick = () => { setExplore(true); byId('close-explore').focus(); };
   byId('close-detail').onclick = () => {
     select(null);
     byId('map').focus({preventScroll:true});

@@ -498,3 +498,7 @@ body {
 .atlas-home .history-stage:enabled { border-color:#c3ab73; color:#f0dfb6; }
 .atlas-home .history-stages { grid-auto-columns:minmax(105px,1fr); }
 @media(max-width:760px){.atlas-home .history-stages {grid-auto-columns:105px;}}
+
+/* Reopen the existing sidebar without resetting its filters. */
+#reopen-explore { position: absolute; top: 52px; left: 16px; z-index: 8; padding: 9px 13px; font-size: 14px; font-weight: 600; background: var(--panel); color: var(--green); border: 1px solid var(--border); }
+.map-stage:has(#battle-panel:not([hidden])) #reopen-explore { display: none; }
