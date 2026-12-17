@@ -10,6 +10,28 @@ export function schematicGeometry(event) {
   return {units:(d.units??[]).map(u=>({...u,point:project([u.x,u.y])})),routeSides:d.routeSides??[],bounds:[project([0,190]),project([340,0])],river:d.river?.map(project),routes:(d.routes??[]).map(r=>r.map(project)),nodes:(d.nodes??[]).map(([x,y,label])=>({point:project([x,y]),label}))};
 }
 
+// Reserve a rectangular map region wholly outside the floating navigator.
+// On a portrait screen, the space below it is often larger than a narrow
+// strip to its right; choose the region that fits the battle frame best.
+export function battleFitPadding(size,panel) {
+  const margin=22,rightMargin=44,gap=14;
+  const w=size.x,h=size.y;
+  const base={paddingTopLeft:[margin,margin],paddingBottomRight:[rightMargin,margin]};
+  if(!panel||!Number.isFinite(panel.offsetWidth)||!Number.isFinite(panel.offsetHeight)||!panel.offsetWidth||!panel.offsetHeight)return base;
+  const left=panel.offsetLeft,top=panel.offsetTop,right=left+panel.offsetWidth,bottom=top+panel.offsetHeight;
+  const candidates=[
+    [Math.max(margin,right+gap),margin,rightMargin,margin],
+    [margin,margin,Math.max(rightMargin,w-left+gap),margin],
+    [margin,Math.max(margin,bottom+gap),rightMargin,margin],
+    [margin,margin,rightMargin,Math.max(margin,h-top+gap)],
+  ].map(([l,t,r,b])=>({paddingTopLeft:[l,t],paddingBottomRight:[r,b],fit:Math.min(w-l-r,(h-t-b)*340/190)}))
+   .filter(candidate=>candidate.fit>0)
+   .sort((a,b)=>b.fit-a.fit);
+  if(!candidates.length)return base;
+  const {paddingTopLeft,paddingBottomRight}=candidates[0];
+  return {paddingTopLeft,paddingBottomRight};
+}
+
 // A shared reading region, independent of the currently selected event.
 export function battleKey(event) {
   if (!event.schematic) return null;

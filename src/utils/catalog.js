@@ -116,6 +116,12 @@ export async function loadCatalog() {
     if (!response.ok) throw Error('绍宋数据加载失败');
     const project = await response.json();
     const catalog = createCatalog(novelInput(project));
+    // Keep retired person deep links working without duplicating profiles,
+    // trajectories, search results or participation records.
+    for(const [oldId,id] of Object.entries(project.personRedirects??{})){
+      const person=catalog.personIndex.get(id);
+      if(person&&!catalog.personIndex.has(oldId))catalog.personIndex.set(oldId,person);
+    }
     catalog.world = 'shaosong'; catalog.records = catalog.events;
     catalog.sgz = {profilesByPerson:new Map(),facts:{events:[]}};
     catalog.importedPlaces = [];

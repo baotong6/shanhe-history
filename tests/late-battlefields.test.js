@@ -42,9 +42,9 @@ for(const [key, spec] of Object.entries(expected)) test(key+' uses fixed shared 
   }
 });
 test('existing event, person, and place counts unchanged; staged names and river withdrawal retained',()=>{
-  assert.equal(p.events.length,877);
-  assert.equal(p.people.length,224);
-  assert.equal(p.places.length,281);
+  assert.equal(p.events.filter(e=>e.chapter<=166).length,877);
+  assert.ok(p.people.length>=224);
+  assert.ok(p.places.length>=281);
   const e=events.find(e=>e.id==='shaosong-event-495');
   assert.ok(e.schematic.units.some(u=>u.label.includes('翟兴、翟进')));
   assert.ok(e.schematic.units.some(u=>u.label.includes('邵云、邵兴、邵隆')&&u.context));

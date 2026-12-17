@@ -1,4 +1,4 @@
-import {sharedGeometry, battleSeries, battleName, battleForPlace, battleGroups, battlePhase, battleBackground, battleRoster} from './battle.js';
+import {sharedGeometry, battleSeries, battleName, battleForPlace, battleGroups, battlePhase, battleBackground, battleRoster, battleFitPadding} from './battle.js';
 import {personHref} from '../utils/links.js';
 import {byId, element} from '../utils/dom.js';
 import {isLiterary} from '../utils/catalog.js';
@@ -153,6 +153,10 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
     }
     drawBattle();
   }
+  function fitBattle() {
+    if(!battleEvent)return;
+    map.fitBounds(sharedGeometry(battleEvent).bounds,{...battleFitPadding(map.getSize(),battlePanel),maxZoom:15,animate:false});
+  }
   function clampBattlePanel(left,top) {
     if (!battlePanel || battlePanel.hidden) return;
     const parent=battlePanel.offsetParent;
@@ -181,7 +185,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
   byId('battle-next').onclick=()=>showBattleStage(series.indexOf(battleEvent)+1);
   byId('battle-select').onchange=()=>showBattleStage(Number(byId('battle-select').value));
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&battleEvent)restoreBattle();});
-  byId('battle-refocus').onclick=()=>{if(battleEvent) map.fitBounds(sharedGeometry(battleEvent).bounds,{padding:[45,45],maxZoom:15});};
+  byId('battle-refocus').onclick=fitBattle;
   }
   const trajectories = L.layerGroup().addTo(map);
   const boundaryLayer = L.geoJSON(null, {interactive:false, style:{color:'#aacc9d', weight:1.5, fillOpacity:.07}}).addTo(map);
@@ -484,10 +488,10 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
       byId('battle-details').open=false;
       byId('battle-scenes').open=false;
       byId('battle-other-people').open=false;
-      clampBattlePanel();
       showBattleStage(Math.max(0,series.findIndex(e=>e.id===event.id)));
+      clampBattlePanel();
       drawMarkers();drawLabels();
-      map.fitBounds(sharedGeometry(battleEvent).bounds,{padding:[45,45],maxZoom:15,animate:false});
+      fitBattle();
     },
     setHistoricalPlaces(places,independent=false) {
       historicalPlaces=places;

@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {mountMap} from '../src/map/view.js';
-import {battleSeries,battleRoster} from '../src/map/battle.js';
+import {battleSeries,battleRoster,battleFitPadding} from '../src/map/battle.js';
 import {createCatalog} from '../src/utils/catalog.js';
 import {novelInput} from '../src/utils/novel.js';
 
@@ -23,7 +23,7 @@ function setup(width) {
   }
   const ids=new Map();
   const byId=id=>{if(!ids.has(id))ids.set(id,new Node());return ids.get(id);};
-  byId('battle-panel').hidden=true;byId('detail').hidden=true;byId('battle-opacity').value='85';byId('battle-names').checked=true;byId('battle-routes').checked=true;
+  Object.assign(byId('battle-panel'),{hidden:true,offsetLeft:8,offsetTop:8,offsetWidth:width>760?210:162,offsetHeight:180});byId('detail').hidden=true;byId('battle-opacity').value='85';byId('battle-names').checked=true;byId('battle-routes').checked=true;
   const layers=[],fits=[],actions=[];
   const panes=new Map();
   const map={
@@ -35,7 +35,7 @@ function setup(width) {
     hasLayer(){return false;},
     getSize(){return {x:width,y:800};},
     getCenter(){return [33,112];},getZoom(){return 7;},
-    on(){},fitBounds(bounds){fits.push(bounds);actions.push('fit');return this;},
+    on(){},fitBounds(bounds,options){fits.push({bounds,options});actions.push('fit');return this;},
     invalidateSize(){actions.push('resize');return this;},
     setView(){actions.push('restore');return this;},
   };
@@ -58,7 +58,7 @@ for(const width of [1366,390])test(`shared battle renders immediately at viewpor
   const env=setup(width);
   try{
     const reader=mountMap({modern:[],people:catalog.people});
-    for(const placeId of ['shaosong-xiacai','shaosong-liangshan','shaosong-cai-ruyang','shaosong-jin-hq','shaosong-wuyang','shaosong-mang-north-ferry','shaosong-shanzhou']){
+    for(const placeId of ['shaosong-xiacai','shaosong-liangshan','shaosong-cai-ruyang','shaosong-jin-hq','shaosong-wuyang','shaosong-mang-north-ferry','shaosong-shanzhou','shaosong-jiangning-shibu']){
       const first=events.find(e=>e.placeId===placeId&&e.schematic);
       const scenes=battleSeries(events,first);
       for(const index of [0,Math.min(3,scenes.length-2)]){
@@ -72,6 +72,9 @@ for(const width of [1366,390])test(`shared battle renders immediately at viewpor
         assert.ok(env.layers[2].items.some(x=>x.kind==='rectangle'));
         assert.ok(env.layers[2].items.some(x=>x.kind==='marker'&&x.options.icon?.className==='battle-unit-icon'));
         assert.deepEqual(env.actions.slice(-2),['resize','fit']);
+        const expected=battleFitPadding({x:width,y:800},env.byId('battle-panel'));
+        assert.deepEqual(env.fits.at(-1).options.paddingTopLeft,expected.paddingTopLeft);
+        assert.deepEqual(env.fits.at(-1).options.paddingBottomRight,expected.paddingBottomRight);
         assert.equal(env.byId('battle-scenes').open,false);
         assert.equal(env.byId('battle-details').open,false);
         assert.equal(env.byId('battle-other-people').open,false);

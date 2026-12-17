@@ -341,5 +341,53 @@ export const battlefields = {
       ]
     ],
     "background": "luoyang-battle.svg"
+  },
+  "jiangning": {
+    "name": "江宁—蒋山—牛头山战场",
+    "places": [
+      "shaosong-jiangning",
+      "shaosong-yangtze-jiangning",
+      "shaosong-jiangning-shibu",
+      "shaosong-jiangning-zhongshan",
+      "shaosong-jiangning-city",
+      "shaosong-jiangning-niutou"
+    ],
+    "anchor": {
+      "lat": 32.035,
+      "lon": 118.84
+    },
+    "widthKm": 60,
+    "origin": [
+      170,
+      95
+    ],
+    "nodes": [
+      [
+        191,
+        35,
+        "江宁长江渡口"
+      ],
+      [
+        241,
+        22,
+        "石步镇"
+      ],
+      [
+        182,
+        77,
+        "蒋山"
+      ],
+      [
+        143,
+        94,
+        "江宁城"
+      ],
+      [
+        113,
+        170,
+        "牛头山"
+      ]
+    ],
+    "background": "jiangning-battle.svg"
   }
 };
