@@ -2297,6 +2297,25 @@
         "origin": [
           130,
           65
+        ],
+        "units": [
+          {
+            "x": 220,
+            "y": 45,
+            "label": "刘光世溃军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 215,
+            "y": 165,
+            "label": "赵玖",
+            "side": "song",
+            "kind": "person"
+          }
+        ],
+        "routeSides": [
+          "song"
         ]
       }
     },
@@ -2389,6 +2408,25 @@
         "origin": [
           130,
           65
+        ],
+        "units": [
+          {
+            "x": 190,
+            "y": 65,
+            "label": "金军骑兵",
+            "side": "jin",
+            "kind": "troops"
+          },
+          {
+            "x": 145,
+            "y": 65,
+            "label": "下蔡守军",
+            "side": "song",
+            "kind": "troops"
+          }
+        ],
+        "routeSides": [
+          "jin"
         ]
       }
     },
@@ -2485,6 +2523,32 @@
         "origin": [
           130,
           65
+        ],
+        "units": [
+          {
+            "x": 155,
+            "y": 137,
+            "label": "刘光世",
+            "side": "song",
+            "kind": "ship"
+          },
+          {
+            "x": 130,
+            "y": 115,
+            "label": "内渡起火",
+            "side": "neutral",
+            "kind": "fire"
+          },
+          {
+            "x": 130,
+            "y": 65,
+            "label": "张俊",
+            "side": "song",
+            "kind": "person"
+          }
+        ],
+        "routeSides": [
+          "song"
         ]
       }
     },
@@ -2805,6 +2869,33 @@
         "origin": [
           215,
           165
+        ],
+        "units": [
+          {
+            "x": 235,
+            "y": 145,
+            "label": "王德",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 245,
+            "y": 135,
+            "label": "金军哨骑",
+            "side": "jin",
+            "kind": "troops"
+          },
+          {
+            "x": 260,
+            "y": 123,
+            "label": "金军舟船",
+            "side": "jin",
+            "kind": "ship"
+          }
+        ],
+        "routeSides": [
+          "jin",
+          "song"
         ]
       }
     },
@@ -2959,6 +3050,25 @@
         "origin": [
           215,
           165
+        ],
+        "units": [
+          {
+            "x": 175,
+            "y": 130,
+            "label": "赵玖",
+            "side": "song",
+            "kind": "ship"
+          },
+          {
+            "x": 215,
+            "y": 145,
+            "label": "张浚",
+            "side": "song",
+            "kind": "person"
+          }
+        ],
+        "routeSides": [
+          "song"
         ]
       }
     },
@@ -3070,6 +3180,26 @@
         "origin": [
           130,
           65
+        ],
+        "units": [
+          {
+            "x": 175,
+            "y": 126,
+            "label": "赵玖",
+            "side": "song",
+            "kind": "ship"
+          },
+          {
+            "x": 200,
+            "y": 135,
+            "label": "金兀术",
+            "side": "jin",
+            "kind": "ship"
+          }
+        ],
+        "routeSides": [
+          "song",
+          "jin"
         ]
       }
     },
@@ -3256,6 +3386,25 @@
         "origin": [
           130,
           65
+        ],
+        "units": [
+          {
+            "x": 260,
+            "y": 75,
+            "label": "金兀术",
+            "side": "jin",
+            "kind": "person"
+          },
+          {
+            "x": 260,
+            "y": 105,
+            "label": "木料场",
+            "side": "neutral",
+            "kind": "camp"
+          }
+        ],
+        "routeSides": [
+          "jin"
         ]
       }
     },
@@ -3695,6 +3844,32 @@
         "origin": [
           130,
           65
+        ],
+        "units": [
+          {
+            "x": 190,
+            "y": 65,
+            "label": "金军架桥部队",
+            "side": "jin",
+            "kind": "troops"
+          },
+          {
+            "x": 130,
+            "y": 65,
+            "label": "张俊",
+            "side": "song",
+            "kind": "person"
+          },
+          {
+            "x": 155,
+            "y": 130,
+            "label": "浮桥",
+            "side": "neutral",
+            "kind": "bridge"
+          }
+        ],
+        "routeSides": [
+          "jin"
         ]
       }
     },
@@ -3793,6 +3968,25 @@
         "origin": [
           130,
           65
+        ],
+        "units": [
+          {
+            "x": 90,
+            "y": 125,
+            "label": "乔仲福、张景舟师",
+            "side": "song",
+            "kind": "ship"
+          },
+          {
+            "x": 155,
+            "y": 130,
+            "label": "浮桥断口",
+            "side": "neutral",
+            "kind": "bridge"
+          }
+        ],
+        "routeSides": [
+          "song"
         ]
       }
     },
@@ -3891,6 +4085,25 @@
         "origin": [
           130,
           65
+        ],
+        "units": [
+          {
+            "x": 155,
+            "y": 125,
+            "label": "蒲卢浑",
+            "side": "jin",
+            "kind": "ship"
+          },
+          {
+            "x": 90,
+            "y": 130,
+            "label": "宋军余部",
+            "side": "song",
+            "kind": "ship"
+          }
+        ],
+        "routeSides": [
+          "jin"
         ]
       }
     },
@@ -3989,6 +4202,25 @@
         "origin": [
           130,
           65
+        ],
+        "units": [
+          {
+            "x": 155,
+            "y": 135,
+            "label": "张永珍",
+            "side": "song",
+            "kind": "person"
+          },
+          {
+            "x": 155,
+            "y": 115,
+            "label": "金军夺船部队",
+            "side": "jin",
+            "kind": "ship"
+          }
+        ],
+        "routeSides": [
+          "song"
         ]
       }
     },
@@ -4087,6 +4319,32 @@
         "origin": [
           130,
           65
+        ],
+        "units": [
+          {
+            "x": 145,
+            "y": 135,
+            "label": "张永珍",
+            "side": "song",
+            "kind": "ship"
+          },
+          {
+            "x": 155,
+            "y": 125,
+            "label": "火攻区域",
+            "side": "neutral",
+            "kind": "fire"
+          },
+          {
+            "x": 175,
+            "y": 125,
+            "label": "金军夺船部队",
+            "side": "jin",
+            "kind": "ship"
+          }
+        ],
+        "routeSides": [
+          "song"
         ]
       }
     },
@@ -4185,6 +4443,32 @@
         "origin": [
           130,
           65
+        ],
+        "units": [
+          {
+            "x": 290,
+            "y": 140,
+            "label": "韩世忠舟师",
+            "side": "song",
+            "kind": "ship"
+          },
+          {
+            "x": 155,
+            "y": 135,
+            "label": "张永珍",
+            "side": "song",
+            "kind": "person"
+          },
+          {
+            "x": 175,
+            "y": 115,
+            "label": "金军撤退方向",
+            "side": "jin",
+            "kind": "troops"
+          }
+        ],
+        "routeSides": [
+          "song"
         ]
       }
     },
@@ -4490,6 +4774,39 @@
         "origin": [
           215,
           165
+        ],
+        "units": [
+          {
+            "x": 150,
+            "y": 160,
+            "label": "西面水寨火起",
+            "side": "neutral",
+            "kind": "fire"
+          },
+          {
+            "x": 215,
+            "y": 165,
+            "label": "赵玖御营",
+            "side": "song",
+            "kind": "camp"
+          },
+          {
+            "x": 130,
+            "y": 20,
+            "label": "金军佯攻",
+            "side": "jin",
+            "kind": "troops"
+          },
+          {
+            "x": 230,
+            "y": 65,
+            "label": "金军佯攻",
+            "side": "jin",
+            "kind": "troops"
+          }
+        ],
+        "routeSides": [
+          "neutral"
         ]
       }
     },
@@ -4588,6 +4905,33 @@
         "origin": [
           130,
           65
+        ],
+        "units": [
+          {
+            "x": 130,
+            "y": 65,
+            "label": "田师中、张俊",
+            "side": "song",
+            "kind": "person"
+          },
+          {
+            "x": 130,
+            "y": 20,
+            "label": "金军佯攻",
+            "side": "jin",
+            "kind": "troops"
+          },
+          {
+            "x": 230,
+            "y": 65,
+            "label": "金军佯攻",
+            "side": "jin",
+            "kind": "troops"
+          }
+        ],
+        "routeSides": [
+          "jin",
+          "jin"
         ]
       }
     },

@@ -50,6 +50,13 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
   const closeButton=byId("battle-close");
   function restoreBattle(){const callback=onReturn;clearBattle();callback?.();}
   function clearBattle() { onReturn=null; battle.clearLayers(); battleEvent = null; battlePanel.hidden = true; if(previousView){const v=previousView;previousView=null;map.setView(v.center,v.zoom,{animate:false});} }
+  function battleColor(side){return ({song:'#285e89',jin:'#a23f30',neutral:'#a36b28'})[side]??'#a36b28';}
+  function battleSymbol(kind){
+    const ns='http://www.w3.org/2000/svg', svg=document.createElementNS(ns,'svg');
+    svg.setAttribute('viewBox','0 0 32 32');svg.setAttribute('aria-hidden','true');
+    const shapes={ship:'M3 21 Q16 34 29 21Z M16 20V3L27 18H16Z',fire:'M16 29C2 27 3 16 12 7Q11 17 17 14L21 3Q35 24 16 29Z',person:'M16 3a5 5 0 1 0 0 10a5 5 0 1 0 0 -10 M6 29V23Q16 10 26 23V29Z',troops:'M4 8H28V25H4Z M4 8L28 25M28 8L4 25',camp:'M2 27L16 4L30 27Z M16 4V27',bridge:'M3 8H29V24H3Z M9 8V24M16 8V24M23 8V24'};
+    const path=document.createElementNS(ns,'path');path.setAttribute('d',shapes[kind]??shapes.person);path.setAttribute('fill','currentColor');path.setAttribute('stroke','#fff5dc');path.setAttribute('stroke-width','1.4');path.setAttribute('stroke-linejoin','round');svg.append(path);return svg;
+  }
   function drawBattle() {
     battle.clearLayers();
     if (!battleEvent) return;
@@ -59,13 +66,22 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
     L.rectangle(g.bounds,{...opts,color:'#9c783e',dashArray:'6 5',weight:2,fillOpacity:opacity*.12}).addTo(battle);
     if(battleName(battleEvent)==='下蔡—八公山战场'){L.imageOverlay(new URL('../../assets/map/huai-battle.svg',import.meta.url).href,g.bounds,{pane:'battle-overlay',opacity:opacity*.9,interactive:false}).addTo(battle);}
     if(g.river && battleName(battleEvent)!=='下蔡—八公山战场') L.polyline(g.river,{...opts,color:'#367f9f',weight:15}).addTo(battle);
-    for(const route of g.routes) { L.polyline(route,{...opts,color:'#a35a26',weight:4,dashArray:'8 5'}).addTo(battle); if(route.length>1){const end=route.at(-1),start=route.at(-2);const angle=Math.atan2(-(end[0]-start[0]),(end[1]-start[1])*Math.cos(end[0]*Math.PI/180))*180/Math.PI;const arrow=element('span','battle-arrow','➤');arrow.style.transform=`rotate(${angle}deg)`;L.marker(end,{...opts,keyboard:false,icon:L.divIcon({className:'battle-arrow-icon',html:arrow,iconSize:[20,20],iconAnchor:[10,10]})}).addTo(battle);}}
+    for(const [i,route] of (byId('battle-routes').checked?g.routes:[]).entries()) { const color=battleColor(g.routeSides[i]); L.polyline(route,{...opts,color,weight:4,dashArray:'8 5'}).addTo(battle); if(route.length>1){const end=route.at(-1),start=route.at(-2);const angle=Math.atan2(-(end[0]-start[0]),(end[1]-start[1])*Math.cos(end[0]*Math.PI/180))*180/Math.PI;const arrow=element('span','battle-arrow','➤');arrow.style.color=color;arrow.style.transform=`rotate(${angle}deg)`;L.marker(end,{...opts,keyboard:false,icon:L.divIcon({className:'battle-arrow-icon',html:arrow,iconSize:[20,20],iconAnchor:[10,10]})}).addTo(battle);}}
+    for(const unit of g.units) {
+      const marker=element('div','battle-unit');
+      marker.style.color=battleColor(unit.side); marker.style.opacity=opacity;
+      marker.append(battleSymbol(unit.kind));
+      if(byId('battle-names').checked) marker.append(element('span','battle-unit-name',unit.label));
+      L.marker(unit.point,{...opts,keyboard:false,zIndexOffset:100,icon:L.divIcon({className:'battle-unit-icon',html:marker,iconSize:[30,30],iconAnchor:[15,15]})}).addTo(battle);
+    }
     for(const node of g.nodes) {
       L.circleMarker(node.point,{...opts,radius:5,color:'#fff',fillColor:'#a35a26',fillOpacity:opacity}).addTo(battle);
       L.marker(node.point,{...opts,keyboard:false,icon:L.divIcon({className:'battle-label',html:element('span','',node.label),iconSize:[0,0],iconAnchor:[-9,8]})}).addTo(battle);
     }
   }
   byId('battle-opacity').oninput=drawBattle;
+  byId('battle-names').onchange=drawBattle;
+  byId('battle-routes').onchange=drawBattle;
   closeButton.onclick=restoreBattle;
   function step(i){if(!series[i])return; battleEvent=series[i]; byId('battle-title').textContent=battleName(battleEvent); byId('battle-note').textContent=battleEvent.schematic.note; byId('battle-stage').textContent=`第${battleEvent.chapter??'—'}章 · ${battleEvent.title}`; byId('battle-progress').textContent=`${i+1} / ${series.length}`; byId('battle-select').value=String(i); byId('battle-prev').disabled=i===0; byId('battle-next').disabled=i===series.length-1; byId('battle-summary').textContent=battleEvent.summary??''; for(const button of byId('battle-list').querySelectorAll('button'))button.setAttribute('aria-current',String(Number(button.dataset.index)===i)); drawBattle();}
   byId('battle-prev').onclick=()=>step(series.indexOf(battleEvent)-1);

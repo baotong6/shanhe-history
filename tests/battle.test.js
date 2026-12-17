@@ -24,3 +24,10 @@ test('only Huai scenes remain, all six phases ordered and events preserved',()=>
  assert.equal(groups.length,6);assert.equal(groups.flatMap(g=>g.items).length,15);
  assert.equal(battleGroups([]).length,0);
 });
+test('all Huai scenes have typed military symbols and route sides',()=>{
+ const p=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
+ for(const e of p.events.filter(e=>e.schematic)){
+  const g=sharedGeometry(e);assert.ok(g.units.length>0);assert.equal(g.routeSides.length,g.routes.length);
+  for(const u of g.units){assert.ok(u.point.every(Number.isFinite));assert.ok(['song','jin','neutral'].includes(u.side));assert.ok(['ship','fire','person','troops','camp','bridge'].includes(u.kind));assert.ok(u.label);}
+ }
+});

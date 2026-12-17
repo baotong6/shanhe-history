@@ -297,7 +297,7 @@ export function renderDetail(selection, catalog, shown, choose, choosePlace, sho
   }
   if (kind === 'ancient') {
     const battleEvent=battleForPlace(shown,data.id);
-    if(battleEvent && showBattle){const block=section('局部战场');const open=element('button','filter',`进入${battleName(battleEvent)} · ${battleSeries(shown,battleEvent).length} 个节点`);open.type='button';open.onclick=()=>showBattle(battleEvent);block.append(open);content.append(block);}
+    if(battleEvent && showBattle){const block=section('局部战场');block.classList.add('battle-entry');const open=element('button','filter battle-entry-button',`进入${battleName(battleEvent)} · ${battleSeries(shown,battleEvent).length} 个节点`);open.type='button';open.onclick=()=>showBattle(battleEvent);block.append(open);content.append(block);}
     if (data.gazetteer) content.append(element('p','',data.gazetteer.kind));
     if (data.gazetteer?.anchor) content.append(element('p','',`${data.gazetteer.anchor.label}，古代地理实体确址待考。`));
     if (data.geographyStatus) content.append(element('p','',data.geographyStatus));
