@@ -180,7 +180,13 @@ function renderEvent(content, event, related, choose, catalog, showBattle) {
   if (isLiterary(event)) content.append(element('p','','本条属于小说叙述，年代为阅读索引。'));
   if (event.schematic) {
     const d = event.schematic, block = section(d.title);
-    const open=element('button','filter','进入共享战场 · 阅读剧情演变'); open.type='button'; open.onclick=()=>showBattle?.(event);
+    block.classList.add('battle-entry');
+    const open=element('button','filter battle-entry-button');
+    open.type='button';
+    open.setAttribute('aria-label','进入共享战场 · 阅读剧情演变');
+    open.append(element('strong','battle-entry-label','进入共享战场'),
+      element('span','battle-entry-hint','阅读剧情演变'));
+    open.onclick=()=>showBattle?.(event);
     block.append(element('p','profile-muted',d.note)); if(showBattle && event.place.anchor) block.append(open);content.append(block);
   }
   const personLinks = element('div','detail-people');

@@ -482,8 +482,18 @@ body {
 #battle-filter-label[hidden] {display:none;}
 @media(max-width:760px){#battle-panel {top:8px;left:8px;max-height:43%;width:calc(100% - 80px);}#battle-list {max-height:120px;}#battle-panel p {font-size:11px;}}
 
-.battle-entry h2,.battle-entry h3,.battle-entry h4 {color:#ffe0a0;font-size:17px;font-weight:750;}
-.battle-entry .battle-entry-button {display:block;width:100%;padding:11px 9px;font-size:15px;font-weight:700;color:#fff0bd;background:#365747;border:1px solid #d5bd79;white-space:normal;line-height:1.45;}
+#detail .battle-entry h3 {color:#ffe0a0;font-size:16px;font-weight:750;}
+.battle-entry .battle-entry-button {
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+  width:100%;min-height:56px;padding:12px 10px;margin:6px 0 10px;
+  font-size:17px;font-weight:750;color:#20291f;background:#e5c785;border:1px solid #f4dda9;
+  border-radius:7px;white-space:normal;line-height:1.4;text-align:center;
+}
+.battle-entry .battle-entry-button:hover {background:#f1d89c;border-color:#fff0c8;}
+.battle-entry .battle-entry-button:focus-visible {outline:2px solid #fff4d7;outline-offset:3px;}
+.battle-entry-label {font-size:19px;font-weight:750;}
+.battle-entry-hint {font-size:15px;font-weight:650;}
+
 .battle-tag {font-size:13px!important;color:#ffe0a0!important;}
 .battle-unit {position:relative;width:30px;height:30px;pointer-events:none;}
 .battle-unit svg {width:30px;height:30px;filter:drop-shadow(0 1px 2px #443b30aa);}

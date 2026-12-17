@@ -49,7 +49,7 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
   let battleEvent = null, series = [], previousView = null, onReturn = null;
   const closeButton=byId("battle-close");
   function restoreBattle(){const callback=onReturn;clearBattle();callback?.();}
-  function clearBattle() { onReturn=null; battle.clearLayers(); battleEvent = null; if(battlePanel) battlePanel.hidden = true; if(previousView){const v=previousView;previousView=null;map.setView(v.center,v.zoom,{animate:false});} }
+  function clearBattle() { onReturn=null; battle.clearLayers(); battleEvent = null; series = []; if(battlePanel) battlePanel.hidden = true; if(previousView){const v=previousView;previousView=null;map.setView(v.center,v.zoom,{animate:false});} }
   function battleColor(side){return ({song:'#285e89',jin:'#a23f30',neutral:'#a36b28'})[side]??'#a36b28';}
   function battleSymbol(kind){
     const ns='http://www.w3.org/2000/svg', svg=document.createElementNS(ns,'svg');
@@ -80,15 +80,32 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
       L.marker(node.point,{...opts,keyboard:false,icon:L.divIcon({className:'battle-label',html:element('span','',node.label),iconSize:[0,0],iconAnchor:[-9,8]})}).addTo(battle);
     }
   }
+  // Shared by initial entry, the chapter list, and previous/next navigation.
+  // Keep this outside the panel-binding block (ES modules are strict mode).
+  function showBattleStage(i) {
+    if (!series[i]) return;
+    battleEvent = series[i];
+    byId('battle-title').textContent = battleName(battleEvent);
+    byId('battle-note').textContent = battleEvent.schematic.note;
+    byId('battle-stage').textContent = `第${battleEvent.chapter ?? '—'}章 · ${battleEvent.title}`;
+    byId('battle-progress').textContent = `${i+1} / ${series.length}`;
+    byId('battle-select').value = String(i);
+    byId('battle-prev').disabled = i === 0;
+    byId('battle-next').disabled = i === series.length-1;
+    byId('battle-summary').textContent = battleEvent.summary ?? '';
+    for (const button of byId('battle-list').querySelectorAll('button')) {
+      button.setAttribute('aria-current', String(Number(button.dataset.index) === i));
+    }
+    drawBattle();
+  }
   if (battlePanel) {
   byId('battle-opacity').oninput=drawBattle;
   byId('battle-names').onchange=drawBattle;
   byId('battle-routes').onchange=drawBattle;
   closeButton.onclick=restoreBattle;
-  function step(i){if(!series[i])return; battleEvent=series[i]; byId('battle-title').textContent=battleName(battleEvent); byId('battle-note').textContent=battleEvent.schematic.note; byId('battle-stage').textContent=`第${battleEvent.chapter??'—'}章 · ${battleEvent.title}`; byId('battle-progress').textContent=`${i+1} / ${series.length}`; byId('battle-select').value=String(i); byId('battle-prev').disabled=i===0; byId('battle-next').disabled=i===series.length-1; byId('battle-summary').textContent=battleEvent.summary??''; for(const button of byId('battle-list').querySelectorAll('button'))button.setAttribute('aria-current',String(Number(button.dataset.index)===i)); drawBattle();}
-  byId('battle-prev').onclick=()=>step(series.indexOf(battleEvent)-1);
-  byId('battle-next').onclick=()=>step(series.indexOf(battleEvent)+1);
-  byId('battle-select').onchange=()=>step(Number(byId('battle-select').value));
+  byId('battle-prev').onclick=()=>showBattleStage(series.indexOf(battleEvent)-1);
+  byId('battle-next').onclick=()=>showBattleStage(series.indexOf(battleEvent)+1);
+  byId('battle-select').onchange=()=>showBattleStage(Number(byId('battle-select').value));
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&battleEvent)restoreBattle();});
   byId('battle-refocus').onclick=()=>{if(battleEvent) map.fitBounds(sharedGeometry(battleEvent).bounds,{padding:[45,45],maxZoom:15});};
   }
@@ -349,17 +366,21 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
   return {
     clearBattle,
     showBattle(event, events, callback) {
-      const g=sharedGeometry(event); if(!g) return;
+      if(!battlePanel || !sharedGeometry(event)) return;
       if(!previousView)previousView={center:map.getCenter(),zoom:map.getZoom()};
       onReturn=callback;
       series=battleSeries(events,event); if(!series.length)series=[event];
       const groups=battleGroups(series);
       const list=byId('battle-list');list.replaceChildren();
       byId('battle-select').replaceChildren(...groups.map(group=>{const opt=document.createElement('optgroup');opt.label=group.name;for(const {event,index} of group.items)opt.append(new Option(`第${event.chapter}章 · ${event.title}`,String(index)));return opt;}));
-      for(const group of groups){list.append(element('h4','',group.name));for(const {event,index} of group.items){const button=element('button','battle-scene',`第${event.chapter}章 · ${event.title}`);button.type='button';button.dataset.index=index;button.onclick=()=>step(index);list.append(button);}}
+      for(const group of groups){list.append(element('h4','',group.name));for(const {event,index} of group.items){const button=element('button','battle-scene',`第${event.chapter}章 · ${event.title}`);button.type='button';button.dataset.index=index;button.onclick=()=>showBattleStage(index);list.append(button);}}
+      battlePanel.hidden=false;
+      // The detail and explore panels have just closed. Measure the new map
+      // dimensions before drawing and fitting the first selected scene.
+      map.invalidateSize({pan:false,animate:false});
       byId('battle-scenes').open=map.getSize().x>=760;
-      battlePanel.hidden=false; step(Math.max(0,series.findIndex(e=>e.id===event.id)));
-      map.fitBounds(g.bounds,{padding:[45,45],maxZoom:15});
+      showBattleStage(Math.max(0,series.findIndex(e=>e.id===event.id)));
+      map.fitBounds(sharedGeometry(battleEvent).bounds,{padding:[45,45],maxZoom:15,animate:false});
     },
     setHistoricalPlaces(places,independent=false) {
       historicalPlaces=places;
