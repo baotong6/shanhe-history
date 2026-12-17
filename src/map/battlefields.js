@@ -82,7 +82,7 @@ export const battlefields = {
         39.3,
         94.3
       ],
-      "label": "当金山口"
+      "label": "当金山口 · 梁嘉颖议分路"
     },
     {
       "point": [
@@ -132,7 +132,8 @@ export const battlefields = {
         106.27
       ],
       "label": "兴庆府"
-    }
+    },
+    {"point": [40.1, 89.8], "label": "大屯城（梁嘉颖计划目的地）"}
   ],
   "geoRoutes": [
     {
@@ -278,7 +279,7 @@ export const battlefields = {
       ]
     },
     {
-      "label": "辎重队计划路线",
+      "label": "梁嘉颖 · 辎重队计划路线",
       "color": "#ad842b",
       "dash": true,
       "points": [

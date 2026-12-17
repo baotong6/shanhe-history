@@ -50,10 +50,12 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
   map.createPane('battle-points').style.zIndex = 560;
   const battle = L.layerGroup().addTo(map);
   const battlePanel = byId('battle-panel');
+  let missionLegend = null;
+  function clearMissionLegend(){if(missionLegend){missionLegend.remove();missionLegend=null;}}
   let battleEvent = null, series = [], previousView = null, onReturn = null;
   const closeButton=byId("battle-close");
   function restoreBattle(){const callback=onReturn;clearBattle();callback?.();}
-  function clearBattle() { onReturn=null; battle.clearLayers(); battleEvent = null; series = []; if(battlePanel) battlePanel.hidden = true; if(previousView){const v=previousView;previousView=null;map.setView(v.center,v.zoom,{animate:false});drawMarkers();drawLabels();} }
+  function clearBattle() { clearMissionLegend(); onReturn=null; battle.clearLayers(); battleEvent = null; series = []; if(battlePanel) battlePanel.hidden = true; if(previousView){const v=previousView;previousView=null;map.setView(v.center,v.zoom,{animate:false});drawMarkers();drawLabels();} }
   function battleColor(side){return ({song:'#285e89',jin:'#a23f30',qi:'#895069',neutral:'#a36b28'})[side]??'#a36b28';}
   function battleSymbol(kind){
     const ns='http://www.w3.org/2000/svg', svg=document.createElementNS(ns,'svg');
@@ -91,17 +93,30 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
     const g = sharedGeometry(battleEvent);
     const opacity = Number(byId('battle-opacity').value)/100;
     const opts = {pane:'battle-overlay',interactive:false,opacity};
+    if(!g.geographic)clearMissionLegend();
     if(g.geographic){
       if(byId('battle-routes').checked) for(const route of g.geoRoutes){
-        L.polyline(route.points,{...opts,color:'#fff7df',weight:12,opacity:opacity*.85,lineJoin:'round'}).addTo(battle);
-        L.polyline(route.points,{...opts,color:route.color,weight:8,dashArray:route.dash?'12 9':null,lineJoin:'round'}).addTo(battle);
         for(let i=1;i<route.points.length;i++){
-          const a=route.points[i-1],b=route.points[i];
-          if(Math.hypot(b[0]-a[0],b[1]-a[1])<1.3 && i!==route.points.length-1)continue;
-          const angle=Math.atan2(-(b[0]-a[0]),(b[1]-a[1])*Math.cos(b[0]*Math.PI/180))*180/Math.PI;
-          const arrow=element('span','battle-arrow','➤');arrow.style.cssText=`display:block;color:${route.color};font-size:30px;line-height:32px;text-shadow:0 0 3px white;transform:rotate(${angle}deg)`;
-          L.marker([(a[0]+b[0])/2,(a[1]+b[1])/2],{...opts,keyboard:false,icon:L.divIcon({className:'battle-arrow-icon',html:arrow,iconSize:[32,32],iconAnchor:[16,16]})}).addTo(battle);
+          const a=map.latLngToLayerPoint(route.points[i-1]), b=map.latLngToLayerPoint(route.points[i]);
+          const dx=b.x-a.x,dy=b.y-a.y,len=Math.hypot(dx,dy); if(len<1)continue;
+          const nx=-dy/len,ny=dx/len, bend=Math.min(18,len*.12);
+          const width=Math.min(route.dash?3:6,len*.14), head=Math.min(13,len*.32);
+          const point=(t,w=0)=>L.point(a.x+dx*t+nx*(4*bend*t*(1-t)+w),a.y+dy*t+ny*(4*bend*t*(1-t)+w));
+          const geo=p=>map.layerPointToLatLng(p);
+          const center=Array.from({length:17},(_,j)=>geo(point(j/16)));
+          if(route.dash){
+            L.polyline(center,{...opts,color:route.color,weight:2.5,dashArray:'6 5',opacity:opacity*.85}).addTo(battle);
+          }else{
+            const t=1-head/len, left=[],right=[];
+            for(let j=0;j<=16;j++){const u=t*j/16,w=width*(1-.65*j/16);left.push(geo(point(u,w)));right.push(geo(point(u,-w)));}
+            L.polygon([...left,geo(point(t,width*1.35)),geo(b),geo(point(t,-width*1.35)),...right.reverse()],{...opts,color:route.color,weight:.7,fillColor:route.color,fillOpacity:opacity*.38,opacity:opacity*.8}).addTo(battle);
+          }
+          if(route.dash){const t=1-head/len;L.polyline([geo(point(t,width*1.6)),geo(b),geo(point(t,-width*1.6))],{...opts,color:route.color,weight:2}).addTo(battle);}
         }
+      }
+      if(!missionLegend){
+        missionLegend=L.control({position:'bottomright'});
+        missionLegend.onAdd=()=>{const panel=element('div','','');panel.style.cssText='background:#fffaf0ed;padding:9px 12px;border:1px solid #b9a98b;border-radius:5px;color:#382d20;font-size:12px;line-height:1.6';panel.append(element('strong','','出使路线图例'));for(const route of g.geoRoutes){const line=element('div','','');const sw=element('span','','');sw.style.cssText=`display:inline-block;width:25px;margin-right:7px;vertical-align:middle;border-top:3px ${route.dash?'dashed':'solid'} ${route.color}`;line.append(sw,document.createTextNode(route.label));panel.append(line);}L.DomEvent.disableClickPropagation(panel);return panel;};missionLegend.addTo(map);
       }
       for(const node of g.nodes){
         const label=element('span','','● '+node.label);label.style.cssText='white-space:nowrap;font-weight:700;color:#382d20;text-shadow:1px 1px 2px white,-1px -1px 2px white;background:#fff9e6d9;padding:2px 4px;border-radius:3px';
@@ -473,6 +488,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
   }
 
   map.on('moveend', updateView);
+  map.on('zoomend',()=>{if(battleEvent && sharedGeometry(battleEvent)?.geographic)drawBattle();});
   map.on('click', ({latlng, containerPoint}) => {
     const nearby = [...activeGroup.values()].map(group => {
       const {lat, lon} = group.place.anchor;
