@@ -15,13 +15,13 @@ test('shared Huai region keeps a fixed frame across places and sorts stages',()=
 
 import {battleGroups} from '../src/map/battle.js';
 import {readFileSync} from 'node:fs';
-test('only Huai scenes remain, all six phases ordered and events preserved',()=>{
+test('only Huai scenes remain, all eight phases ordered and events preserved',()=>{
  const p=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
  const scenes=p.events.filter(e=>e.schematic);
- assert.equal(p.events.length,130);assert.equal(scenes.length,15);
+ assert.equal(p.events.length,145);assert.equal(scenes.length,25);
  assert.ok(scenes.every(e=>['shaosong-xiacai','shaosong-bagong'].includes(e.placeId)));
  const groups=battleGroups(battleSeries(scenes,scenes[0]));
- assert.equal(groups.length,6);assert.equal(groups.flatMap(g=>g.items).length,15);
+ assert.equal(groups.length,8);assert.equal(groups.flatMap(g=>g.items).length,25);
  assert.equal(battleGroups([]).length,0);
 });
 test('all Huai scenes have typed military symbols and route sides',()=>{

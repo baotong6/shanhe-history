@@ -27,7 +27,7 @@ export function sharedGeometry(event) {
 
 export const huaiPhases = [
   [27,30,'宋军溃退与下蔡兵乱'],[31,35,'整军与淮河对峙'],[36,38,'除夕雪渡'],
-  [39,47,'金军劝降与渡河准备'],[48,50,'淮河浮桥水战'],[54,56,'水寨夜战']
+  [39,47,'金军劝降与渡河准备'],[48,50,'淮河浮桥水战'],[54,56,'水寨夜战'],[71,75,'下蔡出城劫寨'],[76,80,'东寨决战']
 ];
 export function battlePhase(event) {
   return battleKey(event)==='huai' ? huaiPhases.find(p=>event.chapter>=p[0]&&event.chapter<=p[1])?.[2] ?? '其他事件' : '局部事件';
