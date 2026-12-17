@@ -23,7 +23,7 @@ function setup(width) {
   }
   const ids=new Map();
   const byId=id=>{if(!ids.has(id))ids.set(id,new Node());return ids.get(id);};
-  Object.assign(byId('battle-panel'),{hidden:true,offsetLeft:8,offsetTop:8,offsetWidth:width>760?210:162,offsetHeight:180});byId('detail').hidden=true;byId('battle-opacity').value='85';byId('battle-names').checked=true;byId('battle-routes').checked=true;
+  Object.assign(byId('battle-panel'),{hidden:true,offsetLeft:8,offsetTop:8,offsetWidth:width>760?270:235,offsetHeight:180});byId('detail').hidden=true;byId('battle-opacity').value='85';byId('battle-names').checked=true;byId('battle-routes').checked=true;
   const layers=[],fits=[],actions=[];
   const panes=new Map();
   const map={
@@ -58,7 +58,7 @@ for(const width of [1366,390])test(`shared battle renders immediately at viewpor
   const env=setup(width);
   try{
     const reader=mountMap({modern:[],people:catalog.people});
-    for(const placeId of ['shaosong-xiacai','shaosong-liangshan','shaosong-cai-ruyang','shaosong-jin-hq','shaosong-wuyang','shaosong-mang-north-ferry','shaosong-shanzhou','shaosong-jiangning-shibu']){
+    for(const placeId of ['shaosong-xiacai','shaosong-liangshan','shaosong-cai-ruyang','shaosong-jin-hq','shaosong-wuyang','shaosong-mang-north-ferry','shaosong-shanzhou','shaosong-jiangning-shibu','shaosong-wushan-camp']){
       const first=events.find(e=>e.placeId===placeId&&e.schematic);
       const scenes=battleSeries(events,first);
       for(const index of [0,Math.min(3,scenes.length-2)]){

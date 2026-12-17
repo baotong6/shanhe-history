@@ -53,7 +53,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
   const closeButton=byId("battle-close");
   function restoreBattle(){const callback=onReturn;clearBattle();callback?.();}
   function clearBattle() { onReturn=null; battle.clearLayers(); battleEvent = null; series = []; if(battlePanel) battlePanel.hidden = true; if(previousView){const v=previousView;previousView=null;map.setView(v.center,v.zoom,{animate:false});drawMarkers();drawLabels();} }
-  function battleColor(side){return ({song:'#285e89',jin:'#a23f30',neutral:'#a36b28'})[side]??'#a36b28';}
+  function battleColor(side){return ({song:'#285e89',jin:'#a23f30',qi:'#895069',neutral:'#a36b28'})[side]??'#a36b28';}
   function battleSymbol(kind){
     const ns='http://www.w3.org/2000/svg', svg=document.createElementNS(ns,'svg');
     svg.setAttribute('viewBox','0 0 32 32');svg.setAttribute('aria-hidden','true');

@@ -389,5 +389,99 @@ export const battlefields = {
       ]
     ],
     "background": "jiangning-battle.svg"
+  },
+  "dongping": {
+    "name": "东平—吾山—北新桥战场",
+    "places": [
+      "shaosong-yanggu",
+      "shaosong-yanggu-outside",
+      "shaosong-yanggu-warehouse",
+      "shaosong-liaocheng",
+      "shaosong-jingdezhen",
+      "shaosong-guanshanzhen",
+      "shaosong-wushan",
+      "shaosong-wushan-south",
+      "shaosong-wushan-beixin-bridge",
+      "shaosong-wushan-camp",
+      "shaosong-wushan-market",
+      "shaosong-pingyin",
+      "shaosong-pingyin-north",
+      "shaosong-pingyin-rescue",
+      "shaosong-pingyin-stable",
+      "shaosong-pingyin-huajiakou",
+      "shaosong-pingyin-fujiaan"
+    ],
+    "anchor": {
+      "lat": 36.2,
+      "lon": 116.2
+    },
+    "widthKm": 128,
+    "origin": [
+      170,
+      95
+    ],
+    "nodes": [
+      [
+        118,
+        21,
+        "聊城"
+      ],
+      [
+        72,
+        122,
+        "阳谷"
+      ],
+      [
+        100,
+        113,
+        "景德镇"
+      ],
+      [
+        125,
+        106,
+        "关山镇"
+      ],
+      [
+        146,
+        92,
+        "吾山"
+      ],
+      [
+        150,
+        102,
+        "吾山南麓"
+      ],
+      [
+        172,
+        111,
+        "北新桥"
+      ],
+      [
+        166,
+        107,
+        "班直营寨"
+      ],
+      [
+        158,
+        103,
+        "桥外集落"
+      ],
+      [
+        232,
+        68,
+        "平阴城"
+      ],
+      [
+        205,
+        84,
+        "滑家口"
+      ],
+      [
+        280,
+        38,
+        "傅家岸"
+      ]
+    ],
+    "background": "dongping-battle.svg"
   }
 };

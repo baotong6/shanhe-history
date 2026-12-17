@@ -232,7 +232,7 @@ test('绍宋地点双层结构保持独立锚点，主地点搜索列出完整�
   assert.notDeepEqual(place.anchor,parent.anchor);
  }
  assert.ok(p.places.filter(place=>place.parentPlaceId).length>=76);
- for(const [query,id,num] of [['南阳','nanyang',45],['襄阳','xiangyang',7],['平阴','pingyin',3],['长社','yingchang',21],['朱家曲镇','zhujiqu',3]]){
+ for(const [query,id,num] of [['南阳','nanyang',45],['襄阳','xiangyang',7],['平阴','pingyin',5],['吾山','wushan',4],['长社','yingchang',21],['朱家曲镇','zhujiqu',3]]){
   const found=searchCatalog(c,query,true);
   assert.equal(found[0].data.id,'shaosong-'+id);
   assert.equal(found[0].title,query);
