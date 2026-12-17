@@ -541,5 +541,70 @@ export const battlefields = {
     ]
   ],
   "background": "xiaowusao-battle.svg"
+},
+  "diaoyin": {
+  "name": "雕阴山—保安军战场",
+  "anchor": {
+    "lat": 36.3,
+    "lon": 108.65
+  },
+  "places": [
+    "shaosong-yanfu-front",
+    "shaosong-diaoyin-camp",
+    "shaosong-diaoyin-pass",
+    "shaosong-fuzhou-luojiao",
+    "shaosong-baoanjun",
+    "shaosong-kaolao",
+    "shaosong-qingzhou-shaan",
+    "shaosong-fangzhou"
+  ],
+  "widthKm": 240,
+  "origin": [
+    170,
+    95
+  ],
+  "nodes": [
+    [
+      245,
+      25,
+      "延安府"
+    ],
+    [
+      222,
+      70,
+      "雕阴山大营"
+    ],
+    [
+      235,
+      99,
+      "鄜州"
+    ],
+    [
+      150,
+      27,
+      "保安军·栲栳寨"
+    ],
+    [
+      52,
+      106,
+      "庆州"
+    ],
+    [
+      220,
+      165,
+      "坊州"
+    ],
+    [
+      300,
+      104,
+      "丹州方向"
+    ],
+    [
+      100,
+      65,
+      "庆州北部坞堡"
+    ]
+  ],
+  "background": "diaoyin-battle.svg"
 }
 };

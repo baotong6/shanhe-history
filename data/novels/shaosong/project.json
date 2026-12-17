@@ -50819,7 +50819,59 @@
       ],
       "polityIds": [
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "diaoyin",
+        "title": "雕阴山—保安军战场",
+        "phase": "延安金军南下",
+        "widthKm": 240,
+        "origin": [
+          170,
+          95
+        ],
+        "units": [
+          {
+            "x": 235,
+            "y": 42,
+            "label": "完颜活女",
+            "side": "jin",
+            "kind": "commander"
+          },
+          {
+            "x": 213,
+            "y": 82,
+            "label": "吴璘·御营后军",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 143,
+            "y": 39,
+            "label": "郭浩·三千精锐",
+            "side": "song",
+            "kind": "commander"
+          }
+        ],
+        "routes": [
+          [
+            [
+              245,
+              25
+            ],
+            [
+              235,
+              42
+            ],
+            [
+              225,
+              65
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1250",
@@ -50850,7 +50902,59 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "diaoyin",
+        "title": "雕阴山—保安军战场",
+        "phase": "雕阴山口两日激战",
+        "widthKm": 240,
+        "origin": [
+          170,
+          95
+        ],
+        "units": [
+          {
+            "x": 228,
+            "y": 58,
+            "label": "完颜活女",
+            "side": "jin",
+            "kind": "commander"
+          },
+          {
+            "x": 213,
+            "y": 82,
+            "label": "吴璘·御营后军",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 143,
+            "y": 39,
+            "label": "郭浩·三千精锐",
+            "side": "song",
+            "kind": "commander"
+          }
+        ],
+        "routes": [
+          [
+            [
+              235,
+              42
+            ],
+            [
+              228,
+              58
+            ],
+            [
+              222,
+              70
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1251",
@@ -50881,7 +50985,84 @@
       ],
       "polityIds": [
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "diaoyin",
+        "title": "雕阴山—保安军战场",
+        "phase": "金军偏师逆北洛水突袭",
+        "widthKm": 240,
+        "origin": [
+          170,
+          95
+        ],
+        "units": [
+          {
+            "x": 235,
+            "y": 42,
+            "label": "完颜活女",
+            "side": "jin",
+            "kind": "commander"
+          },
+          {
+            "x": 213,
+            "y": 82,
+            "label": "吴璘·御营后军",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 143,
+            "y": 39,
+            "label": "郭浩·三千精锐",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 178,
+            "y": 45,
+            "label": "金军偏师",
+            "side": "jin",
+            "kind": "troops"
+          },
+          {
+            "x": 108,
+            "y": 55,
+            "label": "金军攻寨",
+            "side": "jin",
+            "kind": "troops"
+          }
+        ],
+        "routes": [
+          [
+            [
+              225,
+              65
+            ],
+            [
+              195,
+              48
+            ],
+            [
+              150,
+              27
+            ]
+          ],
+          [
+            [
+              150,
+              27
+            ],
+            [
+              108,
+              55
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin",
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1252",
@@ -50912,7 +51093,56 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "diaoyin",
+        "title": "雕阴山—保安军战场",
+        "phase": "坊州获报，吴玠请示",
+        "widthKm": 240,
+        "origin": [
+          170,
+          95
+        ],
+        "units": [
+          {
+            "x": 235,
+            "y": 42,
+            "label": "完颜活女",
+            "side": "jin",
+            "kind": "commander"
+          },
+          {
+            "x": 213,
+            "y": 82,
+            "label": "吴璘·御营后军",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 143,
+            "y": 39,
+            "label": "郭浩·三千精锐",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 178,
+            "y": 45,
+            "label": "金军偏师",
+            "side": "jin",
+            "kind": "troops"
+          },
+          {
+            "x": 208,
+            "y": 151,
+            "label": "吴玠·御营后军",
+            "side": "song",
+            "kind": "commander"
+          }
+        ],
+        "routes": [],
+        "routeSides": []
+      }
     },
     {
       "id": "shaosong-event-1253",
@@ -51036,7 +51266,88 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "diaoyin",
+        "title": "雕阴山—保安军战场",
+        "phase": "吴玠进庆州争夺坞堡",
+        "widthKm": 240,
+        "origin": [
+          170,
+          95
+        ],
+        "units": [
+          {
+            "x": 235,
+            "y": 42,
+            "label": "完颜活女",
+            "side": "jin",
+            "kind": "commander"
+          },
+          {
+            "x": 213,
+            "y": 82,
+            "label": "吴璘·御营后军",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 143,
+            "y": 39,
+            "label": "郭浩·三千精锐",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 110,
+            "y": 55,
+            "label": "金军偏师",
+            "side": "jin",
+            "kind": "troops"
+          },
+          {
+            "x": 68,
+            "y": 95,
+            "label": "吴玠·一万精锐",
+            "side": "song",
+            "kind": "commander"
+          }
+        ],
+        "routes": [
+          [
+            [
+              220,
+              165
+            ],
+            [
+              235,
+              99
+            ],
+            [
+              140,
+              120
+            ],
+            [
+              52,
+              106
+            ]
+          ],
+          [
+            [
+              52,
+              106
+            ],
+            [
+              100,
+              65
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1257",
