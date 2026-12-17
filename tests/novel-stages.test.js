@@ -18,3 +18,8 @@ test('绍宋独立目录与引用完整',()=>{
  assert.ok(isShaosong(new URLSearchParams('event=shaosong-event-001')));
  assert.ok(!isShaosong(new URLSearchParams('event=peach-oath')));
 });
+test('绍宋所有已录事件均有有效地理锚点及说明',()=>{
+ const p=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
+ const places=new Map(p.places.map(x=>[x.id,x]));
+ for(const e of p.events){const x=places.get(e.placeId);assert.ok(x?.anchor,e.title);assert.ok(Number.isFinite(x.anchor.lat)&&Math.abs(x.anchor.lat)<=90);assert.ok(Number.isFinite(x.anchor.lon)&&Math.abs(x.anchor.lon)<=180);assert.ok(x.geographyStatus);assert.notEqual(e.geography.precision,'unknown');}
+});
