@@ -306,7 +306,7 @@ export function mountMap({modern, historicalPlaces = [], scenePlaces = [], onPla
         const content=element('div','battle-place-popup');
         content.append(element('strong','',item.place.ancientName));
         for (const event of item.events) content.append(element('div','',event.title));
-        L.marker(point,{pane:'battle-points',icon:L.divIcon({className:'battle-point-icon',html:element('span','battle-point-dot'),iconSize:[16,16],iconAnchor:[8,8]}),alt:item.place.ancientName}).bindPopup(content,{maxHeight:180}).addTo(markers);
+        L.marker(point,{pane:'battle-points',icon:L.divIcon({className:item.place.parentPlaceId?'battle-point-icon battle-child-point':'battle-point-icon',html:element('span','battle-point-dot'),iconSize:[22,22],iconAnchor:[11,11]}),alt:item.place.ancientName}).bindPopup(content,{maxHeight:180}).addTo(markers);
       }
       activeGroup=byPlace;return;
     }
@@ -336,13 +336,15 @@ export function mountMap({modern, historicalPlaces = [], scenePlaces = [], onPla
       }
       const gazetteer = !anchor.events.length;
       const literary = !gazetteer && anchor.events.every(isLiterary);
+      const child = Boolean(anchor.place.parentPlaceId);
+      const mainPlace = Boolean(anchor.place.groupName) && !child;
       const name = anchor.place.groupName ?? anchor.place.ancientName;
       const title = gazetteer ? `${name}，历史地名` : `${name}，${anchor.events.length} 条记录`;
       const zoom = map.getZoom();
       const label = zoom >= 8 && anchor.events.length > 1 ? `${name} · ${anchor.events.length}` : name;
       const marker = L.marker(point, {
         icon:L.divIcon({
-          className:`marker${gazetteer ? ' gazetteer' : literary ? ' literary' : ''}${anchor.place.localPlace ? ' localPlace-marker' : ''}${anchor.place.parentPlaceId ? ' scene-marker' : ''}${picked ? ' selected' : ''}`,
+          className:`marker${gazetteer ? ' gazetteer' : literary ? ' literary' : ''}${anchor.place.localPlace ? ' localPlace-marker' : ''}${child ? ' scene-marker' : mainPlace ? ' main-place-marker' : ''}${picked ? ' selected' : ''}`,
           html:element('span',`marker-body${battleForPlace(visible,anchor.place.id)?' has-battle':''}`), iconSize:[26,26],
         }),
         title, alt:title, zIndexOffset:picked ? 1000 : 0,
@@ -352,7 +354,7 @@ export function mountMap({modern, historicalPlaces = [], scenePlaces = [], onPla
         overlaps(labelBox, {left:item.x-10,right:item.x+10,top:item.y-10,bottom:item.y+10})));
       const permanent = !!picked || (zoom >= 6 && !coversMarker && !usedLabels.some(box => overlaps(box,labelBox)));
       if (permanent) usedLabels.push(labelBox);
-      marker.bindTooltip(element('span','',label), {permanent, direction:'right', offset:[12,0], className:'history-label'});
+      marker.bindTooltip(element('span','',label), {permanent, direction:'right', offset:[12,0], className:child?'history-label scene-label':'history-label'});
       marker.on('click', () => {
         onPlace(anchor.place, anchor.events);
         if(anchor.place.groupName && map.getZoom()<10) focusPoint(point,10);
