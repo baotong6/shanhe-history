@@ -9,12 +9,12 @@ test('绍宋独立目录与引用完整',()=>{
  const p=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
  assert.equal(historyStages.filter(s=>s.available).length,1);
  assert.equal(novelStages.find(s=>s.id==='shaosong').available,true);
- assert.equal(p.chapters.length,136);
+ assert.equal(p.chapters.length,141);
  const c=createCatalog(novelInput(p)); c.records=c.events;
  addGazetteer(c,{places:[],eventLinks:[]},[],{});
- assert.equal(c.events.length,624);
- assert.equal(new Set(c.events.map(e=>e.id)).size,624);
- for(const e of c.events){assert.ok(e.place&&e.period&&e.references.length);assert.ok(e.people.every(Boolean));assert.ok(e.chapter<=136);assert.equal(e.kind,'literary');}
+ assert.equal(c.events.length,669);
+ assert.equal(new Set(c.events.map(e=>e.id)).size,669);
+ for(const e of c.events){assert.ok(e.place&&e.period&&e.references.length);assert.ok(e.people.every(Boolean));assert.ok(e.chapter<=141);assert.equal(e.kind,'literary');}
  assert.ok(isShaosong(new URLSearchParams('event=shaosong-event-001')));
  assert.ok(!isShaosong(new URLSearchParams('event=peach-oath')));
 });
@@ -27,11 +27,11 @@ test('绍宋所有已录事件均有有效地理锚点及说明',()=>{
 test('绍宋第二卷保持全局章回编号、独立卷次和出处',()=>{
  const p=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
  const c=createCatalog(novelInput(p));
- assert.deepEqual(c.chapters.slice(86).map(x=>[x.number,x.volume,x.volumeChapter]),Array.from({length:50},(_,i)=>[87+i,2,i+1]));
- assert.equal(new Set(c.chapters.map(x=>x.sourceId)).size,136);
- assert.equal(p.coverage.throughChapter,136);assert.equal(p.coverage.throughVolumeChapter,50);
+ assert.deepEqual(c.chapters.slice(86).map(x=>[x.number,x.volume,x.volumeChapter]),Array.from({length:55},(_,i)=>[87+i,2,i+1]));
+ assert.equal(new Set(c.chapters.map(x=>x.sourceId)).size,141);
+ assert.equal(p.coverage.throughChapter,141);assert.equal(p.coverage.throughVolumeChapter,55);
  const records=c.events.filter(e=>e.chapter>86);
- assert.equal(records.length,446);
+ assert.equal(records.length,491);
  for(const row of c.chapters.slice(86)) assert.ok(records.some(e=>e.chapter===row.number&&e.references[0].sourceId===row.sourceId));
  for(const row of records){assert.ok(row.references[0].label.includes('第二卷'));assert.ok(row.place&&row.period);assert.ok(row.polities.every(Boolean));assert.ok(row.participations.every(x=>x.person));}
  assert.equal(c.events.filter(e=>e.chapter<=86).length,178);
@@ -192,7 +192,7 @@ test('绍宋不同地点不得复用完全相同的坐标；明确相对方位�
   assert.equal(event.placeId,'shaosong-'+location);
   assert.match(event.geography.note,/小说空间示意/);
  }
- assert.equal(p.events.length,624);
+ assert.equal(p.events.length,669);
 });
 
 test('第二卷36至40章：平阴、恒沟、双名人物及军报定位',()=>{
@@ -231,8 +231,8 @@ test('绍宋地点双层结构保持独立锚点，主地点搜索列出完整�
   assert.ok(place.sceneName && place.anchor && parent.anchor);
   assert.notDeepEqual(place.anchor,parent.anchor);
  }
- assert.equal(p.places.filter(place=>place.parentPlaceId).length,73);
- for(const [query,id,num] of [['南阳','nanyang',31],['襄阳','xiangyang',7],['平阴','pingyin',3],['长社','yingchang',4],['朱家曲镇','zhujiqu',3]]){
+ assert.equal(p.places.filter(place=>place.parentPlaceId).length,76);
+ for(const [query,id,num] of [['南阳','nanyang',33],['襄阳','xiangyang',7],['平阴','pingyin',3],['长社','yingchang',4],['朱家曲镇','zhujiqu',3]]){
   const found=searchCatalog(c,query,true);
   assert.equal(found[0].data.id,'shaosong-'+id);
   assert.equal(found[0].title,query);
@@ -249,7 +249,7 @@ test('绍宋地点双层结构保持独立锚点，主地点搜索列出完整�
  const child=places.get('shaosong-nanyang-pharmacy');
  assert.ok(matchesPlaceQuery(child,'南阳',places.get(child.parentPlaceId)));
  assert.equal(groupPlaceRows([child],p.places)[0].parent.id,child.parentPlaceId);
- assert.equal(p.events.length,624);
+ assert.equal(p.events.length,669);
 });
 
 test('地区缩放汇总场景，近景与已选子地点保留独立坐标',async()=>{
@@ -294,7 +294,7 @@ test('第二卷41至45章：朱家曲、五河与南阳开战，人物重名和�
 
 test('第二卷46至50章：南阳城防独立地点、军令与战果分离',()=>{
  const p=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
- const c=createCatalog(novelInput(p)),rows=c.events.filter(e=>e.chapter>=132);
+ const c=createCatalog(novelInput(p)),rows=c.events.filter(e=>e.chapter>=132&&e.chapter<=136);
  assert.deepEqual([132,133,134,135,136].map(n=>rows.filter(e=>e.chapter===n).length),[8,9,11,10,16]);
  assert.equal(c.events.filter(e=>e.chapter<=131).length,570);
  const event=title=>rows.find(e=>e.title===title);
@@ -312,4 +312,28 @@ test('第二卷46至50章：南阳城防独立地点、军令与战果分离',()
  assert.match(event('南阳城内配重砲首次齐发').detail,/未叙明命中结果/);
  assert.equal(event('南阳城内配重砲首次齐发').time.precision,'approximate');
  assert.ok(rows.every(e=>e.place.parentPlaceId==='shaosong-nanyang'||e.placeId==='shaosong-nanyang'));
+});
+
+test('第二卷51至55章：南阳相持、东京传闻、异地军报与杜岩出使军令',()=>{
+ const p=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
+ const c=createCatalog(novelInput(p)),rows=c.events.filter(e=>e.chapter>=137);
+ assert.deepEqual([137,138,139,140,141].map(n=>rows.filter(e=>e.chapter===n).length),[6,4,6,22,7]);
+ assert.equal(c.events.filter(e=>e.chapter<=136).length,624);
+ const event=title=>rows.find(e=>e.title===title);
+ const presence=(e,name)=>e.participations.find(p=>p.person.name===name).presence;
+ for(const row of rows){assert.equal(row.citations[0].sourceId,`shaosong-ch-${String(row.chapter).padStart(3,'0')}`);assert.ok(row.participations.every(x=>x.person&&x.context==='literary'));}
+ assert.equal(event('南阳首轮砲击命中金军将台').placeId,'shaosong-nanyang-north-earthwork');
+ assert.equal(event('完颜拔里速在金营提出撤兵').place.parentPlaceId,'shaosong-nanyang');
+ assert.match(event('完颜宗弼采纳韩常相持攻心方案').detail,/拟议举措/);
+ assert.equal(event('襄阳三臣致书请赵玖寻机南行').placeId,'shaosong-xiangyang');
+ assert.equal(presence(event('襄阳三臣致书请赵玖寻机南行'),'赵玖'),'unspecified');
+ assert.match(event('舞阳为蒲察鹘拔鲁部攻破').detail,/生死不明/);
+ assert.equal(event('岳飞突破封锁进入东京').placeId,'shaosong-bian');
+ assert.equal(presence(event('岳飞突破封锁进入东京'),'岳飞'),'attested');
+ assert.match(event('宗泽病情消息在前线相互矛盾').detail,/未确认死亡/);
+ assert.equal(event('东京留守司聚于开封府南的诸军未动').place.parentPlaceId,'shaosong-bian');
+ assert.equal(event('吕颐浩建议杜岩持旨出使东京获准').placeId,'shaosong-nanyang-north-wall');
+ assert.equal(presence(event('吕颐浩建议杜岩持旨出使东京获准'),'杜岩'),'unspecified');
+ assert.match(event('吕颐浩建议杜岩持旨出使东京获准').detail,/不视为杜岩已离开南阳/);
+ assert.ok(!rows.some(e=>e.placeId==='shaosong-bian'&&e.personIds.includes(p.people.find(x=>x.name==='杜岩').id)));
 });
