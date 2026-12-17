@@ -211,6 +211,22 @@
     "chencang-daijiawan-map": {
       "label": "宝鸡戴家湾遗址·现代地名定位",
       "url": "https://www.amap.com/place/B03950PDLT"
+    },
+    "v6-region-mei": {
+      "label": "英语维基百科 · 陕西眉县（现代行政区域参照）",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1376423632"
+    },
+    "v6-region-huaili": {
+      "label": "英语维基百科 · 陕西兴平（现代行政区域参照）",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1377188935"
+    },
+    "v6-region-dayang": {
+      "label": "英语维基百科 · 山西平陆县（现代行政区域参照）",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1377373988"
+    },
+    "v6-region-yicheng": {
+      "label": "英语维基百科 · 湖北宜城（现代行政区域参照）",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1379065616"
     }
   },
   "places": [
@@ -5996,6 +6012,222 @@
       ],
       "region": "魏书相关地区",
       "precision": "regional"
+    },
+    {
+      "id": "sgz-v6-site-mei",
+      "name": "郿",
+      "kind": "历史县",
+      "aliases": [
+        "郿县",
+        "郿縣"
+      ],
+      "history": [
+        "汉右扶风郿。卷六以郿记马腾驻军、董氏宗族及归葬。郿城东坛、郿坞与县域须区分。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v06-p0010",
+          "locator": "騰征西將軍，屯郿"
+        },
+        {
+          "paragraphId": "sgz-v06-p0006-n03",
+          "locator": "於郿城東起壇"
+        },
+        {
+          "paragraphId": "sgz-v06-p0009",
+          "locator": "葬卓於郿"
+        },
+        {
+          "source": "v6-region-mei",
+          "locator": "信息框地理坐标，按百分之一度取整，仅作现代区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "陕西眉县",
+          "lat": 34.27,
+          "lon": 107.75,
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1376423632",
+          "note": "现代行政区域参考点，古址待考。"
+        }
+      ],
+      "anchor": {
+        "lat": 34.27,
+        "lon": 107.75,
+        "label": "陕西眉县一带，非古城或事发地点坐标"
+      },
+      "valid": null,
+      "region": "关中",
+      "precision": "regional"
+    },
+    {
+      "id": "sgz-v6-site-huaili",
+      "name": "槐里",
+      "kind": "历史县",
+      "aliases": [
+        "槐里县",
+        "槐里縣"
+      ],
+      "history": [
+        "汉右扶风槐里。马宇等谋泄后出奔，樊稠继而攻之。前一战的长平观另待考。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v06-p0010",
+          "locator": "出奔槐里"
+        },
+        {
+          "paragraphId": "sgz-v06-p0010",
+          "locator": "又攻槐里"
+        },
+        {
+          "source": "v6-region-huaili",
+          "locator": "信息框地理坐标，按百分之一度取整，仅作现代区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "陕西兴平",
+          "lat": 34.3,
+          "lon": 108.49,
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1377188935",
+          "note": "现代行政区域参考点，古址待考。"
+        }
+      ],
+      "anchor": {
+        "lat": 34.3,
+        "lon": 108.49,
+        "label": "陕西兴平一带，非古城或事发地点坐标"
+      },
+      "valid": null,
+      "region": "关中",
+      "precision": "regional"
+    },
+    {
+      "id": "sgz-v6-site-dayang",
+      "name": "大阳",
+      "kind": "历史县",
+      "aliases": [
+        "大陽",
+        "大阳县",
+        "大陽縣"
+      ],
+      "history": [
+        "汉河东郡大阳。献帝自陕北渡后止于民舍，接着移驻安邑。取河东大阳县域，民舍与登陆点未定。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v06-p0012",
+          "locator": "至大陽，止人家屋中"
+        },
+        {
+          "source": "v6-region-dayang",
+          "locator": "信息框地理坐标，按百分之一度取整，仅作现代区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "山西平陆县",
+          "lat": 34.83,
+          "lon": 111.19,
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1377373988",
+          "note": "现代行政区域参考点，古址待考。"
+        }
+      ],
+      "anchor": {
+        "lat": 34.83,
+        "lon": 111.19,
+        "label": "山西平陆县一带，非古城或事发地点坐标"
+      },
+      "valid": null,
+      "region": "河东",
+      "precision": "regional"
+    },
+    {
+      "id": "sgz-v6-site-yicheng",
+      "name": "宜城（南郡）",
+      "kind": "历史行政地点",
+      "aliases": [
+        "宜城",
+        "宜城侯国",
+        "宜城侯國"
+      ],
+      "history": [
+        "东汉末南郡宜城。刘表初至荆州从此与蒯氏、蔡瑁议事，随后招降据襄阳的部众。原文未给会面地址。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v06-p0030-n02",
+          "locator": "單馬入宜城"
+        },
+        {
+          "source": "v6-region-yicheng",
+          "locator": "信息框地理坐标，按百分之一度取整，仅作现代区域参照"
+        }
+      ],
+      "modern": [
+        {
+          "name": "湖北宜城",
+          "lat": 31.72,
+          "lon": 112.26,
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1379065616",
+          "note": "现代行政区域参考点，古址待考。"
+        }
+      ],
+      "anchor": {
+        "lat": 31.72,
+        "lon": 112.26,
+        "label": "湖北宜城一带，非古城或事发地点坐标"
+      },
+      "valid": null,
+      "region": "荆州南郡",
+      "precision": "regional"
+    },
+    {
+      "id": "sgz-v6-site-wangyuan",
+      "name": "望垣硖",
+      "kind": "峡谷",
+      "aliases": [
+        "望垣硤",
+        "望垣峡"
+      ],
+      "history": [
+        "董卓在望垣硖北被围，本文以陇西出征与扶风回屯交代前后。谷口及水道均无可靠坐标。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v06-p0001",
+          "locator": "於望垣硤北爲羌、胡數萬人所圍"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "valid": null,
+      "region": "陇右",
+      "precision": "unknown"
+    },
+    {
+      "id": "sgz-v6-site-cangyan",
+      "name": "苍岩谷（朝歌鹿场山）",
+      "kind": "山谷",
+      "aliases": [
+        "苍岩谷",
+        "蒼巖谷"
+      ],
+      "history": [
+        "《英雄记》明系朝歌鹿场山，记袁绍入谷讨于毒。未将后世同名山岳作此谷。"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v06-p0018-n05",
+          "locator": "朝歌鹿場山蒼巖谷討于毒"
+        }
+      ],
+      "modern": [],
+      "anchor": null,
+      "valid": null,
+      "region": "河内朝歌",
+      "precision": "unknown"
     }
   ],
   "cases": [
@@ -7891,6 +8123,93 @@
       "placeId": "xu",
       "role": "卷五记崩于许昌",
       "map": true
+    },
+    {
+      "eventId": "sgz-v6-ma-teng-mei",
+      "placeId": "sgz-v6-site-mei",
+      "role": "屯驻",
+      "map": true
+    },
+    {
+      "eventId": "sgz-v6-dong-clan",
+      "placeId": "sgz-v6-site-mei",
+      "role": "宗族遇害地",
+      "map": true
+    },
+    {
+      "eventId": "sgz-v6-dong-burial",
+      "placeId": "sgz-v6-site-mei",
+      "role": "归葬",
+      "map": true
+    },
+    {
+      "eventId": "sgz-v6-guo-si-dies",
+      "placeId": "sgz-v6-site-mei",
+      "role": "遇害地",
+      "map": true
+    },
+    {
+      "eventId": "sgz-v6-dong-bai",
+      "placeId": "sgz-v6-site-mei",
+      "role": "郿城东受封",
+      "map": true
+    },
+    {
+      "eventId": "sgz-v6-meiwu",
+      "placeId": "sgz-v6-site-mei",
+      "role": "坞所在县，确址待考",
+      "map": true
+    },
+    {
+      "eventId": "sgz-v6-huaili",
+      "placeId": "sgz-v6-site-huaili",
+      "role": "攻城",
+      "map": true
+    },
+    {
+      "eventId": "sgz-v6-dayang",
+      "placeId": "sgz-v6-site-dayang",
+      "role": "北渡后到达",
+      "map": true
+    },
+    {
+      "eventId": "sgz-v6-biao-yicheng",
+      "placeId": "sgz-v6-site-yicheng",
+      "role": "到达",
+      "map": true
+    },
+    {
+      "eventId": "sgz-wei-06-1-1",
+      "placeId": "sgz-v6-site-wangyuan",
+      "role": "撤军前被围处"
+    },
+    {
+      "eventId": "sgz-v6-yu-du",
+      "placeId": "sgz-v6-site-cangyan",
+      "role": "围攻谷地",
+      "map": true
+    },
+    {
+      "eventId": "sgz-v6-tao-sheng",
+      "placeId": "wei-site-65a5-4e18",
+      "role": "护送到达",
+      "map": true
+    },
+    {
+      "eventId": "sgz-v6-zhang-ji-dies",
+      "placeId": "sgz-v01-site-rang",
+      "role": "攻城中矢",
+      "map": true
+    },
+    {
+      "eventId": "sgz-v6-fan-chou",
+      "placeId": "sgz-v01-site-chencang",
+      "role": "此前与韩遂交谈地"
+    },
+    {
+      "eventId": "sgz-v6-niu-fu-dies",
+      "placeId": "wei-site-9655-9655",
+      "role": "出逃前驻地"
     }
   ],
   "lexicon": [

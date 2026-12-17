@@ -1,118 +1,6 @@
 {
   "biographies": [
     {
-      "id": "sgz-b06-01",
-      "personId": "p-0032",
-      "name": "董卓",
-      "volume": 6,
-      "sectionId": "sgz-v06-s01",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b06-02",
-      "personId": "p-0043",
-      "name": "李傕",
-      "volume": 6,
-      "sectionId": "sgz-v06-s02",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b06-03",
-      "personId": "p-0044",
-      "name": "郭汜",
-      "volume": 6,
-      "sectionId": "sgz-v06-s02",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b06-04",
-      "personId": "p-0048",
-      "name": "马腾",
-      "volume": 6,
-      "sectionId": "sgz-v06-s03",
-      "status": "待初提"
-    },
-    {
-      "id": "sgz-b06-05",
-      "personId": "p-0049",
-      "name": "韩遂",
-      "volume": 6,
-      "sectionId": "sgz-v06-s03",
-      "status": "待初提"
-    },
-    {
-      "id": "sgz-b06-06",
-      "personId": "p-0030",
-      "name": "袁绍",
-      "volume": 6,
-      "sectionId": "sgz-v06-s04",
-      "status": "待初提"
-    },
-    {
-      "id": "sgz-b06-07",
-      "personId": "p-0039",
-      "name": "沮授",
-      "volume": 6,
-      "sectionId": "sgz-v06-s05",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b06-08",
-      "personId": "sgz-b06-08",
-      "name": "田丰",
-      "volume": 6,
-      "sectionId": "sgz-v06-s05",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b06-09",
-      "personId": "p-0071",
-      "name": "袁谭",
-      "volume": 6,
-      "sectionId": "sgz-v06-s06",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b06-10",
-      "personId": "p-0077",
-      "name": "袁熙",
-      "volume": 6,
-      "sectionId": "sgz-v06-s06",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b06-11",
-      "personId": "p-0072",
-      "name": "袁尚",
-      "volume": 6,
-      "sectionId": "sgz-v06-s06",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b06-12",
-      "personId": "p-0031",
-      "name": "袁术",
-      "volume": 6,
-      "sectionId": "sgz-v06-s07",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b06-13",
-      "personId": "p-0070",
-      "name": "刘表",
-      "volume": 6,
-      "sectionId": "sgz-v06-s08",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b06-14",
-      "personId": "p-0081",
-      "name": "刘琮",
-      "volume": 6,
-      "sectionId": "sgz-v06-s09",
-      "status": "待初提"
-    },
-    {
       "id": "sgz-b07-01",
       "personId": "person-7",
       "name": "吕布",
@@ -10800,6 +10688,946 @@
       "id": "sgz-v5-guo-man-honours",
       "title": "郭满获追封，郭建继爵",
       "locations": []
+    },
+    {
+      "id": "sgz-v6-dong-yulin",
+      "title": "董卓入为羽林郎",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-dong-zhang-huan",
+      "title": "董卓从张奂征并州后拜郎中",
+      "locations": [
+        {
+          "name": "并州",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-dong-posts",
+      "title": "董卓历广武令、蜀郡北部都尉与西域戊己校尉",
+      "locations": [
+        {
+          "name": "广武",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "蜀郡北部",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-dong-yellow",
+      "title": "董卓讨黄巾兵败抵罪",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-junya",
+      "title": "董卓父君雅任颍川纶氏尉",
+      "locations": [
+        {
+          "name": "颍川纶氏",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-dong-congshi",
+      "title": "成就辟董卓为凉州从事",
+      "locations": [
+        {
+          "name": "凉州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-dong-yuan-wei",
+      "title": "段颎荐董卓，袁隗辟为掾",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-dong-refuses",
+      "title": "董卓受征为少府而拒交所部",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-dong-bingzhou",
+      "title": "董卓受任并州牧，再次请求自领部众",
+      "locations": [
+        {
+          "name": "并州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-he-jin-summons",
+      "title": "何进召董卓将兵赴京",
+      "locations": [
+        {
+          "name": "洛阳",
+          "role": "计划到达",
+          "placeId": "luoyang",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-beimang",
+      "title": "董卓在北芒迎少帝回宫",
+      "locations": [
+        {
+          "name": "北芒",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "洛阳",
+          "role": "到达",
+          "placeId": "luoyang",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-ding-yuan",
+      "title": "吕布杀丁原，董卓兼并其部众",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-he-jin-general",
+      "title": "黄巾起后何进拜大将军",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-miao-dies",
+      "title": "吴匡、董旻攻杀何苗",
+      "locations": [
+        {
+          "name": "朱爵阙下",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-bao-xin",
+      "title": "鲍信劝袁绍在董卓初至时发兵，未获采纳",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-dong-xiangguo",
+      "title": "董卓迁相国、封郿侯",
+      "locations": [
+        {
+          "name": "郿",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-yangcheng",
+      "title": "董卓军在阳城劫掠社祭百姓",
+      "locations": [
+        {
+          "name": "阳城",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "洛阳",
+          "role": "到达",
+          "placeId": "luoyang",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-raolong",
+      "title": "董卓杀侍御史扰龙宗",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-zhou-wu",
+      "title": "董卓杀荐举州郡长吏的周毖、伍琼",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-wu-fu",
+      "title": "谢承记伍孚谋刺董卓不成被杀",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-heyang",
+      "title": "董卓军击破王匡河阳津守军",
+      "locations": [
+        {
+          "name": "河阳津北",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "小平津",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-zhang-wen",
+      "title": "董卓以交通袁术之名杀张温",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-coin",
+      "title": "董卓毁五铢钱改铸小钱",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-li-yan",
+      "title": "董卓杀袁绍从事李延",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-huangfu-song",
+      "title": "皇甫嵩拜见太师董卓",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-offices-sold",
+      "title": "《傅子》记灵帝时榜门卖官",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-liu-xiao-register",
+      "title": "董卓令刘嚣籍吏民并没收财物",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-cai-yong",
+      "title": "董卓死后蔡邕下狱而死",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-niu-fu-dies",
+      "title": "牛辅出逃，被胡赤儿等所杀",
+      "locations": [
+        {
+          "name": "陕",
+          "role": "出发",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-dong-yue",
+      "title": "牛辅据卜筮杀董越",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-li-guo-ranks",
+      "title": "李傕、郭汜、樊稠得将军号共掌朝政",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-li-jue-silk",
+      "title": "李傕将朝廷原拟赈赐的物资收入营中",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-fan-chou",
+      "title": "樊稠被杀，所部被兼并",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-huangfu-li",
+      "title": "献帝遣皇甫郦调解李傕、郭汜",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-li-dasima",
+      "title": "李固持节拜李傕为大司马",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-caoyang",
+      "title": "李傕、郭汜追及车驾，杨奉等战败",
+      "locations": [
+        {
+          "name": "弘农曹阳",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-shisun-rui",
+      "title": "士孙瑞在东归途中遇害",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-shisun-meng",
+      "title": "献帝都许后追功封士孙萌",
+      "locations": [
+        {
+          "name": "澹津亭",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-han-xian",
+      "title": "韩暹在杨奉失势后遇害",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-li-jue-dies",
+      "title": "裴茂率关西诸将诛李傕",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-shao-sili",
+      "title": "袁绍由大将军掾历侍御史、中军校尉至司隶",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-yuan-an",
+      "title": "袁安为楚郡太守平反楚王狱",
+      "locations": [
+        {
+          "name": "楚郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-shao-parentage",
+      "title": "袁绍的生父与出继记载",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-shao-puyang",
+      "title": "袁绍弱冠任濮阳长",
+      "locations": [
+        {
+          "name": "濮阳",
+          "role": "辖地",
+          "placeId": "puyang",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-shao-flees",
+      "title": "袁绍与董卓议废立后出奔冀州",
+      "locations": [
+        {
+          "name": "冀州",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-shao-bohai",
+      "title": "董卓拜袁绍为勃海太守",
+      "locations": [
+        {
+          "name": "勃海",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "邟乡",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-liu-yu-offer",
+      "title": "袁绍与韩馥遣使劝进刘虞，刘虞不受",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-ju-shou",
+      "title": "袁绍表沮授为监军、奋威将军",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-humu-ban",
+      "title": "袁绍令王匡杀董卓所遣胡母班、吴脩",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-yuan-wei-dies",
+      "title": "董卓诛袁隗及袁氏宗族",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-han-fu-dies",
+      "title": "韩馥依张邈后自杀",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-zhu-han",
+      "title": "朱汉擅攻韩馥宅，袁绍收杀朱汉",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-jieqiao",
+      "title": "界桥之战麴义破公孙瓒军",
+      "locations": [
+        {
+          "name": "界桥南",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-yu-du",
+      "title": "袁绍至朝歌鹿场山苍岩谷攻破于毒",
+      "locations": [
+        {
+          "name": "苍岩谷",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-zhao-qi",
+      "title": "赵岐奉命和解关东，移书公孙瓒",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-ye-capital",
+      "title": "袁绍议迎献帝都邺而未行",
+      "locations": [
+        {
+          "name": "邺",
+          "role": "计划到达",
+          "placeId": "ye",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-sons-provinces",
+      "title": "袁绍分别以袁谭、袁熙、高干领州",
+      "locations": [
+        {
+          "name": "青州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "幽州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "并州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-geng-bao",
+      "title": "袁绍以耿苞密白事示军府后杀之",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-south-army",
+      "title": "袁绍选兵南向，诸将分领其军",
+      "locations": [
+        {
+          "name": "许县",
+          "role": "计划到达",
+          "placeId": "xu",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-tian-feng-raid",
+      "title": "曹操东征刘备时，田丰劝袁绍袭其后",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-chen-lin",
+      "title": "陈琳为袁绍作檄州郡文",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-ju-shou-dies",
+      "title": "沮授被俘后因谋归袁氏被杀",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-ju-shou-kin",
+      "title": "沮授临出师散财于宗族",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-tian-feng-dies",
+      "title": "袁绍囚田丰，官渡败归后杀之",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-shang-succeeds",
+      "title": "审配、逢纪奉袁尚继袁绍位",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-feng-ji-dies",
+      "title": "袁谭求援兵不得而杀逢纪",
+      "locations": [
+        {
+          "name": "黎阳",
+          "role": "述及",
+          "placeId": "liyang",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-feng-ji-shen-pei",
+      "title": "逢纪称审配忠直，二人复相亲善",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-liu-biao-letters",
+      "title": "刘表分别致书袁谭、袁尚劝止兄弟相争",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-shen-letter",
+      "title": "审配致书袁谭申辩继嗣与交兵",
+      "locations": [
+        {
+          "name": "馆陶",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-han-heng",
+      "title": "韩珩拒随焦触歃盟归曹",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-gao-gan-dies",
+      "title": "高干欲南奔荆州，为上洛都尉所杀",
+      "locations": [
+        {
+          "name": "荆州",
+          "role": "计划到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-chen-wen",
+      "title": "扬州刺史陈温之死",
+      "locations": [
+        {
+          "name": "扬州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-chen-yu",
+      "title": "陈瑀拒袁术入寿春，术退阴陵后反攻",
+      "locations": [
+        {
+          "name": "阴陵",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "寿春",
+          "role": "述及",
+          "placeId": "shouchun",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-ma-ridi",
+      "title": "袁术夺马日磾符节并扣留使者",
+      "locations": [
+        {
+          "name": "阳翟",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-chen-gui",
+      "title": "袁术以书招陈珪，陈珪拒绝",
+      "locations": [
+        {
+          "name": "下邳",
+          "role": "述及",
+          "placeId": "xiapi",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-yan-xiang",
+      "title": "阎象劝阻袁术称帝",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-feng-daughter",
+      "title": "《九州春秋》记冯方女为袁术诸妇所杀",
+      "locations": [
+        {
+          "name": "扬州",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-shu-title-shao",
+      "title": "袁术致书袁绍欲归帝号",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-biao-wang-chang",
+      "title": "刘表年十七谏王畅过俭",
+      "locations": [
+        {
+          "name": "南阳",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-sun-jian-dies",
+      "title": "孙坚受袁术遣攻刘表，中流矢死",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-biao-zhennan",
+      "title": "刘表受镇南将军、荆州牧、成武侯",
+      "locations": [
+        {
+          "name": "荆州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "成武",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-deng-xi",
+      "title": "邓羲谏刘表结袁绍不从，称疾退",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-zhang-xian",
+      "title": "张羡叛刘表，卒后张怿继立而为刘表所并",
+      "locations": [
+        {
+          "name": "长沙",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-biao-school",
+      "title": "刘表开立学官，命撰五经章句",
+      "locations": [
+        {
+          "name": "荆州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-han-song",
+      "title": "刘表遣韩嵩使曹操，归后见疑",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-liu-biao-dies",
+      "title": "曹操南征未至，刘表病卒",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-liu-bei-xu-raid",
+      "title": "曹操征柳城时刘备建议刘表袭许",
+      "locations": [
+        {
+          "name": "许县",
+          "role": "计划到达",
+          "placeId": "xu",
+          "precision": "historical-region"
+        },
+        {
+          "name": "柳城",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-liu-qi-denied",
+      "title": "刘琦归省刘表，被蔡瑁、张允阻于户外",
+      "locations": [
+        {
+          "name": "江夏",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-cong-qingzhou",
+      "title": "曹操授刘琮青州刺史，蒯越等受封",
+      "locations": [
+        {
+          "name": "青州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-cong-jianyi",
+      "title": "曹操表刘琮为谏议大夫参同军事",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-kuai-yue-dies",
+      "title": "蒯越卒前托家于曹操",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-zhou-buyi",
+      "title": "曹冲死后曹操遣人杀周不疑",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-qiang-alliance",
+      "title": "董卓少时游羌中，与诸豪帅相结",
+      "locations": [
+        {
+          "name": "羌中",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-hongnong-king",
+      "title": "董卓杀被废的弘农王",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-empress-he",
+      "title": "董卓废立后杀何太后",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-han-rong",
+      "title": "韩融到弘农与李傕、郭汜议和",
+      "locations": [
+        {
+          "name": "弘农",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-han-sui-dies",
+      "title": "本传记韩遂奔金城后被部将所杀",
+      "locations": [
+        {
+          "name": "金城",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-qu-yi-dies",
+      "title": "《英雄记》记袁绍杀麴义",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-shao-zheng-xuan",
+      "title": "袁绍延征郑玄，赵融议其失礼",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-wuchao",
+      "title": "曹操夜攻宿于乌巢的淳于琼军",
+      "locations": [
+        {
+          "name": "乌巢",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-gaolan-zhanghe",
+      "title": "高览、张郃率所部降曹",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-tian-feng-biejia",
+      "title": "田丰弃侍御史后应袁绍命为别驾",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-shang-relief",
+      "title": "袁尚经西山至阳平亭救邺，败奔中山",
+      "locations": [
+        {
+          "name": "阳平亭",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "滏水",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "滥口",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "中山",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-zhang-zi",
+      "title": "孙坚杀南阳太守张咨，袁术据其郡",
+      "locations": [
+        {
+          "name": "南阳",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-biao-posts",
+      "title": "刘表由大将军掾为北军中候",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-fu-xun-dies",
+      "title": "傅巽在魏太和年间去世",
+      "locations": []
+    },
+    {
+      "id": "sgz-v6-kuai-yue-ruyang",
+      "title": "蒯越见何进犹豫，请出为汝阳令",
+      "locations": [
+        {
+          "name": "汝阳",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v6-song-li",
+      "title": "韩嵩避居郦西山中，黄巾起后南走",
+      "locations": [
+        {
+          "name": "郦西山",
+          "role": "出发",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
     }
   ],
   "unresolvedActors": [
@@ -10812,7 +11640,8 @@
     {
       "name": "卢植",
       "events": [
-        "sgz-liu-bei-lu-zhi"
+        "sgz-liu-bei-lu-zhi",
+        "dong-zhuo-deposition"
       ]
     },
     {
@@ -10831,7 +11660,9 @@
     {
       "name": "刘琦",
       "events": [
-        "sgz-liu-bei-gong-an"
+        "sgz-liu-bei-gong-an",
+        "sgz-liu-cong-xiangyang-208",
+        "sgz-v6-liu-qi-denied"
       ]
     },
     {
@@ -10989,7 +11820,39 @@
     {
       "name": "于毒",
       "events": [
-        "sgz-cao-cao-stations-dunqiu"
+        "sgz-cao-cao-stations-dunqiu",
+        "sgz-v6-yu-du"
+      ]
+    },
+    {
+      "name": "韩暹",
+      "events": [
+        "sgz-xian-di-anyi-195",
+        "sgz-cao-cao-luoyang-196",
+        "sgz-v6-han-xian",
+        "xian-di-luoyang"
+      ]
+    },
+    {
+      "name": "杨彪",
+      "events": [
+        "sgz-xian-di-anyi-195",
+        "sgz-yang-biao-guanglu-221",
+        "sgz-wei-06-11-1",
+        "dong-zhuo-capital"
+      ]
+    },
+    {
+      "name": "刘艾",
+      "events": [
+        "sgz-xian-di-anyi-195",
+        "xian-di-eastward"
+      ]
+    },
+    {
+      "name": "尚弘",
+      "events": [
+        "sgz-xian-di-anyi-195"
       ]
     },
     {
@@ -11020,6 +11883,7 @@
       "name": "袁遗",
       "events": [
         "sgz-zhang-miao-suanzao-190",
+        "sgz-v6-chen-wen",
         "guandong-coalition"
       ]
     },
@@ -11033,7 +11897,8 @@
     {
       "name": "陈温",
       "events": [
-        "sgz-cao-cao-yangzhou-recruit-190"
+        "sgz-cao-cao-yangzhou-recruit-190",
+        "sgz-v6-chen-wen"
       ]
     },
     {
@@ -11162,13 +12027,6 @@
       ]
     },
     {
-      "name": "韩暹",
-      "events": [
-        "sgz-cao-cao-luoyang-196",
-        "xian-di-luoyang"
-      ]
-    },
-    {
       "name": "枣祗",
       "events": [
         "sgz-cao-cao-tuntian-196"
@@ -11177,7 +12035,11 @@
     {
       "name": "张济",
       "events": [
-        "sgz-zhang-ji-nanyang-196"
+        "sgz-zhang-ji-nanyang-196",
+        "sgz-wei-08-39-1",
+        "sgz-v6-li-guo-ranks",
+        "sgz-v6-zhang-ji-dies",
+        "xian-di-eastward"
       ]
     },
     {
@@ -11284,7 +12146,18 @@
     {
       "name": "文丑",
       "events": [
-        "sgz-cao-cao-yanjin-200"
+        "sgz-cao-cao-yanjin-200",
+        "sgz-v6-south-army"
+      ]
+    },
+    {
+      "name": "郭图",
+      "events": [
+        "sgz-cao-cao-yanjin-200",
+        "sgz-v6-ye-capital",
+        "sgz-v6-south-army",
+        "sgz-v6-shen-letter",
+        "yuan-tan-nanpi"
       ]
     },
     {
@@ -11345,11 +12218,18 @@
     {
       "name": "焦触",
       "events": [
-        "sgz-jiao-chu-zhang-nan-205"
+        "sgz-jiao-chu-zhang-nan-205",
+        "sgz-v6-han-heng"
       ]
     },
     {
       "name": "张南",
+      "events": [
+        "sgz-jiao-chu-zhang-nan-205"
+      ]
+    },
+    {
+      "name": "张南（幽州将）",
       "events": [
         "sgz-jiao-chu-zhang-nan-205"
       ]
@@ -11376,6 +12256,13 @@
       "name": "那楼",
       "events": [
         "sgz-cao-cao-yishui-207"
+      ]
+    },
+    {
+      "name": "张允",
+      "events": [
+        "sgz-liu-cong-xiangyang-208",
+        "sgz-v6-liu-qi-denied"
       ]
     },
     {
@@ -11515,7 +12402,8 @@
     {
       "name": "何颙",
       "events": [
-        "sgz-cao-cao-bridge-he-recognition"
+        "sgz-cao-cao-bridge-he-recognition",
+        "sgz-v6-shao-bohai"
       ]
     },
     {
@@ -11620,12 +12508,6 @@
       "events": [
         "sgz-gongsun-gong-chariots-221",
         "sgz-gongsun-yuan-seizes-228"
-      ]
-    },
-    {
-      "name": "杨彪",
-      "events": [
-        "sgz-yang-biao-guanglu-221"
       ]
     },
     {
@@ -11938,9 +12820,40 @@
       ]
     },
     {
+      "name": "李暹",
+      "events": [
+        "sgz-wei-06-11-1"
+      ]
+    },
+    {
+      "name": "杨密",
+      "events": [
+        "sgz-wei-06-11-1"
+      ]
+    },
+    {
+      "name": "庞季",
+      "events": [
+        "sgz-wei-06-30-1"
+      ]
+    },
+    {
+      "name": "张虎（襄阳）",
+      "events": [
+        "sgz-wei-06-30-1"
+      ]
+    },
+    {
+      "name": "陈生",
+      "events": [
+        "sgz-wei-06-30-1"
+      ]
+    },
+    {
       "name": "丁原",
       "events": [
-        "sgz-wei-07-1-1"
+        "sgz-wei-07-1-1",
+        "sgz-v6-ding-yuan"
       ]
     },
     {
@@ -12459,6 +13372,487 @@
       ]
     },
     {
+      "name": "张奂",
+      "events": [
+        "sgz-v6-dong-zhang-huan"
+      ]
+    },
+    {
+      "name": "董君雅",
+      "events": [
+        "sgz-v6-junya"
+      ]
+    },
+    {
+      "name": "成就",
+      "events": [
+        "sgz-v6-dong-congshi"
+      ]
+    },
+    {
+      "name": "段颎",
+      "events": [
+        "sgz-v6-dong-yuan-wei",
+        "sgz-v6-offices-sold"
+      ]
+    },
+    {
+      "name": "袁隗",
+      "events": [
+        "sgz-v6-dong-yuan-wei",
+        "sgz-v6-yuan-wei-dies"
+      ]
+    },
+    {
+      "name": "张津",
+      "events": [
+        "sgz-v6-he-jin-summons"
+      ]
+    },
+    {
+      "name": "何苗",
+      "events": [
+        "sgz-v6-miao-dies"
+      ]
+    },
+    {
+      "name": "吴匡",
+      "events": [
+        "sgz-v6-miao-dies"
+      ]
+    },
+    {
+      "name": "董旻",
+      "events": [
+        "sgz-v6-miao-dies",
+        "sgz-v6-dong-clan"
+      ]
+    },
+    {
+      "name": "扰龙宗",
+      "events": [
+        "sgz-v6-raolong"
+      ]
+    },
+    {
+      "name": "周毖",
+      "events": [
+        "sgz-v6-zhou-wu",
+        "sgz-v6-shao-bohai"
+      ]
+    },
+    {
+      "name": "伍琼",
+      "events": [
+        "sgz-v6-zhou-wu",
+        "sgz-v6-shao-bohai"
+      ]
+    },
+    {
+      "name": "伍孚",
+      "events": [
+        "sgz-v6-wu-fu"
+      ]
+    },
+    {
+      "name": "王匡",
+      "events": [
+        "sgz-v6-heyang",
+        "sgz-v6-humu-ban",
+        "guandong-coalition"
+      ]
+    },
+    {
+      "name": "蔡邕",
+      "events": [
+        "sgz-v6-dong-taishi",
+        "sgz-v6-cai-yong",
+        "dong-zhuo-deposition"
+      ]
+    },
+    {
+      "name": "李延（袁绍从事）",
+      "events": [
+        "sgz-v6-li-yan"
+      ]
+    },
+    {
+      "name": "董白",
+      "events": [
+        "sgz-v6-dong-bai"
+      ]
+    },
+    {
+      "name": "董璜",
+      "events": [
+        "sgz-v6-dong-bai",
+        "sgz-v6-dong-clan"
+      ]
+    },
+    {
+      "name": "崔烈",
+      "events": [
+        "sgz-v6-offices-sold"
+      ]
+    },
+    {
+      "name": "刘嚣",
+      "events": [
+        "sgz-v6-liu-xiao-register"
+      ]
+    },
+    {
+      "name": "牛辅",
+      "events": [
+        "sgz-v6-niu-fu-dies",
+        "sgz-v6-dong-yue"
+      ]
+    },
+    {
+      "name": "胡赤儿",
+      "events": [
+        "sgz-v6-niu-fu-dies"
+      ]
+    },
+    {
+      "name": "董越",
+      "events": [
+        "sgz-v6-dong-yue"
+      ]
+    },
+    {
+      "name": "樊稠",
+      "events": [
+        "sgz-v6-li-guo-ranks",
+        "sgz-v6-fan-chou",
+        "sgz-v6-huaili",
+        "ma-teng-changan"
+      ]
+    },
+    {
+      "name": "皇甫郦",
+      "events": [
+        "sgz-v6-huangfu-li"
+      ]
+    },
+    {
+      "name": "李固（左中郎将）",
+      "events": [
+        "sgz-v6-li-dasima"
+      ]
+    },
+    {
+      "name": "士孙瑞",
+      "events": [
+        "sgz-v6-shisun-rui",
+        "sgz-v6-shisun-meng",
+        "dong-zhuo-killed"
+      ]
+    },
+    {
+      "name": "士孙萌",
+      "events": [
+        "sgz-v6-shisun-meng"
+      ]
+    },
+    {
+      "name": "张宣",
+      "events": [
+        "sgz-v6-han-xian"
+      ]
+    },
+    {
+      "name": "裴茂",
+      "events": [
+        "sgz-v6-li-jue-dies"
+      ]
+    },
+    {
+      "name": "五习",
+      "events": [
+        "sgz-v6-guo-si-dies"
+      ]
+    },
+    {
+      "name": "袁安",
+      "events": [
+        "sgz-v6-yuan-an"
+      ]
+    },
+    {
+      "name": "袁逢",
+      "events": [
+        "sgz-v6-shao-parentage"
+      ]
+    },
+    {
+      "name": "袁成",
+      "events": [
+        "sgz-v6-shao-parentage"
+      ]
+    },
+    {
+      "name": "胡母班",
+      "events": [
+        "sgz-v6-humu-ban"
+      ]
+    },
+    {
+      "name": "吴脩",
+      "events": [
+        "sgz-v6-humu-ban"
+      ]
+    },
+    {
+      "name": "朱汉",
+      "events": [
+        "sgz-v6-zhu-han"
+      ]
+    },
+    {
+      "name": "麴义",
+      "events": [
+        "sgz-v6-jieqiao",
+        "sgz-v6-qu-yi-dies"
+      ]
+    },
+    {
+      "name": "陶升",
+      "events": [
+        "sgz-v6-tao-sheng"
+      ]
+    },
+    {
+      "name": "赵岐",
+      "events": [
+        "sgz-v6-zhao-qi"
+      ]
+    },
+    {
+      "name": "耿苞",
+      "events": [
+        "sgz-v6-geng-bao"
+      ]
+    },
+    {
+      "name": "沮宗",
+      "events": [
+        "sgz-v6-ju-shou-kin"
+      ]
+    },
+    {
+      "name": "逢纪",
+      "events": [
+        "sgz-v6-tian-feng-dies",
+        "sgz-v6-shang-succeeds",
+        "sgz-v6-feng-ji-dies",
+        "sgz-v6-feng-ji-shen-pei",
+        "yuan-shao-jizhou"
+      ]
+    },
+    {
+      "name": "韩珩",
+      "events": [
+        "sgz-v6-han-heng"
+      ]
+    },
+    {
+      "name": "王琰",
+      "events": [
+        "sgz-v6-gao-gan-dies"
+      ]
+    },
+    {
+      "name": "陈瑀",
+      "events": [
+        "sgz-v6-chen-yu"
+      ]
+    },
+    {
+      "name": "马日磾",
+      "events": [
+        "sgz-v6-ma-ridi"
+      ]
+    },
+    {
+      "name": "陈珪",
+      "events": [
+        "sgz-v6-chen-gui"
+      ]
+    },
+    {
+      "name": "陈应",
+      "events": [
+        "sgz-v6-chen-gui"
+      ]
+    },
+    {
+      "name": "阎象",
+      "events": [
+        "sgz-v6-yan-xiang"
+      ]
+    },
+    {
+      "name": "冯方女",
+      "events": [
+        "sgz-v6-feng-daughter"
+      ]
+    },
+    {
+      "name": "王畅",
+      "events": [
+        "sgz-v6-biao-wang-chang"
+      ]
+    },
+    {
+      "name": "蒯良",
+      "events": [
+        "sgz-v6-biao-yicheng"
+      ]
+    },
+    {
+      "name": "邓羲",
+      "events": [
+        "sgz-v6-deng-xi",
+        "sgz-v6-cong-qingzhou"
+      ]
+    },
+    {
+      "name": "张羡",
+      "events": [
+        "sgz-v6-zhang-xian"
+      ]
+    },
+    {
+      "name": "张怿",
+      "events": [
+        "sgz-v6-zhang-xian"
+      ]
+    },
+    {
+      "name": "綦毋闿",
+      "events": [
+        "sgz-v6-biao-school"
+      ]
+    },
+    {
+      "name": "宋忠",
+      "events": [
+        "sgz-v6-biao-school"
+      ]
+    },
+    {
+      "name": "韩嵩",
+      "events": [
+        "sgz-v6-han-song",
+        "sgz-v6-cong-qingzhou",
+        "sgz-v6-song-li",
+        "liu-cong-surrenders"
+      ]
+    },
+    {
+      "name": "刘先",
+      "events": [
+        "sgz-v6-han-song",
+        "sgz-v6-cong-qingzhou",
+        "sgz-v6-liu-xian-xu"
+      ]
+    },
+    {
+      "name": "蔡氏（刘表妻）",
+      "events": [
+        "sgz-v6-han-song"
+      ]
+    },
+    {
+      "name": "周不疑",
+      "events": [
+        "sgz-v6-zhou-buyi"
+      ]
+    },
+    {
+      "name": "何太后",
+      "events": [
+        "sgz-v6-empress-he",
+        "ling-di-dies"
+      ]
+    },
+    {
+      "name": "马宇",
+      "events": [
+        "sgz-v6-huaili",
+        "ma-teng-changan"
+      ]
+    },
+    {
+      "name": "刘范",
+      "events": [
+        "sgz-v6-huaili"
+      ]
+    },
+    {
+      "name": "种邵",
+      "events": [
+        "sgz-v6-huaili"
+      ]
+    },
+    {
+      "name": "韩融",
+      "events": [
+        "sgz-v6-han-rong"
+      ]
+    },
+    {
+      "name": "麴演",
+      "events": [
+        "sgz-v6-han-sui-dies"
+      ]
+    },
+    {
+      "name": "蒋石",
+      "events": [
+        "sgz-v6-han-sui-dies"
+      ]
+    },
+    {
+      "name": "郑玄",
+      "events": [
+        "sgz-v6-shao-zheng-xuan"
+      ]
+    },
+    {
+      "name": "赵融",
+      "events": [
+        "sgz-v6-shao-zheng-xuan"
+      ]
+    },
+    {
+      "name": "高览",
+      "events": [
+        "sgz-v6-gaolan-zhanghe",
+        "cao-cao-guandu"
+      ]
+    },
+    {
+      "name": "马延",
+      "events": [
+        "sgz-v6-shang-relief"
+      ]
+    },
+    {
+      "name": "张咨",
+      "events": [
+        "sgz-v6-zhang-zi"
+      ]
+    },
+    {
+      "name": "傅巽",
+      "events": [
+        "sgz-v6-fu-xun-dies",
+        "liu-cong-surrenders"
+      ]
+    },
+    {
       "name": "张音",
       "events": [
         "cao-pi-abdication"
@@ -12489,9 +13883,21 @@
       ]
     },
     {
-      "name": "王匡",
+      "name": "段珪",
       "events": [
-        "guandong-coalition"
+        "he-jin-killed"
+      ]
+    },
+    {
+      "name": "丁宫",
+      "events": [
+        "dong-zhuo-deposition"
+      ]
+    },
+    {
+      "name": "黄琬",
+      "events": [
+        "dong-zhuo-capital"
       ]
     },
     {
@@ -12501,21 +13907,81 @@
       ]
     },
     {
+      "name": "荀谌",
+      "events": [
+        "yuan-shao-jizhou"
+      ]
+    },
+    {
+      "name": "耿武",
+      "events": [
+        "yuan-shao-jizhou"
+      ]
+    },
+    {
+      "name": "赵浮",
+      "events": [
+        "yuan-shao-jizhou"
+      ]
+    },
+    {
+      "name": "程奂",
+      "events": [
+        "yuan-shao-jizhou"
+      ]
+    },
+    {
+      "name": "胡文才",
+      "events": [
+        "li-jue-changan"
+      ]
+    },
+    {
+      "name": "杨整脩",
+      "events": [
+        "li-jue-changan"
+      ]
+    },
+    {
+      "name": "杨琦",
+      "events": [
+        "xian-di-eastward"
+      ]
+    },
+    {
       "name": "曹安民",
       "events": [
         "zhang-xiu-wan"
       ]
     },
     {
-      "name": "高览",
+      "name": "审荣",
       "events": [
-        "cao-cao-guandu"
+        "cao-cao-ye"
+      ]
+    },
+    {
+      "name": "夏昭",
+      "events": [
+        "cao-cao-huguan"
+      ]
+    },
+    {
+      "name": "邓升",
+      "events": [
+        "cao-cao-huguan"
       ]
     },
     {
       "name": "速仆丸",
       "events": [
         "gongsun-kang-yuan"
+      ]
+    },
+    {
+      "name": "王威",
+      "events": [
+        "liu-cong-surrenders"
       ]
     },
     {
@@ -12555,12 +14021,6 @@
       ]
     },
     {
-      "name": "何太后",
-      "events": [
-        "ling-di-dies"
-      ]
-    },
-    {
       "name": "张颖",
       "events": [
         "sun-quan-xincheng"
@@ -12576,6 +14036,12 @@
       "name": "王沈",
       "events": [
         "cao-mao-killed"
+      ]
+    },
+    {
+      "name": "张烱",
+      "events": [
+        "yuan-shu-claim"
       ]
     }
   ]

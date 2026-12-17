@@ -57,3 +57,7 @@
 ## 本地地名研究环境
 
 地名核查记录、数据版本与许可保存在本机研究目录。使用 `scripts/audit-sgz.py --places 段注ID --db 数据库路径` 检索，或将 `~/.shanhe-place-index.sqlite` 链接到本机索引。地图以候选区域标示仍待考证的古址。
+
+### 卷六现代区域参照（2026-12-17）
+
+郿、槐里、大阳、宜城的史事出处取自卷六固定修订 14160162。四处地图锚点分别取英语维基百科现代眉县、兴平、平陆县、宜城条目信息框，经纬度按百分之一度取整。署名为各条目贡献者，页面文字按 CC BY-SA 4.0 提供，点位仅用于县市区域检索。固定修订和地点间的对应保存在地名档案；本机核对只用于区分年代与地理实体。[眉县](https://en.wikipedia.org/w/index.php?oldid=1376423632) · [兴平](https://en.wikipedia.org/w/index.php?oldid=1377188935) · [平陆县](https://en.wikipedia.org/w/index.php?oldid=1377373988) · [宜城](https://en.wikipedia.org/w/index.php?oldid=1379065616) · [许可](https://creativecommons.org/licenses/by-sa/4.0/)
