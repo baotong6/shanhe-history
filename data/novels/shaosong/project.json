@@ -54775,7 +54775,91 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "尧山观阵议立寨",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 75,
+            "y": 83,
+            "label": "吴玠·中军",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 47,
+            "y": 100,
+            "label": "赵玖·御前班直",
+            "side": "song",
+            "kind": "guard"
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp"
+          },
+          {
+            "x": 118,
+            "y": 95,
+            "label": "王德·御营中军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 99,
+            "y": 125,
+            "label": "王彦·后援",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 105,
+            "y": 48,
+            "label": "刘錡·利州军",
+            "side": "song",
+            "kind": "cavalry"
+          },
+          {
+            "x": 82,
+            "y": 148,
+            "label": "刘锡·熙河军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 283,
+            "y": 30,
+            "label": "娄室·金军主帅",
+            "side": "jin",
+            "kind": "commander"
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp"
+          }
+        ],
+        "routes": [],
+        "routeSides": []
+      }
     },
     {
       "id": "shaosong-event-1339",
@@ -54806,7 +54890,129 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "金军骑兵试探宋营",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 75,
+            "y": 83,
+            "label": "吴玠·中军",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 47,
+            "y": 100,
+            "label": "赵玖·御前班直",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 118,
+            "y": 95,
+            "label": "王德·御营中军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 99,
+            "y": 125,
+            "label": "王彦·后援",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 105,
+            "y": 48,
+            "label": "刘錡·利州军",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 148,
+            "label": "刘锡·熙河军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 283,
+            "y": 30,
+            "label": "娄室·金军主帅",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 225,
+            "y": 48,
+            "label": "金军试探骑兵",
+            "side": "jin",
+            "kind": "cavalry"
+          }
+        ],
+        "routes": [
+          [
+            [
+              290,
+              52
+            ],
+            [
+              225,
+              48
+            ],
+            [
+              165,
+              50
+            ],
+            [
+              225,
+              48
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1340",
@@ -54837,7 +55043,101 @@
       ],
       "polityIds": [
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "娄室金粟山观阵",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 75,
+            "y": 83,
+            "label": "吴玠·中军",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 47,
+            "y": 100,
+            "label": "赵玖·御前班直",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 118,
+            "y": 95,
+            "label": "王德·御营中军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 99,
+            "y": 125,
+            "label": "王彦·后援",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 105,
+            "y": 48,
+            "label": "刘錡·利州军",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 148,
+            "label": "刘锡·熙河军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 283,
+            "y": 30,
+            "label": "娄室·金军主帅",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          }
+        ],
+        "routes": [],
+        "routeSides": []
+      }
     },
     {
       "id": "shaosong-event-1341",
@@ -54868,7 +55168,101 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "宋金尧山相持",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 75,
+            "y": 83,
+            "label": "吴玠·中军",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 47,
+            "y": 100,
+            "label": "赵玖·御前班直",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 118,
+            "y": 95,
+            "label": "王德·御营中军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 99,
+            "y": 125,
+            "label": "王彦·后援",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 105,
+            "y": 48,
+            "label": "刘錡·利州军",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 148,
+            "label": "刘锡·熙河军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 283,
+            "y": 30,
+            "label": "娄室·金军主帅",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          }
+        ],
+        "routes": [],
+        "routeSides": []
+      }
     },
     {
       "id": "shaosong-event-1342",
@@ -54899,7 +55293,101 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "吴玠遣使约战",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 75,
+            "y": 83,
+            "label": "吴玠·中军",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 47,
+            "y": 100,
+            "label": "赵玖·御前班直",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 118,
+            "y": 95,
+            "label": "王德·御营中军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 99,
+            "y": 125,
+            "label": "王彦·后援",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 105,
+            "y": 48,
+            "label": "刘錡·利州军",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 148,
+            "label": "刘锡·熙河军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 283,
+            "y": 30,
+            "label": "娄室·金军主帅",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          }
+        ],
+        "routes": [],
+        "routeSides": []
+      }
     },
     {
       "id": "shaosong-event-1343",
@@ -55116,7 +55604,101 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "吴玠预判决战将至",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 75,
+            "y": 83,
+            "label": "吴玠·中军",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 47,
+            "y": 100,
+            "label": "赵玖·御前班直",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 118,
+            "y": 95,
+            "label": "王德·御营中军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 99,
+            "y": 125,
+            "label": "王彦·后援",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 105,
+            "y": 48,
+            "label": "刘錡·利州军",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 148,
+            "label": "刘锡·熙河军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 283,
+            "y": 30,
+            "label": "娄室·金军主帅",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          }
+        ],
+        "routes": [],
+        "routeSides": []
+      }
     },
     {
       "id": "shaosong-event-1350",
@@ -55147,7 +55729,108 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "刘晏奉命调荆姚精兵",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 75,
+            "y": 83,
+            "label": "吴玠·中军",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 47,
+            "y": 100,
+            "label": "赵玖·御前班直",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 118,
+            "y": 95,
+            "label": "王德·御营中军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 99,
+            "y": 125,
+            "label": "王彦·后援",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 105,
+            "y": 48,
+            "label": "刘錡·利州军",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 148,
+            "label": "刘锡·熙河军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 283,
+            "y": 30,
+            "label": "娄室·金军主帅",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 28,
+            "y": 165,
+            "label": "刘晏·荆姚援军3500",
+            "side": "song",
+            "kind": "guard"
+          }
+        ],
+        "routes": [],
+        "routeSides": []
+      }
     },
     {
       "id": "shaosong-event-1351",
@@ -55333,7 +56016,116 @@
       ],
       "polityIds": [
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "娄室因援军失期推迟决战",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 75,
+            "y": 83,
+            "label": "吴玠·中军",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 47,
+            "y": 100,
+            "label": "赵玖·御前班直",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 118,
+            "y": 95,
+            "label": "王德·御营中军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 99,
+            "y": 125,
+            "label": "王彦·后援",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 105,
+            "y": 48,
+            "label": "刘錡·利州军",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 148,
+            "label": "刘锡·熙河军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 283,
+            "y": 30,
+            "label": "娄室·金军主帅",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 28,
+            "y": 165,
+            "label": "刘晏·荆姚援军3500",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 315,
+            "y": 14,
+            "label": "兀术、韩常·龙门方向",
+            "side": "jin",
+            "kind": "cavalry"
+          }
+        ],
+        "routes": [],
+        "routeSides": []
+      }
     },
     {
       "id": "shaosong-event-1357",
@@ -55364,7 +56156,124 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "韩世忠寺前镇决意驰援",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 75,
+            "y": 83,
+            "label": "吴玠·中军",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 47,
+            "y": 100,
+            "label": "赵玖·御前班直",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 118,
+            "y": 95,
+            "label": "王德·御营中军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 99,
+            "y": 125,
+            "label": "王彦·后援",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 105,
+            "y": 48,
+            "label": "刘錡·利州军",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 148,
+            "label": "刘锡·熙河军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 283,
+            "y": 30,
+            "label": "娄室·金军主帅",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 28,
+            "y": 165,
+            "label": "刘晏·荆姚援军3500",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 315,
+            "y": 14,
+            "label": "兀术、韩常·龙门方向",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 320,
+            "y": 173,
+            "label": "韩世忠·蒲津方向",
+            "side": "song",
+            "kind": "commander"
+          }
+        ],
+        "routes": [],
+        "routeSides": []
+      }
     },
     {
       "id": "shaosong-event-1358",
@@ -55395,7 +56304,163 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "乔泽试探金粟山",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 75,
+            "y": 83,
+            "label": "吴玠·中军",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 47,
+            "y": 100,
+            "label": "赵玖·御前班直",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 118,
+            "y": 95,
+            "label": "王德·御营中军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 99,
+            "y": 125,
+            "label": "王彦·后援",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 105,
+            "y": 48,
+            "label": "刘錡·利州军",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 148,
+            "label": "刘锡·熙河军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 283,
+            "y": 30,
+            "label": "娄室·金军主帅",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 28,
+            "y": 165,
+            "label": "刘晏·荆姚援军3500",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 315,
+            "y": 14,
+            "label": "兀术、韩常·龙门方向",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 320,
+            "y": 173,
+            "label": "韩世忠·蒲津方向",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 235,
+            "y": 58,
+            "label": "完颜慎思骑兵",
+            "side": "jin",
+            "kind": "cavalry"
+          }
+        ],
+        "routes": [
+          [
+            [
+              235,
+              58
+            ],
+            [
+              185,
+              65
+            ]
+          ],
+          [
+            [
+              185,
+              65
+            ],
+            [
+              168,
+              85
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1359",
@@ -55426,7 +56491,154 @@
       ],
       "polityIds": [
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "娄室登金粟山部署",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 75,
+            "y": 83,
+            "label": "吴玠·中军",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 47,
+            "y": 100,
+            "label": "赵玖·御前班直",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 118,
+            "y": 95,
+            "label": "王德·御营中军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 99,
+            "y": 125,
+            "label": "王彦·后援",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 105,
+            "y": 48,
+            "label": "刘錡·利州军",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 148,
+            "label": "刘锡·熙河军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 283,
+            "y": 30,
+            "label": "娄室·金军主帅",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 28,
+            "y": 165,
+            "label": "刘晏·荆姚援军3500",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 315,
+            "y": 14,
+            "label": "兀术、韩常·龙门方向",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 320,
+            "y": 173,
+            "label": "韩世忠·蒲津方向",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 245,
+            "y": 40,
+            "label": "折合·五十谋克",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 245,
+            "y": 85,
+            "label": "耶律马五·骑兵",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 270,
+            "y": 100,
+            "label": "拔离速·汉儿军",
+            "side": "jin",
+            "kind": "troops"
+          }
+        ],
+        "routes": [],
+        "routeSides": []
+      }
     },
     {
       "id": "shaosong-event-1360",
@@ -55457,7 +56669,169 @@
       ],
       "polityIds": [
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "折合袭破北侧小寨",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 75,
+            "y": 83,
+            "label": "吴玠·中军",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 47,
+            "y": 100,
+            "label": "赵玖·御前班直",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 118,
+            "y": 95,
+            "label": "王德·御营中军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 99,
+            "y": 125,
+            "label": "王彦·后援",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 105,
+            "y": 48,
+            "label": "刘錡·利州军",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 148,
+            "label": "刘锡·熙河军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 283,
+            "y": 30,
+            "label": "娄室·金军主帅",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 28,
+            "y": 165,
+            "label": "刘晏·荆姚援军3500",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 315,
+            "y": 14,
+            "label": "兀术、韩常·龙门方向",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 320,
+            "y": 173,
+            "label": "韩世忠·蒲津方向",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 110,
+            "y": 45,
+            "label": "折合·攻破北寨",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 245,
+            "y": 85,
+            "label": "耶律马五·骑兵",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 270,
+            "y": 100,
+            "label": "拔离速·汉儿军",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          }
+        ],
+        "routes": [
+          [
+            [
+              245,
+              40
+            ],
+            [
+              110,
+              45
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1361",
@@ -55488,7 +56862,189 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "吴玠分兵迎战",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 75,
+            "y": 83,
+            "label": "吴玠·中军",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 47,
+            "y": 100,
+            "label": "赵玖·御前班直",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 180,
+            "y": 88,
+            "label": "王德·抢东坡",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 145,
+            "y": 105,
+            "label": "王彦·第二线",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 128,
+            "y": 30,
+            "label": "刘錡·北翼反击",
+            "side": "song",
+            "kind": "cavalry"
+          },
+          {
+            "x": 82,
+            "y": 148,
+            "label": "刘锡·熙河军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 283,
+            "y": 30,
+            "label": "娄室·金军主帅",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 28,
+            "y": 165,
+            "label": "刘晏·荆姚援军3500",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 315,
+            "y": 14,
+            "label": "兀术、韩常·龙门方向",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 320,
+            "y": 173,
+            "label": "韩世忠·蒲津方向",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 110,
+            "y": 45,
+            "label": "折合·攻破北寨",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 245,
+            "y": 85,
+            "label": "耶律马五·骑兵",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 270,
+            "y": 100,
+            "label": "拔离速·汉儿军",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          }
+        ],
+        "routes": [
+          [
+            [
+              105,
+              48
+            ],
+            [
+              128,
+              30
+            ]
+          ],
+          [
+            [
+              118,
+              95
+            ],
+            [
+              180,
+              88
+            ]
+          ],
+          [
+            [
+              99,
+              125
+            ],
+            [
+              145,
+              105
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "song",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1362",
@@ -55519,7 +57075,204 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "东坡主力交锋",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 75,
+            "y": 83,
+            "label": "吴玠·中军",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 47,
+            "y": 100,
+            "label": "赵玖·御前班直",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 180,
+            "y": 88,
+            "label": "王德·抢东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 145,
+            "y": 105,
+            "label": "王彦·第二线",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 128,
+            "y": 30,
+            "label": "刘錡·北翼反击",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 148,
+            "label": "刘锡·熙河军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 283,
+            "y": 30,
+            "label": "娄室·金军主帅",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 28,
+            "y": 165,
+            "label": "刘晏·荆姚援军3500",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 315,
+            "y": 14,
+            "label": "兀术、韩常·龙门方向",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 320,
+            "y": 173,
+            "label": "韩世忠·蒲津方向",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 110,
+            "y": 45,
+            "label": "折合·攻破北寨",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 211,
+            "y": 78,
+            "label": "耶律马五·先登东坡",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 232,
+            "y": 100,
+            "label": "拔离速·一万汉儿军",
+            "side": "jin",
+            "kind": "troops"
+          },
+          {
+            "x": 193,
+            "y": 60,
+            "label": "傅庆部溃退",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 170,
+            "y": 110,
+            "label": "郦琼部",
+            "side": "song",
+            "kind": "troops"
+          }
+        ],
+        "routes": [
+          [
+            [
+              245,
+              85
+            ],
+            [
+              211,
+              78
+            ]
+          ],
+          [
+            [
+              270,
+              100
+            ],
+            [
+              232,
+              100
+            ]
+          ],
+          [
+            [
+              193,
+              60
+            ],
+            [
+              145,
+              75
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin",
+          "jin",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1363",
@@ -55550,7 +57303,187 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "刘錡围困折合",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 75,
+            "y": 83,
+            "label": "吴玠·中军",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 47,
+            "y": 100,
+            "label": "赵玖·御前班直",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 180,
+            "y": 88,
+            "label": "王德·抢东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 145,
+            "y": 105,
+            "label": "王彦·第二线",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 130,
+            "y": 48,
+            "label": "刘錡·弃马入泽",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 82,
+            "y": 148,
+            "label": "刘锡·熙河军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 283,
+            "y": 30,
+            "label": "娄室·金军主帅",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 28,
+            "y": 165,
+            "label": "刘晏·荆姚援军3500",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 315,
+            "y": 14,
+            "label": "兀术、韩常·龙门方向",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 320,
+            "y": 173,
+            "label": "韩世忠·蒲津方向",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 27,
+            "label": "折合·三十谋克被围",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 211,
+            "y": 78,
+            "label": "耶律马五·先登东坡",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 232,
+            "y": 100,
+            "label": "拔离速·一万汉儿军",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 170,
+            "y": 110,
+            "label": "郦琼部",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          }
+        ],
+        "routes": [
+          [
+            [
+              110,
+              45
+            ],
+            [
+              151,
+              27
+            ]
+          ],
+          [
+            [
+              128,
+              30
+            ],
+            [
+              130,
+              48
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1364",
@@ -55581,7 +57514,211 @@
       ],
       "polityIds": [
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "娄室增援东坡",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 75,
+            "y": 83,
+            "label": "吴玠·中军",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 47,
+            "y": 100,
+            "label": "赵玖·御前班直",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 180,
+            "y": 88,
+            "label": "王德·抢东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 145,
+            "y": 105,
+            "label": "王彦·第二线",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 130,
+            "y": 48,
+            "label": "刘錡·弃马入泽",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 148,
+            "label": "刘锡·熙河军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 283,
+            "y": 30,
+            "label": "娄室·金军主帅",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 28,
+            "y": 165,
+            "label": "刘晏·荆姚援军3500",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 315,
+            "y": 14,
+            "label": "兀术、韩常·龙门方向",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 320,
+            "y": 173,
+            "label": "韩世忠·蒲津方向",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 27,
+            "label": "折合·三十谋克被围",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 211,
+            "y": 78,
+            "label": "耶律马五·先登东坡",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 232,
+            "y": 100,
+            "label": "拔离速·一万汉儿军",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 170,
+            "y": 110,
+            "label": "郦琼部",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 235,
+            "y": 58,
+            "label": "裴满突捻·二十谋克",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 244,
+            "y": 121,
+            "label": "斜布出·二十谋克",
+            "side": "jin",
+            "kind": "cavalry"
+          }
+        ],
+        "routes": [
+          [
+            [
+              283,
+              30
+            ],
+            [
+              235,
+              58
+            ],
+            [
+              200,
+              58
+            ]
+          ],
+          [
+            [
+              283,
+              30
+            ],
+            [
+              244,
+              121
+            ],
+            [
+              205,
+              115
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin",
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1365",
@@ -55612,7 +57749,205 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "刘锡私遣神臂弓援弟",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 75,
+            "y": 83,
+            "label": "吴玠·中军",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 47,
+            "y": 100,
+            "label": "赵玖·御前班直",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 180,
+            "y": 88,
+            "label": "王德·抢东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 145,
+            "y": 105,
+            "label": "王彦·第二线",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 130,
+            "y": 48,
+            "label": "刘錡·弃马入泽",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 148,
+            "label": "刘锡·熙河军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 283,
+            "y": 30,
+            "label": "娄室·金军主帅",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 28,
+            "y": 165,
+            "label": "刘晏·荆姚援军3500",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 315,
+            "y": 14,
+            "label": "兀术、韩常·龙门方向",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 320,
+            "y": 173,
+            "label": "韩世忠·蒲津方向",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 27,
+            "label": "折合·三十谋克被围",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 211,
+            "y": 78,
+            "label": "耶律马五·先登东坡",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 232,
+            "y": 100,
+            "label": "拔离速·一万汉儿军",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 170,
+            "y": 110,
+            "label": "郦琼部",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 235,
+            "y": 58,
+            "label": "裴满突捻·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 244,
+            "y": 121,
+            "label": "斜布出·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 121,
+            "y": 17,
+            "label": "刘锡私遣神臂弓500",
+            "side": "song",
+            "kind": "archers"
+          }
+        ],
+        "routes": [
+          [
+            [
+              82,
+              148
+            ],
+            [
+              100,
+              115
+            ],
+            [
+              121,
+              17
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1366",
@@ -55643,7 +57978,221 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "金骑穿插东坡",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 75,
+            "y": 83,
+            "label": "吴玠·中军",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 47,
+            "y": 100,
+            "label": "赵玖·御前班直",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 78,
+            "label": "王德部后退",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 145,
+            "y": 105,
+            "label": "王彦·第二线",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 130,
+            "y": 48,
+            "label": "刘錡·弃马入泽",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 148,
+            "label": "刘锡·熙河军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 283,
+            "y": 30,
+            "label": "娄室·金军主帅",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 28,
+            "y": 165,
+            "label": "刘晏·荆姚援军3500",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 315,
+            "y": 14,
+            "label": "兀术、韩常·龙门方向",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 320,
+            "y": 173,
+            "label": "韩世忠·蒲津方向",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 27,
+            "label": "折合·三十谋克被围",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 211,
+            "y": 78,
+            "label": "耶律马五·先登东坡",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 232,
+            "y": 100,
+            "label": "拔离速·一万汉儿军",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 170,
+            "y": 110,
+            "label": "郦琼部",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 195,
+            "y": 48,
+            "label": "裴满突捻·二十谋克",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 196,
+            "y": 123,
+            "label": "斜布出·二十谋克",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 121,
+            "y": 17,
+            "label": "刘锡私遣神臂弓500",
+            "side": "song",
+            "kind": "archers",
+            "context": true
+          }
+        ],
+        "routes": [
+          [
+            [
+              235,
+              58
+            ],
+            [
+              195,
+              48
+            ]
+          ],
+          [
+            [
+              244,
+              121
+            ],
+            [
+              196,
+              123
+            ]
+          ],
+          [
+            [
+              180,
+              88
+            ],
+            [
+              160,
+              78
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin",
+          "jin",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1367",
@@ -55674,7 +58223,201 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "郦琼王德合阵",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 75,
+            "y": 83,
+            "label": "吴玠·中军",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 47,
+            "y": 100,
+            "label": "赵玖·御前班直",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 78,
+            "label": "王德部后退",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 145,
+            "y": 105,
+            "label": "王彦·第二线",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 130,
+            "y": 48,
+            "label": "刘錡·弃马入泽",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 148,
+            "label": "刘锡·熙河军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 283,
+            "y": 30,
+            "label": "娄室·金军主帅",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 28,
+            "y": 165,
+            "label": "刘晏·荆姚援军3500",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 315,
+            "y": 14,
+            "label": "兀术、韩常·龙门方向",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 320,
+            "y": 173,
+            "label": "韩世忠·蒲津方向",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 27,
+            "label": "折合·三十谋克被围",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 211,
+            "y": 78,
+            "label": "耶律马五·先登东坡",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 232,
+            "y": 100,
+            "label": "拔离速·一万汉儿军",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 105,
+            "label": "郦琼与王德合阵",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 195,
+            "y": 48,
+            "label": "裴满突捻·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 196,
+            "y": 123,
+            "label": "斜布出·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 121,
+            "y": 17,
+            "label": "刘锡私遣神臂弓500",
+            "side": "song",
+            "kind": "archers",
+            "context": true
+          }
+        ],
+        "routes": [
+          [
+            [
+              170,
+              110
+            ],
+            [
+              160,
+              105
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1368",
@@ -55705,7 +58448,208 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "海东青示警南翼",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 75,
+            "y": 83,
+            "label": "吴玠·中军",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 47,
+            "y": 100,
+            "label": "赵玖·御前班直",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 78,
+            "label": "王德部后退",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 145,
+            "y": 105,
+            "label": "王彦·第二线",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 130,
+            "y": 48,
+            "label": "刘錡·弃马入泽",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 148,
+            "label": "刘锡·熙河军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 283,
+            "y": 30,
+            "label": "娄室·金军主帅",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 28,
+            "y": 165,
+            "label": "刘晏·荆姚援军3500",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 25,
+            "y": 135,
+            "label": "兀术·绕尧山后",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 320,
+            "y": 173,
+            "label": "韩世忠·蒲津方向",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 27,
+            "label": "折合·三十谋克被围",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 211,
+            "y": 78,
+            "label": "耶律马五·先登东坡",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 232,
+            "y": 100,
+            "label": "拔离速·一万汉儿军",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 105,
+            "label": "郦琼与王德合阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 195,
+            "y": 48,
+            "label": "裴满突捻·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 196,
+            "y": 123,
+            "label": "斜布出·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 121,
+            "y": 17,
+            "label": "刘锡私遣神臂弓500",
+            "side": "song",
+            "kind": "archers",
+            "context": true
+          },
+          {
+            "x": 45,
+            "y": 157,
+            "label": "韩常·前锋",
+            "side": "jin",
+            "kind": "cavalry"
+          }
+        ],
+        "routes": [
+          [
+            [
+              315,
+              14
+            ],
+            [
+              25,
+              135
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1369",
@@ -55736,7 +58680,229 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "兀术韩常抵尧山",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 75,
+            "y": 83,
+            "label": "吴玠·中军",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 47,
+            "y": 100,
+            "label": "赵玖·御前班直",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 78,
+            "label": "王德部后退",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 145,
+            "y": 105,
+            "label": "王彦·第二线",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 130,
+            "y": 48,
+            "label": "刘錡·弃马入泽",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 107,
+            "y": 139,
+            "label": "刘锡·熙河军列阵",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 283,
+            "y": 30,
+            "label": "娄室·金军主帅",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 28,
+            "y": 165,
+            "label": "刘晏·荆姚援军3500",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 55,
+            "y": 165,
+            "label": "兀术·疲惫援军",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 320,
+            "y": 173,
+            "label": "韩世忠·蒲津方向",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 27,
+            "label": "折合·三十谋克被围",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 211,
+            "y": 78,
+            "label": "耶律马五·先登东坡",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 232,
+            "y": 100,
+            "label": "拔离速·一万汉儿军",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 105,
+            "label": "郦琼与王德合阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 195,
+            "y": 48,
+            "label": "裴满突捻·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 196,
+            "y": 123,
+            "label": "斜布出·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 121,
+            "y": 17,
+            "label": "刘锡私遣神臂弓500",
+            "side": "song",
+            "kind": "archers",
+            "context": true
+          },
+          {
+            "x": 100,
+            "y": 166,
+            "label": "韩常·前锋",
+            "side": "jin",
+            "kind": "cavalry"
+          }
+        ],
+        "routes": [
+          [
+            [
+              25,
+              135
+            ],
+            [
+              55,
+              165
+            ]
+          ],
+          [
+            [
+              45,
+              157
+            ],
+            [
+              100,
+              166
+            ]
+          ],
+          [
+            [
+              82,
+              148
+            ],
+            [
+              107,
+              139
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin",
+          "jin",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1370",
@@ -55767,7 +58933,221 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "李彦琪率骑迎击",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 75,
+            "y": 83,
+            "label": "吴玠·中军",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 47,
+            "y": 100,
+            "label": "赵玖·御前班直",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 78,
+            "label": "王德部后退",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 145,
+            "y": 105,
+            "label": "王彦·第二线",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 130,
+            "y": 48,
+            "label": "刘錡·弃马入泽",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 107,
+            "y": 139,
+            "label": "刘锡·熙河军列阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 283,
+            "y": 30,
+            "label": "娄室·金军主帅",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 28,
+            "y": 165,
+            "label": "刘晏·荆姚援军3500",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 55,
+            "y": 165,
+            "label": "兀术·疲惫援军",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 320,
+            "y": 173,
+            "label": "韩世忠·蒲津方向",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 27,
+            "label": "折合·三十谋克被围",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 211,
+            "y": 78,
+            "label": "耶律马五·先登东坡",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 232,
+            "y": 100,
+            "label": "拔离速·一万汉儿军",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 105,
+            "label": "郦琼与王德合阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 195,
+            "y": 48,
+            "label": "裴满突捻·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 196,
+            "y": 123,
+            "label": "斜布出·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 121,
+            "y": 17,
+            "label": "刘锡私遣神臂弓500",
+            "side": "song",
+            "kind": "archers",
+            "context": true
+          },
+          {
+            "x": 100,
+            "y": 166,
+            "label": "韩常·前锋",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 135,
+            "y": 155,
+            "label": "李彦琪·熙河骑兵",
+            "side": "song",
+            "kind": "cavalry"
+          }
+        ],
+        "routes": [
+          [
+            [
+              107,
+              139
+            ],
+            [
+              135,
+              155
+            ],
+            [
+              100,
+              166
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1371",
@@ -55798,7 +59178,227 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "刘晏自后方来援",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 75,
+            "y": 83,
+            "label": "吴玠·中军",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 47,
+            "y": 100,
+            "label": "赵玖·御前班直",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 78,
+            "label": "王德部后退",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 145,
+            "y": 105,
+            "label": "王彦·第二线",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 130,
+            "y": 48,
+            "label": "刘錡·弃马入泽",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 107,
+            "y": 139,
+            "label": "刘锡·熙河军列阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 283,
+            "y": 30,
+            "label": "娄室·金军主帅",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 72,
+            "y": 180,
+            "label": "刘晏·荆姚援军",
+            "side": "song",
+            "kind": "guard"
+          },
+          {
+            "x": 55,
+            "y": 165,
+            "label": "兀术·疲惫援军",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 320,
+            "y": 173,
+            "label": "韩世忠·蒲津方向",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 27,
+            "label": "折合·三十谋克被围",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 211,
+            "y": 78,
+            "label": "耶律马五·先登东坡",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 232,
+            "y": 100,
+            "label": "拔离速·一万汉儿军",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 105,
+            "label": "郦琼与王德合阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 195,
+            "y": 48,
+            "label": "裴满突捻·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 196,
+            "y": 123,
+            "label": "斜布出·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 121,
+            "y": 17,
+            "label": "刘锡私遣神臂弓500",
+            "side": "song",
+            "kind": "archers",
+            "context": true
+          },
+          {
+            "x": 120,
+            "y": 177,
+            "label": "韩常·负伤",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 135,
+            "y": 155,
+            "label": "李彦琪·熙河骑兵",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          }
+        ],
+        "routes": [
+          [
+            [
+              28,
+              165
+            ],
+            [
+              72,
+              180
+            ]
+          ],
+          [
+            [
+              100,
+              166
+            ],
+            [
+              120,
+              177
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1372",
@@ -55829,7 +59429,239 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "曲端李永奇追击金军",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 75,
+            "y": 83,
+            "label": "吴玠·中军",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 47,
+            "y": 100,
+            "label": "赵玖·御前班直",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 78,
+            "label": "王德部后退",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 145,
+            "y": 105,
+            "label": "王彦·第二线",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 130,
+            "y": 48,
+            "label": "刘錡·弃马入泽",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 107,
+            "y": 139,
+            "label": "刘锡·熙河军列阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 283,
+            "y": 30,
+            "label": "娄室·金军主帅",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 72,
+            "y": 180,
+            "label": "刘晏·荆姚援军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 55,
+            "y": 165,
+            "label": "兀术·疲惫援军",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 320,
+            "y": 173,
+            "label": "韩世忠·蒲津方向",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 27,
+            "label": "折合·三十谋克被围",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 211,
+            "y": 78,
+            "label": "耶律马五·先登东坡",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 232,
+            "y": 100,
+            "label": "拔离速·一万汉儿军",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 105,
+            "label": "郦琼与王德合阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 195,
+            "y": 48,
+            "label": "裴满突捻·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 196,
+            "y": 123,
+            "label": "斜布出·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 121,
+            "y": 17,
+            "label": "刘锡私遣神臂弓500",
+            "side": "song",
+            "kind": "archers",
+            "context": true
+          },
+          {
+            "x": 120,
+            "y": 177,
+            "label": "韩常·负伤",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 135,
+            "y": 155,
+            "label": "李彦琪·熙河骑兵",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 35,
+            "y": 155,
+            "label": "曲端·坊州援骑",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 48,
+            "y": 177,
+            "label": "李永奇父子·蕃骑",
+            "side": "song",
+            "kind": "cavalry"
+          },
+          {
+            "x": 22,
+            "y": 112,
+            "label": "赤盏合喜·后军",
+            "side": "jin",
+            "kind": "cavalry"
+          }
+        ],
+        "routes": [
+          [
+            [
+              35,
+              155
+            ],
+            [
+              22,
+              112
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1373",
@@ -55860,7 +59692,241 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "韩世忠援军逼近东南",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 75,
+            "y": 83,
+            "label": "吴玠·中军",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 47,
+            "y": 100,
+            "label": "赵玖·御前班直",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 78,
+            "label": "王德部后退",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 145,
+            "y": 105,
+            "label": "王彦·第二线",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 130,
+            "y": 48,
+            "label": "刘錡·弃马入泽",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 107,
+            "y": 139,
+            "label": "刘锡·熙河军列阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 283,
+            "y": 30,
+            "label": "娄室·金军主帅",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 72,
+            "y": 180,
+            "label": "刘晏·荆姚援军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 55,
+            "y": 165,
+            "label": "兀术·疲惫援军",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 287,
+            "y": 165,
+            "label": "韩世忠·三千骑四千步",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 27,
+            "label": "折合·三十谋克被围",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 211,
+            "y": 78,
+            "label": "耶律马五·先登东坡",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 232,
+            "y": 100,
+            "label": "拔离速·一万汉儿军",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 105,
+            "label": "郦琼与王德合阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 195,
+            "y": 48,
+            "label": "裴满突捻·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 196,
+            "y": 123,
+            "label": "斜布出·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 121,
+            "y": 17,
+            "label": "刘锡私遣神臂弓500",
+            "side": "song",
+            "kind": "archers",
+            "context": true
+          },
+          {
+            "x": 120,
+            "y": 177,
+            "label": "韩常·负伤",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 135,
+            "y": 155,
+            "label": "李彦琪·熙河骑兵",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 35,
+            "y": 155,
+            "label": "曲端·坊州援骑",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 48,
+            "y": 177,
+            "label": "李永奇父子·蕃骑",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 22,
+            "y": 112,
+            "label": "赤盏合喜·后军",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          }
+        ],
+        "routes": [
+          [
+            [
+              320,
+              173
+            ],
+            [
+              287,
+              165
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1374",
@@ -55891,7 +59957,262 @@
       ],
       "polityIds": [
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "娄室绕东坡南侧列阵",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 75,
+            "y": 83,
+            "label": "吴玠·中军",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 47,
+            "y": 100,
+            "label": "赵玖·御前班直",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 78,
+            "label": "王德部后退",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 145,
+            "y": 105,
+            "label": "王彦·第二线",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 130,
+            "y": 48,
+            "label": "刘錡·弃马入泽",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 107,
+            "y": 139,
+            "label": "刘锡·熙河军列阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 236,
+            "y": 140,
+            "label": "娄室·七千骑",
+            "side": "jin",
+            "kind": "commander"
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 72,
+            "y": 180,
+            "label": "刘晏·荆姚援军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 55,
+            "y": 165,
+            "label": "兀术·疲惫援军",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 287,
+            "y": 165,
+            "label": "韩世忠·三千骑四千步",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 27,
+            "label": "折合·三十谋克被围",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 211,
+            "y": 78,
+            "label": "耶律马五·先登东坡",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 232,
+            "y": 100,
+            "label": "拔离速·一万汉儿军",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 105,
+            "label": "郦琼与王德合阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 195,
+            "y": 48,
+            "label": "裴满突捻·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 196,
+            "y": 123,
+            "label": "斜布出·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 121,
+            "y": 17,
+            "label": "刘锡私遣神臂弓500",
+            "side": "song",
+            "kind": "archers",
+            "context": true
+          },
+          {
+            "x": 120,
+            "y": 177,
+            "label": "韩常·负伤",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 135,
+            "y": 155,
+            "label": "李彦琪·熙河骑兵",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 35,
+            "y": 155,
+            "label": "曲端·坊州援骑",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 48,
+            "y": 177,
+            "label": "李永奇父子·蕃骑",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 22,
+            "y": 112,
+            "label": "赤盏合喜·后军",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 230,
+            "y": 117,
+            "label": "蒲查胡盏·铁浮屠",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 218,
+            "y": 160,
+            "label": "夹谷吾里补·铁浮屠",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 255,
+            "y": 145,
+            "label": "完颜剖叔·本部骑兵",
+            "side": "jin",
+            "kind": "cavalry"
+          }
+        ],
+        "routes": [
+          [
+            [
+              283,
+              30
+            ],
+            [
+              236,
+              140
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1375",
@@ -55922,7 +60243,278 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "吴玠率背嵬军迎敌",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 100,
+            "y": 100,
+            "label": "吴玠·亲率背嵬",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 65,
+            "y": 72,
+            "label": "赵玖·龙纛",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 78,
+            "label": "王德部后退",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 145,
+            "y": 105,
+            "label": "王彦·第二线",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 130,
+            "y": 48,
+            "label": "刘錡·弃马入泽",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 107,
+            "y": 139,
+            "label": "刘锡·熙河军列阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 236,
+            "y": 140,
+            "label": "娄室·七千骑",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 72,
+            "y": 180,
+            "label": "刘晏·荆姚援军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 55,
+            "y": 165,
+            "label": "兀术·疲惫援军",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 287,
+            "y": 165,
+            "label": "韩世忠·三千骑四千步",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 27,
+            "label": "折合·三十谋克被围",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 211,
+            "y": 78,
+            "label": "耶律马五·先登东坡",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 232,
+            "y": 100,
+            "label": "拔离速·一万汉儿军",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 105,
+            "label": "郦琼与王德合阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 195,
+            "y": 48,
+            "label": "裴满突捻·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 196,
+            "y": 123,
+            "label": "斜布出·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 121,
+            "y": 17,
+            "label": "刘锡私遣神臂弓500",
+            "side": "song",
+            "kind": "archers",
+            "context": true
+          },
+          {
+            "x": 120,
+            "y": 177,
+            "label": "韩常·负伤",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 135,
+            "y": 155,
+            "label": "李彦琪·熙河骑兵",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 35,
+            "y": 155,
+            "label": "曲端·坊州援骑",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 48,
+            "y": 177,
+            "label": "李永奇父子·蕃骑",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 22,
+            "y": 112,
+            "label": "赤盏合喜·后军",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 230,
+            "y": 117,
+            "label": "蒲查胡盏·铁浮屠",
+            "side": "jin",
+            "kind": "heavyCavalry",
+            "context": true
+          },
+          {
+            "x": 218,
+            "y": 160,
+            "label": "夹谷吾里补·铁浮屠",
+            "side": "jin",
+            "kind": "heavyCavalry",
+            "context": true
+          },
+          {
+            "x": 255,
+            "y": 145,
+            "label": "完颜剖叔·本部骑兵",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 119,
+            "y": 111,
+            "label": "张宪·背嵬军",
+            "side": "song",
+            "kind": "guard"
+          },
+          {
+            "x": 119,
+            "y": 132,
+            "label": "田师中·背嵬军",
+            "side": "song",
+            "kind": "guard"
+          }
+        ],
+        "routes": [
+          [
+            [
+              75,
+              83
+            ],
+            [
+              100,
+              100
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1376",
@@ -55953,7 +60545,311 @@
       ],
       "polityIds": [
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "娄室本部发起冲锋",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 100,
+            "y": 100,
+            "label": "吴玠·亲率背嵬",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 65,
+            "y": 72,
+            "label": "赵玖·龙纛",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 78,
+            "label": "王德部后退",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 145,
+            "y": 105,
+            "label": "王彦·第二线",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 130,
+            "y": 48,
+            "label": "刘錡·弃马入泽",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 107,
+            "y": 139,
+            "label": "刘锡·熙河军列阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 199,
+            "y": 139,
+            "label": "娄室·七千骑",
+            "side": "jin",
+            "kind": "commander"
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 72,
+            "y": 180,
+            "label": "刘晏·荆姚援军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 55,
+            "y": 165,
+            "label": "兀术·疲惫援军",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 287,
+            "y": 165,
+            "label": "韩世忠·三千骑四千步",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 27,
+            "label": "折合·三十谋克被围",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 211,
+            "y": 78,
+            "label": "耶律马五·先登东坡",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 232,
+            "y": 100,
+            "label": "拔离速·一万汉儿军",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 105,
+            "label": "郦琼与王德合阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 195,
+            "y": 48,
+            "label": "裴满突捻·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 196,
+            "y": 123,
+            "label": "斜布出·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 121,
+            "y": 17,
+            "label": "刘锡私遣神臂弓500",
+            "side": "song",
+            "kind": "archers",
+            "context": true
+          },
+          {
+            "x": 120,
+            "y": 177,
+            "label": "韩常·负伤",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 135,
+            "y": 155,
+            "label": "李彦琪·熙河骑兵",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 35,
+            "y": 155,
+            "label": "曲端·坊州援骑",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 48,
+            "y": 177,
+            "label": "李永奇父子·蕃骑",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 22,
+            "y": 112,
+            "label": "赤盏合喜·后军",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 193,
+            "y": 118,
+            "label": "蒲查胡盏·铁浮屠",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 181,
+            "y": 159,
+            "label": "夹谷吾里补·铁浮屠",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 218,
+            "y": 140,
+            "label": "完颜剖叔·本部骑兵",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 119,
+            "y": 111,
+            "label": "张宪·背嵬军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 119,
+            "y": 132,
+            "label": "田师中·背嵬军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          }
+        ],
+        "routes": [
+          [
+            [
+              236,
+              140
+            ],
+            [
+              199,
+              139
+            ]
+          ],
+          [
+            [
+              230,
+              117
+            ],
+            [
+              193,
+              118
+            ]
+          ],
+          [
+            [
+              218,
+              160
+            ],
+            [
+              181,
+              159
+            ]
+          ],
+          [
+            [
+              255,
+              145
+            ],
+            [
+              218,
+              140
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin",
+          "jin",
+          "jin",
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1377",
@@ -55984,7 +60880,289 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "焦文通部溃散",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 100,
+            "y": 100,
+            "label": "吴玠·亲率背嵬",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 65,
+            "y": 72,
+            "label": "赵玖·龙纛",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 78,
+            "label": "王德部后退",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 145,
+            "y": 105,
+            "label": "王彦·第二线",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 130,
+            "y": 48,
+            "label": "刘錡·弃马入泽",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 107,
+            "y": 139,
+            "label": "刘锡·熙河军列阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 199,
+            "y": 139,
+            "label": "娄室·七千骑",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 72,
+            "y": 180,
+            "label": "刘晏·荆姚援军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 55,
+            "y": 165,
+            "label": "兀术·疲惫援军",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 287,
+            "y": 165,
+            "label": "韩世忠·三千骑四千步",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 27,
+            "label": "折合·三十谋克被围",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 211,
+            "y": 78,
+            "label": "耶律马五·先登东坡",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 232,
+            "y": 100,
+            "label": "拔离速·一万汉儿军",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 105,
+            "label": "郦琼与王德合阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 195,
+            "y": 48,
+            "label": "裴满突捻·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 196,
+            "y": 123,
+            "label": "斜布出·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 121,
+            "y": 17,
+            "label": "刘锡私遣神臂弓500",
+            "side": "song",
+            "kind": "archers",
+            "context": true
+          },
+          {
+            "x": 120,
+            "y": 177,
+            "label": "韩常·负伤",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 135,
+            "y": 155,
+            "label": "李彦琪·熙河骑兵",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 35,
+            "y": 155,
+            "label": "曲端·坊州援骑",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 48,
+            "y": 177,
+            "label": "李永奇父子·蕃骑",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 22,
+            "y": 112,
+            "label": "赤盏合喜·后军",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 193,
+            "y": 118,
+            "label": "蒲查胡盏·铁浮屠",
+            "side": "jin",
+            "kind": "heavyCavalry",
+            "context": true
+          },
+          {
+            "x": 181,
+            "y": 159,
+            "label": "夹谷吾里补·铁浮屠",
+            "side": "jin",
+            "kind": "heavyCavalry",
+            "context": true
+          },
+          {
+            "x": 218,
+            "y": 140,
+            "label": "完颜剖叔·本部骑兵",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 119,
+            "y": 111,
+            "label": "张宪·背嵬军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 119,
+            "y": 132,
+            "label": "田师中·背嵬军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 178,
+            "y": 115,
+            "label": "焦文通部溃散",
+            "side": "song",
+            "kind": "troops"
+          }
+        ],
+        "routes": [
+          [
+            [
+              178,
+              115
+            ],
+            [
+              140,
+              94
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1378",
@@ -56015,7 +61193,292 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "李永奇战死",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 100,
+            "y": 100,
+            "label": "吴玠·亲率背嵬",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 65,
+            "y": 72,
+            "label": "赵玖·龙纛",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 78,
+            "label": "王德部后退",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 145,
+            "y": 105,
+            "label": "王彦·第二线",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 130,
+            "y": 48,
+            "label": "刘錡·弃马入泽",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 107,
+            "y": 139,
+            "label": "刘锡·熙河军列阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 125,
+            "label": "秦凤军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 199,
+            "y": 139,
+            "label": "娄室·七千骑",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 72,
+            "y": 180,
+            "label": "刘晏·荆姚援军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 55,
+            "y": 165,
+            "label": "兀术·疲惫援军",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 287,
+            "y": 165,
+            "label": "韩世忠·三千骑四千步",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 27,
+            "label": "折合·三十谋克被围",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 211,
+            "y": 78,
+            "label": "耶律马五·先登东坡",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 232,
+            "y": 100,
+            "label": "拔离速·一万汉儿军",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 105,
+            "label": "郦琼与王德合阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 195,
+            "y": 48,
+            "label": "裴满突捻·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 196,
+            "y": 123,
+            "label": "斜布出·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 121,
+            "y": 17,
+            "label": "刘锡私遣神臂弓500",
+            "side": "song",
+            "kind": "archers",
+            "context": true
+          },
+          {
+            "x": 120,
+            "y": 177,
+            "label": "韩常·负伤",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 135,
+            "y": 155,
+            "label": "李彦琪·熙河骑兵",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 35,
+            "y": 155,
+            "label": "曲端·坊州援骑",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 190,
+            "y": 175,
+            "label": "李永奇父子·侧后突击",
+            "side": "song",
+            "kind": "cavalry"
+          },
+          {
+            "x": 22,
+            "y": 112,
+            "label": "赤盏合喜·后军",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 193,
+            "y": 118,
+            "label": "蒲查胡盏·铁浮屠",
+            "side": "jin",
+            "kind": "heavyCavalry",
+            "context": true
+          },
+          {
+            "x": 181,
+            "y": 159,
+            "label": "夹谷吾里补·铁浮屠",
+            "side": "jin",
+            "kind": "heavyCavalry",
+            "context": true
+          },
+          {
+            "x": 218,
+            "y": 140,
+            "label": "完颜剖叔·本部骑兵",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 119,
+            "y": 111,
+            "label": "张宪·背嵬军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 119,
+            "y": 132,
+            "label": "田师中·背嵬军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          }
+        ],
+        "routes": [
+          [
+            [
+              48,
+              177
+            ],
+            [
+              190,
+              175
+            ]
+          ],
+          [
+            [
+              199,
+              139
+            ],
+            [
+              190,
+              175
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1379",
@@ -56046,7 +61509,310 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "秦凤军阵崩溃",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 100,
+            "y": 100,
+            "label": "吴玠·亲率背嵬",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 65,
+            "y": 72,
+            "label": "赵玖·龙纛",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 78,
+            "label": "王德部后退",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 145,
+            "y": 105,
+            "label": "王彦·第二线",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 130,
+            "y": 48,
+            "label": "刘錡·弃马入泽",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 107,
+            "y": 139,
+            "label": "刘锡·熙河军列阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 108,
+            "y": 125,
+            "label": "秦凤军阵崩溃",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 155,
+            "y": 129,
+            "label": "娄室·七千骑",
+            "side": "jin",
+            "kind": "commander"
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 72,
+            "y": 180,
+            "label": "刘晏·荆姚援军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 55,
+            "y": 165,
+            "label": "兀术·疲惫援军",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 287,
+            "y": 165,
+            "label": "韩世忠·三千骑四千步",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 27,
+            "label": "折合·三十谋克被围",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 211,
+            "y": 78,
+            "label": "耶律马五·先登东坡",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 232,
+            "y": 100,
+            "label": "拔离速·一万汉儿军",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 105,
+            "label": "郦琼与王德合阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 195,
+            "y": 48,
+            "label": "裴满突捻·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 196,
+            "y": 123,
+            "label": "斜布出·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 121,
+            "y": 17,
+            "label": "刘锡私遣神臂弓500",
+            "side": "song",
+            "kind": "archers",
+            "context": true
+          },
+          {
+            "x": 120,
+            "y": 177,
+            "label": "韩常·负伤",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 135,
+            "y": 155,
+            "label": "李彦琪·熙河骑兵",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 35,
+            "y": 155,
+            "label": "曲端·坊州援骑",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 22,
+            "y": 112,
+            "label": "赤盏合喜·后军",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 146,
+            "y": 108,
+            "label": "蒲查胡盏·铁浮屠",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 139,
+            "y": 151,
+            "label": "夹谷吾里补·铁浮屠",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 218,
+            "y": 140,
+            "label": "完颜剖叔·本部骑兵",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 119,
+            "y": 111,
+            "label": "张宪·背嵬军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 119,
+            "y": 132,
+            "label": "田师中·背嵬军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 180,
+            "label": "李世辅·余部",
+            "side": "song",
+            "kind": "cavalry"
+          }
+        ],
+        "routes": [
+          [
+            [
+              199,
+              139
+            ],
+            [
+              155,
+              129
+            ]
+          ],
+          [
+            [
+              193,
+              118
+            ],
+            [
+              146,
+              108
+            ]
+          ],
+          [
+            [
+              181,
+              159
+            ],
+            [
+              139,
+              151
+            ]
+          ],
+          [
+            [
+              133,
+              125
+            ],
+            [
+              108,
+              125
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin",
+          "jin",
+          "jin",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1380",
@@ -56077,7 +61843,283 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "曲端遣将接引韩世忠",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 100,
+            "y": 100,
+            "label": "吴玠·亲率背嵬",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 65,
+            "y": 72,
+            "label": "赵玖·龙纛",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 78,
+            "label": "王德部后退",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 145,
+            "y": 105,
+            "label": "王彦·第二线",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 130,
+            "y": 48,
+            "label": "刘錡·弃马入泽",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 107,
+            "y": 139,
+            "label": "刘锡·熙河军列阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 155,
+            "y": 129,
+            "label": "娄室·七千骑",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 72,
+            "y": 180,
+            "label": "刘晏·荆姚援军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 55,
+            "y": 165,
+            "label": "兀术·疲惫援军",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 235,
+            "y": 158,
+            "label": "韩世忠·驰援",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 27,
+            "label": "折合·三十谋克被围",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 211,
+            "y": 78,
+            "label": "耶律马五·先登东坡",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 232,
+            "y": 100,
+            "label": "拔离速·一万汉儿军",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 105,
+            "label": "郦琼与王德合阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 195,
+            "y": 48,
+            "label": "裴满突捻·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 196,
+            "y": 123,
+            "label": "斜布出·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 121,
+            "y": 17,
+            "label": "刘锡私遣神臂弓500",
+            "side": "song",
+            "kind": "archers",
+            "context": true
+          },
+          {
+            "x": 120,
+            "y": 177,
+            "label": "韩常·负伤",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 135,
+            "y": 155,
+            "label": "李彦琪·熙河骑兵",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 170,
+            "y": 166,
+            "label": "曲端·追击娄室",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 22,
+            "y": 112,
+            "label": "赤盏合喜·后军",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 146,
+            "y": 108,
+            "label": "蒲查胡盏·铁浮屠",
+            "side": "jin",
+            "kind": "heavyCavalry",
+            "context": true
+          },
+          {
+            "x": 139,
+            "y": 151,
+            "label": "夹谷吾里补·铁浮屠",
+            "side": "jin",
+            "kind": "heavyCavalry",
+            "context": true
+          },
+          {
+            "x": 218,
+            "y": 140,
+            "label": "完颜剖叔·本部骑兵",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 119,
+            "y": 111,
+            "label": "张宪·背嵬军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 119,
+            "y": 132,
+            "label": "田师中·背嵬军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 180,
+            "label": "李世辅·余部",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          }
+        ],
+        "routes": [
+          [
+            [
+              35,
+              155
+            ],
+            [
+              170,
+              166
+            ]
+          ],
+          [
+            [
+              287,
+              165
+            ],
+            [
+              235,
+              158
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1381",
@@ -56108,7 +62150,303 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "吴玠与娄室交锋",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 116,
+            "y": 105,
+            "label": "吴玠·营门迎战",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 65,
+            "y": 72,
+            "label": "赵玖·龙纛",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 78,
+            "label": "王德部后退",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 145,
+            "y": 105,
+            "label": "王彦·第二线",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 130,
+            "y": 48,
+            "label": "刘錡·弃马入泽",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 107,
+            "y": 139,
+            "label": "刘锡·熙河军列阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 137,
+            "y": 116,
+            "label": "娄室·七千骑",
+            "side": "jin",
+            "kind": "commander"
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 72,
+            "y": 180,
+            "label": "刘晏·荆姚援军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 55,
+            "y": 165,
+            "label": "兀术·疲惫援军",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 235,
+            "y": 158,
+            "label": "韩世忠·驰援",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 27,
+            "label": "折合·三十谋克被围",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 211,
+            "y": 78,
+            "label": "耶律马五·先登东坡",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 232,
+            "y": 100,
+            "label": "拔离速·一万汉儿军",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 105,
+            "label": "郦琼与王德合阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 195,
+            "y": 48,
+            "label": "裴满突捻·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 196,
+            "y": 123,
+            "label": "斜布出·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 121,
+            "y": 17,
+            "label": "刘锡私遣神臂弓500",
+            "side": "song",
+            "kind": "archers",
+            "context": true
+          },
+          {
+            "x": 120,
+            "y": 177,
+            "label": "韩常·负伤",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 135,
+            "y": 155,
+            "label": "李彦琪·熙河骑兵",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 170,
+            "y": 166,
+            "label": "曲端·追击娄室",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 22,
+            "y": 112,
+            "label": "赤盏合喜·后军",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 146,
+            "y": 108,
+            "label": "蒲查胡盏·铁浮屠",
+            "side": "jin",
+            "kind": "heavyCavalry",
+            "context": true
+          },
+          {
+            "x": 139,
+            "y": 151,
+            "label": "夹谷吾里补·铁浮屠",
+            "side": "jin",
+            "kind": "heavyCavalry",
+            "context": true
+          },
+          {
+            "x": 218,
+            "y": 140,
+            "label": "完颜剖叔·本部骑兵",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 105,
+            "y": 115,
+            "label": "张宪·背嵬军",
+            "side": "song",
+            "kind": "guard"
+          },
+          {
+            "x": 105,
+            "y": 136,
+            "label": "田师中·背嵬军",
+            "side": "song",
+            "kind": "guard"
+          },
+          {
+            "x": 160,
+            "y": 180,
+            "label": "李世辅·余部",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          }
+        ],
+        "routes": [
+          [
+            [
+              100,
+              100
+            ],
+            [
+              116,
+              105
+            ]
+          ],
+          [
+            [
+              155,
+              129
+            ],
+            [
+              137,
+              116
+            ]
+          ],
+          [
+            [
+              119,
+              111
+            ],
+            [
+              105,
+              115
+            ]
+          ],
+          [
+            [
+              119,
+              132
+            ],
+            [
+              105,
+              136
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "jin",
+          "song",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1382",
@@ -56139,7 +62477,288 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "赵玖龙纛下山",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 116,
+            "y": 105,
+            "label": "吴玠·营门迎战",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 88,
+            "y": 103,
+            "label": "赵玖·龙纛下山",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 78,
+            "label": "王德部后退",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 145,
+            "y": 105,
+            "label": "王彦·第二线",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 130,
+            "y": 48,
+            "label": "刘錡·弃马入泽",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 107,
+            "y": 139,
+            "label": "刘锡·熙河军列阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 137,
+            "y": 116,
+            "label": "娄室·七千骑",
+            "side": "jin",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 72,
+            "y": 180,
+            "label": "刘晏·荆姚援军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 55,
+            "y": 165,
+            "label": "兀术·疲惫援军",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 235,
+            "y": 158,
+            "label": "韩世忠·驰援",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 27,
+            "label": "折合·三十谋克被围",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 211,
+            "y": 78,
+            "label": "耶律马五·先登东坡",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 232,
+            "y": 100,
+            "label": "拔离速·一万汉儿军",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 105,
+            "label": "郦琼与王德合阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 195,
+            "y": 48,
+            "label": "裴满突捻·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 196,
+            "y": 123,
+            "label": "斜布出·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 121,
+            "y": 17,
+            "label": "刘锡私遣神臂弓500",
+            "side": "song",
+            "kind": "archers",
+            "context": true
+          },
+          {
+            "x": 120,
+            "y": 177,
+            "label": "韩常·负伤",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 135,
+            "y": 155,
+            "label": "李彦琪·熙河骑兵",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 170,
+            "y": 166,
+            "label": "曲端·追击娄室",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 22,
+            "y": 112,
+            "label": "赤盏合喜·后军",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 146,
+            "y": 108,
+            "label": "蒲查胡盏·铁浮屠",
+            "side": "jin",
+            "kind": "heavyCavalry",
+            "context": true
+          },
+          {
+            "x": 139,
+            "y": 151,
+            "label": "夹谷吾里补·铁浮屠",
+            "side": "jin",
+            "kind": "heavyCavalry",
+            "context": true
+          },
+          {
+            "x": 218,
+            "y": 140,
+            "label": "完颜剖叔·本部骑兵",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 105,
+            "y": 115,
+            "label": "张宪·背嵬军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 105,
+            "y": 136,
+            "label": "田师中·背嵬军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 180,
+            "label": "李世辅·余部",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          }
+        ],
+        "routes": [
+          [
+            [
+              65,
+              72
+            ],
+            [
+              88,
+              103
+            ]
+          ],
+          [
+            [
+              160,
+              78
+            ],
+            [
+              125,
+              90
+            ],
+            [
+              88,
+              103
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1383",
@@ -56170,7 +62789,299 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "娄室战死",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 116,
+            "y": 105,
+            "label": "吴玠·营门迎战",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 88,
+            "y": 103,
+            "label": "赵玖·龙纛下山",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 78,
+            "label": "王德部后退",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 145,
+            "y": 105,
+            "label": "王彦·第二线",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 130,
+            "y": 48,
+            "label": "刘錡·弃马入泽",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 107,
+            "y": 139,
+            "label": "刘锡·熙河军列阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 137,
+            "y": 116,
+            "label": "娄室战死",
+            "side": "jin",
+            "kind": "commander"
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 72,
+            "y": 180,
+            "label": "刘晏·荆姚援军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 55,
+            "y": 165,
+            "label": "兀术·疲惫援军",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 170,
+            "y": 135,
+            "label": "韩世忠·射倒战马",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 27,
+            "label": "折合·三十谋克被围",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 211,
+            "y": 78,
+            "label": "耶律马五·先登东坡",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 232,
+            "y": 100,
+            "label": "拔离速·一万汉儿军",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 105,
+            "label": "郦琼与王德合阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 195,
+            "y": 48,
+            "label": "裴满突捻·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 196,
+            "y": 123,
+            "label": "斜布出·二十谋克",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 121,
+            "y": 17,
+            "label": "刘锡私遣神臂弓500",
+            "side": "song",
+            "kind": "archers",
+            "context": true
+          },
+          {
+            "x": 120,
+            "y": 177,
+            "label": "韩常·负伤",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 135,
+            "y": 155,
+            "label": "李彦琪·熙河骑兵",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 150,
+            "label": "曲端·射伤娄室",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 22,
+            "y": 112,
+            "label": "赤盏合喜·后军",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 146,
+            "y": 108,
+            "label": "蒲查胡盏·铁浮屠",
+            "side": "jin",
+            "kind": "heavyCavalry",
+            "context": true
+          },
+          {
+            "x": 139,
+            "y": 151,
+            "label": "夹谷吾里补·铁浮屠",
+            "side": "jin",
+            "kind": "heavyCavalry",
+            "context": true
+          },
+          {
+            "x": 218,
+            "y": 140,
+            "label": "完颜剖叔·本部骑兵",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 105,
+            "y": 115,
+            "label": "张宪·背嵬军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 105,
+            "y": 136,
+            "label": "田师中·背嵬军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 150,
+            "y": 132,
+            "label": "李世辅·再射",
+            "side": "song",
+            "kind": "cavalry"
+          },
+          {
+            "x": 125,
+            "y": 145,
+            "label": "侯丹·斩娄室",
+            "side": "song",
+            "kind": "troops"
+          }
+        ],
+        "routes": [
+          [
+            [
+              170,
+              166
+            ],
+            [
+              151,
+              150
+            ]
+          ],
+          [
+            [
+              235,
+              158
+            ],
+            [
+              170,
+              135
+            ]
+          ],
+          [
+            [
+              160,
+              180
+            ],
+            [
+              150,
+              132
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "song",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1384",
@@ -56201,7 +63112,180 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "诸将射落海东青",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 116,
+            "y": 105,
+            "label": "吴玠·营门迎战",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 88,
+            "y": 103,
+            "label": "赵玖·诸将会合",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 78,
+            "label": "王德部后退",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 145,
+            "y": 105,
+            "label": "王彦·第二线",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 130,
+            "y": 48,
+            "label": "刘錡·弃马入泽",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 107,
+            "y": 139,
+            "label": "刘锡·熙河军列阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 72,
+            "y": 180,
+            "label": "刘晏·荆姚援军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 55,
+            "y": 165,
+            "label": "兀术·疲惫援军",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 170,
+            "y": 135,
+            "label": "韩世忠·射倒战马",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 105,
+            "label": "郦琼与王德合阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 121,
+            "y": 17,
+            "label": "刘锡私遣神臂弓500",
+            "side": "song",
+            "kind": "archers",
+            "context": true
+          },
+          {
+            "x": 120,
+            "y": 177,
+            "label": "韩常·负伤",
+            "side": "jin",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 135,
+            "y": 155,
+            "label": "李彦琪·熙河骑兵",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 150,
+            "label": "曲端·射伤娄室",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 105,
+            "y": 115,
+            "label": "张宪·背嵬军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 105,
+            "y": 136,
+            "label": "田师中·背嵬军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 150,
+            "y": 132,
+            "label": "李世辅·再射",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          }
+        ],
+        "routes": [],
+        "routeSides": []
+      }
     },
     {
       "id": "shaosong-event-1385",
@@ -56232,7 +63316,223 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "宋军追击兀术残部",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 116,
+            "y": 105,
+            "label": "吴玠·营门迎战",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 88,
+            "y": 103,
+            "label": "赵玖·诸将会合",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 78,
+            "label": "王德部后退",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 145,
+            "y": 105,
+            "label": "王彦·第二线",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 130,
+            "y": 48,
+            "label": "刘錡·弃马入泽",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 107,
+            "y": 139,
+            "label": "刘锡·熙河军列阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 245,
+            "y": 175,
+            "label": "刘晏·追击",
+            "side": "song",
+            "kind": "guard"
+          },
+          {
+            "x": 320,
+            "y": 170,
+            "label": "兀术残部·逃向黄河",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 170,
+            "y": 135,
+            "label": "韩世忠·射倒战马",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 105,
+            "label": "郦琼与王德合阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 121,
+            "y": 17,
+            "label": "刘锡私遣神臂弓500",
+            "side": "song",
+            "kind": "archers",
+            "context": true
+          },
+          {
+            "x": 310,
+            "y": 155,
+            "label": "韩常·随军退走",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 135,
+            "y": 155,
+            "label": "李彦琪·熙河骑兵",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 150,
+            "label": "曲端·射伤娄室",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 105,
+            "y": 115,
+            "label": "张宪·背嵬军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 105,
+            "y": 136,
+            "label": "田师中·背嵬军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 275,
+            "y": 155,
+            "label": "李世辅·追击",
+            "side": "song",
+            "kind": "cavalry"
+          }
+        ],
+        "routes": [
+          [
+            [
+              55,
+              165
+            ],
+            [
+              320,
+              170
+            ]
+          ],
+          [
+            [
+              120,
+              177
+            ],
+            [
+              310,
+              155
+            ]
+          ],
+          [
+            [
+              72,
+              180
+            ],
+            [
+              245,
+              175
+            ]
+          ],
+          [
+            [
+              150,
+              132
+            ],
+            [
+              275,
+              155
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin",
+          "jin",
+          "song",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1386",
@@ -56325,7 +63625,165 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "yaoshan",
+        "title": "尧山—金粟山决战",
+        "phase": "韩常拒降被斩",
+        "widthKm": 22,
+        "origin": [
+          65,
+          85
+        ],
+        "units": [
+          {
+            "x": 116,
+            "y": 105,
+            "label": "吴玠·营门迎战",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 88,
+            "y": 103,
+            "label": "赵玖·诸将会合",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 82,
+            "y": 115,
+            "label": "宋军大营",
+            "side": "song",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 78,
+            "label": "王德部后退",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 145,
+            "y": 105,
+            "label": "王彦·第二线",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 130,
+            "y": 48,
+            "label": "刘錡·弃马入泽",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 107,
+            "y": 139,
+            "label": "刘锡·熙河军列阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 305,
+            "y": 52,
+            "label": "金军大营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 245,
+            "y": 175,
+            "label": "刘晏·追击",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 170,
+            "y": 135,
+            "label": "韩世忠·射倒战马",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 168,
+            "y": 85,
+            "label": "乔泽退至东坡",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 105,
+            "label": "郦琼与王德合阵",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 121,
+            "y": 17,
+            "label": "刘锡私遣神臂弓500",
+            "side": "song",
+            "kind": "archers",
+            "context": true
+          },
+          {
+            "x": 135,
+            "y": 155,
+            "label": "李彦琪·熙河骑兵",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 150,
+            "label": "曲端·射伤娄室",
+            "side": "song",
+            "kind": "commander",
+            "context": true
+          },
+          {
+            "x": 105,
+            "y": 115,
+            "label": "张宪·背嵬军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 105,
+            "y": 136,
+            "label": "田师中·背嵬军",
+            "side": "song",
+            "kind": "guard",
+            "context": true
+          },
+          {
+            "x": 275,
+            "y": 155,
+            "label": "李世辅·追击",
+            "side": "song",
+            "kind": "cavalry",
+            "context": true
+          }
+        ],
+        "routes": [],
+        "routeSides": []
+      }
     },
     {
       "id": "shaosong-event-1389",

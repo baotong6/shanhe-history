@@ -664,5 +664,100 @@ export const battlefields = {
     ]
   ],
   "background": "fangzhou-battle.svg"
+},
+  "yaoshan": {
+  "name": "尧山—金粟山决战",
+  "anchor": {
+    "lat": 35.04,
+    "lon": 109.51
+  },
+  "places": [
+    "shaosong-yaoshan",
+    "shaosong-yaoshan-camp",
+    "shaosong-yaoshan-marsh",
+    "shaosong-jinlishan",
+    "shaosong-jinlishan-camp",
+    "shaosong-yaoshan-east",
+    "shaosong-yaoshan-north",
+    "shaosong-yaoshan-south",
+    "shaosong-yaoshan-platform",
+    "shaosong-yaoshan-gap",
+    "shaosong-yaoshan-gate",
+    "shaosong-yaoshan-temple",
+    "shaosong-yaoshan-shelter"
+  ],
+  "widthKm": 22,
+  "origin": [
+    65,
+    85
+  ],
+  "nodes": [
+    [
+      45,
+      45,
+      "尧山"
+    ],
+    [
+      75,
+      83,
+      "中军将台"
+    ],
+    [
+      100,
+      100,
+      "宋营营门"
+    ],
+    [
+      100,
+      48,
+      "北侧小寨"
+    ],
+    [
+      155,
+      37,
+      "水泽与泥淖"
+    ],
+    [
+      205,
+      87,
+      "东坡塬"
+    ],
+    [
+      283,
+      30,
+      "金粟山"
+    ],
+    [
+      305,
+      52,
+      "金军大营"
+    ],
+    [
+      190,
+      130,
+      "东坡南侧空隙"
+    ],
+    [
+      80,
+      155,
+      "尧山南麓"
+    ],
+    [
+      28,
+      180,
+      "荆姚方向"
+    ],
+    [
+      325,
+      170,
+      "蒲津方向"
+    ],
+    [
+      325,
+      10,
+      "坊州、龙门方向"
+    ]
+  ],
+  "background": "yaoshan-battle.svg"
 }
 };
