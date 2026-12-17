@@ -1,4 +1,4 @@
-import {battlefields} from './battlefields.js';
+import {battlefields, warScenes} from './battlefields.js';
 
 // Schematic coordinates are illustrative, not surveyed historical geography.
 export function schematicGeometry(event) {
@@ -39,14 +39,22 @@ export function battleKey(event) {
   if (event.placeId?.startsWith('shaosong-nanyang')) return 'nanyang';
   return ['shaosong-xiacai','shaosong-bagong'].includes(event.placeId) ? 'huai' : event.placeId;
 }
+function warVariant(event,key) {
+  const scene=warScenes[key]?.[Number(event.id.split('-').at(-1))];
+  return scene&&event.id.startsWith('shaosong-event-')?{...event,schematic:scene}:null;
+}
+function variants(event) {
+  const v=Object.keys(warScenes).map(key=>warVariant(event,key)).filter(Boolean);
+  return v.length?v:[event];
+}
 export function battleSeries(events, event) {
   const key=battleKey(event);
-  return key ? events.filter(e=>battleKey(e)===key).sort((a,b)=>(a.chapter??0)-(b.chapter??0)||a.id.localeCompare(b.id)) : [];
+  return key ? events.map(e=>warVariant(e,key)??e).filter(e=>battleKey(e)===key).sort((a,b)=>(a.chapter??0)-(b.chapter??0)||a.id.localeCompare(b.id)) : [];
 }
 // One entry per shared battlefield, respecting the currently visible events.
 export function battleDirectory(events) {
   const groups=new Map();
-  for(const event of events) {
+  for(const event of events.flatMap(variants)) {
     const key=battleKey(event);
     if(!key||!event.place?.anchor)continue;
     if(!groups.has(key))groups.set(key,[]);
@@ -99,7 +107,7 @@ export function battleName(event) {return battlefields[battleKey(event)]?.name ?
 // on that place, then direct event matches within the frame.
 export function battlesForPlace(events,id) {
   const matches=new Map();
-  for(const event of events){
+  for(const event of events.flatMap(variants)){
     const key=battleKey(event);
     if(!key)continue;
     const frame=battlefields[key];
@@ -143,7 +151,7 @@ function nanyangUnits(event) {
 }
 export function sharedGeometry(event) {
   const frame=battlefields[battleKey(event)];
-  if(frame?.geographic) return {geographic:true,bounds:frame.bounds,nodes:frame.geoNodes,geoRoutes:frame.geoRoutes,units:[],routes:[]};
+  if(frame?.geographic) return {war:frame.war,tracks:frame.tracks,geographic:true,bounds:frame.bounds,nodes:frame.geoNodes,geoRoutes:frame.geoRoutes,units:[],routes:[]};
   if(frame) return schematicGeometry({...event,place:{anchor:frame.anchor},schematic:{
     ...event.schematic,widthKm:frame.widthKm,origin:frame.origin,nodes:frame.nodes
   }});
