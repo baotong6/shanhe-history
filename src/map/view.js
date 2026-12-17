@@ -175,6 +175,33 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
   });
   handle.addEventListener('pointermove',e=>{if(drag?.id===e.pointerId)clampBattlePanel(e.clientX-drag.x,e.clientY-drag.y);});
   for(const type of ['pointerup','pointercancel','lostpointercapture'])handle.addEventListener(type,()=>{drag=null;});
+  const resizeHandle=byId('battle-resize');
+  let resizing=null;
+  function resizeBattle(w,h) {
+    const parent=battlePanel.offsetParent;
+    if(!parent)return;
+    const maxW=Math.max(1,parent.clientWidth-battlePanel.offsetLeft-4);
+    const maxH=Math.max(1,parent.clientHeight-battlePanel.offsetTop-4);
+    battlePanel.style.width=`${Math.min(maxW,Math.max(190,w))}px`;
+    battlePanel.style.height=`${Math.min(maxH,Math.max(120,h))}px`;
+    clampBattlePanel();
+  }
+  resizeHandle.addEventListener('pointerdown',e=>{
+    if(!e.isPrimary||e.button!==0)return;
+    resizing={id:e.pointerId,x:e.clientX,y:e.clientY,w:battlePanel.offsetWidth,h:battlePanel.offsetHeight};
+    resizeHandle.setPointerCapture(e.pointerId);e.preventDefault();e.stopPropagation();
+  });
+  resizeHandle.addEventListener('pointermove',e=>{
+    if(resizing?.id!==e.pointerId)return;
+    resizeBattle(resizing.w+e.clientX-resizing.x,resizing.h+e.clientY-resizing.y);
+  });
+  for(const type of ['pointerup','pointercancel','lostpointercapture'])resizeHandle.addEventListener(type,()=>{resizing=null;});
+  resizeHandle.addEventListener('keydown',e=>{
+    const delta={ArrowLeft:[-16,0],ArrowRight:[16,0],ArrowUp:[0,-16],ArrowDown:[0,16]}[e.key];
+    if(!delta)return;e.preventDefault();e.stopPropagation();
+    resizeBattle(battlePanel.offsetWidth+delta[0],battlePanel.offsetHeight+delta[1]);
+  });
+  byId('battle-details').addEventListener('toggle',()=>{if(!byId('battle-details').open)battlePanel.style.height='';});
   new ResizeObserver(()=>clampBattlePanel()).observe(battlePanel.parentElement);
   new ResizeObserver(()=>clampBattlePanel()).observe(battlePanel);
   byId('battle-opacity').oninput=drawBattle;

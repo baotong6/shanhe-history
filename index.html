@@ -83,10 +83,11 @@
       <button id="reopen-explore" class="filter" type="button" aria-controls="explore" aria-expanded="false" hidden><span aria-hidden="true">☰</span> <span id="reopen-explore-label">三国纪事</span></button>
       <div id="map-notice" role="status" hidden></div>
       <section id="battle-panel" hidden aria-label="局部示意图层">
-        <div id="battle-drag" title="拖动战场面板"><strong id="battle-title"></strong><span aria-hidden="true">⠿</span></div>
-        <p id="battle-stage"></p><div class="battle-nav"><button class="filter" id="battle-prev" type="button" aria-label="上一事件">上一</button><span id="battle-progress"></span><button class="filter" id="battle-next" type="button" aria-label="下一事件">下一</button></div><div class="battle-actions"><button class="filter" id="battle-close" type="button">返回地图</button></div><details id="battle-details"><summary>战场详情</summary><select id="battle-select" aria-label="战场事件时间轴"></select><p id="battle-summary"></p><section id="battle-people" aria-label="参战人物"><h4>参战人物</h4><div id="battle-current-people" class="battle-person-links"></div><details id="battle-other-people"><summary>其他阶段人物</summary><div id="battle-other-links" class="battle-person-links"></div></details></section><details id="battle-scenes"><summary>战场阶段与事件</summary><div id="battle-list"></div></details>
+        <div class="battle-panel-scroll"><div id="battle-drag" aria-label="拖动战场面板"><strong id="battle-title"></strong><span aria-hidden="true">⠿</span></div>
+        <p id="battle-stage"></p><div class="battle-nav"><button class="filter" id="battle-prev" type="button" aria-label="上一章">上一章</button><span id="battle-progress"></span><button class="filter" id="battle-next" type="button" aria-label="下一章">下一章</button></div><div class="battle-actions"><button class="filter" id="battle-close" type="button">返回地图</button></div><details id="battle-details"><summary>战场详情</summary><select id="battle-select" aria-label="战场事件时间轴"></select><p id="battle-summary"></p><section id="battle-people" aria-label="参战人物"><h4>参战人物</h4><div id="battle-current-people" class="battle-person-links"></div><details id="battle-other-people"><summary>其他阶段人物</summary><div id="battle-other-links" class="battle-person-links"></div></details></section><details id="battle-scenes"><summary>战场阶段与事件</summary><div id="battle-list"></div></details>
         <label><input id="battle-names" type="checkbox" checked> 显示人物与部队名称</label><label><input id="battle-routes" type="checkbox" checked> 显示行动路线</label><label>透明度 <input id="battle-opacity" type="range" min="20" max="100" value="85"></label>
-        <div><button class="filter" id="battle-refocus" type="button">重新定位</button></div></details>
+        <div><button class="filter" id="battle-refocus" type="button">重新定位</button></div></details></div>
+        <div id="battle-resize" role="button" tabindex="0" aria-label="调整战场窗口大小（方向键）">↘</div>
       </section>
       <div class="map-tools" aria-label="地图工具">
         <div class="tool-group">

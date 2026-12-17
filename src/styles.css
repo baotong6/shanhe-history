@@ -646,3 +646,12 @@ body {
 #battle-other-people {margin-top:5px;font-size:11px;color:#becbb6;}
 #battle-other-people summary {cursor:pointer;padding:4px 0;}
 @media(max-width:760px){.battle-person {min-height:34px;padding-inline:8px;}}
+
+/* Resizable battlefield window; keep the grip outside the scrolling content. */
+#battle-panel {width:min(270px,calc(100% - 16px));max-width:calc(100% - 8px);display:flex;flex-direction:column;overflow:hidden;padding-bottom:24px;}
+#battle-panel[hidden] {display:none;}
+.battle-panel-scroll {min-height:0;overflow:auto;overscroll-behavior:contain;}
+#battle-resize {position:absolute;right:2px;bottom:2px;width:28px;height:24px;display:grid;place-items:center;cursor:nwse-resize;touch-action:none;user-select:none;color:#b8c9b8;font-size:19px;border-radius:4px;}
+#battle-resize:focus-visible {outline:2px solid currentColor;}
+#battle-panel .battle-nav .filter {font-size:12px;padding-inline:2px;}
+@media(max-width:760px){#battle-panel {width:min(235px,calc(100% - 16px));}#battle-resize {width:36px;height:28px;}#battle-panel {padding-bottom:30px;}}
