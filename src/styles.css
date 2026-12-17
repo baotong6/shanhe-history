@@ -453,3 +453,7 @@ body {
   .history-stages { grid-auto-columns: 90px; }
   .timeline:has(#history-overview:not([hidden])) #year-display { grid-column: 1 / -1; }
 }
+
+/* Keep the existing timeline and allow the two overview tabs to scroll on mobile. */
+.overview-modes { display: flex; gap: 5px; justify-content: center; margin-bottom: 5px; }
+.overview-modes .filter { font-size: 11px; padding: 3px 10px; }

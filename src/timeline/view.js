@@ -1,9 +1,9 @@
 import {byId, element, icon} from '../utils/dom.js';
 import {isLiterary, yearText} from '../utils/catalog.js';
-import {historyStages, stageRange} from './stages.js';
+import {historyStages, novelStages, stageRange} from './stages.js';
 import {nearestHandle, nextPlaybackYear} from './model.js';
 
-export function mountTimeline(catalog, onChange) {
+export function mountTimeline(catalog, onChange, onLiterary = () => {}) {
   const first = Math.min(...catalog.periods.map(period => period.startYear));
   const last = Math.max(...catalog.periods.map(period => period.endYear));
   const mode = byId('time-mode');
@@ -23,6 +23,34 @@ export function mountTimeline(catalog, onChange) {
   const local = byId('local-timeline');
   const options = mode.closest('.time-options');
   let overviewOpen = false;
+  let overviewMode = 'history';
+  const historyButton = byId('overview-history');
+  const novelsButton = byId('overview-novels');
+  function renderOverview() {
+    const novels = overviewMode === 'novels';
+    historyButton.setAttribute('aria-pressed', String(!novels));
+    novelsButton.setAttribute('aria-pressed', String(novels));
+    byId('year-display').textContent = novels ? '历史小说 · 文学世界' : '中国历史 · 前770—1912年';
+    byId('overview-note').textContent = novels ? '文学故事与正史分开收录 · 灰色专题待建设' : '选择已开放的历史阶段 · 灰色阶段待建设 · 各阶段为预设浏览范围';
+    const stages = byId('history-stages');
+    stages.replaceChildren();
+    for (const stage of novels ? novelStages : historyStages) {
+      const button = element('button', 'history-stage');
+      const range = novels ? stage.setting : stageRange(stage);
+      button.type = 'button';
+      button.disabled = !stage.available;
+      button.title = `${stage.label} · ${range}${stage.available ? '' : ' · 待建设'}`;
+      button.append(element('strong', '', stage.label), element('small', '', range), element('small', 'stage-status', stage.available ? '当前开放' : '待建设'));
+      if (stage.available) button.onclick = () => {
+        showOverview(false);
+        if (novels && stage.action === 'literary-filter') { reset(); onLiterary(); }
+        toggle.focus();
+      };
+      stages.append(button);
+    }
+  }
+  historyButton.onclick = () => { overviewMode = 'history'; renderOverview(); };
+  novelsButton.onclick = () => { overviewMode = 'novels'; renderOverview(); };
   function showOverview(open) {
     stop();
     overviewOpen = open;
@@ -31,19 +59,10 @@ export function mountTimeline(catalog, onChange) {
     options.hidden = open;
     toggle.setAttribute('aria-expanded', String(open));
     toggle.textContent = open ? '返回三国 ↙' : '历史总览 ↗';
-    if (open) byId('year-display').textContent = '中国历史 · 前770—1912年';
+    if (open) renderOverview();
     else update();
   }
   toggle.onclick = () => showOverview(!overviewOpen);
-  for (const stage of historyStages) {
-    const button = element('button', 'history-stage');
-    button.type = 'button';
-    button.disabled = !stage.available;
-    button.title = `${stage.label} · ${stageRange(stage)}${stage.available ? '' : ' · 待建设'}`;
-    button.append(element('strong', '', stage.label), element('small', '', stageRange(stage)), element('small', 'stage-status', stage.available ? '当前开放' : '待建设'));
-    if (stage.available) button.onclick = () => { showOverview(false); toggle.focus(); };
-    byId('history-stages').append(button);
-  }
   overview.addEventListener('keydown', event => {
     if (event.key === 'Escape') { showOverview(false); toggle.focus(); }
   });

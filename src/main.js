@@ -232,6 +232,12 @@ async function start() {
     time = state;
     map.setTime(state);
     applyFilters();
+  }, () => {
+    for (const facet of facets) facet.value = '';
+    sourceType = 'literary';
+    selection = null;
+    setBrowseMode('events');
+    applyFilters();
   });
   byId('mode-events').onclick=()=>setBrowseMode('events');
   byId('mode-places').onclick=()=>setBrowseMode('places');

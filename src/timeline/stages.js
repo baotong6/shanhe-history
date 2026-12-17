@@ -17,3 +17,9 @@ export function stageRange({startYear,endYear}) {
   const year = n => n < 0 ? `前${-n}` : String(n);
   return `${year(startYear)}—${year(endYear)}`;
 }
+
+// Literary worlds are separate from historical browsing windows.
+export const novelStages = [
+  {id:'three-kingdoms-romance',label:'三国演义',setting:'汉末三国',available:true,action:'literary-filter'},
+  {id:'shaosong',label:'绍宋',setting:'南宋初年',available:false,action:null},
+];

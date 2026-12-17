@@ -128,8 +128,12 @@
         </div>
       </div>
       <div id="history-overview" hidden>
+        <div class="overview-modes" role="group" aria-label="总览类型">
+          <button type="button" class="filter" id="overview-history" aria-pressed="true">中国历史</button>
+          <button type="button" class="filter" id="overview-novels" aria-pressed="false">历史小说</button>
+        </div>
         <div id="history-stages" class="history-stages" aria-label="历史阶段"></div>
-        <div class="history-note">选择已开放的历史阶段 · 灰色阶段待建设 · 各阶段为预设浏览范围</div>
+        <div class="history-note" id="overview-note">选择已开放的历史阶段 · 灰色阶段待建设 · 各阶段为预设浏览范围</div>
       </div>
     </section>
   </main>
