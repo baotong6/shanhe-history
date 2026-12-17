@@ -18,7 +18,7 @@ import {readFileSync} from 'node:fs';
 test('only Huai scenes remain, all eight phases ordered and events preserved',()=>{
  const p=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
  const scenes=p.events.filter(e=>e.schematic&&['shaosong-xiacai','shaosong-bagong'].includes(e.placeId));
- assert.equal(p.events.length,241);assert.equal(scenes.length,25);
+ assert.equal(p.events.length,277);assert.equal(scenes.length,25);
  assert.ok(scenes.every(e=>['shaosong-xiacai','shaosong-bagong'].includes(e.placeId)));
  const groups=battleGroups(battleSeries(scenes,scenes[0]));
  assert.equal(groups.length,8);assert.equal(groups.flatMap(g=>g.items).length,25);
