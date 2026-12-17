@@ -1208,6 +1208,41 @@
       "volumeChapter": 30,
       "title": "第三十章 且说且笑",
       "sourceId": "shaosong-ch-196"
+    },
+    {
+      "number": 197,
+      "volume": 3,
+      "volumeChapter": 31,
+      "title": "第三十一章 店论",
+      "sourceId": "shaosong-ch-197"
+    },
+    {
+      "number": 198,
+      "volume": 3,
+      "volumeChapter": 32,
+      "title": "第三十二章 殿试（上）",
+      "sourceId": "shaosong-ch-198"
+    },
+    {
+      "number": 199,
+      "volume": 3,
+      "volumeChapter": 33,
+      "title": "第三十三章 殿试（中）",
+      "sourceId": "shaosong-ch-199"
+    },
+    {
+      "number": 200,
+      "volume": 3,
+      "volumeChapter": 34,
+      "title": "第三十四章 殿试（下）",
+      "sourceId": "shaosong-ch-200"
+    },
+    {
+      "number": 201,
+      "volume": 3,
+      "volumeChapter": 35,
+      "title": "第三十五章 排名",
+      "sourceId": "shaosong-ch-201"
     }
   ],
   "events": [
@@ -46147,6 +46182,719 @@
       "polityIds": [
         "shaosong-song"
       ]
+    },
+    {
+      "id": "shaosong-event-1124",
+      "title": "东京恩科筹备",
+      "summary": "州学生考试、优秀吏员授官、赎买流民者及合资格军伍子弟纳入恩科。",
+      "detail": "州学生考试、优秀吏员授官、赎买流民者及合资格军伍子弟纳入恩科。",
+      "chapter": 197,
+      "time": {
+        "startYear": 1129,
+        "endYear": 1129,
+        "precision": "month",
+        "kind": "event",
+        "original": "建炎三年八月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-bian-taixue",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政务",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-197",
+          "locator": "第三卷·第三十一章 店论"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1125",
+      "title": "王燮平叛久无功",
+      "summary": "王燮统领各路兵马平定史斌之乱，数月未能成功。",
+      "detail": "王燮统领各路兵马平定史斌之乱，数月未能成功。",
+      "chapter": 197,
+      "time": {
+        "startYear": 1129,
+        "endYear": 1129,
+        "precision": "month",
+        "kind": "event",
+        "original": "建炎三年七月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-xingyuan",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政务",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-197",
+          "locator": "第三卷·第三十一章 店论"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1126",
+      "title": "吴玠击败史斌",
+      "summary": "史斌脱离汉中出现在长安西面，吴玠率五千众击败其部。",
+      "detail": "史斌脱离汉中出现在长安西面，吴玠率五千众击败其部。",
+      "chapter": 197,
+      "time": {
+        "startYear": 1129,
+        "endYear": 1129,
+        "precision": "month",
+        "kind": "event",
+        "original": "建炎三年七月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-changan",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政务",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-197",
+          "locator": "第三卷·第三十一章 店论"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1127",
+      "title": "张浚入营处置王燮",
+      "summary": "张浚以劳军为名入汉中，借刘锡联络诸将控制军队，席间拘杀王燮。",
+      "detail": "张浚以劳军为名入汉中，借刘锡联络诸将控制军队，席间拘杀王燮。",
+      "chapter": 197,
+      "time": {
+        "startYear": 1129,
+        "endYear": 1129,
+        "precision": "month",
+        "kind": "event",
+        "original": "建炎三年七月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-xingyuan-camp",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政务",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-197",
+          "locator": "第三卷·第三十一章 店论"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1128",
+      "title": "太学生议关西事",
+      "summary": "胡铨、晁公武、虞允文讨论张浚杀王燮及关西诸臣可能的责任。",
+      "detail": "胡铨、晁公武、虞允文讨论张浚杀王燮及关西诸臣可能的责任。",
+      "chapter": 197,
+      "time": {
+        "startYear": 1129,
+        "endYear": 1129,
+        "precision": "month",
+        "kind": "event",
+        "original": "建炎三年八月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-bian-xiangguo-tavern",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政务",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-197",
+          "locator": "第三卷·第三十一章 店论"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1129",
+      "title": "胡铨批评养气说",
+      "summary": "胡铨与虞允文强调军械、粮饷和赏罚，反对以养气解释军队强弱。",
+      "detail": "胡铨与虞允文强调军械、粮饷和赏罚，反对以养气解释军队强弱。",
+      "chapter": 197,
+      "time": {
+        "startYear": 1129,
+        "endYear": 1129,
+        "precision": "month",
+        "kind": "event",
+        "original": "建炎三年八月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-bian-xiangguo-tavern",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政务",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-197",
+          "locator": "第三卷·第三十一章 店论"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1130",
+      "title": "胡氏父子旁听",
+      "summary": "胡安国、胡宏在酒楼听到太学生议论，饭后相谈。",
+      "detail": "胡安国、胡宏在酒楼听到太学生议论，饭后相谈。",
+      "chapter": 197,
+      "time": {
+        "startYear": 1129,
+        "endYear": 1129,
+        "precision": "month",
+        "kind": "event",
+        "original": "建炎三年八月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-bian-xiangguo-tavern",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政务",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-197",
+          "locator": "第三卷·第三十一章 店论"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1131",
+      "title": "恩科考生入宫",
+      "summary": "八月初十，六百太学生经宣德门、大庆殿等处前往集英殿。",
+      "detail": "八月初十，六百太学生经宣德门、大庆殿等处前往集英殿。",
+      "chapter": 198,
+      "time": {
+        "startYear": 1129,
+        "endYear": 1129,
+        "precision": "month",
+        "kind": "event",
+        "original": "建炎三年八月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-bian-xuan-de",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政务",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-198",
+          "locator": "第三卷·第三十二章 殿试（上）"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1132",
+      "title": "赵玖观考生入殿",
+      "summary": "赵玖与文武重臣在皇仪门上观看考生，告知张荣拟多派进士入御营。",
+      "detail": "赵玖与文武重臣在皇仪门上观看考生，告知张荣拟多派进士入御营。",
+      "chapter": 198,
+      "time": {
+        "startYear": 1129,
+        "endYear": 1129,
+        "precision": "month",
+        "kind": "event",
+        "original": "建炎三年八月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-bian-huangyi",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政务",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-198",
+          "locator": "第三卷·第三十二章 殿试（上）"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1133",
+      "title": "胡安国入觐议政",
+      "summary": "胡安国主张军事为先、防止结党、加强中枢兵权；赵玖借此推动进士入军。",
+      "detail": "胡安国主张军事为先、防止结党、加强中枢兵权；赵玖借此推动进士入军。",
+      "chapter": 198,
+      "time": {
+        "startYear": 1129,
+        "endYear": 1129,
+        "precision": "month",
+        "kind": "event",
+        "original": "建炎三年八月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-bian-palace",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政务",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-198",
+          "locator": "第三卷·第三十二章 殿试（上）"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1134",
+      "title": "赵玖邀岳飞应试",
+      "summary": "赵玖在御笔出题时提出让有军功且知书的岳飞参加殿试。",
+      "detail": "赵玖在御笔出题时提出让有军功且知书的岳飞参加殿试。",
+      "chapter": 198,
+      "time": {
+        "startYear": 1129,
+        "endYear": 1129,
+        "precision": "month",
+        "kind": "event",
+        "original": "建炎三年八月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-bian-jiying",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政务",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-198",
+          "locator": "第三卷·第三十二章 殿试（上）"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1135",
+      "title": "曲端与岳飞加案应试",
+      "summary": "吕好问赞同，赵玖扩大邀请范围，曲端主动应试，岳飞亦接受。",
+      "detail": "吕好问赞同，赵玖扩大邀请范围，曲端主动应试，岳飞亦接受。",
+      "chapter": 199,
+      "time": {
+        "startYear": 1129,
+        "endYear": 1129,
+        "precision": "month",
+        "kind": "event",
+        "original": "建炎三年八月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-bian-jiying",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政务",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-199",
+          "locator": "第三卷·第三十三章 殿试（中）"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1136",
+      "title": "殿试五问",
+      "summary": "赵玖提出抗金长策、秋后防御、财政、人才选拔及天民治道五问，蓝珪宣读。",
+      "detail": "赵玖提出抗金长策、秋后防御、财政、人才选拔及天民治道五问，蓝珪宣读。",
+      "chapter": 199,
+      "time": {
+        "startYear": 1129,
+        "endYear": 1129,
+        "precision": "month",
+        "kind": "event",
+        "original": "建炎三年八月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-bian-jiying",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政务",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-199",
+          "locator": "第三卷·第三十三章 殿试（中）"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1137",
+      "title": "六百零二人作答",
+      "summary": "赵玖与重臣离殿，礼部、内侍及班直留守，考生开始作答。",
+      "detail": "赵玖与重臣离殿，礼部、内侍及班直留守，考生开始作答。",
+      "chapter": 199,
+      "time": {
+        "startYear": 1129,
+        "endYear": 1129,
+        "precision": "month",
+        "kind": "event",
+        "original": "建炎三年八月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-bian-jiying",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政务",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-199",
+          "locator": "第三卷·第三十三章 殿试（中）"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1138",
+      "title": "宰执议武臣应试",
+      "summary": "李光质疑临时加试，吕好问、汪伯彦、许景衡讨论军事优先与军权安排。",
+      "detail": "李光质疑临时加试，吕好问、汪伯彦、许景衡讨论军事优先与军权安排。",
+      "chapter": 200,
+      "time": {
+        "startYear": 1129,
+        "endYear": 1129,
+        "precision": "month",
+        "kind": "event",
+        "original": "建炎三年八月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-bian-huangyi",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政务",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-200",
+          "locator": "第三卷·第三十四章 殿试（下）"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1139",
+      "title": "糊名审卷",
+      "summary": "赵玖令重臣审卷，明确揭名后不得改动岳飞与曲端排名。",
+      "detail": "赵玖令重臣审卷，明确揭名后不得改动岳飞与曲端排名。",
+      "chapter": 200,
+      "time": {
+        "startYear": 1129,
+        "endYear": 1129,
+        "precision": "month",
+        "kind": "event",
+        "original": "建炎三年八月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-bian-huangyi",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政务",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-200",
+          "locator": "第三卷·第三十四章 殿试（下）"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1140",
+      "title": "胡铨策文引起关注",
+      "summary": "胡铨万字策文强调民心，批评宰执，赵玖由赞赏转为重新考虑名次。",
+      "detail": "胡铨万字策文强调民心，批评宰执，赵玖由赞赏转为重新考虑名次。",
+      "chapter": 200,
+      "time": {
+        "startYear": 1129,
+        "endYear": 1129,
+        "precision": "month",
+        "kind": "event",
+        "original": "建炎三年八月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-bian-huangyi",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政务",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-200",
+          "locator": "第三卷·第三十四章 殿试（下）"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1141",
+      "title": "胡铨定为一甲第五",
+      "summary": "胡铨又劝赵玖重祖宗礼法，君臣议定其为第五名，揭名确认。",
+      "detail": "胡铨又劝赵玖重祖宗礼法，君臣议定其为第五名，揭名确认。",
+      "chapter": 201,
+      "time": {
+        "startYear": 1129,
+        "endYear": 1129,
+        "precision": "month",
+        "kind": "event",
+        "original": "建炎三年八月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-bian-huangyi",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政务",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-201",
+          "locator": "第三卷·第三十五章 排名"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1142",
+      "title": "岳飞曲端定等",
+      "summary": "岳飞列第三等靠前，曲端列第二等后半，分别获进士出身和进士及第。",
+      "detail": "岳飞列第三等靠前，曲端列第二等后半，分别获进士出身和进士及第。",
+      "chapter": 201,
+      "time": {
+        "startYear": 1129,
+        "endYear": 1129,
+        "precision": "month",
+        "kind": "event",
+        "original": "建炎三年八月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-bian-huangyi",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政务",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-201",
+          "locator": "第三卷·第三十五章 排名"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1143",
+      "title": "恩科一甲排定",
+      "summary": "赵伯药第一、王大宝第二、李易第三、虞允文第四、胡铨第五。",
+      "detail": "赵伯药第一、王大宝第二、李易第三、虞允文第四、胡铨第五。",
+      "chapter": 201,
+      "time": {
+        "startYear": 1129,
+        "endYear": 1129,
+        "precision": "month",
+        "kind": "event",
+        "original": "建炎三年八月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-bian-huangyi",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政务",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-201",
+          "locator": "第三卷·第三十五章 排名"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1144",
+      "title": "晁公武二甲第一",
+      "summary": "胡宏列第五甲，赵玖阅卷后未改，点晁公武为二甲第一。",
+      "detail": "胡宏列第五甲，赵玖阅卷后未改，点晁公武为二甲第一。",
+      "chapter": 201,
+      "time": {
+        "startYear": 1129,
+        "endYear": 1129,
+        "precision": "month",
+        "kind": "event",
+        "original": "建炎三年八月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-bian-huangyi",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政务",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-201",
+          "locator": "第三卷·第三十五章 排名"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1145",
+      "title": "八月十二恩科放榜",
+      "summary": "东西华门人群聚集，诸臣榜下捉婿。",
+      "detail": "东西华门人群聚集，诸臣榜下捉婿。",
+      "chapter": 201,
+      "time": {
+        "startYear": 1129,
+        "endYear": 1129,
+        "precision": "month",
+        "kind": "event",
+        "original": "建炎三年八月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-bian-xihua",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政务",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-201",
+          "locator": "第三卷·第三十五章 排名"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1146",
+      "title": "张荣带虞允文至相国寺",
+      "summary": "杨沂中报告张荣带人将虞允文绑至相国寺，赵玖连夜前往。",
+      "detail": "杨沂中报告张荣带人将虞允文绑至相国寺，赵玖连夜前往。",
+      "chapter": 201,
+      "time": {
+        "startYear": 1129,
+        "endYear": 1129,
+        "precision": "month",
+        "kind": "event",
+        "original": "建炎三年八月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-bian-xiangguo",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政务",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-201",
+          "locator": "第三卷·第三十五章 排名"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
     }
   ],
   "people": [
@@ -49485,6 +50233,114 @@
         {
           "sourceId": "shaosong-ch-195",
           "locator": "第三卷·第二十九章 不公不正"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-251",
+      "name": "胡铨",
+      "aliases": [],
+      "bio": "吉州太学生，主战，殿试一甲第五。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-197",
+          "locator": "第三卷·第三十一章 店论"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-252",
+      "name": "晁公武",
+      "aliases": [],
+      "bio": "字子止，济州人，避祸入蜀，恩科二甲第一。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-197",
+          "locator": "第三卷·第三十一章 店论"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-253",
+      "name": "虞允文",
+      "aliases": [],
+      "bio": "字彬甫，蜀中士人，恩科一甲第四。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-197",
+          "locator": "第三卷·第三十一章 店论"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-254",
+      "name": "胡安国",
+      "aliases": [],
+      "bio": "道学名家，胡寅养父，胡宏之父。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-197",
+          "locator": "第三卷·第三十一章 店论"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-255",
+      "name": "胡宏",
+      "aliases": [],
+      "bio": "胡安国次子，恩科第五甲。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-197",
+          "locator": "第三卷·第三十一章 店论"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-256",
+      "name": "刘子翚",
+      "aliases": [],
+      "bio": "刘子羽之弟，与胡铨交游。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-197",
+          "locator": "第三卷·第三十一章 店论"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-257",
+      "name": "赵伯药",
+      "aliases": [],
+      "bio": "赵氏宗室，建炎三年恩科状元。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-201",
+          "locator": "第三卷·第三十五章 排名"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-258",
+      "name": "王大宝",
+      "aliases": [],
+      "bio": "建炎三年恩科第二名。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-201",
+          "locator": "第三卷·第三十五章 排名"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-259",
+      "name": "李易",
+      "aliases": [],
+      "bio": "建炎三年恩科第三名。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-201",
+          "locator": "第三卷·第三十五章 排名"
         }
       ]
     }
@@ -55325,6 +56181,118 @@
       "geographyStatus": "区域参照",
       "parentPlaceId": "shaosong-bian-xiangguo",
       "sceneName": "大相国寺幽静院落"
+    },
+    {
+      "id": "shaosong-bian-jiying",
+      "ancientName": "东京·集英殿",
+      "aliases": [],
+      "anchor": {
+        "lat": 34.807,
+        "lon": 114.347
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "区域参照",
+      "parentPlaceId": "shaosong-bian-palace",
+      "sceneName": "集英殿"
+    },
+    {
+      "id": "shaosong-bian-huangyi",
+      "ancientName": "东京·皇仪殿",
+      "aliases": [],
+      "anchor": {
+        "lat": 34.808,
+        "lon": 114.348
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "区域参照",
+      "parentPlaceId": "shaosong-bian-palace",
+      "sceneName": "皇仪殿"
+    },
+    {
+      "id": "shaosong-bian-xihua",
+      "ancientName": "东京·西华门",
+      "aliases": [],
+      "anchor": {
+        "lat": 34.807,
+        "lon": 114.343
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "区域参照",
+      "parentPlaceId": "shaosong-bian-palace",
+      "sceneName": "西华门"
+    },
+    {
+      "id": "shaosong-bian-donghua",
+      "ancientName": "东京·东华门",
+      "aliases": [],
+      "anchor": {
+        "lat": 34.807,
+        "lon": 114.351
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "区域参照",
+      "parentPlaceId": "shaosong-bian-palace",
+      "sceneName": "东华门"
+    },
+    {
+      "id": "shaosong-bian-xuan-de",
+      "ancientName": "东京·宣德门",
+      "aliases": [],
+      "anchor": {
+        "lat": 34.803,
+        "lon": 114.347
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "区域参照",
+      "parentPlaceId": "shaosong-bian-palace",
+      "sceneName": "宣德门"
+    },
+    {
+      "id": "shaosong-bian-taixue",
+      "ancientName": "东京·太学",
+      "aliases": [],
+      "anchor": {
+        "lat": 34.791,
+        "lon": 114.351
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "区域参照",
+      "parentPlaceId": "shaosong-bian",
+      "sceneName": "太学"
+    },
+    {
+      "id": "shaosong-xingyuan-camp",
+      "ancientName": "兴元·兴元军营",
+      "aliases": [],
+      "anchor": {
+        "lat": 33.079,
+        "lon": 107.035
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "关西与巴蜀",
+      "geographyStatus": "区域参照",
+      "parentPlaceId": "shaosong-xingyuan",
+      "sceneName": "兴元军营"
     }
   ],
   "parallels": [],
@@ -86457,13 +87425,524 @@
       "subjectId": "shaosong-event-1123",
       "presence": "unspecified",
       "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1124--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-1124",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1124--shaosong-person-02",
+      "personId": "shaosong-person-02",
+      "subjectId": "shaosong-event-1124",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1125--shaosong-person-137",
+      "personId": "shaosong-person-137",
+      "subjectId": "shaosong-event-1125",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1125--shaosong-person-242",
+      "personId": "shaosong-person-242",
+      "subjectId": "shaosong-event-1125",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1126--shaosong-person-159",
+      "personId": "shaosong-person-159",
+      "subjectId": "shaosong-event-1126",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1126--shaosong-person-242",
+      "personId": "shaosong-person-242",
+      "subjectId": "shaosong-event-1126",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1127--shaosong-person-06",
+      "personId": "shaosong-person-06",
+      "subjectId": "shaosong-event-1127",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1127--shaosong-person-139",
+      "personId": "shaosong-person-139",
+      "subjectId": "shaosong-event-1127",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1127--shaosong-person-137",
+      "personId": "shaosong-person-137",
+      "subjectId": "shaosong-event-1127",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1128--shaosong-person-251",
+      "personId": "shaosong-person-251",
+      "subjectId": "shaosong-event-1128",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1128--shaosong-person-252",
+      "personId": "shaosong-person-252",
+      "subjectId": "shaosong-event-1128",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1128--shaosong-person-253",
+      "personId": "shaosong-person-253",
+      "subjectId": "shaosong-event-1128",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1129--shaosong-person-251",
+      "personId": "shaosong-person-251",
+      "subjectId": "shaosong-event-1129",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1129--shaosong-person-253",
+      "personId": "shaosong-person-253",
+      "subjectId": "shaosong-event-1129",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1129--shaosong-person-254",
+      "personId": "shaosong-person-254",
+      "subjectId": "shaosong-event-1129",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1130--shaosong-person-254",
+      "personId": "shaosong-person-254",
+      "subjectId": "shaosong-event-1130",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1130--shaosong-person-255",
+      "personId": "shaosong-person-255",
+      "subjectId": "shaosong-event-1130",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1131--shaosong-person-147",
+      "personId": "shaosong-person-147",
+      "subjectId": "shaosong-event-1131",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1132--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-1132",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1132--shaosong-person-60",
+      "personId": "shaosong-person-60",
+      "subjectId": "shaosong-event-1132",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1133--shaosong-person-254",
+      "personId": "shaosong-person-254",
+      "subjectId": "shaosong-event-1133",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1133--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-1133",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1133--shaosong-person-33",
+      "personId": "shaosong-person-33",
+      "subjectId": "shaosong-event-1133",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1133--shaosong-person-106",
+      "personId": "shaosong-person-106",
+      "subjectId": "shaosong-event-1133",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1134--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-1134",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1134--shaosong-person-04",
+      "personId": "shaosong-person-04",
+      "subjectId": "shaosong-event-1134",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1134--shaosong-person-02",
+      "personId": "shaosong-person-02",
+      "subjectId": "shaosong-event-1134",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1135--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-1135",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1135--shaosong-person-138",
+      "personId": "shaosong-person-138",
+      "subjectId": "shaosong-event-1135",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1135--shaosong-person-04",
+      "personId": "shaosong-person-04",
+      "subjectId": "shaosong-event-1135",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1135--shaosong-person-02",
+      "personId": "shaosong-person-02",
+      "subjectId": "shaosong-event-1135",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1135--shaosong-person-46",
+      "personId": "shaosong-person-46",
+      "subjectId": "shaosong-event-1135",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1136--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-1136",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1136--shaosong-person-46",
+      "personId": "shaosong-person-46",
+      "subjectId": "shaosong-event-1136",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1136--shaosong-person-147",
+      "personId": "shaosong-person-147",
+      "subjectId": "shaosong-event-1136",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1137--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-1137",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1137--shaosong-person-04",
+      "personId": "shaosong-person-04",
+      "subjectId": "shaosong-event-1137",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1137--shaosong-person-138",
+      "personId": "shaosong-person-138",
+      "subjectId": "shaosong-event-1137",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1138--shaosong-person-106",
+      "personId": "shaosong-person-106",
+      "subjectId": "shaosong-event-1138",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1138--shaosong-person-02",
+      "personId": "shaosong-person-02",
+      "subjectId": "shaosong-event-1138",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1138--shaosong-person-09",
+      "personId": "shaosong-person-09",
+      "subjectId": "shaosong-event-1138",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1138--shaosong-person-33",
+      "personId": "shaosong-person-33",
+      "subjectId": "shaosong-event-1138",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1139--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-1139",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1139--shaosong-person-04",
+      "personId": "shaosong-person-04",
+      "subjectId": "shaosong-event-1139",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1139--shaosong-person-138",
+      "personId": "shaosong-person-138",
+      "subjectId": "shaosong-event-1139",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1140--shaosong-person-251",
+      "personId": "shaosong-person-251",
+      "subjectId": "shaosong-event-1140",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1140--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-1140",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1141--shaosong-person-251",
+      "personId": "shaosong-person-251",
+      "subjectId": "shaosong-event-1141",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1141--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-1141",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1141--shaosong-person-02",
+      "personId": "shaosong-person-02",
+      "subjectId": "shaosong-event-1141",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1141--shaosong-person-33",
+      "personId": "shaosong-person-33",
+      "subjectId": "shaosong-event-1141",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1141--shaosong-person-09",
+      "personId": "shaosong-person-09",
+      "subjectId": "shaosong-event-1141",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1142--shaosong-person-04",
+      "personId": "shaosong-person-04",
+      "subjectId": "shaosong-event-1142",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1142--shaosong-person-138",
+      "personId": "shaosong-person-138",
+      "subjectId": "shaosong-event-1142",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1142--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-1142",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1143--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-1143",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1143--shaosong-person-257",
+      "personId": "shaosong-person-257",
+      "subjectId": "shaosong-event-1143",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1143--shaosong-person-258",
+      "personId": "shaosong-person-258",
+      "subjectId": "shaosong-event-1143",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1143--shaosong-person-259",
+      "personId": "shaosong-person-259",
+      "subjectId": "shaosong-event-1143",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1143--shaosong-person-253",
+      "personId": "shaosong-person-253",
+      "subjectId": "shaosong-event-1143",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1143--shaosong-person-251",
+      "personId": "shaosong-person-251",
+      "subjectId": "shaosong-event-1143",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1144--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-1144",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1144--shaosong-person-255",
+      "personId": "shaosong-person-255",
+      "subjectId": "shaosong-event-1144",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1144--shaosong-person-252",
+      "personId": "shaosong-person-252",
+      "subjectId": "shaosong-event-1144",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1145--shaosong-person-257",
+      "personId": "shaosong-person-257",
+      "subjectId": "shaosong-event-1145",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1145--shaosong-person-258",
+      "personId": "shaosong-person-258",
+      "subjectId": "shaosong-event-1145",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1145--shaosong-person-259",
+      "personId": "shaosong-person-259",
+      "subjectId": "shaosong-event-1145",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1145--shaosong-person-09",
+      "personId": "shaosong-person-09",
+      "subjectId": "shaosong-event-1145",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1145--shaosong-person-147",
+      "personId": "shaosong-person-147",
+      "subjectId": "shaosong-event-1145",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1146--shaosong-person-60",
+      "personId": "shaosong-person-60",
+      "subjectId": "shaosong-event-1146",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1146--shaosong-person-253",
+      "personId": "shaosong-person-253",
+      "subjectId": "shaosong-event-1146",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1146--shaosong-person-08",
+      "personId": "shaosong-person-08",
+      "subjectId": "shaosong-event-1146",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1146--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-1146",
+      "presence": "unspecified",
+      "context": "literary"
     }
   ],
   "coverage": {
     "volume": 3,
-    "throughChapter": 196,
-    "throughVolumeChapter": 30,
-    "note": "第一卷全86章及第二卷前55章（全局87—141）；保持主地点—子地点双层索引、独立区域示意坐标。南阳首轮砲战胜利后转相持；东京军情、宗泽病况传闻、拟议军令及杜岩出使未执行部分分别记录。重名人物沿用此前消歧规则。 第二卷56—60章（全局142—146）：南阳接援、东营之战、八字军渡河及东京十统制交涉。 第二卷61—65章（全局147—151）：鄢陵会师、杜岩告密、南阳疑兵与赵玖东行、鄢陵接管及夜议。 第二卷66—70章（全局152—156）：长社分兵诱敌、清潩水渡河、龙纛并旗及北段浅滩追击。 第二卷71—75章（全局157—161）：还都东京、宗泽病逝、郑州追击及五河迟滞。 第二卷76—80章（全局162—166）：洛阳合围、黄河撤军、河阴论功整编与三十六将聚义全篇、御营统制直达奏报制度及河阴宴终（第二卷完）。 第三卷1—5章（全局167—171）：战后各军部署、东京朝议与南北死讯、李纲去位与吕颐浩外任、金使折返、刘豫称齐帝、合不勒反金及罪己诏议论。 第三卷6—10章（全局172—176）：吕好问跪谏暂缓罪己诏、岳飞江宁平叛、巴蜀财赋茶马、胡寅万俟卨关西巡察、直罗县狱与吴玠请曲端对质。 第三卷11—15章（全局177—181）：曲端直罗受审、胡寅请留关西、万俟卨与曲端返京、文德殿论齐军战马军额财赋、延福宫御宴及高丽使者来访。 第三卷16—20章（全局182—186）：御营定额、高丽使节、兴元军乱、少林与八陵、流民救助与战时取士、齐军进兵及阳谷交涉。 第三卷21—25章（全局187—191）：吾山北新桥守营、杜彦败亡与李成再攻、阳谷和平阴来援、齐军分兵及阳谷合围、垂拱殿岳飞弹劾。 第三卷26—30章（全局192—196）：阳谷告破、平阴合围与东平大捷、孔彦舟败亡、刘麟被俘、张荣入京建节及御营水军改编。"
+    "throughChapter": 201,
+    "throughVolumeChapter": 35,
+    "note": "第一卷全86章及第二卷前55章（全局87—141）；保持主地点—子地点双层索引、独立区域示意坐标。南阳首轮砲战胜利后转相持；东京军情、宗泽病况传闻、拟议军令及杜岩出使未执行部分分别记录。重名人物沿用此前消歧规则。 第二卷56—60章（全局142—146）：南阳接援、东营之战、八字军渡河及东京十统制交涉。 第二卷61—65章（全局147—151）：鄢陵会师、杜岩告密、南阳疑兵与赵玖东行、鄢陵接管及夜议。 第二卷66—70章（全局152—156）：长社分兵诱敌、清潩水渡河、龙纛并旗及北段浅滩追击。 第二卷71—75章（全局157—161）：还都东京、宗泽病逝、郑州追击及五河迟滞。 第二卷76—80章（全局162—166）：洛阳合围、黄河撤军、河阴论功整编与三十六将聚义全篇、御营统制直达奏报制度及河阴宴终（第二卷完）。 第三卷1—5章（全局167—171）：战后各军部署、东京朝议与南北死讯、李纲去位与吕颐浩外任、金使折返、刘豫称齐帝、合不勒反金及罪己诏议论。 第三卷6—10章（全局172—176）：吕好问跪谏暂缓罪己诏、岳飞江宁平叛、巴蜀财赋茶马、胡寅万俟卨关西巡察、直罗县狱与吴玠请曲端对质。 第三卷11—15章（全局177—181）：曲端直罗受审、胡寅请留关西、万俟卨与曲端返京、文德殿论齐军战马军额财赋、延福宫御宴及高丽使者来访。 第三卷16—20章（全局182—186）：御营定额、高丽使节、兴元军乱、少林与八陵、流民救助与战时取士、齐军进兵及阳谷交涉。 第三卷21—25章（全局187—191）：吾山北新桥守营、杜彦败亡与李成再攻、阳谷和平阴来援、齐军分兵及阳谷合围、垂拱殿岳飞弹劾。 第三卷26—30章（全局192—196）：阳谷告破、平阴合围与东平大捷、孔彦舟败亡、刘麟被俘、张荣入京建节及御营水军改编。 第三卷31—35章（全局197—201）：关西王燮事、太学生店论、建炎三年恩科殿试及放榜。"
   },
   "polities": [
     {
