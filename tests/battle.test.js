@@ -6,3 +6,9 @@ test('schematic anchor, north and east directions',()=>{
  assert.deepEqual(g.nodes[0].point,[33,115]);assert.ok(g.nodes[1].point[0]>33);assert.ok(g.nodes[1].point[1]>115);
  assert.equal(schematicGeometry({}),null);
 });
+
+import {battleSeries,sharedGeometry,battleForPlace} from '../src/map/battle.js';
+test('shared Huai region keeps a fixed frame across places and sorts stages',()=>{
+ const a={id:'a',chapter:27,placeId:'shaosong-xiacai',schematic:{nodes:[]}},b={id:'b',chapter:36,placeId:'shaosong-bagong',schematic:{nodes:[]}};
+ assert.deepEqual(battleSeries([b,a],b),[a,b]);assert.deepEqual(sharedGeometry(a).bounds,sharedGeometry(b).bounds);assert.equal(battleForPlace([a],b.placeId),a);
+});

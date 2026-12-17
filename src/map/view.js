@@ -1,4 +1,4 @@
-import {schematicGeometry} from './battle.js';
+import {sharedGeometry, battleSeries, battleName, battleForPlace} from './battle.js';
 import {byId, element} from '../utils/dom.js';
 import {isLiterary} from '../utils/catalog.js';
 import {clusterPoints} from './clustering.js';
@@ -46,25 +46,33 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
   map.getPane('battle-overlay').style.pointerEvents = 'none';
   const battle = L.layerGroup().addTo(map);
   const battlePanel = byId('battle-panel');
-  let battleEvent = null;
-  function clearBattle() { battle.clearLayers(); battleEvent = null; battlePanel.hidden = true; }
+  let battleEvent = null, series = [], previousView = null;
+  const closeButton=byId("battle-close");
+  function restoreBattle(){clearBattle();}
+  function clearBattle() { battle.clearLayers(); battleEvent = null; battlePanel.hidden = true; if(previousView){const v=previousView;previousView=null;map.setView(v.center,v.zoom,{animate:false});} }
   function drawBattle() {
     battle.clearLayers();
     if (!battleEvent) return;
-    const g = schematicGeometry(battleEvent);
+    const g = sharedGeometry(battleEvent);
     const opacity = Number(byId('battle-opacity').value)/100;
     const opts = {pane:'battle-overlay',interactive:false,opacity};
     L.rectangle(g.bounds,{...opts,color:'#9c783e',dashArray:'6 5',weight:2,fillOpacity:opacity*.12}).addTo(battle);
-    if(g.river) L.polyline(g.river,{...opts,color:'#367f9f',weight:9,dashArray:'8 5'}).addTo(battle);
-    for(const route of g.routes) L.polyline(route,{...opts,color:'#a35a26',weight:4,dashArray:'8 5'}).addTo(battle);
+    if(battleName(battleEvent)==='下蔡—八公山战场'){L.imageOverlay(new URL('../../assets/map/huai-battle.svg',import.meta.url).href,g.bounds,{pane:'battle-overlay',opacity:opacity*.9,interactive:false}).addTo(battle);}
+    if(g.river && battleName(battleEvent)!=='下蔡—八公山战场') L.polyline(g.river,{...opts,color:'#367f9f',weight:15}).addTo(battle);
+    for(const route of g.routes) { L.polyline(route,{...opts,color:'#a35a26',weight:4,dashArray:'8 5'}).addTo(battle); if(route.length>1){const end=route.at(-1),start=route.at(-2);const angle=Math.atan2(-(end[0]-start[0]),(end[1]-start[1])*Math.cos(end[0]*Math.PI/180))*180/Math.PI;const arrow=element('span','battle-arrow','➤');arrow.style.transform=`rotate(${angle}deg)`;L.marker(end,{...opts,keyboard:false,icon:L.divIcon({className:'battle-arrow-icon',html:arrow,iconSize:[20,20],iconAnchor:[10,10]})}).addTo(battle);}}
     for(const node of g.nodes) {
       L.circleMarker(node.point,{...opts,radius:5,color:'#fff',fillColor:'#a35a26',fillOpacity:opacity}).addTo(battle);
       L.marker(node.point,{...opts,keyboard:false,icon:L.divIcon({className:'battle-label',html:element('span','',node.label),iconSize:[0,0],iconAnchor:[-9,8]})}).addTo(battle);
     }
   }
   byId('battle-opacity').oninput=drawBattle;
-  byId('battle-close').onclick=clearBattle;
-  byId('battle-refocus').onclick=()=>{if(battleEvent) map.fitBounds(schematicGeometry(battleEvent).bounds,{padding:[45,45],maxZoom:15});};
+  closeButton.onclick=restoreBattle;
+  function step(i){if(!series[i])return; battleEvent=series[i]; byId('battle-title').textContent=battleName(battleEvent); byId('battle-note').textContent=battleEvent.schematic.note; byId('battle-stage').textContent=`第${battleEvent.chapter??'—'}章 · ${battleEvent.title}`; byId('battle-progress').textContent=`${i+1} / ${series.length}`; byId('battle-select').value=String(i); byId('battle-prev').disabled=i===0; byId('battle-next').disabled=i===series.length-1; drawBattle();}
+  byId('battle-prev').onclick=()=>step(series.indexOf(battleEvent)-1);
+  byId('battle-next').onclick=()=>step(series.indexOf(battleEvent)+1);
+  byId('battle-select').onchange=()=>step(Number(byId('battle-select').value));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&battleEvent)clearBattle();});
+  byId('battle-refocus').onclick=()=>{if(battleEvent) map.fitBounds(sharedGeometry(battleEvent).bounds,{padding:[45,45],maxZoom:15});};
   const trajectories = L.layerGroup().addTo(map);
   const boundaryLayer = L.geoJSON(null, {interactive:false, style:{color:'#aacc9d', weight:1.5, fillOpacity:.07}}).addTo(map);
   let mode = 'auto';
@@ -227,7 +235,7 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
       const marker = L.marker(point, {
         icon:L.divIcon({
           className:`marker${gazetteer ? ' gazetteer' : literary ? ' literary' : ''}${anchor.place.localPlace ? ' localPlace-marker' : ''}${picked ? ' selected' : ''}`,
-          html:element('span','marker-body'), iconSize:[26,26],
+          html:element('span',`marker-body${battleForPlace(visible,anchor.place.id)?' has-battle':''}`), iconSize:[26,26],
         }),
         title, alt:title, zIndexOffset:picked ? 1000 : 0,
       }).addTo(markers);
@@ -321,12 +329,12 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
   fit(FOCUS);
   return {
     clearBattle,
-    showBattle(event) {
-      const g=schematicGeometry(event); if(!g) return;
-      battleEvent=event; battlePanel.hidden=false;
-      byId('battle-title').textContent=event.schematic.title;
-      byId('battle-note').textContent=event.schematic.note;
-      drawBattle();
+    showBattle(event, events) {
+      const g=sharedGeometry(event); if(!g) return;
+      if(!previousView)previousView={center:map.getCenter(),zoom:map.getZoom()};
+      series=battleSeries(events,event); if(!series.length)series=[event];
+      byId('battle-select').replaceChildren(...series.map((e,i)=>new Option(`第${e.chapter??'—'}章 · ${e.title}`,String(i))));
+      battlePanel.hidden=false; step(Math.max(0,series.findIndex(e=>e.id===event.id)));
       map.fitBounds(g.bounds,{padding:[45,45],maxZoom:15});
     },
     setHistoricalPlaces(places,independent=false) {

@@ -1,3 +1,4 @@
+import {battleForPlace} from './map/battle.js';
 import {renderDetail} from './components/detail.js';
 import {mountMap} from './map/view.js';
 import {mountSearch} from './search/view.js';
@@ -56,7 +57,8 @@ async function start() {
     modern:catalog.modern,
     historicalPlaces:catalog.gazetteer.reviewed,
     onPlace(place, events) {
-      if (events.length === 1) chooseEvent(events[0]);
+      if (battleForPlace(shown,place.id)) select('ancient',place);
+      else if (events.length === 1) chooseEvent(events[0]);
       else select('ancient', place);
     },
     onCluster(groups) { select('cluster', groups.map(group => group.place)); },
@@ -71,7 +73,7 @@ async function start() {
     const before = detail.scrollTop;
     renderDetail(selection, catalog, shown, event => chooseEvent(event, true), choosePlace, event => {
       if(!shown.some(e=>e.id===event.id)) return;
-      select(null); setExplore(false); map.showBattle(event);
+      select(null); setExplore(false); map.showBattle(event, shown);
     });
     detail.scrollTop = before;
   }
@@ -189,6 +191,7 @@ async function start() {
       row.type = 'button';
       row.dataset.eventId = event.id;
       const copy = element('span');
+      if(event.schematic) copy.append(element('small','battle-tag','▧ 局部战场'));
       copy.append(element('strong','',event.title), element('small','',`${event.place.ancientName} · ${event.sourceType}`));
       const year = element('time','',`${event.time.precision === 'approximate' ? '≈' : ''}${yearText(event.time.startYear)}`);
       if (event.time.inferredWindow && event.time.startYear !== event.time.endYear) {

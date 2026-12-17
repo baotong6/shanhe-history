@@ -463,3 +463,10 @@ body {
 #battle-panel p {margin:5px 0;line-height:1.5;}
 #battle-panel input {vertical-align:middle;max-width:65%;}
 .battle-label span {display:inline-block;white-space:nowrap;background:#fff8e6;color:#593c24;padding:2px 5px;border:1px solid #96754b;border-radius:3px;font-size:12px;}
+#battle-panel {top:12px;bottom:auto;left:12px;width:min(330px,calc(100% - 85px));max-height:55%;overflow:auto;}
+#battle-title {display:block;margin:7px 0;font-size:16px;}
+#battle-select {width:100%;margin:5px 0;}
+.battle-nav {display:flex;align-items:center;justify-content:space-between;gap:5px;}
+.battle-tag {color:#bfa46d!important;font-weight:600;}
+.marker-body.has-battle {outline:2px dashed #c3a05d;outline-offset:4px;}
+.battle-arrow {display:block;color:#a35a26;font-size:20px;line-height:20px;text-align:center;}
