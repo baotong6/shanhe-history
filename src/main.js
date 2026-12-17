@@ -353,9 +353,12 @@ async function start() {
   };
   byId('open-about').onclick = () => about.showModal();
   byId('catalog-about').textContent = catalog.world ? `《绍宋》第一卷已录入 ${catalog.events.length} 条小说事件。地点为区域参照或待考，不是史实。` : `三国数据库收录 ${catalog.historicalEvents.length + catalog.sgz.facts.events.length} 条历史事件与 ${catalog.stories.length} 条文学故事。年代未详的条目可从搜索、人物档案及《三国志》文献目录阅读。`;
+  const chapterWork = catalog.chapters[0]?.reference;
+  const chapterWorkTitle = chapterWork?.workTitle;
+  byId('chapter-index-title').textContent = chapterWorkTitle ? `《${chapterWorkTitle}》章回索引` : '章回索引';
   for (const chapter of catalog.chapters) {
     const row = element('li');
-    const link = element('a','',chapter.reference.label.replace('《三国演义》',''));
+    const link = element('a','',chapterWorkTitle ? chapter.reference.label.replace(`《${chapterWorkTitle}》`, '') : chapter.reference.label);
     if (chapter.reference.url) link.href = chapter.reference.url;
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
