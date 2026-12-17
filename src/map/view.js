@@ -55,7 +55,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
   let battleEvent = null, series = [], previousView = null, onReturn = null;
   const closeButton=byId("battle-close");
   function restoreBattle(){const callback=onReturn;clearBattle();callback?.();}
-  function clearBattle() { cancelAnimationFrame(missionAnimation); missionPrevious=null; clearMissionLegend(); onReturn=null; battle.clearLayers(); battleEvent = null; series = []; if(battlePanel) battlePanel.hidden = true; if(previousView){const v=previousView;previousView=null;map.setView(v.center,v.zoom,{animate:false});drawMarkers();drawLabels();} }
+  function clearBattle() { cancelAnimationFrame(missionAnimation); missionPrevious=null; flightPrevious=null; clearMissionLegend(); onReturn=null; battle.clearLayers(); battleEvent = null; series = []; if(battlePanel) battlePanel.hidden = true; if(previousView){const v=previousView;previousView=null;map.setView(v.center,v.zoom,{animate:false});drawMarkers();drawLabels();} }
   function battleColor(side){return ({song:'#285e89',jin:'#a23f30',qi:'#895069',neutral:'#a36b28'})[side]??'#a36b28';}
   function battleSymbol(kind){
     const ns='http://www.w3.org/2000/svg', svg=document.createElementNS(ns,'svg');
@@ -89,7 +89,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
   }
   // Mission progress follows the selected narrative event, not the chapter alone.
   const missionStops={1792:0,1793:0,1794:1,1795:2,1796:3,1797:4,1798:5,1799:9,1800:9,1801:10,1802:10,1803:11,1804:12,1805:13,1806:14,1808:14,1809:14,1810:15,1814:15,1815:15,1816:15,1838:15};
-  let missionPrevious=null, missionAnimation=0;
+  let missionPrevious=null, missionAnimation=0, flightPrevious=null, legendKey=null;
   function drawBattle() {
     cancelAnimationFrame(missionAnimation);
     battle.clearLayers();
@@ -101,6 +101,11 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
     if(g.geographic){
       const mission=battleEvent.schematic?.battlefield==='hongxiu-mission';
       const eventNo=Number(String(battleEvent.id).split('-').at(-1));
+      const flight=battleEvent.schematic?.battlefield==='yudu-flight';
+      const key=battleEvent.schematic?.battlefield;
+      if(legendKey!==key){clearMissionLegend();legendKey=key;}
+      const flightStop=({1774:0,1775:1,1776:2,1777:3,1778:4,1779:4,1780:5,1781:6,1782:7,1783:8})[eventNo]??0;
+      const flightPath=flight?[...g.geoRoutes[0].points,...g.geoRoutes[1].points.slice(1)]:[];
       const stop=missionStops[eventNo]??0;
       const returning=eventNo>=1838;
       const outbound=g.geoRoutes[0].points;
@@ -109,6 +114,11 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
         if(i===0)return [{...r,points:r.points.slice(0,stop+1),past:returning}];
         if(i===4)return eventNo>=1800?[r]:[];
         return returning?[r]:[];
+      }):flight?g.geoRoutes.flatMap((r,i)=>{
+        if(i===0)return [{...r,points:r.points.slice(0,Math.min(6,flightStop+1)),past:flightStop>=6}];
+        if(i===1)return flightStop>=6?[{...r,points:r.points.slice(0,flightStop-4)}]:[];
+        if(i===2)return eventNo===1779||eventNo===1780?[r]:[];
+        return eventNo>=1780?[r]:[];
       }):g.geoRoutes;
       if(byId('battle-routes').checked) for(const route of routes){
         for(let i=1;i<route.points.length;i++){
@@ -131,16 +141,27 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
       }
       if(!missionLegend){
         missionLegend=L.control({position:'bottomright'});
-        missionLegend.onAdd=()=>{const panel=element('div','','');panel.style.cssText='background:#fffaf0ed;padding:9px 12px;border:1px solid #b9a98b;border-radius:5px;color:#382d20;font-size:12px;line-height:1.6';panel.append(element('strong','','出使路线图例'));for(const route of g.geoRoutes){const line=element('div','','');const sw=element('span','','');sw.style.cssText=`display:inline-block;width:25px;margin-right:7px;vertical-align:middle;border-top:3px ${route.dash?'dashed':'solid'} ${route.color}`;line.append(sw,document.createTextNode(route.label));panel.append(line);}L.DomEvent.disableClickPropagation(panel);return panel;};missionLegend.addTo(map);
+        missionLegend.onAdd=()=>{const panel=element('div','','');panel.style.cssText='background:#fffaf0ed;padding:9px 12px;border:1px solid #b9a98b;border-radius:5px;color:#382d20;font-size:12px;line-height:1.6';panel.append(element('strong','',flight?'逃亡路线图例':'出使路线图例'));for(const route of g.geoRoutes){const line=element('div','','');const sw=element('span','','');sw.style.cssText=`display:inline-block;width:25px;margin-right:7px;vertical-align:middle;border-top:3px ${route.dash?'dashed':'solid'} ${route.color}`;line.append(sw,document.createTextNode(route.label));panel.append(line);}L.DomEvent.disableClickPropagation(panel);return panel;};missionLegend.addTo(map);
       }
       for(const node of g.nodes){
         const label=element('span','','● '+node.label);label.style.cssText='white-space:nowrap;font-weight:700;color:#382d20;text-shadow:1px 1px 2px white,-1px -1px 2px white;background:#fff9e6d9;padding:2px 4px;border-radius:3px';
         L.marker(node.point,{pane:'battle-points',icon:L.divIcon({className:'battle-point-icon',html:byId('battle-names').checked?label:element('span','battle-point-dot'),iconSize:[16,16],iconAnchor:[8,8]})}).bindPopup(node.label).addTo(battle);
       }
-      if(mission){
+      if(mission||flight){
         function person(point,name,color){
           const el=element('span','',name);el.style.cssText=`display:inline-block;white-space:nowrap;background:#fffaf0;border:2px solid ${color};color:${color};border-radius:12px;padding:3px 7px;font-weight:bold;box-shadow:0 1px 4px #0004`;
           return L.marker(point,{pane:'battle-points',zIndexOffset:900,icon:L.divIcon({className:'mission-person',html:el,iconSize:[0,0],iconAnchor:[0,20]})}).addTo(battle);
+        }
+        if(flight){
+          const count=eventNo<=1779?'两三百骑':eventNo===1780?'仅余二三十骑':eventNo>=1782?'二十三名随从':'余部南返';
+          const marker=person(flightPath[flightStop],'耶律余睹 · '+count,flightStop>=6?'#167c9b':'#b52f38');
+          if(eventNo>=1780)person(g.geoRoutes[3].points[0],'撒八等 · 已离队','#785b90');
+          const prev=flightPrevious;flightPrevious=flightStop;
+          if(prev!==null&&prev<flightStop&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+            const path=flightPath.slice(prev,flightStop+1), lengths=path.slice(1).map((p,i)=>map.distance(path[i],p)),total=lengths.reduce((a,b)=>a+b,0);let start;
+            if(total>0){marker.setLatLng(path[0]);const tick=now=>{start??=now;let d=Math.min(1,(now-start)/900)*total,i=0;while(i<lengths.length-1&&d>lengths[i])d-=lengths[i++];const t=lengths[i]?d/lengths[i]:1;marker.setLatLng(L.latLng(path[i][0]+(path[i+1][0]-path[i][0])*t,path[i][1]+(path[i+1][1]-path[i][1])*t));if(now-start<900)missionAnimation=requestAnimationFrame(tick);};missionAnimation=requestAnimationFrame(tick);}
+          }
+          return;
         }
         const marker=person(current,returning?'胡闳休 · 卓罗城（最后确认）':'胡闳休',returning?'#167c9b':'#b52f38');
         if(eventNo>=1799)person(outbound[9],eventNo>=1800?'梁嘉颖 · 分队后位置未详':'梁嘉颖','#ad842b');
@@ -214,7 +235,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
     byId('battle-select').value = String(i);
     byId('battle-prev').disabled = i === 0;
     byId('battle-next').disabled = i === series.length-1;
-    byId('battle-summary').textContent = (battleEvent.summary ?? '') + (sharedGeometry(battleEvent)?.geographic ? ' ｜ 红：去程；蓝：河西返程；蓝虚线：赴兴庆府；紫虚线：传讯；金虚线：辎重计划。路线为概略重建。' : '');
+    byId('battle-summary').textContent = (battleEvent.summary ?? '') + (battleEvent.schematic?.battlefield==='yudu-flight' ? ' ｜ 红：西行；蓝：折返投宋；金虚线：未实行借道；紫虚线：离队方向。位置及路线为概略重建。' : sharedGeometry(battleEvent)?.geographic ? ' ｜ 红：去程；蓝：河西返程；蓝虚线：赴兴庆府；紫虚线：传讯；金虚线：辎重计划。路线为概略重建。' : '');
     renderBattlePeople();
     for (const button of byId('battle-list').querySelectorAll('button')) {
       button.setAttribute('aria-current', String(Number(button.dataset.index) === i));

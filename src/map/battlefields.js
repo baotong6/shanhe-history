@@ -1,5 +1,183 @@
 // Shared frames for the four late Second Volume battlefields.
 export const battlefields = {
+  "yudu-flight": {
+  "name": "耶律余睹逃亡 · 横山折返",
+  "places": [
+    "shaosong-linfen",
+    "shaosong-yanan",
+    "shaosong-pingrong",
+    "shaosong-hengshan-pass",
+    "shaosong-hunzhou-river",
+    "shaosong-kaolao"
+  ],
+  "geographic": true,
+  "bounds": [
+    [
+      35.8,
+      108.35
+    ],
+    [
+      38.3,
+      111.9
+    ]
+  ],
+  "geoNodes": [
+    {
+      "point": [
+        36.08,
+        111.52
+      ],
+      "label": "临汾"
+    },
+    {
+      "point": [
+        36.2,
+        110.45
+      ],
+      "label": "黄河渡口（约）"
+    },
+    {
+      "point": [
+        36.59,
+        109.49
+      ],
+      "label": "延安府（过而不入）"
+    },
+    {
+      "point": [
+        37.15,
+        109
+      ],
+      "label": "平戎寨"
+    },
+    {
+      "point": [
+        37.37,
+        109.1
+      ],
+      "label": "横山南麓"
+    },
+    {
+      "point": [
+        37.43,
+        109.1
+      ],
+      "label": "横山北侧"
+    },
+    {
+      "point": [
+        37.25,
+        109.05
+      ],
+      "label": "混州川"
+    },
+    {
+      "point": [
+        36.823,
+        108.768
+      ],
+      "label": "栲栳寨"
+    },
+    {
+      "point": [
+        37.75,
+        109.1
+      ],
+      "label": "洪州方向"
+    },
+    {
+      "point": [
+        38.05,
+        109.65
+      ],
+      "label": "东北借道方向"
+    }
+  ],
+  "geoRoutes": [
+    {
+      "label": "西行及过横山",
+      "color": "#b52f38",
+      "points": [
+        [
+          36.08,
+          111.52
+        ],
+        [
+          36.2,
+          110.45
+        ],
+        [
+          36.59,
+          109.49
+        ],
+        [
+          37.15,
+          109
+        ],
+        [
+          37.37,
+          109.1
+        ],
+        [
+          37.43,
+          109.1
+        ]
+      ]
+    },
+    {
+      "label": "折返投宋",
+      "color": "#167c9b",
+      "points": [
+        [
+          37.43,
+          109.1
+        ],
+        [
+          37.37,
+          109.1
+        ],
+        [
+          37.25,
+          109.05
+        ],
+        [
+          36.823,
+          108.768
+        ]
+      ]
+    },
+    {
+      "label": "拟借道东北（未行）",
+      "color": "#ad842b",
+      "dash": true,
+      "points": [
+        [
+          37.43,
+          109.1
+        ],
+        [
+          38.05,
+          109.65
+        ]
+      ]
+    },
+    {
+      "label": "撒八等离队（洪州方向）",
+      "color": "#785b90",
+      "dash": true,
+      "points": [
+        [
+          37.43,
+          109.1
+        ],
+        [
+          37.75,
+          109.1
+        ]
+      ]
+    }
+  ]
+},
   "hongxiu-mission": {
   "name": "胡闳休出使西域 · 宋辽会盟",
   "places": [
