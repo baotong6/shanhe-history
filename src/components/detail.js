@@ -6,6 +6,7 @@ import {openComparison} from './comparison.js';
 import {referenceList} from './references.js';
 import {geographyRole} from '../utils/sgz.js';
 import {gazetteerReference, placeHref} from '../utils/gazetteer.js';
+import {placeTitle} from '../search/index.js';
 import {intervalLabel} from '../utils/local-places.js';
 
 const PRECISION = {regional:'区域定位', approximate:'近似点位', exact:'经考证点位', literary:'文学关联区域', unknown:'位置待考'};
@@ -139,7 +140,25 @@ function renderGazetteer(content, place, catalog, choose, choosePlace) {
     block.append(disclosure);
     content.append(block);
   }
-  const records = [...(catalog.gazetteer.recordsByPlace.get(place.id)?.values() ?? [])].filter(row => !catalog.chapterLimit || row.event.chapter <= catalog.chapterLimit);
+  const children = catalog.places.filter(p=>p.parentPlaceId===place.id);
+  const parent = catalog.gazetteer.places.get(place.parentPlaceId);
+  if(parent) {
+    const group=section('所属地点');
+    group.append(placeLink(parent,placeTitle(parent),choosePlace));
+    content.append(group);
+  }
+  if(children.length) {
+    const group=section(`子地点（${children.length}）`);
+    const list=element('div','scene-place-list');
+    for(const child of children) {
+      const button=placeLink(child,child.sceneName??child.ancientName,choosePlace);
+      button.classList.add('scene-place-link');
+      list.append(button);
+    }
+    group.append(list);content.append(group);
+  }
+  const records = [...new Map([place,...children].flatMap(p=>[...(catalog.gazetteer.recordsByPlace.get(p.id)?.entries()??[])])).values()]
+    .filter(row => !catalog.chapterLimit || row.event.chapter <= catalog.chapterLimit);
   if (!records.length) {
     content.append(element('p','','此地点暂无已关联的历史事件或文学记录。'));
     return;
@@ -160,7 +179,7 @@ function renderGazetteer(content, place, catalog, choose, choosePlace) {
   const events = section(`全部关联记录（${records.length}）`);
   for (const row of records) {
     events.append(...eventButtons([row.event],choose),
-      element('p','profile-muted',[...row.roles].map(geographyRole).join(' · ')));
+      element('p','profile-muted',children.length ? (row.event.place.sceneName??'主地点') : [...row.roles].map(geographyRole).join(' · ')));
   }
   content.append(events);
 }
@@ -199,8 +218,12 @@ function renderEvent(content, event, related, choose, catalog, showBattle) {
   content.append(personLinks);
   if (event.unresolvedPeople?.length) content.append(element('p','',`待建关联 · ${event.unresolvedPeople.map(person => person.name).join('、')}`));
 
-  const geography = section(PRECISION[event.geography.precision]);
-  geography.append(element('p','',event.geography.note));
+  const geography = section(event.place.parentPlaceId ? '剧情地点 · 示意' : PRECISION[event.geography.precision]);
+  geography.append(element('p','',event.place.parentPlaceId?event.geography.note.replace(/\s*小说空间示意。$/,''):event.geography.note));
+  if(event.place.parentPlaceId) {
+    const parent=catalog.gazetteer.places.get(event.place.parentPlaceId);
+    if(parent) geography.append(placeLink(parent,`所属地点 · ${placeTitle(parent)}`));
+  }
   placeDetails(geography, catalog, event.place);
   const gazetteerLinks = catalog.gazetteer.linksByEvent.get(event.id) ?? [];
   if (event.place.gazetteer && !gazetteerLinks.some(({place}) => place.id === event.placeId)) {
@@ -294,8 +317,8 @@ export function renderDetail(selection, catalog, shown, choose, choosePlace, sho
     kind === 'cluster' ? event => data.some(place => place.id === event.placeId) :
     event => event.placeId === data.id;
   const visible = shown.filter(matches);
-  heading(content, kind === 'person' ? '历史人物' : '历史地点',
-    kind === 'cluster' ? `${data.length} 处历史地点` : data.name ?? data.ancientName);
+  heading(content, kind === 'person' ? '历史人物' : data.parentPlaceId ? '剧情子地点' : data.groupName ? '主地点' : '历史地点',
+    kind === 'cluster' ? `${data.length} 处历史地点` : data.name ?? placeTitle(data));
   if (kind === 'person') {
     const link = element('a','profile-link','查看人物档案与活动地图 ↗');
     link.href = personHref(data.id);

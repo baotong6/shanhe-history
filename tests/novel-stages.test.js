@@ -218,3 +218,52 @@ test('第二卷36至40章：平阴、恒沟、双名人物及军报定位',()=>{
  assert.ok(!c.events.filter(e=>e.chapter<=121).some(e=>e.placeId==='shaosong-sishui'));
  assert.equal(rows.find(x=>x.title==='豫山大营汇总五路突袭军报').participations.find(x=>x.person.name==='完颜撒八').presence,'unspecified');
 });
+
+test('绍宋地点双层结构保持独立锚点，主地点搜索列出完整子地点',async()=>{
+ const p=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
+ const c=createCatalog(novelInput(p));c.world='shaosong';c.records=c.events;
+ addGazetteer(c,{places:[],eventLinks:[]},[],{});
+ const {searchCatalog, groupPlaceRows,matchesPlaceQuery}=await import('../src/search/index.js');
+ const places=new Map(p.places.map(place=>[place.id,place]));
+ for(const place of p.places.filter(place=>place.parentPlaceId)){
+  const parent=places.get(place.parentPlaceId);
+  assert.ok(parent?.groupName && !parent.parentPlaceId);
+  assert.ok(place.sceneName && place.anchor && parent.anchor);
+  assert.notDeepEqual(place.anchor,parent.anchor);
+ }
+ assert.equal(p.places.filter(place=>place.parentPlaceId).length,48);
+ for(const [query,id,num] of [['南阳','nanyang',13],['襄阳','xiangyang',7],['平阴','pingyin',3]]){
+  const found=searchCatalog(c,query,true);
+  assert.equal(found[0].data.id,'shaosong-'+id);
+  assert.equal(found[0].title,query);
+  assert.equal(found[0].children.length,num);
+  assert.equal(found.filter(item=>item.parentId===found[0].data.id).length,num);
+  assert.ok(found.slice(1,num+1).every(item=>item.isChild));
+ }
+ const exact=searchCatalog(c,'药院',true);
+ assert.equal(exact[0].data.id,'shaosong-nanyang');
+ assert.equal(exact[0].preferredChild.data.id,'shaosong-nanyang-pharmacy');
+ assert.equal(exact[1].title,'药院');
+ assert.equal(searchCatalog(c,'邓州城',true)[0].data.id,'shaosong-dengzhou');
+ assert.equal(searchCatalog(c,'牛首镇',true)[0].data.id,'shaosong-niushou');
+ const child=places.get('shaosong-nanyang-pharmacy');
+ assert.ok(matchesPlaceQuery(child,'南阳',places.get(child.parentPlaceId)));
+ assert.equal(groupPlaceRows([child],p.places)[0].parent.id,child.parentPlaceId);
+ assert.equal(p.events.length,506);
+});
+
+test('地区缩放汇总场景，近景与已选子地点保留独立坐标',async()=>{
+ const p=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
+ const {collapseSceneGroups}=await import('../src/map/clustering.js');
+ const index=new Map(p.places.map(place=>[place.id,place]));
+ const childIds=['shaosong-nanyang-palace','shaosong-nanyang-camp','shaosong-xiangyang-south'];
+ const make=()=>new Map(childIds.map((id,i)=>[id,{place:index.get(id),events:[i]}]));
+ const overview=collapseSceneGroups(make(),index,8,'');
+ assert.deepEqual([...overview.keys()],['shaosong-nanyang','shaosong-xiangyang']);
+ assert.deepEqual(overview.get('shaosong-nanyang').events,[0,1]);
+ assert.equal(overview.get('shaosong-nanyang').place,index.get('shaosong-nanyang'));
+ const close=collapseSceneGroups(make(),index,10,'');
+ assert.deepEqual([...close.keys()],childIds);
+ assert.deepEqual(close.get(childIds[0]).place.anchor,index.get(childIds[0]).anchor);
+ assert.ok(collapseSceneGroups(make(),index,8,childIds[0]).has(childIds[0]));
+});

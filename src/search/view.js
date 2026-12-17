@@ -27,11 +27,11 @@ export function mountSearch(catalog, choose) {
     items = searchCatalog(catalog, input.value.trim(), ancientOnly);
     popup.replaceChildren();
     options = items.map(item => {
-      const button = element('button','search-result');
+      const button = element('button',`search-result${item.isParent?' search-parent':''}${item.isChild?' search-child':''}`);
       button.type = 'button';
       const label = element('span', '', item.title);
-      label.append(element('small','',item.subtitle));
-      button.append(element('span','search-kind',KINDS[item.kind]), label);
+      if(item.subtitle) label.append(element('small','',item.subtitle));
+      button.append(element('span','search-kind',item.isChild?'子地点':item.isParent?'主地点':KINDS[item.kind]), label);
       button.onclick = () => select(item);
       popup.append(button);
       return button;
@@ -62,7 +62,7 @@ export function mountSearch(catalog, choose) {
   };
   form.onsubmit = event => {
     event.preventDefault();
-    if (items.length) select(items[0]);
+    if (items.length) select(items[0].preferredChild ?? items[0]);
   };
   function handleKeys(event) {
     if (event.key === 'Escape' && !popup.hidden) {

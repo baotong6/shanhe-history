@@ -1,7 +1,7 @@
 import {sharedGeometry, battleSeries, battleName, battleForPlace, battleGroups, battlePhase} from './battle.js';
 import {byId, element} from '../utils/dom.js';
 import {isLiterary} from '../utils/catalog.js';
-import {clusterPoints} from './clustering.js';
+import {clusterPoints, collapseSceneGroups} from './clustering.js';
 import {validPlaceAtTime} from '../utils/local-places.js';
 
 const NATIONAL = [[17.5, 73], [54, 135]];
@@ -18,8 +18,9 @@ const FEATURES = [
   {name:'南 海', lat:19.2, lon:115.1, min:3, max:8, water:true},
 ];
 
-export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onEmpty, boundaryProvider}) {
+export function mountMap({modern, historicalPlaces = [], scenePlaces = [], onPlace, onCluster, onEmpty, boundaryProvider}) {
   const L = globalThis.L;
+  const sceneIndex = new Map(scenePlaces.map(place=>[place.id,place]));
   const map = L.map('map', {
     minZoom: 3, maxZoom: 18, zoomSnap: 0.25, zoomDelta: 1,
     zoomControl: false, worldCopyJump: true, doubleClickZoom: true,
@@ -232,6 +233,9 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
       const inTime = validPlaceAtTime(place,activeTime);
       if (place.id === selected || (showHistory||independentPlaces)&&inTime) byPlace.set(place.id, {place, events:[]});
     }
+    // At regional scale combine literary scenes into their explicit main place.
+    // Zooming in (or selecting a scene) retains each original coordinate.
+    collapseSceneGroups(byPlace,sceneIndex,map.getZoom(),selected);
     const paddedBounds = map.getBounds().pad(.17);
     const points = [...byPlace.values()].filter(group => paddedBounds.contains([group.place.anchor.lat, group.place.anchor.lon]))
       .map(group => {
@@ -264,13 +268,13 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
       }
       const gazetteer = !anchor.events.length;
       const literary = !gazetteer && anchor.events.every(isLiterary);
-      const name = anchor.place.ancientName;
+      const name = anchor.place.groupName ?? anchor.place.ancientName;
       const title = gazetteer ? `${name}，历史地名` : `${name}，${anchor.events.length} 条记录`;
       const zoom = map.getZoom();
       const label = zoom >= 8 && anchor.events.length > 1 ? `${name} · ${anchor.events.length}` : name;
       const marker = L.marker(point, {
         icon:L.divIcon({
-          className:`marker${gazetteer ? ' gazetteer' : literary ? ' literary' : ''}${anchor.place.localPlace ? ' localPlace-marker' : ''}${picked ? ' selected' : ''}`,
+          className:`marker${gazetteer ? ' gazetteer' : literary ? ' literary' : ''}${anchor.place.localPlace ? ' localPlace-marker' : ''}${anchor.place.parentPlaceId ? ' scene-marker' : ''}${picked ? ' selected' : ''}`,
           html:element('span',`marker-body${battleForPlace(visible,anchor.place.id)?' has-battle':''}`), iconSize:[26,26],
         }),
         title, alt:title, zIndexOffset:picked ? 1000 : 0,
@@ -281,7 +285,10 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
       const permanent = !!picked || (zoom >= 6 && !coversMarker && !usedLabels.some(box => overlaps(box,labelBox)));
       if (permanent) usedLabels.push(labelBox);
       marker.bindTooltip(element('span','',label), {permanent, direction:'right', offset:[12,0], className:'history-label'});
-      marker.on('click', () => onPlace(anchor.place, anchor.events));
+      marker.on('click', () => {
+        onPlace(anchor.place, anchor.events);
+        if(anchor.place.groupName && map.getZoom()<10) focusPoint(point,10);
+      });
     }
     activeGroup = byPlace;
   }
@@ -409,7 +416,7 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
     focusPlace(place) {
       clearSelectionPoint();
       if (!place.anchor) return;
-      focusPoint([place.anchor.lat, place.anchor.lon], Math.max(8, map.getZoom()));
+      focusPoint([place.anchor.lat, place.anchor.lon], Math.max(place.parentPlaceId?14:8, map.getZoom()));
     },
     focusModern(place) {
       showPoint([place.lat, place.lon]);

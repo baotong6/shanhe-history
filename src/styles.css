@@ -518,3 +518,19 @@ body {
 .chapter-volume summary { font-size: 15px; font-weight: 700; }
 .volume-chapters { display: grid; grid-template-columns: repeat(auto-fit,minmax(140px,1fr)); gap: 8px; list-style: none; padding: 8px 0 0; }
 .chapter-volume-pending { color: var(--muted); padding: 8px; }
+
+/* Literary scene hierarchy: real/map anchor first, subsidiary scenes indented. */
+.search-result.search-parent { font-weight: 700; border-bottom: 1px solid var(--border); }
+.search-result.search-child { position: relative; width: calc(100% - 17px); margin-left: 17px; padding-left: 13px; font-size: 13px; border-left: 1px solid #826e55; border-radius: 0 4px 4px 0; }
+.search-result.search-child .search-kind { color: var(--gold); background: transparent; padding: 2px 3px; min-width: 46px; }
+.search-result.search-child::before { content: ''; position: absolute; left: 0; top: 50%; width: 9px; border-top: 1px solid #826e55; }
+.place-row.place-parent { font-weight: 700; }
+.place-row.place-child { margin-left: 14px; width: calc(100% - 14px); border-left: 1px solid #826e55; padding-left: 12px; }
+.place-row.place-child .place-status { color: var(--gold); }
+.scene-place-list { display: grid; gap: 5px; }
+.scene-place-link { text-align: left; border-left: 2px solid #826e55; padding: 5px 9px; color: var(--gold); }
+.scene-place-link:hover { background: var(--raised); }
+.marker.scene-marker { --pin: #dfb482; }
+.marker.scene-marker .marker-body { border: 0; }
+.marker.scene-marker .marker-body::after { width: 8px; height: 8px; border-radius: 1px; transform: rotate(45deg); }
+.marker.scene-marker.selected .marker-body::after { width: 12px; height: 12px; }
