@@ -4,9 +4,10 @@ import {historyStages, novelStages, stageRange} from './stages.js';
 import {nearestHandle, nextPlaybackYear, monthIndex, fromMonthIndex, monthLabel, eventMonthBounds} from './model.js';
 
 export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOverview = () => {}) {
-  const first = Math.min(...catalog.periods.map(period => period.startYear));
-  const last = Math.max(...catalog.periods.map(period => period.endYear));
   const monthly = catalog.world === 'shaosong';
+  const bounds = monthly ? catalog.events.map(event => event.time) : catalog.periods;
+  const first = Math.min(...bounds.map(item => item.startYear));
+  const last = Math.max(...bounds.map(item => item.endYear));
   const min = monthly ? monthIndex(first,1) : first;
   const max = monthly ? monthIndex(last,12) : last;
   const encode = (year,month=1) => monthly ? monthIndex(year,month) : year;
@@ -105,8 +106,10 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOvervi
     range.max = max;
     range.step = 1;
   }
+  periods.hidden = monthly;
+  periods.replaceChildren();
   periods.style.gridTemplateColumns = catalog.periods.map(p => `minmax(0, ${p.endYear - p.startYear + 1}fr)`).join(' ');
-  for (const period of catalog.periods) {
+  for (const period of monthly ? [] : catalog.periods) {
     const button = element('button', 'period', period.label);
     button.type = 'button';
     button.dataset.period = period.id;
