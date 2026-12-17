@@ -561,3 +561,10 @@ body {
 .battle-unit.battle-formation {width:76px;height:38px;}
 .battle-formation svg {width:76px;height:38px;filter:drop-shadow(0 0 1px #fff5dc) drop-shadow(0 1px 1px #fff5dc);}
 .battle-formation .battle-unit-name {top:38px;left:38px;}
+
+@media (max-width: 760px) {
+  .battle-interactive.battle-context .battle-unit-name {display:none;}
+  .battle-interactive .battle-unit-name {font-size:11px;padding:1px 3px;}
+  .battle-unit.battle-mobile-formation,.battle-mobile-formation svg {width:56px;height:28px;}
+  .battle-mobile-formation .battle-unit-name {top:28px;left:28px;}
+}

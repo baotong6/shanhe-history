@@ -11721,7 +11721,51 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "李彦仙克复陕州",
+        "battlefield": "shanzhou",
+        "phase": "克复陕州与河东北进",
+        "units": [
+          {
+            "x": 185,
+            "y": 146,
+            "label": "李彦仙、范致虚遗部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 150,
+            "y": 155,
+            "label": "陕州宋军",
+            "side": "song",
+            "kind": "camp"
+          },
+          {
+            "x": 199,
+            "y": 111,
+            "label": "金军河东兵力",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          }
+        ],
+        "routes": [
+          [
+            [
+              166,
+              167
+            ],
+            [
+              185,
+              146
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-246",
@@ -15081,7 +15125,63 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "李彦仙渡黄河据中条山",
+        "battlefield": "shanzhou",
+        "phase": "克复陕州与河东北进",
+        "units": [
+          {
+            "x": 185,
+            "y": 146,
+            "label": "陕州留守军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 86,
+            "label": "李彦仙主力",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 180,
+            "y": 112,
+            "label": "黄河渡河区",
+            "side": "song",
+            "kind": "bridge"
+          },
+          {
+            "x": 220,
+            "y": 66,
+            "label": "河东金军",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          }
+        ],
+        "routes": [
+          [
+            [
+              185,
+              146
+            ],
+            [
+              180,
+              112
+            ],
+            [
+              151,
+              86
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-354",
@@ -15113,7 +15213,59 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "李彦仙军克安邑",
+        "battlefield": "shanzhou",
+        "phase": "克复陕州与河东北进",
+        "units": [
+          {
+            "x": 185,
+            "y": 146,
+            "label": "陕州留守军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 147,
+            "y": 86,
+            "label": "中条山根据地",
+            "side": "song",
+            "kind": "camp"
+          },
+          {
+            "x": 155,
+            "y": 43,
+            "label": "李彦仙部克安邑",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 220,
+            "y": 43,
+            "label": "河东金军",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          }
+        ],
+        "routes": [
+          [
+            [
+              147,
+              86
+            ],
+            [
+              155,
+              43
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-355",
@@ -15145,7 +15297,67 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "李彦仙军克解县",
+        "battlefield": "shanzhou",
+        "phase": "克复陕州与河东北进",
+        "units": [
+          {
+            "x": 185,
+            "y": 146,
+            "label": "陕州留守军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 147,
+            "y": 86,
+            "label": "中条山根据地",
+            "side": "song",
+            "kind": "camp"
+          },
+          {
+            "x": 118,
+            "y": 59,
+            "label": "李彦仙部克解县",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 155,
+            "y": 43,
+            "label": "安邑宋军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 232,
+            "y": 28,
+            "label": "河东金军",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          }
+        ],
+        "routes": [
+          [
+            [
+              147,
+              86
+            ],
+            [
+              118,
+              59
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-356",
@@ -15177,7 +15389,75 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "李彦仙军克闻喜",
+        "battlefield": "shanzhou",
+        "phase": "克复陕州与河东北进",
+        "units": [
+          {
+            "x": 185,
+            "y": 146,
+            "label": "陕州留守军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 147,
+            "y": 86,
+            "label": "中条山根据地",
+            "side": "song",
+            "kind": "camp"
+          },
+          {
+            "x": 118,
+            "y": 59,
+            "label": "解县宋军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 155,
+            "y": 43,
+            "label": "安邑宋军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 207,
+            "y": 16,
+            "label": "李彦仙部克闻喜",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 290,
+            "y": 14,
+            "label": "河东北面金军",
+            "side": "jin",
+            "kind": "troops",
+            "context": true
+          }
+        ],
+        "routes": [
+          [
+            [
+              155,
+              43
+            ],
+            [
+              207,
+              16
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-357",
@@ -15239,7 +15519,73 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "title": "解州克复打通八字军联络",
+        "battlefield": "shanzhou",
+        "phase": "克复陕州与河东北进",
+        "units": [
+          {
+            "x": 185,
+            "y": 146,
+            "label": "陕州留守军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 147,
+            "y": 86,
+            "label": "中条山根据地",
+            "side": "song",
+            "kind": "camp"
+          },
+          {
+            "x": 118,
+            "y": 59,
+            "label": "解州李彦仙部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 207,
+            "y": 16,
+            "label": "闻喜宋军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 282,
+            "y": 22,
+            "label": "太行八字军联络方向",
+            "side": "song",
+            "kind": "guard"
+          }
+        ],
+        "routes": [
+          [
+            [
+              118,
+              59
+            ],
+            [
+              147,
+              48
+            ],
+            [
+              207,
+              16
+            ],
+            [
+              282,
+              22
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-359",
@@ -19506,7 +19852,100 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "解州方向击退完颜撒八",
+        "battlefield": "shanzhou",
+        "phase": "解州防守",
+        "units": [
+          {
+            "x": 185,
+            "y": 146,
+            "label": "陕州留守军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 147,
+            "y": 86,
+            "label": "河东红巾军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 118,
+            "y": 59,
+            "label": "李彦仙部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 95,
+            "y": 90,
+            "label": "翟兴、翟进联军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 187,
+            "y": 64,
+            "label": "邵云、邵兴、邵隆",
+            "side": "song",
+            "kind": "guard",
+            "context": true,
+            "detail": "李彦仙麾下三邵；原文军功合议，未分别记载三人的战场阵位。"
+          },
+          {
+            "x": 228,
+            "y": 38,
+            "label": "完颜撒八部",
+            "side": "jin",
+            "kind": "cavalry"
+          }
+        ],
+        "routes": [
+          [
+            [
+              228,
+              38
+            ],
+            [
+              187,
+              64
+            ]
+          ],
+          [
+            [
+              95,
+              90
+            ],
+            [
+              147,
+              86
+            ],
+            [
+              187,
+              64
+            ]
+          ],
+          [
+            [
+              187,
+              64
+            ],
+            [
+              228,
+              38
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin",
+          "song",
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-496",
@@ -28823,7 +29262,75 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "挞懒集中长社兵力",
+        "battlefield": "changshe",
+        "phase": "围城与分兵",
+        "units": [
+          {
+            "x": 145,
+            "y": 115,
+            "label": "韩世忠城内守军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 295,
+            "y": 150,
+            "label": "鄢陵宋军",
+            "side": "song",
+            "kind": "camp"
+          },
+          {
+            "x": 160,
+            "y": 76,
+            "label": "挞懒将台",
+            "side": "jin",
+            "kind": "platform",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 65,
+            "label": "金军民夫营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 165,
+            "y": 94,
+            "label": "挞懒主力（二十五猛安）",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 190,
+            "y": 120,
+            "label": "鹘拔鲁部",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 222,
+            "y": 97,
+            "label": "东岸金军",
+            "side": "jin",
+            "kind": "camp"
+          },
+          {
+            "x": 119,
+            "y": 134,
+            "label": "围城金军",
+            "side": "jin",
+            "kind": "camp"
+          }
+        ],
+        "routes": [],
+        "routeSides": []
+      }
     },
     {
       "id": "shaosong-event-743",
@@ -28983,7 +29490,107 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "金军万骑赴长葛",
+        "battlefield": "changshe",
+        "phase": "围城与分兵",
+        "units": [
+          {
+            "x": 145,
+            "y": 115,
+            "label": "韩世忠城内守军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 288,
+            "y": 84,
+            "label": "马皋、刘文舜等诱敌部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 306,
+            "y": 157,
+            "label": "岳飞部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 160,
+            "y": 76,
+            "label": "挞懒将台",
+            "side": "jin",
+            "kind": "platform",
+            "context": true
+          },
+          {
+            "x": 133,
+            "y": 65,
+            "label": "金军民夫营",
+            "side": "jin",
+            "kind": "camp",
+            "context": true
+          },
+          {
+            "x": 250,
+            "y": 39,
+            "label": "鹘拔鲁十猛安",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 174,
+            "y": 100,
+            "label": "留守十五猛安",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 215,
+            "y": 113,
+            "label": "东岸营寨",
+            "side": "jin",
+            "kind": "camp"
+          }
+        ],
+        "routes": [
+          [
+            [
+              210,
+              95
+            ],
+            [
+              250,
+              39
+            ],
+            [
+              253,
+              12
+            ]
+          ],
+          [
+            [
+              315,
+              120
+            ],
+            [
+              288,
+              84
+            ],
+            [
+              276,
+              50
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-748",
@@ -29015,7 +29622,95 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "岳飞南行突然折向长社",
+        "battlefield": "changshe",
+        "phase": "围城与分兵",
+        "units": [
+          {
+            "x": 145,
+            "y": 115,
+            "label": "韩世忠城内守军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 280,
+            "y": 79,
+            "label": "马皋等北路",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 224,
+            "y": 164,
+            "label": "岳飞两万军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 312,
+            "y": 132,
+            "label": "鄢陵主力",
+            "side": "song",
+            "kind": "camp"
+          },
+          {
+            "x": 160,
+            "y": 76,
+            "label": "挞懒将台",
+            "side": "jin",
+            "kind": "platform",
+            "context": true
+          },
+          {
+            "x": 257,
+            "y": 22,
+            "label": "鹘拔鲁万骑",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 172,
+            "y": 95,
+            "label": "长社留守金军",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 225,
+            "y": 109,
+            "label": "东岸前沿军",
+            "side": "jin",
+            "kind": "camp"
+          }
+        ],
+        "routes": [
+          [
+            [
+              306,
+              155
+            ],
+            [
+              267,
+              172
+            ],
+            [
+              224,
+              164
+            ],
+            [
+              212,
+              139
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-749",
@@ -29143,7 +29838,103 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "岳飞接战东岸金军",
+        "battlefield": "changshe",
+        "phase": "岳飞渡河",
+        "units": [
+          {
+            "x": 145,
+            "y": 115,
+            "label": "韩世忠城内守军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 225,
+            "y": 142,
+            "label": "岳飞前锋",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 259,
+            "y": 151,
+            "label": "岳飞后续军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 271,
+            "y": 102,
+            "label": "王彦八字军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 76,
+            "label": "挞懒将台",
+            "side": "jin",
+            "kind": "platform",
+            "context": true
+          },
+          {
+            "x": 217,
+            "y": 110,
+            "label": "东岸一猛安",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 173,
+            "y": 97,
+            "label": "大㚖迎战军",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 120,
+            "y": 107,
+            "label": "围城金军",
+            "side": "jin",
+            "kind": "camp"
+          }
+        ],
+        "routes": [
+          [
+            [
+              259,
+              151
+            ],
+            [
+              225,
+              142
+            ],
+            [
+              217,
+              110
+            ]
+          ],
+          [
+            [
+              217,
+              110
+            ],
+            [
+              191,
+              105
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-753",
@@ -29175,7 +29966,92 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "挞懒决定保留浮桥",
+        "battlefield": "changshe",
+        "phase": "岳飞渡河",
+        "units": [
+          {
+            "x": 145,
+            "y": 115,
+            "label": "韩世忠城内守军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 223,
+            "y": 139,
+            "label": "岳飞两万军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 270,
+            "y": 108,
+            "label": "王彦八字军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 160,
+            "y": 76,
+            "label": "挞懒将台",
+            "side": "jin",
+            "kind": "platform",
+            "context": true
+          },
+          {
+            "x": 179,
+            "y": 109,
+            "label": "大㚖八猛安",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 118,
+            "y": 110,
+            "label": "挞懒七猛安",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 192,
+            "y": 134,
+            "label": "东南浮桥",
+            "side": "jin",
+            "kind": "bridge"
+          },
+          {
+            "x": 187,
+            "y": 76,
+            "label": "上游浮桥",
+            "side": "jin",
+            "kind": "bridge"
+          }
+        ],
+        "routes": [
+          [
+            [
+              223,
+              139
+            ],
+            [
+              192,
+              134
+            ],
+            [
+              176,
+              139
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-754",
@@ -29271,7 +30147,88 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "岳飞渡河结阵",
+        "battlefield": "changshe",
+        "phase": "岳飞渡河",
+        "units": [
+          {
+            "x": 145,
+            "y": 115,
+            "label": "韩世忠城内守军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 171,
+            "y": 143,
+            "label": "岳飞长枪硬弩本阵",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 173,
+            "y": 114,
+            "label": "徐庆阵",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 226,
+            "y": 148,
+            "label": "岳飞后续军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 195,
+            "y": 133,
+            "label": "浮桥",
+            "side": "song",
+            "kind": "bridge"
+          },
+          {
+            "x": 266,
+            "y": 90,
+            "label": "王彦部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 160,
+            "y": 76,
+            "label": "挞懒将台",
+            "side": "jin",
+            "kind": "platform",
+            "context": true
+          },
+          {
+            "x": 153,
+            "y": 92,
+            "label": "大㚖骑兵",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 119,
+            "y": 133,
+            "label": "围城金军",
+            "side": "jin",
+            "kind": "camp"
+          },
+          {
+            "x": 124,
+            "y": 76,
+            "label": "挞懒预备兵",
+            "side": "jin",
+            "kind": "cavalry"
+          }
+        ],
+        "routes": [],
+        "routeSides": []
+      }
     },
     {
       "id": "shaosong-event-757",
@@ -29335,7 +30292,98 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "金军三猛安集结",
+        "battlefield": "changshe",
+        "phase": "岳飞渡河",
+        "units": [
+          {
+            "x": 145,
+            "y": 115,
+            "label": "韩世忠城内守军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 172,
+            "y": 150,
+            "label": "岳飞本阵三四千",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 173,
+            "y": 119,
+            "label": "徐庆千余",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 209,
+            "y": 157,
+            "label": "张宪踏白军",
+            "side": "song",
+            "kind": "cavalry"
+          },
+          {
+            "x": 231,
+            "y": 126,
+            "label": "渡河后续军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 160,
+            "y": 76,
+            "label": "挞懒将台",
+            "side": "jin",
+            "kind": "platform",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 93,
+            "label": "大㚖及两援军猛安",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 126,
+            "y": 65,
+            "label": "轻骑弓手",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 115,
+            "y": 124,
+            "label": "挞懒围城军",
+            "side": "jin",
+            "kind": "camp"
+          }
+        ],
+        "routes": [
+          [
+            [
+              151,
+              93
+            ],
+            [
+              164,
+              105
+            ],
+            [
+              173,
+              119
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-759",
@@ -29431,7 +30479,105 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "徐庆阵破殉国",
+        "battlefield": "changshe",
+        "phase": "岳飞渡河",
+        "units": [
+          {
+            "x": 145,
+            "y": 115,
+            "label": "韩世忠城内守军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 172,
+            "y": 150,
+            "label": "岳飞坚阵",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 170,
+            "y": 117,
+            "label": "徐庆阵破",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 210,
+            "y": 157,
+            "label": "张宪踏白军",
+            "side": "song",
+            "kind": "cavalry"
+          },
+          {
+            "x": 235,
+            "y": 130,
+            "label": "东岸宋军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 160,
+            "y": 76,
+            "label": "挞懒将台",
+            "side": "jin",
+            "kind": "platform",
+            "context": true
+          },
+          {
+            "x": 156,
+            "y": 108,
+            "label": "大㚖三猛安",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 126,
+            "y": 79,
+            "label": "轻骑弓手",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 113,
+            "y": 131,
+            "label": "围城金军",
+            "side": "jin",
+            "kind": "camp"
+          }
+        ],
+        "routes": [
+          [
+            [
+              151,
+              93
+            ],
+            [
+              170,
+              117
+            ]
+          ],
+          [
+            [
+              210,
+              157
+            ],
+            [
+              183,
+              128
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-762",
@@ -29463,7 +30609,127 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "八字军扩大渡河战线",
+        "battlefield": "changshe",
+        "phase": "八字军与御驾",
+        "units": [
+          {
+            "x": 145,
+            "y": 115,
+            "label": "韩世忠城内守军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 171,
+            "y": 150,
+            "label": "岳飞本阵",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 213,
+            "y": 148,
+            "label": "岳飞后军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 228,
+            "y": 70,
+            "label": "王彦八字军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 162,
+            "y": 48,
+            "label": "八字军先渡部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 279,
+            "y": 114,
+            "label": "东京留守司诸军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 187,
+            "y": 76,
+            "label": "上游浮桥",
+            "side": "song",
+            "kind": "bridge"
+          },
+          {
+            "x": 160,
+            "y": 76,
+            "label": "挞懒将台",
+            "side": "jin",
+            "kind": "platform",
+            "context": true
+          },
+          {
+            "x": 155,
+            "y": 108,
+            "label": "大㚖部",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 114,
+            "y": 75,
+            "label": "金军机动骑兵",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 114,
+            "y": 128,
+            "label": "围城金军",
+            "side": "jin",
+            "kind": "camp"
+          }
+        ],
+        "routes": [
+          [
+            [
+              228,
+              70
+            ],
+            [
+              187,
+              76
+            ],
+            [
+              162,
+              48
+            ]
+          ],
+          [
+            [
+              213,
+              148
+            ],
+            [
+              195,
+              134
+            ],
+            [
+              171,
+              150
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-763",
@@ -29495,7 +30761,112 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "龙纛渡清潩水",
+        "battlefield": "changshe",
+        "phase": "八字军与御驾",
+        "units": [
+          {
+            "x": 145,
+            "y": 115,
+            "label": "韩世忠城内守军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 171,
+            "y": 145,
+            "label": "岳飞本阵",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 187,
+            "y": 126,
+            "label": "赵玖龙纛、郦琼亲军",
+            "side": "song",
+            "kind": "guard"
+          },
+          {
+            "x": 157,
+            "y": 49,
+            "label": "王彦八字军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 225,
+            "y": 78,
+            "label": "东京诸军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 255,
+            "y": 131,
+            "label": "王胜、牛皋殿后",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 196,
+            "y": 134,
+            "label": "东南浮桥",
+            "side": "song",
+            "kind": "bridge"
+          },
+          {
+            "x": 160,
+            "y": 76,
+            "label": "挞懒将台",
+            "side": "jin",
+            "kind": "platform",
+            "context": true
+          },
+          {
+            "x": 153,
+            "y": 100,
+            "label": "大㚖骑军",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 113,
+            "y": 81,
+            "label": "金军骑军",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 113,
+            "y": 132,
+            "label": "围城金军",
+            "side": "jin",
+            "kind": "camp"
+          }
+        ],
+        "routes": [
+          [
+            [
+              250,
+              132
+            ],
+            [
+              196,
+              134
+            ],
+            [
+              187,
+              126
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-764",
@@ -29527,7 +30898,95 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "赵玖下令渡后拆桥",
+        "battlefield": "changshe",
+        "phase": "八字军与御驾",
+        "units": [
+          {
+            "x": 145,
+            "y": 115,
+            "label": "韩世忠城内守军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 172,
+            "y": 146,
+            "label": "岳飞坚阵",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 173,
+            "y": 120,
+            "label": "龙纛亲军",
+            "side": "song",
+            "kind": "guard"
+          },
+          {
+            "x": 150,
+            "y": 49,
+            "label": "八字军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 176,
+            "y": 85,
+            "label": "东京诸军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 195,
+            "y": 134,
+            "label": "拆去东南浮桥",
+            "side": "song",
+            "kind": "fire"
+          },
+          {
+            "x": 187,
+            "y": 76,
+            "label": "范一泓拆桥",
+            "side": "song",
+            "kind": "fire"
+          },
+          {
+            "x": 160,
+            "y": 76,
+            "label": "挞懒将台",
+            "side": "jin",
+            "kind": "platform",
+            "context": true
+          },
+          {
+            "x": 142,
+            "y": 94,
+            "label": "大㚖部",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 114,
+            "y": 132,
+            "label": "围城金军",
+            "side": "jin",
+            "kind": "camp"
+          },
+          {
+            "x": 125,
+            "y": 57,
+            "label": "挞懒预备兵",
+            "side": "jin",
+            "kind": "cavalry"
+          }
+        ],
+        "routes": [],
+        "routeSides": []
+      }
     },
     {
       "id": "shaosong-event-765",
@@ -29591,7 +31050,126 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "解元王善出城",
+        "battlefield": "changshe",
+        "phase": "三旗合击",
+        "units": [
+          {
+            "x": 165,
+            "y": 115,
+            "label": "解元东门出击",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 145,
+            "y": 147,
+            "label": "王善南门出击",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 157,
+            "y": 130,
+            "label": "韩世忠、成闵背嵬军",
+            "side": "song",
+            "kind": "guard"
+          },
+          {
+            "x": 181,
+            "y": 150,
+            "label": "岳飞、龙纛",
+            "side": "song",
+            "kind": "guard"
+          },
+          {
+            "x": 153,
+            "y": 49,
+            "label": "八字军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 190,
+            "y": 81,
+            "label": "东京诸军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 160,
+            "y": 76,
+            "label": "挞懒将台",
+            "side": "jin",
+            "kind": "platform",
+            "context": true
+          },
+          {
+            "x": 139,
+            "y": 94,
+            "label": "大㚖部",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 116,
+            "y": 66,
+            "label": "挞懒最后两猛安",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 112,
+            "y": 125,
+            "label": "金军围城营",
+            "side": "jin",
+            "kind": "camp"
+          }
+        ],
+        "routes": [
+          [
+            [
+              166,
+              115
+            ],
+            [
+              180,
+              121
+            ]
+          ],
+          [
+            [
+              145,
+              133
+            ],
+            [
+              145,
+              147
+            ]
+          ],
+          [
+            [
+              145,
+              115
+            ],
+            [
+              157,
+              130
+            ],
+            [
+              181,
+              150
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "song",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-767",
@@ -29751,7 +31329,108 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "三旗并进金军溃散",
+        "battlefield": "changshe",
+        "phase": "三旗合击",
+        "units": [
+          {
+            "x": 168,
+            "y": 111,
+            "label": "赵玖龙纛",
+            "side": "song",
+            "kind": "guard"
+          },
+          {
+            "x": 142,
+            "y": 128,
+            "label": "韩世忠旗",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 193,
+            "y": 132,
+            "label": "岳飞旗",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 147,
+            "y": 54,
+            "label": "王彦八字军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 191,
+            "y": 74,
+            "label": "东京留守司军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 160,
+            "y": 76,
+            "label": "挞懒将台",
+            "side": "jin",
+            "kind": "platform",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 94,
+            "label": "大㚖部溃散",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 120,
+            "y": 66,
+            "label": "最后两猛安",
+            "side": "jin",
+            "kind": "cavalry"
+          }
+        ],
+        "routes": [
+          [
+            [
+              168,
+              111
+            ],
+            [
+              160,
+              76
+            ]
+          ],
+          [
+            [
+              142,
+              128
+            ],
+            [
+              150,
+              86
+            ]
+          ],
+          [
+            [
+              193,
+              132
+            ],
+            [
+              177,
+              94
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "song",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-772",
@@ -29815,7 +31494,101 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "金军由西北浮桥溃逃",
+        "battlefield": "changshe",
+        "phase": "北段浅滩追击",
+        "units": [
+          {
+            "x": 161,
+            "y": 79,
+            "label": "宋军占金军将台",
+            "side": "song",
+            "kind": "guard"
+          },
+          {
+            "x": 142,
+            "y": 115,
+            "label": "韩世忠控制长社",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 180,
+            "y": 105,
+            "label": "岳飞王彦河防",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 90,
+            "y": 65,
+            "label": "东京诸军追击",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 104,
+            "y": 82,
+            "label": "浊潩水浮桥",
+            "side": "song",
+            "kind": "bridge"
+          },
+          {
+            "x": 91,
+            "y": 42,
+            "label": "挞懒、洪涯残军",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 245,
+            "y": 30,
+            "label": "鹘拔鲁回援万骑",
+            "side": "jin",
+            "kind": "cavalry"
+          }
+        ],
+        "routes": [
+          [
+            [
+              160,
+              76
+            ],
+            [
+              104,
+              82
+            ],
+            [
+              91,
+              42
+            ],
+            [
+              134,
+              20
+            ]
+          ],
+          [
+            [
+              142,
+              100
+            ],
+            [
+              104,
+              82
+            ],
+            [
+              90,
+              65
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-774",
@@ -29911,7 +31684,93 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "鹘拔鲁回援受阻北撤",
+        "battlefield": "changshe",
+        "phase": "北段浅滩追击",
+        "units": [
+          {
+            "x": 162,
+            "y": 79,
+            "label": "韩岳王会于原将台",
+            "side": "song",
+            "kind": "guard"
+          },
+          {
+            "x": 175,
+            "y": 46,
+            "label": "王彦河防",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 185,
+            "y": 101,
+            "label": "岳飞河防",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 111,
+            "y": 83,
+            "label": "东京诸军北追",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 129,
+            "y": 31,
+            "label": "刘晏赤心队",
+            "side": "song",
+            "kind": "cavalry"
+          },
+          {
+            "x": 227,
+            "y": 50,
+            "label": "鹘拔鲁十猛安",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 126,
+            "y": 13,
+            "label": "挞懒残军",
+            "side": "jin",
+            "kind": "cavalry"
+          }
+        ],
+        "routes": [
+          [
+            [
+              246,
+              20
+            ],
+            [
+              227,
+              50
+            ],
+            [
+              231,
+              18
+            ]
+          ],
+          [
+            [
+              111,
+              83
+            ],
+            [
+              129,
+              31
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-777",
@@ -30007,7 +31866,81 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "李逵截击挞懒",
+        "battlefield": "changshe",
+        "phase": "北段浅滩追击",
+        "units": [
+          {
+            "x": 129,
+            "y": 19,
+            "label": "李逵民夫队",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 93,
+            "y": 56,
+            "label": "东京追军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 171,
+            "y": 73,
+            "label": "韩岳王河防",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 146,
+            "y": 30,
+            "label": "挞懒、洪涯",
+            "side": "jin",
+            "kind": "guard"
+          },
+          {
+            "x": 216,
+            "y": 32,
+            "label": "鹘拔鲁援军",
+            "side": "jin",
+            "kind": "cavalry"
+          }
+        ],
+        "routes": [
+          [
+            [
+              106,
+              70
+            ],
+            [
+              146,
+              30
+            ],
+            [
+              151,
+              12
+            ]
+          ],
+          [
+            [
+              129,
+              19
+            ],
+            [
+              146,
+              30
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-780",
@@ -30135,7 +32068,98 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "李逵牛皋杀鹘拔鲁",
+        "battlefield": "changshe",
+        "phase": "北段浅滩追击",
+        "units": [
+          {
+            "x": 132,
+            "y": 24,
+            "label": "李逵民夫队",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 108,
+            "y": 43,
+            "label": "牛皋援军",
+            "side": "song",
+            "kind": "cavalry"
+          },
+          {
+            "x": 175,
+            "y": 76,
+            "label": "宋军河防",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 156,
+            "y": 20,
+            "label": "鹘拔鲁渡河亲卫",
+            "side": "jin",
+            "kind": "guard"
+          },
+          {
+            "x": 221,
+            "y": 28,
+            "label": "金军东岸弩手",
+            "side": "jin",
+            "kind": "archers"
+          },
+          {
+            "x": 206,
+            "y": 9,
+            "label": "挞懒、洪涯脱身",
+            "side": "jin",
+            "kind": "cavalry"
+          }
+        ],
+        "routes": [
+          [
+            [
+              108,
+              43
+            ],
+            [
+              132,
+              24
+            ],
+            [
+              151,
+              13
+            ]
+          ],
+          [
+            [
+              221,
+              28
+            ],
+            [
+              151,
+              13
+            ]
+          ],
+          [
+            [
+              151,
+              13
+            ],
+            [
+              206,
+              9
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "jin",
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-784",
@@ -31112,7 +33136,91 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "兀术撤南阳会师舞阳",
+        "battlefield": "wuhe",
+        "phase": "澧河阻击",
+        "units": [
+          {
+            "x": 156,
+            "y": 112,
+            "label": "澧河北岸宋军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 208,
+            "y": 118,
+            "label": "沿河巡守",
+            "side": "song",
+            "kind": "archers"
+          },
+          {
+            "x": 269,
+            "y": 72,
+            "label": "郾城守军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 159,
+            "y": 27,
+            "label": "岳飞主力",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 162,
+            "y": 143,
+            "label": "乌林答泰欲部",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 125,
+            "y": 174,
+            "label": "兀术三万骑",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 215,
+            "y": 158,
+            "label": "各城金军残部",
+            "side": "jin",
+            "kind": "troops"
+          },
+          {
+            "x": 88,
+            "y": 180,
+            "label": "后方辎重",
+            "side": "jin",
+            "kind": "camp"
+          }
+        ],
+        "routes": [
+          [
+            [
+              83,
+              183
+            ],
+            [
+              125,
+              174
+            ],
+            [
+              162,
+              143
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-815",
@@ -31208,7 +33316,109 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "浅滩伏击金军",
+        "battlefield": "wuhe",
+        "phase": "澧河阻击",
+        "units": [
+          {
+            "x": 205,
+            "y": 116,
+            "label": "三四百宋军伏兵",
+            "side": "song",
+            "kind": "archers"
+          },
+          {
+            "x": 142,
+            "y": 119,
+            "label": "宋军火船",
+            "side": "song",
+            "kind": "ship"
+          },
+          {
+            "x": 269,
+            "y": 72,
+            "label": "郾城守军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 159,
+            "y": 27,
+            "label": "岳飞主力",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 150,
+            "y": 146,
+            "label": "兀术主力",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 188,
+            "y": 152,
+            "label": "拔离速搭桥部",
+            "side": "jin",
+            "kind": "troops"
+          },
+          {
+            "x": 209,
+            "y": 131,
+            "label": "金军泅渡队",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 116,
+            "y": 163,
+            "label": "金军营寨",
+            "side": "jin",
+            "kind": "camp"
+          },
+          {
+            "x": 154,
+            "y": 129,
+            "label": "搭桥处",
+            "side": "jin",
+            "kind": "bridge"
+          }
+        ],
+        "routes": [
+          [
+            [
+              209,
+              147
+            ],
+            [
+              209,
+              131
+            ],
+            [
+              209,
+              121
+            ]
+          ],
+          [
+            [
+              142,
+              119
+            ],
+            [
+              154,
+              129
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-818",
@@ -31240,7 +33450,119 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "三猛安分路渡河",
+        "battlefield": "wuhe",
+        "phase": "澧河阻击",
+        "units": [
+          {
+            "x": 135,
+            "y": 109,
+            "label": "澧河北岸宋军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 220,
+            "y": 108,
+            "label": "沿河守军",
+            "side": "song",
+            "kind": "archers"
+          },
+          {
+            "x": 159,
+            "y": 27,
+            "label": "岳飞主力",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 145,
+            "label": "兀术主力",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 151,
+            "y": 129,
+            "label": "新建浮桥",
+            "side": "jin",
+            "kind": "bridge"
+          },
+          {
+            "x": 93,
+            "y": 126,
+            "label": "西侧猛安",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 205,
+            "y": 122,
+            "label": "乌林答泰欲前锋",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 265,
+            "y": 126,
+            "label": "东侧猛安",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 105,
+            "y": 166,
+            "label": "辎重后队",
+            "side": "jin",
+            "kind": "camp"
+          }
+        ],
+        "routes": [
+          [
+            [
+              151,
+              145
+            ],
+            [
+              151,
+              129
+            ],
+            [
+              151,
+              118
+            ]
+          ],
+          [
+            [
+              93,
+              146
+            ],
+            [
+              93,
+              126
+            ]
+          ],
+          [
+            [
+              265,
+              146
+            ],
+            [
+              265,
+              126
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin",
+          "jin",
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-819",
@@ -31272,7 +33594,86 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "宋军夜袭焚桥",
+        "battlefield": "wuhe",
+        "phase": "澧河阻击",
+        "units": [
+          {
+            "x": 151,
+            "y": 115,
+            "label": "夜袭焚桥宋军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 90,
+            "y": 105,
+            "label": "西面疑兵",
+            "side": "song",
+            "kind": "fire"
+          },
+          {
+            "x": 231,
+            "y": 107,
+            "label": "东面疑兵",
+            "side": "song",
+            "kind": "fire"
+          },
+          {
+            "x": 159,
+            "y": 27,
+            "label": "岳飞主力",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 151,
+            "y": 129,
+            "label": "焚毁浮桥",
+            "side": "jin",
+            "kind": "fire"
+          },
+          {
+            "x": 204,
+            "y": 119,
+            "label": "乌林答前锋",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 143,
+            "y": 153,
+            "label": "兀术主力",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 215,
+            "y": 162,
+            "label": "金军营寨",
+            "side": "jin",
+            "kind": "camp"
+          }
+        ],
+        "routes": [
+          [
+            [
+              151,
+              115
+            ],
+            [
+              151,
+              129
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-820",
@@ -31304,7 +33705,97 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "金军重搭浮桥",
+        "battlefield": "wuhe",
+        "phase": "澧河阻击",
+        "units": [
+          {
+            "x": 150,
+            "y": 66,
+            "label": "宋军纵深防线",
+            "side": "song",
+            "kind": "camp"
+          },
+          {
+            "x": 248,
+            "y": 105,
+            "label": "澧河北撤宋军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 159,
+            "y": 27,
+            "label": "岳飞主力",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 134,
+            "y": 110,
+            "label": "金军已渡一万七八千",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 188,
+            "y": 105,
+            "label": "乌林答泰欲前锋",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 150,
+            "y": 129,
+            "label": "重搭浮桥",
+            "side": "jin",
+            "kind": "bridge"
+          },
+          {
+            "x": 170,
+            "y": 129,
+            "label": "并行浮桥",
+            "side": "jin",
+            "kind": "bridge"
+          },
+          {
+            "x": 143,
+            "y": 151,
+            "label": "兀术中军",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 205,
+            "y": 163,
+            "label": "未渡辎重",
+            "side": "jin",
+            "kind": "camp"
+          }
+        ],
+        "routes": [
+          [
+            [
+              143,
+              151
+            ],
+            [
+              150,
+              129
+            ],
+            [
+              134,
+              110
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-821",
@@ -31368,7 +33859,97 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "汝水渡口争夺",
+        "battlefield": "wuhe",
+        "phase": "汝水阻击",
+        "units": [
+          {
+            "x": 139,
+            "y": 75,
+            "label": "牛、汤、李部五六千",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 186,
+            "y": 79,
+            "label": "宋军弓弩与火船",
+            "side": "song",
+            "kind": "ship"
+          },
+          {
+            "x": 151,
+            "y": 62,
+            "label": "预备营",
+            "side": "song",
+            "kind": "camp"
+          },
+          {
+            "x": 159,
+            "y": 27,
+            "label": "岳飞主力",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 155,
+            "y": 109,
+            "label": "兀术军主力",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 195,
+            "y": 103,
+            "label": "拔离速部",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 155,
+            "y": 91,
+            "label": "汝水搭桥处",
+            "side": "jin",
+            "kind": "bridge"
+          },
+          {
+            "x": 109,
+            "y": 114,
+            "label": "金军辎重营",
+            "side": "jin",
+            "kind": "camp"
+          }
+        ],
+        "routes": [
+          [
+            [
+              155,
+              109
+            ],
+            [
+              155,
+              91
+            ]
+          ],
+          [
+            [
+              186,
+              79
+            ],
+            [
+              155,
+              91
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-823",
@@ -31400,7 +33981,84 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "四千金骑绕行上游",
+        "battlefield": "wuhe",
+        "phase": "汝水阻击",
+        "units": [
+          {
+            "x": 139,
+            "y": 75,
+            "label": "牛、汤、李部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 151,
+            "y": 61,
+            "label": "宋军预备营",
+            "side": "song",
+            "kind": "camp"
+          },
+          {
+            "x": 159,
+            "y": 27,
+            "label": "岳飞主力",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 48,
+            "y": 73,
+            "label": "绕行四千金骑",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 155,
+            "y": 109,
+            "label": "兀术主力",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 195,
+            "y": 112,
+            "label": "金军营寨",
+            "side": "jin",
+            "kind": "camp"
+          }
+        ],
+        "routes": [
+          [
+            [
+              109,
+              111
+            ],
+            [
+              48,
+              104
+            ],
+            [
+              48,
+              85
+            ],
+            [
+              48,
+              73
+            ],
+            [
+              96,
+              66
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-824",
@@ -31432,7 +34090,90 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "宋军焚阵后撤",
+        "battlefield": "wuhe",
+        "phase": "汝水阻击",
+        "units": [
+          {
+            "x": 150,
+            "y": 64,
+            "label": "宋军北方预备营",
+            "side": "song",
+            "kind": "camp"
+          },
+          {
+            "x": 194,
+            "y": 64,
+            "label": "牛、汤、李撤收兵马",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 148,
+            "y": 78,
+            "label": "焚毁原河防营",
+            "side": "song",
+            "kind": "fire"
+          },
+          {
+            "x": 159,
+            "y": 27,
+            "label": "岳飞主力",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 130,
+            "y": 74,
+            "label": "四千金骑北岸营",
+            "side": "jin",
+            "kind": "camp"
+          },
+          {
+            "x": 155,
+            "y": 109,
+            "label": "兀术南岸主力",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 194,
+            "y": 108,
+            "label": "金军渡河部",
+            "side": "jin",
+            "kind": "cavalry"
+          }
+        ],
+        "routes": [
+          [
+            [
+              148,
+              78
+            ],
+            [
+              150,
+              64
+            ]
+          ],
+          [
+            [
+              48,
+              73
+            ],
+            [
+              130,
+              74
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-825",
@@ -31464,7 +34205,97 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "汝河北岸夜袭",
+        "battlefield": "wuhe",
+        "phase": "汝水阻击",
+        "units": [
+          {
+            "x": 146,
+            "y": 54,
+            "label": "宋军夜袭部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 92,
+            "y": 63,
+            "label": "宋军侧翼",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 183,
+            "y": 64,
+            "label": "宋军预备营",
+            "side": "song",
+            "kind": "camp"
+          },
+          {
+            "x": 159,
+            "y": 27,
+            "label": "岳飞主力",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 130,
+            "y": 78,
+            "label": "北岸金军营寨",
+            "side": "jin",
+            "kind": "camp"
+          },
+          {
+            "x": 169,
+            "y": 79,
+            "label": "金军骑队",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 150,
+            "y": 110,
+            "label": "兀术南岸主力",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 187,
+            "y": 108,
+            "label": "隔河火把",
+            "side": "jin",
+            "kind": "fire"
+          }
+        ],
+        "routes": [
+          [
+            [
+              146,
+              54
+            ],
+            [
+              130,
+              78
+            ]
+          ],
+          [
+            [
+              92,
+              63
+            ],
+            [
+              130,
+              78
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-826",
@@ -31496,7 +34327,91 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "金军全渡汝水",
+        "battlefield": "wuhe",
+        "phase": "汝水阻击",
+        "units": [
+          {
+            "x": 146,
+            "y": 56,
+            "label": "宋军收兵",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 159,
+            "y": 27,
+            "label": "岳飞主力",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 260,
+            "y": 66,
+            "label": "郾城守军",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 138,
+            "y": 73,
+            "label": "金军北岸前锋",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 178,
+            "y": 72,
+            "label": "兀术四万兵马",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 155,
+            "y": 91,
+            "label": "汝水新浮桥",
+            "side": "jin",
+            "kind": "bridge"
+          },
+          {
+            "x": 178,
+            "y": 91,
+            "label": "第二浮桥",
+            "side": "jin",
+            "kind": "bridge"
+          },
+          {
+            "x": 197,
+            "y": 108,
+            "label": "过河辎重",
+            "side": "jin",
+            "kind": "camp"
+          }
+        ],
+        "routes": [
+          [
+            [
+              197,
+              108
+            ],
+            [
+              178,
+              91
+            ],
+            [
+              178,
+              72
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-827",
@@ -31560,7 +34475,73 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "岳飞列阵颍水北岸",
+        "battlefield": "wuhe",
+        "phase": "颍水对峙与西撤",
+        "units": [
+          {
+            "x": 158,
+            "y": 26,
+            "label": "岳飞颍水北岸主阵",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 95,
+            "y": 29,
+            "label": "宋军沿河守军",
+            "side": "song",
+            "kind": "archers"
+          },
+          {
+            "x": 230,
+            "y": 25,
+            "label": "北岸宋军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 166,
+            "y": 146,
+            "label": "王德、呼延通向舞阳",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 153,
+            "y": 58,
+            "label": "兀术主力",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 197,
+            "y": 54,
+            "label": "韩常骑军",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 104,
+            "y": 61,
+            "label": "乌林答泰欲部",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 171,
+            "y": 78,
+            "label": "金军辎重营",
+            "side": "jin",
+            "kind": "camp"
+          }
+        ],
+        "routes": [],
+        "routeSides": []
+      }
     },
     {
       "id": "shaosong-event-829",
@@ -31688,7 +34669,105 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "兀术弃辎重西撤",
+        "battlefield": "wuhe",
+        "phase": "颍水对峙与西撤",
+        "units": [
+          {
+            "x": 155,
+            "y": 26,
+            "label": "岳飞颍水北岸",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 185,
+            "y": 141,
+            "label": "王德、呼延通",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 125,
+            "y": 49,
+            "label": "宋军渡河前锋",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 85,
+            "y": 56,
+            "label": "兀术西撤主力",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 126,
+            "y": 66,
+            "label": "韩常、拔离速等",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 180,
+            "y": 73,
+            "label": "遗弃辎重",
+            "side": "jin",
+            "kind": "camp"
+          }
+        ],
+        "routes": [
+          [
+            [
+              153,
+              58
+            ],
+            [
+              85,
+              56
+            ],
+            [
+              54,
+              22
+            ]
+          ],
+          [
+            [
+              155,
+              26
+            ],
+            [
+              125,
+              49
+            ],
+            [
+              77,
+              39
+            ]
+          ],
+          [
+            [
+              185,
+              141
+            ],
+            [
+              156,
+              91
+            ],
+            [
+              109,
+              54
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin",
+          "song",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-833",
@@ -31752,7 +34831,78 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "耶律马五接应兀术",
+        "battlefield": "luoyang",
+        "phase": "三面合围",
+        "units": [
+          {
+            "x": 297,
+            "y": 85,
+            "label": "韩世忠统筹东面",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 264,
+            "y": 155,
+            "label": "宋军南面来路",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 45,
+            "y": 108,
+            "label": "宋军西面来路",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 229,
+            "y": 145,
+            "label": "兀术主力",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 177,
+            "y": 112,
+            "label": "耶律马五接应军",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 170,
+            "y": 81,
+            "label": "金军营地",
+            "side": "jin",
+            "kind": "camp"
+          }
+        ],
+        "routes": [
+          [
+            [
+              262,
+              163
+            ],
+            [
+              229,
+              145
+            ],
+            [
+              177,
+              112
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-835",
@@ -31784,7 +34934,100 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "宋军东面合围洛阳",
+        "battlefield": "luoyang",
+        "phase": "三面合围",
+        "units": [
+          {
+            "x": 292,
+            "y": 85,
+            "label": "汜水关宋军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 261,
+            "y": 155,
+            "label": "登封宋军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 43,
+            "y": 100,
+            "label": "渑池宋军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 235,
+            "y": 101,
+            "label": "韩世忠统筹诸军",
+            "side": "song",
+            "kind": "guard"
+          },
+          {
+            "x": 170,
+            "y": 109,
+            "label": "兀术主力",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 169,
+            "y": 79,
+            "label": "耶律马五部",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 178,
+            "y": 58,
+            "label": "北渡口",
+            "side": "jin",
+            "kind": "bridge"
+          }
+        ],
+        "routes": [
+          [
+            [
+              292,
+              85
+            ],
+            [
+              228,
+              92
+            ]
+          ],
+          [
+            [
+              261,
+              155
+            ],
+            [
+              204,
+              133
+            ]
+          ],
+          [
+            [
+              43,
+              100
+            ],
+            [
+              111,
+              104
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "song",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-836",
@@ -31880,7 +35123,115 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "兀术令耶律马五断后",
+        "battlefield": "luoyang",
+        "phase": "北邙山与长泉渡",
+        "units": [
+          {
+            "x": 259,
+            "y": 84,
+            "label": "宋军东面合围",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 220,
+            "y": 142,
+            "label": "宋军南面合围",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 83,
+            "y": 109,
+            "label": "宋军西面合围",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 177,
+            "y": 30,
+            "label": "兀术渡河北撤主力",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 173,
+            "y": 67,
+            "label": "耶律马五断后军",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 178,
+            "y": 58,
+            "label": "北面渡口",
+            "side": "jin",
+            "kind": "bridge"
+          },
+          {
+            "x": 94,
+            "y": 24,
+            "label": "对岸接应舟船",
+            "side": "jin",
+            "kind": "ship"
+          }
+        ],
+        "routes": [
+          [
+            [
+              170,
+              109
+            ],
+            [
+              178,
+              58
+            ],
+            [
+              177,
+              30
+            ]
+          ],
+          [
+            [
+              259,
+              84
+            ],
+            [
+              192,
+              72
+            ]
+          ],
+          [
+            [
+              220,
+              142
+            ],
+            [
+              195,
+              100
+            ]
+          ],
+          [
+            [
+              83,
+              109
+            ],
+            [
+              138,
+              78
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin",
+          "song",
+          "song",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-839",
@@ -31912,7 +35263,105 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "北邙山北渡口交战",
+        "battlefield": "luoyang",
+        "phase": "北邙山与长泉渡",
+        "units": [
+          {
+            "x": 208,
+            "y": 78,
+            "label": "宋军东路",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 185,
+            "y": 106,
+            "label": "宋军南路",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 133,
+            "y": 79,
+            "label": "宋军西路",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 168,
+            "y": 61,
+            "label": "耶律马五断后骑军",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 177,
+            "y": 30,
+            "label": "过河金军主力",
+            "side": "jin",
+            "kind": "heavyCavalry",
+            "context": true
+          },
+          {
+            "x": 94,
+            "y": 24,
+            "label": "黄河北岸接应船队",
+            "side": "jin",
+            "kind": "ship"
+          }
+        ],
+        "routes": [
+          [
+            [
+              208,
+              78
+            ],
+            [
+              168,
+              61
+            ]
+          ],
+          [
+            [
+              185,
+              106
+            ],
+            [
+              168,
+              61
+            ]
+          ],
+          [
+            [
+              133,
+              79
+            ],
+            [
+              168,
+              61
+            ]
+          ],
+          [
+            [
+              168,
+              61
+            ],
+            [
+              115,
+              56
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "song",
+          "song",
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-840",
@@ -31944,7 +35393,96 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "耶律马五长泉渡突围",
+        "battlefield": "luoyang",
+        "phase": "北邙山与长泉渡",
+        "units": [
+          {
+            "x": 170,
+            "y": 74,
+            "label": "北邙山宋军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 121,
+            "y": 87,
+            "label": "追击宋军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 61,
+            "y": 106,
+            "label": "宋军西面兵马",
+            "side": "song",
+            "kind": "troops",
+            "context": true
+          },
+          {
+            "x": 93,
+            "y": 51,
+            "label": "耶律马五残部",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 90,
+            "y": 31,
+            "label": "长泉渡接应船队",
+            "side": "jin",
+            "kind": "ship"
+          },
+          {
+            "x": 169,
+            "y": 22,
+            "label": "金军北岸主力",
+            "side": "jin",
+            "kind": "heavyCavalry",
+            "context": true
+          }
+        ],
+        "routes": [
+          [
+            [
+              168,
+              61
+            ],
+            [
+              113,
+              56
+            ],
+            [
+              93,
+              51
+            ],
+            [
+              90,
+              31
+            ]
+          ],
+          [
+            [
+              170,
+              74
+            ],
+            [
+              121,
+              87
+            ],
+            [
+              103,
+              61
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-841",
@@ -31976,7 +35514,89 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "金军西路攻陕州北岸",
+        "battlefield": "shanzhou",
+        "phase": "河东撤军与黄河防线",
+        "units": [
+          {
+            "x": 185,
+            "y": 146,
+            "label": "李彦仙接应部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 151,
+            "y": 105,
+            "label": "陕州北岸宋军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 147,
+            "y": 86,
+            "label": "河东红巾军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 112,
+            "y": 63,
+            "label": "解州方向宋军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 180,
+            "y": 113,
+            "label": "渡河接应区",
+            "side": "song",
+            "kind": "bridge"
+          },
+          {
+            "x": 225,
+            "y": 60,
+            "label": "完颜活女部",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 250,
+            "y": 91,
+            "label": "金军西路军",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          }
+        ],
+        "routes": [
+          [
+            [
+              225,
+              60
+            ],
+            [
+              151,
+              105
+            ]
+          ],
+          [
+            [
+              185,
+              146
+            ],
+            [
+              180,
+              113
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-842",
@@ -32008,7 +35628,97 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "金军主力汇聚中条山周边",
+        "battlefield": "shanzhou",
+        "phase": "河东撤军与黄河防线",
+        "units": [
+          {
+            "x": 185,
+            "y": 146,
+            "label": "李彦仙陕州接应部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 155,
+            "y": 106,
+            "label": "北岸撤收宋军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 180,
+            "y": 113,
+            "label": "黄河渡区",
+            "side": "song",
+            "kind": "bridge"
+          },
+          {
+            "x": 110,
+            "y": 88,
+            "label": "河东宋军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 222,
+            "y": 72,
+            "label": "金军西路军",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 276,
+            "y": 82,
+            "label": "金军东路军",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 205,
+            "y": 38,
+            "label": "河东集结金军",
+            "side": "jin",
+            "kind": "cavalry"
+          }
+        ],
+        "routes": [
+          [
+            [
+              110,
+              88
+            ],
+            [
+              155,
+              106
+            ],
+            [
+              180,
+              113
+            ],
+            [
+              185,
+              146
+            ]
+          ],
+          [
+            [
+              276,
+              82
+            ],
+            [
+              222,
+              72
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-843",
@@ -32040,7 +35750,93 @@
       "polityIds": [
         "shaosong-song",
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "title": "韩世忠调整黄河防线",
+        "battlefield": "shanzhou",
+        "phase": "河东撤军与黄河防线",
+        "units": [
+          {
+            "x": 185,
+            "y": 146,
+            "label": "李彦仙陕州军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 143,
+            "y": 137,
+            "label": "撤回北岸部队",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 280,
+            "y": 144,
+            "label": "韩世忠援军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 79,
+            "y": 142,
+            "label": "黄河南岸防线",
+            "side": "song",
+            "kind": "camp"
+          },
+          {
+            "x": 221,
+            "y": 75,
+            "label": "金军西路主力",
+            "side": "jin",
+            "kind": "heavyCavalry"
+          },
+          {
+            "x": 271,
+            "y": 93,
+            "label": "金军东路主力",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 140,
+            "y": 72,
+            "label": "河东金军",
+            "side": "jin",
+            "kind": "camp"
+          }
+        ],
+        "routes": [
+          [
+            [
+              280,
+              144
+            ],
+            [
+              185,
+              146
+            ]
+          ],
+          [
+            [
+              155,
+              106
+            ],
+            [
+              180,
+              113
+            ],
+            [
+              143,
+              137
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-844",

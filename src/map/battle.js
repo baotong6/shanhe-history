@@ -1,3 +1,5 @@
+import {battlefields} from './battlefields.js';
+
 // Schematic coordinates are illustrative, not surveyed historical geography.
 export function schematicGeometry(event) {
   const d=event.schematic, a=event.place?.anchor;
@@ -11,6 +13,7 @@ export function schematicGeometry(event) {
 // A shared reading region, independent of the currently selected event.
 export function battleKey(event) {
   if (!event.schematic) return null;
+  if (Object.hasOwn(battlefields,event.schematic.battlefield)) return event.schematic.battlefield;
   if (event.placeId?.startsWith('shaosong-nanyang')) return 'nanyang';
   return ['shaosong-xiacai','shaosong-bagong'].includes(event.placeId) ? 'huai' : event.placeId;
 }
@@ -18,8 +21,14 @@ export function battleSeries(events, event) {
   const key=battleKey(event);
   return key ? events.filter(e=>battleKey(e)===key).sort((a,b)=>(a.chapter??0)-(b.chapter??0)||a.id.localeCompare(b.id)) : [];
 }
-export function battleName(event) {return battleKey(event)==='nanyang'?'南阳—白河战场':battleKey(event)==='huai'?'下蔡—八公山战场':battleKey(event)==='shaosong-liangshan'?'梁山泊—缩头滩战场':event.schematic.title;}
-export function battleForPlace(events, id) {return events.find(e=>e.schematic&&(e.placeId===id||(battleKey(e)==='nanyang'&&id==='shaosong-nanyang')||(battleKey(e)==='huai'&&['shaosong-xiacai','shaosong-bagong'].includes(id))));}
+export function battleName(event) {return battlefields[battleKey(event)]?.name ?? (battleKey(event)==='nanyang'?'南阳—白河战场':battleKey(event)==='huai'?'下蔡—八公山战场':battleKey(event)==='shaosong-liangshan'?'梁山泊—缩头滩战场':event.schematic.title);}
+export function battleForPlace(events,id) {
+  return events.find(e=>e.schematic&&e.placeId===id)
+    ?? events.find(e=>e.schematic&&(battlefields[battleKey(e)]?.places.includes(id)
+      || (battleKey(e)==='nanyang'&&id==='shaosong-nanyang')
+      || (battleKey(e)==='huai'&&['shaosong-xiacai','shaosong-bagong'].includes(id))));
+}
+export function battleBackground(event) {return battlefields[battleKey(event)]?.background;}
 // All Huai scenes use the same illustrative coordinate frame.
 // Persistent positions supplement the focal scene, not its troop counts.
 function nanyangUnits(event) {
@@ -45,6 +54,10 @@ function nanyangUnits(event) {
   return units;
 }
 export function sharedGeometry(event) {
+  const frame=battlefields[battleKey(event)];
+  if(frame) return schematicGeometry({...event,place:{anchor:frame.anchor},schematic:{
+    ...event.schematic,widthKm:frame.widthKm,origin:frame.origin,nodes:frame.nodes
+  }});
   if(battleKey(event)==='nanyang') return schematicGeometry({...event,place:{anchor:{lat:33,lon:112.53}},schematic:{...event.schematic,widthKm:24,origin:[145,95],units:nanyangUnits(event)}});
   if(battleKey(event)!=='huai') return schematicGeometry(event);
   return schematicGeometry({...event,place:{anchor:{lat:32.71,lon:116.71}},schematic:{...event.schematic,widthKm:36,origin:[130,65],river:[[0,125],[85,120],[155,130],[230,125],[340,140]]}});
@@ -55,6 +68,7 @@ export const huaiPhases = [
   [39,47,'金军劝降与渡河准备'],[48,50,'淮河浮桥水战'],[54,56,'水寨夜战'],[71,75,'下蔡出城劫寨'],[76,80,'东寨决战']
 ];
 export function battlePhase(event) {
+  if(battlefields[battleKey(event)]) return event.schematic.phase;
   return battleKey(event)==='nanyang' ? ([[130,131,'围城部署'],[132,133,'双壕防御'],[134,136,'甬道与攻城器械'],[137,137,'配重砲战'],[138,144,'困城相持与援军'],[145,145,'东寨之战'],[148,149,'白河疑兵与突围']].find(p=>event.chapter>=p[0]&&event.chapter<=p[1])?.[2] ?? '其他事件') : battleKey(event)==='huai' ? huaiPhases.find(p=>event.chapter>=p[0]&&event.chapter<=p[1])?.[2] ?? '其他事件' : battleKey(event)==='shaosong-liangshan' ? (event.chapter===65?'诱敌入滩':event.chapter===66?'舟师出击与涨水':'夜间围攻') : '局部事件';
 }
 export function battleGroups(events) {

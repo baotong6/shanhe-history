@@ -1,4 +1,4 @@
-import {sharedGeometry, battleSeries, battleName, battleForPlace, battleGroups, battlePhase} from './battle.js';
+import {sharedGeometry, battleSeries, battleName, battleForPlace, battleGroups, battlePhase, battleBackground} from './battle.js';
 import {byId, element} from '../utils/dom.js';
 import {isLiterary} from '../utils/catalog.js';
 import {clusterPoints, collapseSceneGroups} from './clustering.js';
@@ -93,17 +93,27 @@ export function mountMap({modern, historicalPlaces = [], scenePlaces = [], onPla
     if(battleName(battleEvent)==='梁山泊—缩头滩战场'){L.imageOverlay(new URL(`../../assets/map/liangshan-${battleEvent.schematic.waterStage}.svg`,import.meta.url).href,g.bounds,{pane:'battle-overlay',opacity:opacity*.95,interactive:false}).addTo(battle);}
     if(battleName(battleEvent)==='下蔡—八公山战场'){L.imageOverlay(new URL('../../assets/map/huai-battle.svg',import.meta.url).href,g.bounds,{pane:'battle-overlay',opacity:opacity*.9,interactive:false}).addTo(battle);}
     if(battleName(battleEvent)==='南阳—白河战场'){L.imageOverlay(new URL('../../assets/map/nanyang-battle.svg',import.meta.url).href,g.bounds,{pane:'battle-overlay',opacity:opacity*.9,interactive:false}).addTo(battle);}
+    const background=battleBackground(battleEvent);
+    if(background) L.imageOverlay(new URL(`../../assets/map/${background}`,import.meta.url).href,g.bounds,{pane:'battle-overlay',opacity:opacity*.95,interactive:false}).addTo(battle);
     if(g.river && battleName(battleEvent)!=='下蔡—八公山战场') L.polyline(g.river,{...opts,color:'#367f9f',weight:15}).addTo(battle);
     for(const [i,route] of (byId('battle-routes').checked?g.routes:[]).entries()) { const color=battleColor(g.routeSides[i]); L.polyline(route,{...opts,color,weight:4,dashArray:'8 5'}).addTo(battle); if(route.length>1){const end=route.at(-1),start=route.at(-2);const angle=Math.atan2(-(end[0]-start[0]),(end[1]-start[1])*Math.cos(end[0]*Math.PI/180))*180/Math.PI;const arrow=element('span','battle-arrow','➤');arrow.style.color=color;arrow.style.transform=`rotate(${angle}deg)`;L.marker(end,{...opts,keyboard:false,icon:L.divIcon({className:'battle-arrow-icon',html:arrow,iconSize:[20,20],iconAnchor:[10,10]})}).addTo(battle);}}
     for(const unit of g.units) {
       const marker=element('div','battle-unit');
+      if(unit.context) marker.classList.add('battle-context');
       marker.style.color=battleColor(unit.side); marker.style.opacity=opacity*(unit.context?.72:1);
       const kind = unit.kind==='fire'?'fire': /砲阵|配重砲/.test(unit.label) ? 'artillery' : /洞车/.test(unit.label) ? 'siege' : /甬道|双壕|备用城门/.test(unit.label) ? 'wall' : /将台/.test(unit.label) && unit.kind !== 'fire' ? 'platform' :  /铁浮屠|重甲骑/.test(unit.label) ? 'heavyCavalry' : /骑兵|骑军|骑士|骑队|赤心队|拐子马/.test(unit.label) ? 'cavalry' : /弓弩手|弓箭手|弩兵/.test(unit.label) ? 'archers' : /亲军|亲兵|亲卫|护卫|牙兵/.test(unit.label) && ['troops','person'].includes(unit.kind) ? 'guard' : unit.kind;
       const formation=['troops','cavalry','heavyCavalry','archers','guard'].includes(kind);
       if(formation) marker.classList.add('battle-formation');
       marker.append(battleSymbol(kind));
       if(byId('battle-names').checked) marker.append(element('span','battle-unit-name',unit.label));
-      L.marker(unit.point,{...opts,keyboard:false,zIndexOffset:100,icon:L.divIcon({className:'battle-unit-icon',html:marker,iconSize:formation?[76,38]:[30,30],iconAnchor:formation?[38,19]:[15,15]})}).addTo(battle);
+      if(background) marker.classList.add('battle-interactive');
+      const compact=background&&map.getSize().x<=760;
+      const size=formation?(compact?[56,28]:[76,38]):[30,30];
+      if(compact&&formation) marker.classList.add('battle-mobile-formation');
+      const icon=L.divIcon({className:'battle-unit-icon',html:marker,iconSize:size,iconAnchor:[size[0]/2,size[1]/2]});
+      if(background) {
+        L.marker(unit.point,{pane:'battle-points',interactive:true,keyboard:true,alt:unit.label,zIndexOffset:100,icon}).bindPopup(element('span','',unit.detail??unit.label)).addTo(battle);
+      } else L.marker(unit.point,{...opts,keyboard:false,zIndexOffset:100,icon}).addTo(battle);
     }
     for(const node of g.nodes) {
       L.marker(node.point,{pane:'battle-points',icon:L.divIcon({className:'battle-point-icon',html:element('span','battle-point-dot'),iconSize:[16,16],iconAnchor:[8,8]}),alt:node.label}).bindPopup(element('span','',node.label)).addTo(battle);
@@ -266,6 +276,8 @@ export function mountMap({modern, historicalPlaces = [], scenePlaces = [], onPla
 
   function drawMarkers() {
     markers.clearLayers();
+    // These boards use their own fixed, click-only nodes; national anchors are not duplicated on the inset.
+    if(battleEvent && battleBackground(battleEvent)){activeGroup=new Map();return;}
     const byPlace = new Map();
     for (const event of visible) {
       if (!event.place.anchor) continue;

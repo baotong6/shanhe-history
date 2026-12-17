@@ -206,7 +206,7 @@ function renderEvent(content, event, related, choose, catalog, showBattle) {
     open.append(element('strong','battle-entry-label','进入共享战场'),
       element('span','battle-entry-hint','阅读剧情演变'));
     open.onclick=()=>showBattle?.(event);
-    block.append(element('p','profile-muted',d.note)); if(showBattle && event.place.anchor) block.append(open);content.append(block);
+    if(d.note) block.append(element('p','profile-muted',d.note)); if(showBattle && event.place.anchor) block.append(open);content.append(block);
   }
   const personLinks = element('div','detail-people');
   for (const {person,roles} of event.participations) {

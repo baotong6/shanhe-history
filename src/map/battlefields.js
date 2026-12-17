@@ -1,0 +1,345 @@
+// Shared frames for the four late Second Volume battlefields.
+export const battlefields = {
+  "shanzhou": {
+    "name": "陕州—中条山战场",
+    "anchor": {
+      "lat": 34.77,
+      "lon": 111.2
+    },
+    "places": [
+      "shaosong-shanzhou",
+      "shaosong-shan-north",
+      "shaosong-zhongtiaoshan",
+      "shaosong-jiezhou",
+      "shaosong-anyi",
+      "shaosong-wenxi"
+    ],
+    "widthKm": 100,
+    "origin": [
+      185,
+      146
+    ],
+    "nodes": [
+      [
+        185,
+        146,
+        "陕州城"
+      ],
+      [
+        179,
+        113,
+        "黄河渡河区"
+      ],
+      [
+        151,
+        105,
+        "陕州北岸"
+      ],
+      [
+        147,
+        86,
+        "中条山"
+      ],
+      [
+        118,
+        59,
+        "解州·解县"
+      ],
+      [
+        155,
+        43,
+        "安邑"
+      ],
+      [
+        207,
+        16,
+        "闻喜"
+      ],
+      [
+        282,
+        22,
+        "太行联络方向"
+      ],
+      [
+        310,
+        149,
+        "洛阳方向"
+      ],
+      [
+        17,
+        148,
+        "潼关方向"
+      ]
+    ],
+    "background": "shanzhou-battle.svg"
+  },
+  "changshe": {
+    "name": "长社—双潩水战场",
+    "anchor": {
+      "lat": 34.03,
+      "lon": 113.85
+    },
+    "places": [
+      "shaosong-yingchang",
+      "shaosong-yingchang-wall",
+      "shaosong-yingchang-residence",
+      "shaosong-yanling",
+      "shaosong-yanling-camp",
+      "shaosong-changge",
+      "shaosong-jin-hq",
+      "shaosong-jin-labor",
+      "shaosong-qing-east",
+      "shaosong-qing-lower",
+      "shaosong-qing-bridge",
+      "shaosong-yue-array",
+      "shaosong-xu-array",
+      "shaosong-qing-upper",
+      "shaosong-east-gate",
+      "shaosong-south-gate",
+      "shaosong-zhuo-bridge",
+      "shaosong-zhuo-west",
+      "shaosong-yi-ford",
+      "shaosong-yi-reeds",
+      "shaosong-yi-east",
+      "shaosong-boundary-ditch",
+      "shaosong-qing-north-road"
+    ],
+    "widthKm": 46,
+    "origin": [
+      145,
+      115
+    ],
+    "nodes": [
+      [
+        145,
+        115,
+        "长社城"
+      ],
+      [
+        219,
+        102,
+        "清潩水东岸"
+      ],
+      [
+        197,
+        134,
+        "清潩水东南浮桥"
+      ],
+      [
+        187,
+        76,
+        "清潩水上游浮桥"
+      ],
+      [
+        102,
+        80,
+        "浊潩水西北浮桥"
+      ],
+      [
+        161,
+        25,
+        "清浊潩水汇流"
+      ],
+      [
+        151,
+        12,
+        "北段浅滩"
+      ],
+      [
+        138,
+        16,
+        "西岸芦苇荡"
+      ],
+      [
+        285,
+        117,
+        "府界沟"
+      ],
+      [
+        319,
+        144,
+        "鄢陵方向"
+      ],
+      [
+        251,
+        20,
+        "长葛方向"
+      ],
+      [
+        163,
+        78,
+        "金军东北将台"
+      ],
+      [
+        146,
+        67,
+        "民夫营"
+      ],
+      [
+        166,
+        115,
+        "东门"
+      ],
+      [
+        145,
+        133,
+        "南门"
+      ],
+      [
+        198,
+        165,
+        "清潩水下游"
+      ]
+    ],
+    "background": "changshe-battle.svg"
+  },
+  "wuhe": {
+    "name": "五河—舞阳战场",
+    "anchor": {
+      "lat": 33.44,
+      "lon": 113.61
+    },
+    "places": [
+      "shaosong-wuyang",
+      "shaosong-wuyang-li-south",
+      "shaosong-wuyang-li-ford",
+      "shaosong-wuyang-li-north",
+      "shaosong-wuyang-li-bridge",
+      "shaosong-ru-south",
+      "shaosong-ru-upstream",
+      "shaosong-ru-north",
+      "shaosong-ru-reserve",
+      "shaosong-ying-south",
+      "shaosong-ying-north",
+      "shaosong-yancheng",
+      "shaosong-linying"
+    ],
+    "widthKm": 110,
+    "origin": [
+      162,
+      143
+    ],
+    "nodes": [
+      [
+        162,
+        143,
+        "舞阳县"
+      ],
+      [
+        151,
+        129,
+        "澧河浮桥"
+      ],
+      [
+        208,
+        126,
+        "澧河浅滩"
+      ],
+      [
+        155,
+        91,
+        "汝水渡口"
+      ],
+      [
+        48,
+        85,
+        "汝水上游浅滩"
+      ],
+      [
+        150,
+        66,
+        "宋军预备营"
+      ],
+      [
+        157,
+        40,
+        "颍水渡河区"
+      ],
+      [
+        269,
+        82,
+        "郾城"
+      ],
+      [
+        260,
+        30,
+        "临颍"
+      ],
+      [
+        54,
+        22,
+        "汝州、洛阳方向"
+      ],
+      [
+        83,
+        183,
+        "南阳方向"
+      ]
+    ],
+    "background": "wuhe-battle.svg"
+  },
+  "luoyang": {
+    "name": "洛阳—北邙山—长泉渡战场",
+    "anchor": {
+      "lat": 34.62,
+      "lon": 112.45
+    },
+    "places": [
+      "shaosong-luoyang",
+      "shaosong-mangshan",
+      "shaosong-mang-north-ferry",
+      "shaosong-changquan-ferry",
+      "shaosong-sishui",
+      "shaosong-dengfeng",
+      "shaosong-mianchi"
+    ],
+    "widthKm": 145,
+    "origin": [
+      170,
+      112
+    ],
+    "nodes": [
+      [
+        170,
+        112,
+        "西京洛阳"
+      ],
+      [
+        178,
+        58,
+        "北邙山北渡口"
+      ],
+      [
+        90,
+        41,
+        "长泉渡"
+      ],
+      [
+        298,
+        86,
+        "汜水关"
+      ],
+      [
+        262,
+        163,
+        "登封"
+      ],
+      [
+        40,
+        100,
+        "渑池"
+      ],
+      [
+        173,
+        28,
+        "黄河北岸"
+      ],
+      [
+        16,
+        123,
+        "陕州方向"
+      ]
+    ],
+    "background": "luoyang-battle.svg"
+  }
+};

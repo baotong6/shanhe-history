@@ -11,7 +11,8 @@ const events=project.events.map(e=>({...e,place:project.places.find(p=>p.id===e.
 // point and navigation handlers, without a network or browser dependency.
 function setup(width) {
   class Node {
-    constructor(tag='div',text=''){this.tag=tag;this.textContent=text;this.children=[];this.dataset={};this.style={};this.attrs={};this.hidden=false;}
+    constructor(tag='div',text=''){this.classList={add(){},toggle(){}};this.tag=tag;this.textContent=text;this.children=[];this.dataset={};this.style={};this.attrs={};this.hidden=false;}
+    addEventListener(){}
     append(...children){this.children.push(...children);}
     replaceChildren(...children){this.children=children;}
     setAttribute(k,v){this.attrs[k]=String(v);}
@@ -26,13 +27,16 @@ function setup(width) {
     attributionControl:{setPrefix(){}},
     createPane(name){const pane={style:{}};panes.set(name,pane);return pane;},
     getPane(name){return panes.get(name);},
+    latLngToContainerPoint(){return {x:0,y:0};},
+    getBounds(){return {pad(){return this;},contains(){return true;}};},
+    hasLayer(){return false;},
     getSize(){return {x:width,y:800};},
     getCenter(){return [33,112];},getZoom(){return 7;},
     on(){},fitBounds(bounds){fits.push(bounds);actions.push('fit');return this;},
     invalidateSize(){actions.push('resize');return this;},
     setView(){actions.push('restore');return this;},
   };
-  function layer(kind,options={}){return {kind,options,on(){return this;},addTo(target){target.items?.push(this);return this;}};}
+  function layer(kind,options={}){return {kind,options,bindPopup(){return this;},on(){return this;},addTo(target){target.items?.push(this);return this;}};}
   const L={
     map:()=>map,control:{scale:()=>layer('scale')},
     imageOverlay:(url,bounds,opts)=>layer('image',opts),tileLayer:()=>layer('tile'),
@@ -51,7 +55,7 @@ for(const width of [1366,390])test(`shared battle renders immediately at viewpor
   const env=setup(width);
   try{
     const reader=mountMap({modern:[]});
-    for(const placeId of ['shaosong-xiacai','shaosong-liangshan','shaosong-cai-ruyang']){
+    for(const placeId of ['shaosong-xiacai','shaosong-liangshan','shaosong-cai-ruyang','shaosong-jin-hq','shaosong-wuyang','shaosong-mang-north-ferry','shaosong-shanzhou']){
       const first=events.find(e=>e.placeId===placeId&&e.schematic);
       const scenes=battleSeries(events,first);
       for(const index of [0,Math.min(3,scenes.length-2)]){
@@ -65,7 +69,8 @@ for(const width of [1366,390])test(`shared battle renders immediately at viewpor
         assert.ok(env.layers[2].items.some(x=>x.kind==='rectangle'));
         assert.ok(env.layers[2].items.some(x=>x.kind==='marker'&&x.options.icon?.className==='battle-unit-icon'));
         assert.deepEqual(env.actions.slice(-2),['resize','fit']);
-        assert.equal(env.byId('battle-scenes').open,width>=760);
+        assert.equal(env.byId('battle-scenes').open,false);
+        assert.equal(env.byId('battle-details').open,false);
         assert.equal(env.byId('battle-list').querySelectorAll('button')[index].attrs['aria-current'],'true');
         env.byId('battle-next').onclick();assert.equal(env.byId('battle-progress').textContent,`${index+2} / ${scenes.length}`);
         env.byId('battle-prev').onclick();assert.equal(env.byId('battle-progress').textContent,`${index+1} / ${scenes.length}`);
