@@ -664,3 +664,18 @@ body {
 #month-ticks { display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); }
 #month-ticks button { padding:3px 0; border:0; background:transparent; color:var(--muted); font-size:11px; cursor:pointer; }
 @media(max-width:760px) { #month-ticks button { font-size:9px; } }
+
+/* Resizable desktop explorer and collapsible event list. */
+#explore { position:relative; }
+#explore-resize { position:absolute; z-index:11; top:0; bottom:0; right:-4px; width:8px; cursor:ew-resize; touch-action:none; }
+#explore-resize::after { content:''; position:absolute; top:50%; right:2px; width:3px; height:36px; border-radius:3px; background:#82988a; opacity:.55; }
+#explore-resize:hover::after,#explore-resize:focus-visible::after { opacity:1; background:var(--green); }
+@media(min-width:761px){#explore { width:var(--explore-width,272px); max-width:calc(100vw - 160px); }}
+@media(max-width:760px){#explore-resize { display:none; }}
+#toggle-event-list { width:100%; text-align:left; flex-shrink:0; cursor:pointer; }
+#toggle-event-list #event-list-label::before { content:''; display:inline-block; width:7px; height:7px; margin-right:8px; border-right:1.5px solid currentColor; border-bottom:1.5px solid currentColor; transform:rotate(-45deg); vertical-align:2px; }
+#toggle-event-list[aria-expanded=true] #event-list-label::before { transform:rotate(45deg); vertical-align:3px; }
+#event-list[hidden] { display:none; }
+#event-list { min-height:0; }
+#battle-resize { color:var(--muted); }
+#battle-resize:hover { color:var(--green); background:var(--raised); }

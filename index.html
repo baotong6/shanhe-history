@@ -74,8 +74,9 @@
           </div>
         </div>
       </div>
-      <div class="list-heading"><span id="event-list-label">历史记录</span><span id="event-count" aria-live="polite"></span></div>
+      <button type="button" class="list-heading" id="toggle-event-list" aria-expanded="true" aria-controls="event-list"><span id="event-list-label">历史记录</span><span id="event-count" aria-live="polite"></span></button>
       <div id="event-list" aria-labelledby="event-list-label"></div>
+      <div id="explore-resize" role="separator" aria-orientation="vertical" aria-label="调整侧栏宽度" tabindex="0"></div>
     </aside>
     <section class="map-stage" aria-label="互动历史地图">
       <div id="map" aria-label="可缩放和拖动的现代地形地图"></div>
@@ -87,7 +88,7 @@
         <p id="battle-stage"></p><div class="battle-nav"><button class="filter" id="battle-prev" type="button" aria-label="上一章">上一章</button><span id="battle-progress"></span><button class="filter" id="battle-next" type="button" aria-label="下一章">下一章</button></div><div class="battle-actions"><button class="filter" id="battle-close" type="button">返回地图</button></div><details id="battle-details"><summary>战场详情</summary><select id="battle-select" aria-label="战场事件时间轴"></select><p id="battle-summary"></p><section id="battle-people" aria-label="参战人物"><h4>参战人物</h4><div id="battle-current-people" class="battle-person-links"></div><details id="battle-other-people"><summary>其他阶段人物</summary><div id="battle-other-links" class="battle-person-links"></div></details></section><details id="battle-scenes"><summary>战场阶段与事件</summary><div id="battle-list"></div></details>
         <label><input id="battle-names" type="checkbox" checked> 显示人物与部队名称</label><label><input id="battle-routes" type="checkbox" checked> 显示行动路线</label><label>透明度 <input id="battle-opacity" type="range" min="20" max="100" value="85"></label>
         <div><button class="filter" id="battle-refocus" type="button">重新定位</button></div></details></div>
-        <div id="battle-resize" role="button" tabindex="0" aria-label="调整战场窗口大小（方向键）">↘</div>
+        <div id="battle-resize" role="button" tabindex="0" aria-label="调整战场窗口大小（方向键）"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13L13 3M8 13L13 8M12 13L13 12" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg></div>
       </section>
       <div class="map-tools" aria-label="地图工具">
         <div class="tool-group">

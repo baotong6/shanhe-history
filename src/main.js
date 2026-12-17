@@ -24,6 +24,40 @@ async function start() {
     toggle:byId('toggle-detail'),collapsed:mobile.matches});
   const novel=catalog.world==='shaosong';
   document.body.classList.toggle('novel-world',novel);
+  const listToggle=byId('toggle-event-list'), eventList=byId('event-list');
+  let eventsExpanded=!novel;
+  function syncListDisclosure() {
+    const expanded=browseMode==='places'||battleOnly.checked||eventsExpanded;
+    eventList.hidden=!expanded;
+    listToggle.setAttribute('aria-expanded',String(expanded));
+  }
+  listToggle.onclick=()=>{
+    if(browseMode==='places'||battleOnly.checked)return;
+    eventsExpanded=!eventsExpanded;syncListDisclosure();
+  };
+  const sidebarGrip=byId('explore-resize');
+  let sidebarDrag=null;
+  function resizeExplore(width) {
+    const max=Math.max(220,Math.min(620,window.innerWidth-160));
+    const next=Math.max(220,Math.min(max,width));
+    explore.style.setProperty('--explore-width',`${next}px`);
+    sidebarGrip.setAttribute('aria-valuenow',String(Math.round(next)));
+  }
+  sidebarGrip.addEventListener('pointerdown',e=>{
+    if(!e.isPrimary||e.button!==0)return;
+    sidebarDrag={id:e.pointerId,x:e.clientX,w:explore.offsetWidth};
+    sidebarGrip.setPointerCapture(e.pointerId);e.preventDefault();
+  });
+  sidebarGrip.addEventListener('pointermove',e=>{
+    if(sidebarDrag?.id===e.pointerId)resizeExplore(sidebarDrag.w+e.clientX-sidebarDrag.x);
+  });
+  for(const type of ['pointerup','pointercancel','lostpointercapture'])sidebarGrip.addEventListener(type,()=>{sidebarDrag=null;});
+  sidebarGrip.addEventListener('keydown',e=>{
+    if(!['ArrowLeft','ArrowRight'].includes(e.key))return;
+    e.preventDefault();resizeExplore(explore.offsetWidth+(e.key==='ArrowRight'?16:-16));
+  });
+  window.addEventListener('resize',()=>{if(explore.style.getPropertyValue('--explore-width')&&!mobile.matches)resizeExplore(parseFloat(explore.style.getPropertyValue('--explore-width')));});
+
   const about = byId('about');
   const category = byId('category');
   const polity = byId('polity');
@@ -231,6 +265,8 @@ async function start() {
   }
 
   function applyFilters() {
+    syncListDisclosure();
+    syncPersonOptions();
     shown = catalog.events.filter(event => matchesTime(event, time) &&
       (!battleOnly.checked || event.schematic) &&
       (!chapterLimit.value || event.chapter <= Number(chapterLimit.value)) &&
@@ -305,7 +341,24 @@ async function start() {
   fillOptions(category, identicalOptions(catalog.events.map(event => event.category)));
   fillOptions(region, identicalOptions(catalog.places.map(place => place.region)));
   fillOptions(polity, catalog.polities.map(value => [value.id,value.label]));
-  fillOptions(personFilter, [...catalog.people].sort((a,b) => a.name.localeCompare(b.name,'zh-CN')).map(value => [value.id,value.name]));
+  const sortedPeople=[...catalog.people].sort((a,b)=>a.name.localeCompare(b.name,'zh-CN'));
+  const peopleByPolity=new Map();
+  for(const event of catalog.events)for(const id of event.polityIds){
+    if(!peopleByPolity.has(id))peopleByPolity.set(id,new Set());
+    for(const personId of event.personIds)peopleByPolity.get(id).add(personId);
+  }
+  let lastPersonPolity=null;
+  function syncPersonOptions(){
+    if(lastPersonPolity===polity.value)return;
+    lastPersonPolity=polity.value;
+    const previous=personFilter.value;
+    const allowed=polity.value?(peopleByPolity.get(polity.value)??new Set()):null;
+    personFilter.replaceChildren(new Option('全部人物',''));
+    fillOptions(personFilter,sortedPeople.filter(p=>!allowed||allowed.has(p.id)).map(p=>[p.id,p.name]));
+    personFilter.value=(!allowed||allowed.has(previous))?previous:'';
+    if(personFilter.selectedIndex<0)personFilter.value='';
+  }
+  syncPersonOptions();
   byId('clear-facets').onclick = () => {
     for (const facet of facets) facet.value = '';
     battleOnly.checked=false;
