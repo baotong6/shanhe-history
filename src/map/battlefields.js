@@ -759,5 +759,104 @@ export const battlefields = {
     ]
   ],
   "background": "yaoshan-battle.svg"
-}
+},
+  "tuling": {
+    "name": "土岭之战",
+    "anchor": {
+      "lat": 26.4,
+      "lon": 115.37
+    },
+    "places": [
+      "shaosong-xingguo",
+      "shaosong-xingguo-yijin",
+      "shaosong-xingguo-redhill",
+      "shaosong-xingguo-west",
+      "shaosong-xingguo-east",
+      "shaosong-xingguo-south",
+      "shaosong-xingguo-ferry"
+    ],
+    "widthKm": 24,
+    "origin": [
+      145,
+      65
+    ],
+    "nodes": [
+      [
+        145,
+        65,
+        "红土岭"
+      ],
+      [
+        145,
+        20,
+        "衣锦乡"
+      ],
+      [
+        45,
+        62,
+        "西面谷口"
+      ],
+      [
+        145,
+        135,
+        "兴国县城"
+      ],
+      [
+        225,
+        105,
+        "平江渡口"
+      ],
+      [
+        270,
+        90,
+        "平江东岸"
+      ],
+      [
+        165,
+        175,
+        "平江下游"
+      ]
+    ],
+    "background": "tuling-battle.svg"
+  },
+  "gushidong": {
+    "name": "固石洞之战",
+    "anchor": {
+      "lat": 26.39,
+      "lon": 115.48
+    },
+    "places": [
+      "shaosong-xingguo-gushidong",
+      "shaosong-xingguo-east",
+      "shaosong-xingguo-ferry"
+    ],
+    "widthKm": 3,
+    "origin": [
+      190,
+      85
+    ],
+    "nodes": [
+      [
+        190,
+        85,
+        "山寨"
+      ],
+      [
+        245,
+        65,
+        "固石洞"
+      ],
+      [
+        90,
+        135,
+        "入寨道路"
+      ],
+      [
+        220,
+        35,
+        "侧后悬崖"
+      ]
+    ],
+    "background": "gushidong-battle.svg"
+  }
 };

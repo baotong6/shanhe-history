@@ -1775,6 +1775,27 @@
       "volumeChapter": 33,
       "title": "第三十三章 星汉",
       "sourceId": "shaosong-ch-277"
+    },
+    {
+      "number": 278,
+      "volume": 4,
+      "volumeChapter": 34,
+      "title": "第三十四章 土岭",
+      "sourceId": "shaosong-ch-278"
+    },
+    {
+      "number": 279,
+      "volume": 4,
+      "volumeChapter": 35,
+      "title": "第三十五章 题记",
+      "sourceId": "shaosong-ch-279"
+    },
+    {
+      "number": 280,
+      "volume": 4,
+      "volumeChapter": 36,
+      "title": "第三十六章 蜡烛",
+      "sourceId": "shaosong-ch-280"
     }
   ],
   "events": [
@@ -71070,6 +71091,1175 @@
       "polityIds": [
         "shaosong-song"
       ]
+    },
+    {
+      "id": "shaosong-event-1617",
+      "title": "张宪抢占红土岭",
+      "summary": "张宪部自衣锦乡进抵平江附近红土岭并布防。",
+      "detail": "张宪部自衣锦乡进抵平江附近红土岭并布防。",
+      "chapter": 278,
+      "time": {
+        "startYear": 1131,
+        "endYear": 1131,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎五年五月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-xingguo-redhill",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-278",
+          "locator": "第四卷·第三十四章 土岭"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ],
+      "schematic": {
+        "battlefield": "tuling",
+        "title": "土岭之战",
+        "phase": "张宪抢占红土岭",
+        "widthKm": 24,
+        "origin": [
+          145,
+          65
+        ],
+        "units": [
+          {
+            "x": 145,
+            "y": 65,
+            "label": "张宪部",
+            "side": "song",
+            "kind": "troops"
+          }
+        ],
+        "routes": [
+          [
+            [
+              145,
+              20
+            ],
+            [
+              145,
+              65
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song"
+        ]
+      }
+    },
+    {
+      "id": "shaosong-event-1618",
+      "title": "四百路叛军会聚兴国",
+      "summary": "南岭各路叛军失去据点后聚集兴国，李洞天、彭铁大、李敦仁各领大部。",
+      "detail": "南岭各路叛军失去据点后聚集兴国，李洞天、彭铁大、李敦仁各领大部。",
+      "chapter": 278,
+      "time": {
+        "startYear": 1131,
+        "endYear": 1131,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎五年五月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-xingguo",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-278",
+          "locator": "第四卷·第三十四章 土岭"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ],
+      "schematic": {
+        "battlefield": "tuling",
+        "title": "土岭之战",
+        "phase": "四百路叛军会聚兴国",
+        "widthKm": 24,
+        "origin": [
+          145,
+          65
+        ],
+        "units": [
+          {
+            "x": 145,
+            "y": 65,
+            "label": "张宪部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 145,
+            "y": 100,
+            "label": "李洞天部",
+            "side": "neutral",
+            "kind": "troops"
+          },
+          {
+            "x": 65,
+            "y": 85,
+            "label": "彭铁大部",
+            "side": "neutral",
+            "kind": "troops"
+          },
+          {
+            "x": 145,
+            "y": 135,
+            "label": "李敦仁部",
+            "side": "neutral",
+            "kind": "troops"
+          }
+        ],
+        "routes": [],
+        "routeSides": []
+      }
+    },
+    {
+      "id": "shaosong-event-1619",
+      "title": "杨再兴突袭红土岭",
+      "summary": "杨再兴率永州山寨部众进攻，重伤韩顺夫，一度夺取前沿；张宪反击夺回阵地，韩顺夫被军法处置。",
+      "detail": "杨再兴率永州山寨部众进攻，重伤韩顺夫，一度夺取前沿；张宪反击夺回阵地，韩顺夫被军法处置。",
+      "chapter": 278,
+      "time": {
+        "startYear": 1131,
+        "endYear": 1131,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎五年五月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-xingguo-redhill",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-278",
+          "locator": "第四卷·第三十四章 土岭"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ],
+      "schematic": {
+        "battlefield": "tuling",
+        "title": "土岭之战",
+        "phase": "杨再兴突袭红土岭",
+        "widthKm": 24,
+        "origin": [
+          145,
+          65
+        ],
+        "units": [
+          {
+            "x": 145,
+            "y": 65,
+            "label": "张宪部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 135,
+            "y": 90,
+            "label": "杨再兴部",
+            "side": "neutral",
+            "kind": "troops"
+          }
+        ],
+        "routes": [
+          [
+            [
+              135,
+              90
+            ],
+            [
+              145,
+              65
+            ]
+          ]
+        ],
+        "routeSides": [
+          "neutral"
+        ]
+      }
+    },
+    {
+      "id": "shaosong-event-1620",
+      "title": "王贵傅选封锁平江下游",
+      "summary": "王贵与傅选分别自西南和东南抵达，封锁南面道路。",
+      "detail": "王贵与傅选分别自西南和东南抵达，封锁南面道路。",
+      "chapter": 278,
+      "time": {
+        "startYear": 1131,
+        "endYear": 1131,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎五年五月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-xingguo-south",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-278",
+          "locator": "第四卷·第三十四章 土岭"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ],
+      "schematic": {
+        "battlefield": "tuling",
+        "title": "土岭之战",
+        "phase": "王贵傅选封锁平江下游",
+        "widthKm": 24,
+        "origin": [
+          145,
+          65
+        ],
+        "units": [
+          {
+            "x": 145,
+            "y": 65,
+            "label": "张宪部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 145,
+            "y": 100,
+            "label": "李洞天部",
+            "side": "neutral",
+            "kind": "troops"
+          },
+          {
+            "x": 165,
+            "y": 165,
+            "label": "王贵部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 270,
+            "y": 165,
+            "label": "傅选部",
+            "side": "song",
+            "kind": "troops"
+          }
+        ],
+        "routes": [
+          [
+            [
+              100,
+              185
+            ],
+            [
+              165,
+              165
+            ]
+          ],
+          [
+            [
+              315,
+              185
+            ],
+            [
+              270,
+              165
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "song"
+        ]
+      }
+    },
+    {
+      "id": "shaosong-event-1621",
+      "title": "李洞天被推为平江大天王",
+      "summary": "三大头领分工，彭铁大往西、李敦仁往东，李洞天统领岭下主力。",
+      "detail": "三大头领分工，彭铁大往西、李敦仁往东，李洞天统领岭下主力。",
+      "chapter": 278,
+      "time": {
+        "startYear": 1131,
+        "endYear": 1131,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎五年五月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-xingguo-redhill",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-278",
+          "locator": "第四卷·第三十四章 土岭"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ],
+      "schematic": {
+        "battlefield": "tuling",
+        "title": "土岭之战",
+        "phase": "李洞天被推为平江大天王",
+        "widthKm": 24,
+        "origin": [
+          145,
+          65
+        ],
+        "units": [
+          {
+            "x": 145,
+            "y": 65,
+            "label": "张宪部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 145,
+            "y": 100,
+            "label": "李洞天部",
+            "side": "neutral",
+            "kind": "troops"
+          },
+          {
+            "x": 65,
+            "y": 85,
+            "label": "彭铁大部",
+            "side": "neutral",
+            "kind": "troops"
+          },
+          {
+            "x": 270,
+            "y": 90,
+            "label": "李敦仁部",
+            "side": "neutral",
+            "kind": "troops"
+          },
+          {
+            "x": 165,
+            "y": 165,
+            "label": "王贵部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 270,
+            "y": 165,
+            "label": "傅选部",
+            "side": "song",
+            "kind": "troops"
+          }
+        ],
+        "routes": [
+          [
+            [
+              145,
+              135
+            ],
+            [
+              225,
+              105
+            ],
+            [
+              270,
+              90
+            ]
+          ],
+          [
+            [
+              145,
+              100
+            ],
+            [
+              65,
+              85
+            ]
+          ]
+        ],
+        "routeSides": [
+          "neutral",
+          "neutral"
+        ]
+      }
+    },
+    {
+      "id": "shaosong-event-1622",
+      "title": "彭铁大接应岳飞主力",
+      "summary": "彭铁大作为内应放岳飞军进入谷地，张宪同时自岭上反击。",
+      "detail": "彭铁大作为内应放岳飞军进入谷地，张宪同时自岭上反击。",
+      "chapter": 278,
+      "time": {
+        "startYear": 1131,
+        "endYear": 1131,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎五年五月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-xingguo-west",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-278",
+          "locator": "第四卷·第三十四章 土岭"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ],
+      "schematic": {
+        "battlefield": "tuling",
+        "title": "土岭之战",
+        "phase": "彭铁大接应岳飞主力",
+        "widthKm": 24,
+        "origin": [
+          145,
+          65
+        ],
+        "units": [
+          {
+            "x": 145,
+            "y": 65,
+            "label": "张宪部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 145,
+            "y": 100,
+            "label": "李洞天部",
+            "side": "neutral",
+            "kind": "troops"
+          },
+          {
+            "x": 45,
+            "y": 62,
+            "label": "岳飞主力",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 65,
+            "y": 85,
+            "label": "彭铁大·接应",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 165,
+            "y": 165,
+            "label": "王贵部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 270,
+            "y": 165,
+            "label": "傅选部",
+            "side": "song",
+            "kind": "troops"
+          }
+        ],
+        "routes": [
+          [
+            [
+              45,
+              62
+            ],
+            [
+              100,
+              85
+            ],
+            [
+              145,
+              100
+            ]
+          ],
+          [
+            [
+              145,
+              65
+            ],
+            [
+              145,
+              100
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "song"
+        ]
+      }
+    },
+    {
+      "id": "shaosong-event-1623",
+      "title": "李洞天临江投降",
+      "summary": "渡船已沉、吊桥已解，李洞天烧旗并遣使投降。",
+      "detail": "渡船已沉、吊桥已解，李洞天烧旗并遣使投降。",
+      "chapter": 278,
+      "time": {
+        "startYear": 1131,
+        "endYear": 1131,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎五年五月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-xingguo-ferry",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-278",
+          "locator": "第四卷·第三十四章 土岭"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ],
+      "schematic": {
+        "battlefield": "tuling",
+        "title": "土岭之战",
+        "phase": "李洞天临江投降",
+        "widthKm": 24,
+        "origin": [
+          145,
+          65
+        ],
+        "units": [
+          {
+            "x": 145,
+            "y": 65,
+            "label": "张宪部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 45,
+            "y": 62,
+            "label": "岳飞主力",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 215,
+            "y": 105,
+            "label": "李洞天·投降",
+            "side": "neutral",
+            "kind": "troops"
+          },
+          {
+            "x": 165,
+            "y": 165,
+            "label": "王贵部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 270,
+            "y": 165,
+            "label": "傅选部",
+            "side": "song",
+            "kind": "troops"
+          }
+        ],
+        "routes": [
+          [
+            [
+              145,
+              100
+            ],
+            [
+              215,
+              105
+            ]
+          ],
+          [
+            [
+              215,
+              105
+            ],
+            [
+              120,
+              105
+            ]
+          ]
+        ],
+        "routeSides": [
+          "neutral",
+          "neutral"
+        ]
+      }
+    },
+    {
+      "id": "shaosong-event-1624",
+      "title": "岳飞收服杨再兴并处置降众",
+      "summary": "郭进擒来杨再兴，岳飞解缚收用，并宣布分类处置各路头领。",
+      "detail": "郭进擒来杨再兴，岳飞解缚收用，并宣布分类处置各路头领。",
+      "chapter": 278,
+      "time": {
+        "startYear": 1131,
+        "endYear": 1131,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎五年五月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-xingguo-redhill",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-278",
+          "locator": "第四卷·第三十四章 土岭"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ],
+      "schematic": {
+        "battlefield": "tuling",
+        "title": "土岭之战",
+        "phase": "岳飞收服杨再兴并处置降众",
+        "widthKm": 24,
+        "origin": [
+          145,
+          65
+        ],
+        "units": [
+          {
+            "x": 145,
+            "y": 80,
+            "label": "岳飞·受降",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 180,
+            "y": 100,
+            "label": "杨再兴·归降",
+            "side": "neutral",
+            "kind": "troops"
+          }
+        ],
+        "routes": [],
+        "routeSides": []
+      }
+    },
+    {
+      "id": "shaosong-event-1625",
+      "title": "固石洞攻克",
+      "summary": "张宪与傅选追击李敦仁，杨再兴和郭进参与攻寨，李敦仁及廖氏三姐妹被斩。",
+      "detail": "张宪与傅选追击李敦仁，杨再兴和郭进参与攻寨，李敦仁及廖氏三姐妹被斩。",
+      "chapter": 279,
+      "time": {
+        "startYear": 1131,
+        "endYear": 1131,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎五年五月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-xingguo-gushidong",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-279",
+          "locator": "第四卷·第三十五章 题记"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ],
+      "schematic": {
+        "battlefield": "gushidong",
+        "title": "固石洞之战",
+        "phase": "固石洞攻克",
+        "widthKm": 3,
+        "origin": [
+          190,
+          85
+        ],
+        "units": [
+          {
+            "x": 190,
+            "y": 85,
+            "label": "李敦仁·山寨",
+            "side": "neutral",
+            "kind": "camp"
+          },
+          {
+            "x": 95,
+            "y": 135,
+            "label": "傅选部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 220,
+            "y": 35,
+            "label": "杨再兴、郭进",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 135,
+            "y": 55,
+            "label": "张宪部",
+            "side": "song",
+            "kind": "troops"
+          }
+        ],
+        "routes": [
+          [
+            [
+              95,
+              135
+            ],
+            [
+              160,
+              100
+            ]
+          ],
+          [
+            [
+              220,
+              35
+            ],
+            [
+              190,
+              85
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "song"
+        ]
+      }
+    },
+    {
+      "id": "shaosong-event-1626",
+      "title": "岳飞整编降众",
+      "summary": "遣返老弱、赦免被裹挟壮丁、押送俘虏并择人入军，傅选留五千人善后。",
+      "detail": "遣返老弱、赦免被裹挟壮丁、押送俘虏并择人入军，傅选留五千人善后。",
+      "chapter": 279,
+      "time": {
+        "startYear": 1131,
+        "endYear": 1131,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎五年五月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-xingguo",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-279",
+          "locator": "第四卷·第三十五章 题记"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1627",
+      "title": "岳飞端午北归吉州",
+      "summary": "岳飞第三次进入吉州，准备顺赣江北归。",
+      "detail": "岳飞第三次进入吉州，准备顺赣江北归。",
+      "chapter": 279,
+      "time": {
+        "startYear": 1131,
+        "endYear": 1131,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎五年五月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-jian",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-279",
+          "locator": "第四卷·第三十五章 题记"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1628",
+      "title": "岳飞官驿题记",
+      "summary": "岳飞路过抚州，在官驿题记表达抗金复土之志。",
+      "detail": "岳飞路过抚州，在官驿题记表达抗金复土之志。",
+      "chapter": 279,
+      "time": {
+        "startYear": 1131,
+        "endYear": 1131,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎五年五月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-fuzhou-jiangxi",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政治",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-279",
+          "locator": "第四卷·第三十五章 题记"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1629",
+      "title": "浔阳楼文武夜议",
+      "summary": "刘洪道与岳飞谈地方善后及议和，岳飞题记请战，命毕进以密札送京。",
+      "detail": "刘洪道与岳飞谈地方善后及议和，岳飞题记请战，命毕进以密札送京。",
+      "chapter": 279,
+      "time": {
+        "startYear": 1131,
+        "endYear": 1131,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎五年五月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-jiangzhou-xunyang",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政治",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-279",
+          "locator": "第四卷·第三十五章 题记"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1630",
+      "title": "岳飞奉旨赴徐州",
+      "summary": "岳飞北归途中接旨改赴徐州，六月初与张俊相见。",
+      "detail": "岳飞北归途中接旨改赴徐州，六月初与张俊相见。",
+      "chapter": 279,
+      "time": {
+        "startYear": 1131,
+        "endYear": 1131,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎五年五月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-xuzhou",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-279",
+          "locator": "第四卷·第三十五章 题记"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1631",
+      "title": "金使接受议和条件",
+      "summary": "六月初乌林答贊谟接受宋廷条件，归还俘虏与京东五郡的前景明确。",
+      "detail": "六月初乌林答贊谟接受宋廷条件，归还俘虏与京东五郡的前景明确。",
+      "chapter": 279,
+      "time": {
+        "startYear": 1131,
+        "endYear": 1131,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎五年五月"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-bian",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "外交",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-279",
+          "locator": "第四卷·第三十五章 题记"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1632",
+      "title": "东华门外议和争论",
+      "summary": "太学生议论议和，王庶与陈公辅在楼上讨论邸报、二圣及军情。",
+      "detail": "太学生议论议和，王庶与陈公辅在楼上讨论邸报、二圣及军情。",
+      "chapter": 280,
+      "time": {
+        "startYear": 1131,
+        "endYear": 1131,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎五年六月初"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-bian-donghua-tavern",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政治",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-280",
+          "locator": "第四卷·第三十六章 蜡烛"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1633",
+      "title": "两宫太后被扣小吴埽",
+      "summary": "韦太后南归途中借金赏赐护送军士，金将索偿三千两黄金而扣留两宫。",
+      "detail": "韦太后南归途中借金赏赐护送军士，金将索偿三千两黄金而扣留两宫。",
+      "chapter": 280,
+      "time": {
+        "startYear": 1131,
+        "endYear": 1131,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎五年六月初"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-puyang-xiaowusao",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "外交",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-280",
+          "locator": "第四卷·第三十六章 蜡烛"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1634",
+      "title": "秘阁议迎两宫",
+      "summary": "刘汲通报扣留事件，朝臣坚持不付金，朱胜非奉命赴滑州并提出事后辞职。",
+      "detail": "刘汲通报扣留事件，朝臣坚持不付金，朱胜非奉命赴滑州并提出事后辞职。",
+      "chapter": 280,
+      "time": {
+        "startYear": 1131,
+        "endYear": 1131,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎五年六月初"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-bian-mige",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政治",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-280",
+          "locator": "第四卷·第三十六章 蜡烛"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1635",
+      "title": "高景山放还两宫",
+      "summary": "朱胜非传达拒付立场，高景山制止索金将领，两宫得以过河。",
+      "detail": "朱胜非传达拒付立场，高景山制止索金将领，两宫得以过河。",
+      "chapter": 280,
+      "time": {
+        "startYear": 1131,
+        "endYear": 1131,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎五年六月初"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-puyang-xiaowusao",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "外交",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-280",
+          "locator": "第四卷·第三十六章 蜡烛"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1636",
+      "title": "百官出城迎两宫",
+      "summary": "两宫返回东京，百官出城十里迎接，潘吴贵妃在城门接驾，赵玖未出迎。",
+      "detail": "两宫返回东京，百官出城十里迎接，潘吴贵妃在城门接驾，赵玖未出迎。",
+      "chapter": 280,
+      "time": {
+        "startYear": 1131,
+        "endYear": 1131,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎五年六月初"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-bian-welcome",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政治",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-280",
+          "locator": "第四卷·第三十六章 蜡烛"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-1637",
+      "title": "景福宫宴与蜡烛之论",
+      "summary": "两宫在景福宫观戏祈福并赴宴，赵玖回应韦太后对宫中节俭的议论，表明与亡国旧政相反的立场。",
+      "detail": "两宫在景福宫观戏祈福并赴宴，赵玖回应韦太后对宫中节俭的议论，表明与亡国旧政相反的立场。",
+      "chapter": 280,
+      "time": {
+        "startYear": 1131,
+        "endYear": 1131,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎五年六月初"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-bian-jingfu",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "政治",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-280",
+          "locator": "第四卷·第三十六章 蜡烛"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
     }
   ],
   "people": [
@@ -75843,6 +77033,90 @@
         {
           "sourceId": "shaosong-ch-276",
           "locator": "第四卷·第三十二章 秘阁"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-356",
+      "name": "李洞天",
+      "aliases": [],
+      "bio": "本章出场人物。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-278",
+          "locator": "第四卷·第三十四章 土岭"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-357",
+      "name": "彭铁大",
+      "aliases": [],
+      "bio": "本章出场人物。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-278",
+          "locator": "第四卷·第三十四章 土岭"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-358",
+      "name": "李敦仁",
+      "aliases": [],
+      "bio": "本章出场人物。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-278",
+          "locator": "第四卷·第三十四章 土岭"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-359",
+      "name": "杨再兴",
+      "aliases": [],
+      "bio": "本章出场人物。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-278",
+          "locator": "第四卷·第三十四章 土岭"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-360",
+      "name": "韩顺夫",
+      "aliases": [],
+      "bio": "本章出场人物。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-278",
+          "locator": "第四卷·第三十四章 土岭"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-361",
+      "name": "郭进",
+      "aliases": [],
+      "bio": "本章出场人物。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-278",
+          "locator": "第四卷·第三十四章 土岭"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-362",
+      "name": "韦太后",
+      "aliases": [],
+      "bio": "本章出场人物。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-280",
+          "locator": "第四卷·第三十六章 蜡烛"
         }
       ]
     }
@@ -84523,6 +85797,224 @@
       "geographyStatus": "区域参照",
       "parentPlaceId": "shaosong-qianzhou",
       "sceneName": "虔州境内山路"
+    },
+    {
+      "id": "shaosong-xingguo",
+      "ancientName": "兴国县",
+      "aliases": [],
+      "anchor": {
+        "lat": 26.33,
+        "lon": 115.36
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "江西",
+      "geographyStatus": "区域参照",
+      "parentPlaceId": "shaosong-qianzhou",
+      "sceneName": "兴国县"
+    },
+    {
+      "id": "shaosong-xingguo-yijin",
+      "ancientName": "衣锦乡",
+      "aliases": [],
+      "anchor": {
+        "lat": 26.45,
+        "lon": 115.37
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "江西",
+      "geographyStatus": "区域参照",
+      "parentPlaceId": "shaosong-xingguo",
+      "sceneName": "衣锦乡"
+    },
+    {
+      "id": "shaosong-xingguo-redhill",
+      "ancientName": "无名红土岭",
+      "aliases": [],
+      "anchor": {
+        "lat": 26.4,
+        "lon": 115.37
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "江西",
+      "geographyStatus": "区域参照",
+      "parentPlaceId": "shaosong-xingguo",
+      "sceneName": "无名红土岭"
+    },
+    {
+      "id": "shaosong-xingguo-west",
+      "ancientName": "兴国西面谷口",
+      "aliases": [],
+      "anchor": {
+        "lat": 26.39,
+        "lon": 115.29
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "江西",
+      "geographyStatus": "区域参照",
+      "parentPlaceId": "shaosong-xingguo",
+      "sceneName": "兴国西面谷口"
+    },
+    {
+      "id": "shaosong-xingguo-east",
+      "ancientName": "平江东岸",
+      "aliases": [],
+      "anchor": {
+        "lat": 26.38,
+        "lon": 115.41
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "江西",
+      "geographyStatus": "区域参照",
+      "parentPlaceId": "shaosong-xingguo",
+      "sceneName": "平江东岸"
+    },
+    {
+      "id": "shaosong-xingguo-south",
+      "ancientName": "平江下游两岸",
+      "aliases": [],
+      "anchor": {
+        "lat": 26.28,
+        "lon": 115.38
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "江西",
+      "geographyStatus": "区域参照",
+      "parentPlaceId": "shaosong-xingguo",
+      "sceneName": "平江下游两岸"
+    },
+    {
+      "id": "shaosong-xingguo-ferry",
+      "ancientName": "平江渡口",
+      "aliases": [],
+      "anchor": {
+        "lat": 26.37,
+        "lon": 115.39
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "江西",
+      "geographyStatus": "区域参照",
+      "parentPlaceId": "shaosong-xingguo",
+      "sceneName": "平江渡口"
+    },
+    {
+      "id": "shaosong-xingguo-gushidong",
+      "ancientName": "固石洞",
+      "aliases": [],
+      "anchor": {
+        "lat": 26.39,
+        "lon": 115.48
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "江西",
+      "geographyStatus": "区域参照",
+      "parentPlaceId": "shaosong-xingguo",
+      "sceneName": "固石洞"
+    },
+    {
+      "id": "shaosong-jian",
+      "ancientName": "吉州",
+      "aliases": [],
+      "anchor": {
+        "lat": 27.11,
+        "lon": 114.99
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "江西",
+      "geographyStatus": "区域参照"
+    },
+    {
+      "id": "shaosong-fuzhou-jiangxi",
+      "ancientName": "抚州",
+      "aliases": [],
+      "anchor": {
+        "lat": 27.95,
+        "lon": 116.36
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "江西",
+      "geographyStatus": "区域参照"
+    },
+    {
+      "id": "shaosong-jiangzhou",
+      "ancientName": "江州",
+      "aliases": [],
+      "anchor": {
+        "lat": 29.71,
+        "lon": 116.0
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "江西",
+      "geographyStatus": "区域参照"
+    },
+    {
+      "id": "shaosong-jiangzhou-xunyang",
+      "ancientName": "浔阳楼",
+      "aliases": [],
+      "anchor": {
+        "lat": 29.73,
+        "lon": 116.02
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "江西",
+      "geographyStatus": "区域参照",
+      "parentPlaceId": "shaosong-jiangzhou",
+      "sceneName": "浔阳楼"
+    },
+    {
+      "id": "shaosong-bian-donghua-tavern",
+      "ancientName": "东华门外正店",
+      "aliases": [],
+      "anchor": {
+        "lat": 34.8,
+        "lon": 114.36
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原",
+      "geographyStatus": "区域参照",
+      "parentPlaceId": "shaosong-bian",
+      "sceneName": "东华门外正店"
+    },
+    {
+      "id": "shaosong-bian-welcome",
+      "ancientName": "东京城外十里迎驾处",
+      "aliases": [],
+      "anchor": {
+        "lat": 34.89,
+        "lon": 114.35
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原",
+      "geographyStatus": "区域参照",
+      "parentPlaceId": "shaosong-bian",
+      "sceneName": "东京城外十里迎驾处"
     }
   ],
   "parallels": [],
@@ -126246,13 +127738,433 @@
       "subjectId": "shaosong-event-1616",
       "presence": "unspecified",
       "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1617--shaosong-person-15",
+      "personId": "shaosong-person-15",
+      "subjectId": "shaosong-event-1617",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1618--shaosong-person-356",
+      "personId": "shaosong-person-356",
+      "subjectId": "shaosong-event-1618",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1618--shaosong-person-357",
+      "personId": "shaosong-person-357",
+      "subjectId": "shaosong-event-1618",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1618--shaosong-person-358",
+      "personId": "shaosong-person-358",
+      "subjectId": "shaosong-event-1618",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1619--shaosong-person-359",
+      "personId": "shaosong-person-359",
+      "subjectId": "shaosong-event-1619",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1619--shaosong-person-360",
+      "personId": "shaosong-person-360",
+      "subjectId": "shaosong-event-1619",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1619--shaosong-person-15",
+      "personId": "shaosong-person-15",
+      "subjectId": "shaosong-event-1619",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1620--shaosong-person-17",
+      "personId": "shaosong-person-17",
+      "subjectId": "shaosong-event-1620",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1620--shaosong-person-62",
+      "personId": "shaosong-person-62",
+      "subjectId": "shaosong-event-1620",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1621--shaosong-person-356",
+      "personId": "shaosong-person-356",
+      "subjectId": "shaosong-event-1621",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1621--shaosong-person-357",
+      "personId": "shaosong-person-357",
+      "subjectId": "shaosong-event-1621",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1621--shaosong-person-358",
+      "personId": "shaosong-person-358",
+      "subjectId": "shaosong-event-1621",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1622--shaosong-person-357",
+      "personId": "shaosong-person-357",
+      "subjectId": "shaosong-event-1622",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1622--shaosong-person-04",
+      "personId": "shaosong-person-04",
+      "subjectId": "shaosong-event-1622",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1622--shaosong-person-15",
+      "personId": "shaosong-person-15",
+      "subjectId": "shaosong-event-1622",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1623--shaosong-person-356",
+      "personId": "shaosong-person-356",
+      "subjectId": "shaosong-event-1623",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1624--shaosong-person-04",
+      "personId": "shaosong-person-04",
+      "subjectId": "shaosong-event-1624",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1624--shaosong-person-359",
+      "personId": "shaosong-person-359",
+      "subjectId": "shaosong-event-1624",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1624--shaosong-person-361",
+      "personId": "shaosong-person-361",
+      "subjectId": "shaosong-event-1624",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1624--shaosong-person-15",
+      "personId": "shaosong-person-15",
+      "subjectId": "shaosong-event-1624",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1625--shaosong-person-15",
+      "personId": "shaosong-person-15",
+      "subjectId": "shaosong-event-1625",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1625--shaosong-person-62",
+      "personId": "shaosong-person-62",
+      "subjectId": "shaosong-event-1625",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1625--shaosong-person-359",
+      "personId": "shaosong-person-359",
+      "subjectId": "shaosong-event-1625",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1625--shaosong-person-361",
+      "personId": "shaosong-person-361",
+      "subjectId": "shaosong-event-1625",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1625--shaosong-person-358",
+      "personId": "shaosong-person-358",
+      "subjectId": "shaosong-event-1625",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1626--shaosong-person-04",
+      "personId": "shaosong-person-04",
+      "subjectId": "shaosong-event-1626",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1626--shaosong-person-62",
+      "personId": "shaosong-person-62",
+      "subjectId": "shaosong-event-1626",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1626--shaosong-person-357",
+      "personId": "shaosong-person-357",
+      "subjectId": "shaosong-event-1626",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1626--shaosong-person-359",
+      "personId": "shaosong-person-359",
+      "subjectId": "shaosong-event-1626",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1627--shaosong-person-04",
+      "personId": "shaosong-person-04",
+      "subjectId": "shaosong-event-1627",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1628--shaosong-person-04",
+      "personId": "shaosong-person-04",
+      "subjectId": "shaosong-event-1628",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1629--shaosong-person-04",
+      "personId": "shaosong-person-04",
+      "subjectId": "shaosong-event-1629",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1629--shaosong-person-26",
+      "personId": "shaosong-person-26",
+      "subjectId": "shaosong-event-1629",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1629--shaosong-person-326",
+      "personId": "shaosong-person-326",
+      "subjectId": "shaosong-event-1629",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1630--shaosong-person-04",
+      "personId": "shaosong-person-04",
+      "subjectId": "shaosong-event-1630",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1630--shaosong-person-31",
+      "personId": "shaosong-person-31",
+      "subjectId": "shaosong-event-1630",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1631--shaosong-person-353",
+      "personId": "shaosong-person-353",
+      "subjectId": "shaosong-event-1631",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1632--shaosong-person-135",
+      "personId": "shaosong-person-135",
+      "subjectId": "shaosong-event-1632",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1632--shaosong-person-264",
+      "personId": "shaosong-person-264",
+      "subjectId": "shaosong-event-1632",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1633--shaosong-person-362",
+      "personId": "shaosong-person-362",
+      "subjectId": "shaosong-event-1633",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1633--shaosong-person-314",
+      "personId": "shaosong-person-314",
+      "subjectId": "shaosong-event-1633",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1633--shaosong-person-60",
+      "personId": "shaosong-person-60",
+      "subjectId": "shaosong-event-1633",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1633--shaosong-person-204",
+      "personId": "shaosong-person-204",
+      "subjectId": "shaosong-event-1633",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1634--shaosong-person-88",
+      "personId": "shaosong-person-88",
+      "subjectId": "shaosong-event-1634",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1634--shaosong-person-21",
+      "personId": "shaosong-person-21",
+      "subjectId": "shaosong-event-1634",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1634--shaosong-person-135",
+      "personId": "shaosong-person-135",
+      "subjectId": "shaosong-event-1634",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1634--shaosong-person-147",
+      "personId": "shaosong-person-147",
+      "subjectId": "shaosong-event-1634",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1634--shaosong-person-265",
+      "personId": "shaosong-person-265",
+      "subjectId": "shaosong-event-1634",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1635--shaosong-person-147",
+      "personId": "shaosong-person-147",
+      "subjectId": "shaosong-event-1635",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1635--shaosong-person-211",
+      "personId": "shaosong-person-211",
+      "subjectId": "shaosong-event-1635",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1635--shaosong-person-204",
+      "personId": "shaosong-person-204",
+      "subjectId": "shaosong-event-1635",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1635--shaosong-person-60",
+      "personId": "shaosong-person-60",
+      "subjectId": "shaosong-event-1635",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1635--shaosong-person-362",
+      "personId": "shaosong-person-362",
+      "subjectId": "shaosong-event-1635",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1635--shaosong-person-314",
+      "personId": "shaosong-person-314",
+      "subjectId": "shaosong-event-1635",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1636--shaosong-person-362",
+      "personId": "shaosong-person-362",
+      "subjectId": "shaosong-event-1636",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1636--shaosong-person-314",
+      "personId": "shaosong-person-314",
+      "subjectId": "shaosong-event-1636",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1636--shaosong-person-132",
+      "personId": "shaosong-person-132",
+      "subjectId": "shaosong-event-1636",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1637--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-1637",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1637--shaosong-person-362",
+      "personId": "shaosong-person-362",
+      "subjectId": "shaosong-event-1637",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-1637--shaosong-person-314",
+      "personId": "shaosong-person-314",
+      "subjectId": "shaosong-event-1637",
+      "presence": "unspecified",
+      "context": "literary"
     }
   ],
   "coverage": {
     "volume": 4,
-    "throughChapter": 277,
-    "throughVolumeChapter": 33,
-    "note": "第一卷全86章及第二卷前55章（全局87—141）；保持主地点—子地点双层索引、独立区域示意坐标。南阳首轮砲战胜利后转相持；东京军情、宗泽病况传闻、拟议军令及杜岩出使未执行部分分别记录。重名人物沿用此前消歧规则。 第二卷56—60章（全局142—146）：南阳接援、东营之战、八字军渡河及东京十统制交涉。 第二卷61—65章（全局147—151）：鄢陵会师、杜岩告密、南阳疑兵与赵玖东行、鄢陵接管及夜议。 第二卷66—70章（全局152—156）：长社分兵诱敌、清潩水渡河、龙纛并旗及北段浅滩追击。 第二卷71—75章（全局157—161）：还都东京、宗泽病逝、郑州追击及五河迟滞。 第二卷76—80章（全局162—166）：洛阳合围、黄河撤军、河阴论功整编与三十六将聚义全篇、御营统制直达奏报制度及河阴宴终（第二卷完）。 第三卷1—5章（全局167—171）：战后各军部署、东京朝议与南北死讯、李纲去位与吕颐浩外任、金使折返、刘豫称齐帝、合不勒反金及罪己诏议论。 第三卷6—10章（全局172—176）：吕好问跪谏暂缓罪己诏、岳飞江宁平叛、巴蜀财赋茶马、胡寅万俟卨关西巡察、直罗县狱与吴玠请曲端对质。 第三卷11—15章（全局177—181）：曲端直罗受审、胡寅请留关西、万俟卨与曲端返京、文德殿论齐军战马军额财赋、延福宫御宴及高丽使者来访。 第三卷16—20章（全局182—186）：御营定额、高丽使节、兴元军乱、少林与八陵、流民救助与战时取士、齐军进兵及阳谷交涉。 第三卷21—25章（全局187—191）：吾山北新桥守营、杜彦败亡与李成再攻、阳谷和平阴来援、齐军分兵及阳谷合围、垂拱殿岳飞弹劾。 第三卷26—30章（全局192—196）：阳谷告破、平阴合围与东平大捷、孔彦舟败亡、刘麟被俘、张荣入京建节及御营水军改编。 第三卷31—35章（全局197—201）：关西王燮事、太学生店论、建炎三年恩科殿试及放榜。 第三卷36—40章（全局202—206）：文武弥合、陈规入枢、东京军管、潘吴立贵妃、黄河巡防与小吴埽船情。 第三卷41—45章（全局207—211）：东京通渠、水军出京、小吴埽火攻及水轮子轮战、军饷国债与太学问政。 第三卷46—50章（全局212—216）：前线指挥调整、军械与武学制度、孔氏守节名册、公阁议设、东京民情调查及岳台中秋大祭。 第三卷51—55章（全局217—221）：岳台财政与新青苗法、吕好问请辞封王、西夏便条及陕北秋季战事。 第三卷56—60章（全局222—226）：秦桧献策、余睹投宋、文德殿议策、胡闳休西行及宋辽约兵。 第三卷61—65章（全局227—231）：坊州桥山守寨、金军受挫、长安藏报与军议。 第三卷66—70章（全局232—236）：长安决策、吴玠拜帅、荆姚进军与尧山相持。 第三卷71—75章（全局237—241）：龙门奔援、尧山三翼交锋。 第三卷76—78章（全局242—244，卷终）：尧山决战、韩常被俘、战后赏罚及尧山祭祀。 第四卷1—2章（全局245—246）：临渭交涉、关西度田整军及东归。 第四卷3—5章（全局247—249）：还都东京、高丽外交、宰执人事、郑亿年归宋与万俟卨劝谏、宜佑出生。 第四卷6—8章（全局250—252）：洞庭招安、高益恭北归、秦洪密议、冬日国债及吕府天理论学。 第四卷9—11章（全局253—255）：元日政事、原学论战、张浚南下督师及华容十日约期。 第四卷12—15章（全局256—259）：洞庭湖平叛、钟相杨幺结局、五岳观辨经、气压实验与原学立为官学。 第四卷16—18章（全局260—262）：南岭平叛军令、密札分权、折估钱议政、张府设宴、含芳园扑买、桑林整军及军校构想。 第四卷19—22章（全局263—266）：清算积弊舆论、郑氏兄弟与济南密线、蔡河羊头与东京梦华录、金使议和及文德殿匿名表决。 第四卷23—26章（全局267—270）：朝廷团结与武学、燕京炒栗、金军人事与改革争议、兀术秦桧谋议及合剌继位提议。 第四卷27—29章（全局271—273）：燕京政变、合剌继位与改制军报、岳台阅骑、文武礼序与马政、西夏战略讨论。 第四卷30—33章（全局274—277）：清风楼朝议、金使归还被掳女子、石亭议和条件、秘阁与太学请愿、修图及张赵夜议、虔州军中谈归乡。"
+    "throughChapter": 280,
+    "throughVolumeChapter": 36,
+    "note": "第一卷全86章及第二卷前55章（全局87—141）；保持主地点—子地点双层索引、独立区域示意坐标。南阳首轮砲战胜利后转相持；东京军情、宗泽病况传闻、拟议军令及杜岩出使未执行部分分别记录。重名人物沿用此前消歧规则。 第二卷56—60章（全局142—146）：南阳接援、东营之战、八字军渡河及东京十统制交涉。 第二卷61—65章（全局147—151）：鄢陵会师、杜岩告密、南阳疑兵与赵玖东行、鄢陵接管及夜议。 第二卷66—70章（全局152—156）：长社分兵诱敌、清潩水渡河、龙纛并旗及北段浅滩追击。 第二卷71—75章（全局157—161）：还都东京、宗泽病逝、郑州追击及五河迟滞。 第二卷76—80章（全局162—166）：洛阳合围、黄河撤军、河阴论功整编与三十六将聚义全篇、御营统制直达奏报制度及河阴宴终（第二卷完）。 第三卷1—5章（全局167—171）：战后各军部署、东京朝议与南北死讯、李纲去位与吕颐浩外任、金使折返、刘豫称齐帝、合不勒反金及罪己诏议论。 第三卷6—10章（全局172—176）：吕好问跪谏暂缓罪己诏、岳飞江宁平叛、巴蜀财赋茶马、胡寅万俟卨关西巡察、直罗县狱与吴玠请曲端对质。 第三卷11—15章（全局177—181）：曲端直罗受审、胡寅请留关西、万俟卨与曲端返京、文德殿论齐军战马军额财赋、延福宫御宴及高丽使者来访。 第三卷16—20章（全局182—186）：御营定额、高丽使节、兴元军乱、少林与八陵、流民救助与战时取士、齐军进兵及阳谷交涉。 第三卷21—25章（全局187—191）：吾山北新桥守营、杜彦败亡与李成再攻、阳谷和平阴来援、齐军分兵及阳谷合围、垂拱殿岳飞弹劾。 第三卷26—30章（全局192—196）：阳谷告破、平阴合围与东平大捷、孔彦舟败亡、刘麟被俘、张荣入京建节及御营水军改编。 第三卷31—35章（全局197—201）：关西王燮事、太学生店论、建炎三年恩科殿试及放榜。 第三卷36—40章（全局202—206）：文武弥合、陈规入枢、东京军管、潘吴立贵妃、黄河巡防与小吴埽船情。 第三卷41—45章（全局207—211）：东京通渠、水军出京、小吴埽火攻及水轮子轮战、军饷国债与太学问政。 第三卷46—50章（全局212—216）：前线指挥调整、军械与武学制度、孔氏守节名册、公阁议设、东京民情调查及岳台中秋大祭。 第三卷51—55章（全局217—221）：岳台财政与新青苗法、吕好问请辞封王、西夏便条及陕北秋季战事。 第三卷56—60章（全局222—226）：秦桧献策、余睹投宋、文德殿议策、胡闳休西行及宋辽约兵。 第三卷61—65章（全局227—231）：坊州桥山守寨、金军受挫、长安藏报与军议。 第三卷66—70章（全局232—236）：长安决策、吴玠拜帅、荆姚进军与尧山相持。 第三卷71—75章（全局237—241）：龙门奔援、尧山三翼交锋。 第三卷76—78章（全局242—244，卷终）：尧山决战、韩常被俘、战后赏罚及尧山祭祀。 第四卷1—2章（全局245—246）：临渭交涉、关西度田整军及东归。 第四卷3—5章（全局247—249）：还都东京、高丽外交、宰执人事、郑亿年归宋与万俟卨劝谏、宜佑出生。 第四卷6—8章（全局250—252）：洞庭招安、高益恭北归、秦洪密议、冬日国债及吕府天理论学。 第四卷9—11章（全局253—255）：元日政事、原学论战、张浚南下督师及华容十日约期。 第四卷12—15章（全局256—259）：洞庭湖平叛、钟相杨幺结局、五岳观辨经、气压实验与原学立为官学。 第四卷16—18章（全局260—262）：南岭平叛军令、密札分权、折估钱议政、张府设宴、含芳园扑买、桑林整军及军校构想。 第四卷19—22章（全局263—266）：清算积弊舆论、郑氏兄弟与济南密线、蔡河羊头与东京梦华录、金使议和及文德殿匿名表决。 第四卷23—26章（全局267—270）：朝廷团结与武学、燕京炒栗、金军人事与改革争议、兀术秦桧谋议及合剌继位提议。 第四卷27—29章（全局271—273）：燕京政变、合剌继位与改制军报、岳台阅骑、文武礼序与马政、西夏战略讨论。 第四卷30—33章（全局274—277）：清风楼朝议、金使归还被掳女子、石亭议和条件、秘阁与太学请愿、修图及张赵夜议、虔州军中谈归乡。 第四卷34—36章（全局278—280）：兴国红土岭决战、固石洞平叛、岳飞北归题记、两宫过河及景福宫宴。"
   },
   "polities": [
     {
