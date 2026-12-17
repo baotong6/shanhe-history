@@ -164,7 +164,7 @@ function renderGazetteer(content, place, catalog, choose, choosePlace) {
   content.append(events);
 }
 
-function renderEvent(content, event, related, choose, catalog) {
+function renderEvent(content, event, related, choose, catalog, showBattle) {
   heading(content, event.place.ancientName, event.title);
   const meta = element('div','detail-meta');
   const time = element('span','',TIME_KINDS[event.time.kind] + ' · ');
@@ -187,7 +187,8 @@ function renderEvent(content, event, related, choose, catalog) {
     for(const route of d.routes) add('polyline',{points:route.map(p=>p.join(',')).join(' '),fill:'none',stroke:'currentColor','stroke-width':2,'stroke-dasharray':'5 4'});
     for(const [x,y,label] of d.nodes){add('circle',{cx:x,cy:y,r:5,fill:'currentColor'});add('text',{x,y:y-10,'text-anchor':'middle',fill:'currentColor','font-size':11},label);}
     add('text',{x:320,y:18,fill:'currentColor','font-size':11},'北 ↑');
-    block.append(svg,element('p','profile-muted',d.note));content.append(block);
+    const open=element('button','filter','在主地图展开局部示意'); open.type='button'; open.onclick=()=>showBattle?.(event);
+    block.append(svg,element('p','profile-muted',d.note)); if(showBattle && event.place.anchor) block.append(open);content.append(block);
   }
   const personLinks = element('div','detail-people');
   for (const {person,roles} of event.participations) {
@@ -261,7 +262,7 @@ function renderEvent(content, event, related, choose, catalog) {
   }
 }
 
-export function renderDetail(selection, catalog, shown, choose, choosePlace) {
+export function renderDetail(selection, catalog, shown, choose, choosePlace, showBattle) {
   const panel = byId('detail');
   panel.hidden = !selection;
   const content = byId('detail-content');
@@ -271,7 +272,7 @@ export function renderDetail(selection, catalog, shown, choose, choosePlace) {
   if(kind==='ancient'&&data.localPlace){renderPrivatePlace(content,data,catalog,choosePlace);return;}
   if (kind === 'event') {
     const nearby = data.placeId ? shown.filter(item => item.placeId === data.placeId && item.id !== data.id) : [];
-    renderEvent(content, data, nearby, choose, catalog);
+    renderEvent(content, data, nearby, choose, catalog, showBattle);
     return;
   }
 

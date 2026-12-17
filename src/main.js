@@ -69,7 +69,10 @@ async function start() {
 
   function refreshDetail() {
     const before = detail.scrollTop;
-    renderDetail(selection, catalog, shown, event => chooseEvent(event, true), choosePlace);
+    renderDetail(selection, catalog, shown, event => chooseEvent(event, true), choosePlace, event => {
+      if(!shown.some(e=>e.id===event.id)) return;
+      select(null); setExplore(false); map.showBattle(event);
+    });
     detail.scrollTop = before;
   }
 
@@ -92,6 +95,7 @@ async function start() {
   }
 
   function select(kind, data) {
+    if(kind) map.clearBattle();
     selection = kind && {kind, data};
     if (!['modern', 'point'].includes(kind)) map.clearSelectionPoint();
     refreshDetail();
@@ -326,7 +330,7 @@ async function start() {
     byId('map').focus({preventScroll:true});
   };
   byId('open-about').onclick = () => about.showModal();
-  byId('catalog-about').textContent = catalog.world ? `《绍宋》第一卷前10章，已录入 ${catalog.events.length} 条小说事件。地点为区域参照或待考，不是史实。` : `三国数据库收录 ${catalog.historicalEvents.length + catalog.sgz.facts.events.length} 条历史事件与 ${catalog.stories.length} 条文学故事。年代未详的条目可从搜索、人物档案及《三国志》文献目录阅读。`;
+  byId('catalog-about').textContent = catalog.world ? `《绍宋》第一卷已录入 ${catalog.events.length} 条小说事件。地点为区域参照或待考，不是史实。` : `三国数据库收录 ${catalog.historicalEvents.length + catalog.sgz.facts.events.length} 条历史事件与 ${catalog.stories.length} 条文学故事。年代未详的条目可从搜索、人物档案及《三国志》文献目录阅读。`;
   for (const chapter of catalog.chapters) {
     const row = element('li');
     const link = element('a','',chapter.reference.label.replace('《三国演义》',''));

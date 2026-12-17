@@ -1,3 +1,4 @@
+import {schematicGeometry} from './battle.js';
 import {byId, element} from '../utils/dom.js';
 import {isLiterary} from '../utils/catalog.js';
 import {clusterPoints} from './clustering.js';
@@ -41,6 +42,29 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
   });
   const labels = L.layerGroup().addTo(map);
   const markers = L.layerGroup().addTo(map);
+  map.createPane('battle-overlay').style.zIndex = 550;
+  map.getPane('battle-overlay').style.pointerEvents = 'none';
+  const battle = L.layerGroup().addTo(map);
+  const battlePanel = byId('battle-panel');
+  let battleEvent = null;
+  function clearBattle() { battle.clearLayers(); battleEvent = null; battlePanel.hidden = true; }
+  function drawBattle() {
+    battle.clearLayers();
+    if (!battleEvent) return;
+    const g = schematicGeometry(battleEvent);
+    const opacity = Number(byId('battle-opacity').value)/100;
+    const opts = {pane:'battle-overlay',interactive:false,opacity};
+    L.rectangle(g.bounds,{...opts,color:'#9c783e',dashArray:'6 5',weight:2,fillOpacity:opacity*.12}).addTo(battle);
+    if(g.river) L.polyline(g.river,{...opts,color:'#367f9f',weight:9,dashArray:'8 5'}).addTo(battle);
+    for(const route of g.routes) L.polyline(route,{...opts,color:'#a35a26',weight:4,dashArray:'8 5'}).addTo(battle);
+    for(const node of g.nodes) {
+      L.circleMarker(node.point,{...opts,radius:5,color:'#fff',fillColor:'#a35a26',fillOpacity:opacity}).addTo(battle);
+      L.marker(node.point,{...opts,keyboard:false,icon:L.divIcon({className:'battle-label',html:element('span','',node.label),iconSize:[0,0],iconAnchor:[-9,8]})}).addTo(battle);
+    }
+  }
+  byId('battle-opacity').oninput=drawBattle;
+  byId('battle-close').onclick=clearBattle;
+  byId('battle-refocus').onclick=()=>{if(battleEvent) map.fitBounds(schematicGeometry(battleEvent).bounds,{padding:[45,45],maxZoom:15});};
   const trajectories = L.layerGroup().addTo(map);
   const boundaryLayer = L.geoJSON(null, {interactive:false, style:{color:'#aacc9d', weight:1.5, fillOpacity:.07}}).addTo(map);
   let mode = 'auto';
@@ -273,7 +297,7 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
 
   byId('zoom-in').onclick = () => map.zoomIn();
   byId('zoom-out').onclick = () => map.zoomOut();
-  byId('home-map').onclick = () => fit(NATIONAL, true);
+  byId('home-map').onclick = () => {clearBattle();fit(NATIONAL, true);};
   const locate = byId('locate-map');
   if (locate) locate.onclick = () => map.locate({timeout:8000, maximumAge:60000});
   byId('toggle-layers').onclick = () => {
@@ -296,6 +320,15 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
   new ResizeObserver(() => map.invalidateSize({pan:false, debounceMoveend:true})).observe(byId('map'));
   fit(FOCUS);
   return {
+    clearBattle,
+    showBattle(event) {
+      const g=schematicGeometry(event); if(!g) return;
+      battleEvent=event; battlePanel.hidden=false;
+      byId('battle-title').textContent=event.schematic.title;
+      byId('battle-note').textContent=event.schematic.note;
+      drawBattle();
+      map.fitBounds(g.bounds,{padding:[45,45],maxZoom:15});
+    },
     setHistoricalPlaces(places,independent=false) {
       historicalPlaces=places;
       independentPlaces=independent;
@@ -309,6 +342,7 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
       updateView();
     },
     setEvents(events, activePlaceId) {
+      if(battleEvent && !events.some(e=>e.id===battleEvent.id)) clearBattle();
       visible = events;
       selected = activePlaceId;
       updateView();

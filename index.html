@@ -80,6 +80,12 @@
       <div id="map" aria-label="可缩放和拖动的现代地形地图"></div>
       <div class="map-caption"><span class="map-indicator"></span><span id="map-level">全国视图</span><span class="caption-divider"></span><span id="map-style">现代地形</span></div>
       <div id="map-notice" role="status" hidden></div>
+      <section id="battle-panel" hidden aria-label="局部示意图层">
+        <strong id="battle-title"></strong><small>小说空间示意 · 非历史地形复原</small>
+        <p id="battle-note"></p>
+        <label>透明度 <input id="battle-opacity" type="range" min="20" max="100" value="85"></label>
+        <div><button class="filter" id="battle-refocus" type="button">重新定位</button> <button class="filter" id="battle-close" type="button">关闭图层</button></div>
+      </section>
       <div class="map-tools" aria-label="地图工具">
         <div class="tool-group">
           <button id="zoom-in" class="icon-button" type="button" aria-label="放大" title="放大"><svg class="icon"><use href="./assets/icons.svg#plus"></use></svg></button>

@@ -457,3 +457,9 @@ body {
 /* Keep the existing timeline and allow the two overview tabs to scroll on mobile. */
 .overview-modes { display: flex; gap: 5px; justify-content: center; margin-bottom: 5px; }
 .overview-modes .filter { font-size: 11px; padding: 3px 10px; }
+
+#battle-panel {position:absolute;z-index:1001;bottom:40px;left:16px;width:min(290px,calc(100% - 85px));padding:10px;background:#14231ff2;color:#e0e9dc;border:1px solid #71836b;border-radius:6px;font-size:12px;}
+#battle-panel small,#battle-panel label {display:block;margin:5px 0;}
+#battle-panel p {margin:5px 0;line-height:1.5;}
+#battle-panel input {vertical-align:middle;max-width:65%;}
+.battle-label span {display:inline-block;white-space:nowrap;background:#fff8e6;color:#593c24;padding:2px 5px;border:1px solid #96754b;border-radius:3px;font-size:12px;}
