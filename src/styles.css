@@ -558,6 +558,6 @@ body {
 @media(max-width:760px){#battle-panel {width:min(270px,calc(100% - 64px));max-height:calc(100% - 16px);padding:7px 9px;}#battle-title {font-size:14px;}}
 
 /* Ancient military formations: compact silhouettes without NATO-style boxes. */
-.battle-unit.battle-formation {width:54px;height:36px;}
-.battle-formation svg {width:54px;height:36px;filter:drop-shadow(0 0 1px #fff5dc) drop-shadow(0 1px 1px #fff5dc);}
-.battle-formation .battle-unit-name {top:36px;left:27px;}
+.battle-unit.battle-formation {width:76px;height:38px;}
+.battle-formation svg {width:76px;height:38px;filter:drop-shadow(0 0 1px #fff5dc) drop-shadow(0 1px 1px #fff5dc);}
+.battle-formation .battle-unit-name {top:38px;left:38px;}

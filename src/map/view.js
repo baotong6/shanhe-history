@@ -58,14 +58,14 @@ export function mountMap({modern, historicalPlaces = [], scenePlaces = [], onPla
     svg.setAttribute('viewBox','0 0 32 32');svg.setAttribute('aria-hidden','true');
     // Ancient troop silhouettes, shared by every battlefield.
     if (['troops','cavalry','heavyCavalry','archers'].includes(kind)) {
-      svg.setAttribute('viewBox','0 0 96 64');
+      svg.setAttribute('viewBox','0 0 144 72');
       const horse='M12 32 Q4 27 3 39 L8 34 L13 41 Q25 46 43 39 L50 24 L60 28 L65 23 L58 14 L53 12 L51 5 L47 13 L40 28 Q27 25 12 32Z M16 39 L12 50 L6 56 M23 40 L26 51 L20 58 M39 38 L46 48 L56 48 M43 36 L39 49 L43 58 M13 33 Q2 24 1 43 M30 3 A5 5 0 1 0 30 13 A5 5 0 1 0 30 3 M25 14 L34 14 L38 29 L27 30Z M28 26 L24 39 L34 44 L37 40 L31 35 L35 26Z M32 17 L44 22 L51 20 M38 24 L60 0';
       const foot='M8 3 A4 4 0 1 0 8 11 A4 4 0 1 0 8 3 M3 13 H13 L15 24 H10 L10 33 H6 L6 24 H1Z M17 30 V1';
       const bow='M8 3 A4 4 0 1 0 8 11 A4 4 0 1 0 8 3 M3 13 H13 L15 24 H10 V33 H6 V24 H1Z M17 4 Q30 16 17 28 V4 M11 16 H25';
       const mounted=kind==='cavalry'||kind==='heavyCavalry';
-      for(let row=0;row<2;row++) for(let col=0;col<(mounted?2:4);col++) {
+      for(let col=0;col<(mounted?2:kind==='archers'?3:4);col++) {
         const group=document.createElementNS(ns,'g');
-        group.setAttribute('transform',mounted?`translate(${4+col*46} ${2+row*30}) scale(.65 .48)`:`translate(${5+col*23} ${1+row*31}) scale(.85 .88)`);
+        group.setAttribute('transform',mounted?`translate(${3+col*72} 5) scale(1)`:`translate(${8+col*(kind==='archers'?45:34)} 8) scale(1.65)`);
         const path=document.createElementNS(ns,'path');path.setAttribute('d',mounted?horse:kind==='archers'?bow:foot);path.setAttribute('fill','currentColor');path.setAttribute('stroke','currentColor');path.setAttribute('stroke-width',mounted?'2.5':'1.4');path.setAttribute('stroke-linecap','round');path.setAttribute('stroke-linejoin','round');group.append(path);
         if(kind==='heavyCavalry'){const armor=document.createElementNS(ns,'path');armor.setAttribute('d','M13 30 Q28 26 42 30 L39 43 H15Z M20 30V42 M28 29V43 M35 29V42');armor.setAttribute('fill','none');armor.setAttribute('stroke','#fff5dc');armor.setAttribute('stroke-width','2');group.append(armor);}
         svg.append(group);
@@ -89,13 +89,13 @@ export function mountMap({modern, historicalPlaces = [], scenePlaces = [], onPla
     for(const [i,route] of (byId('battle-routes').checked?g.routes:[]).entries()) { const color=battleColor(g.routeSides[i]); L.polyline(route,{...opts,color,weight:4,dashArray:'8 5'}).addTo(battle); if(route.length>1){const end=route.at(-1),start=route.at(-2);const angle=Math.atan2(-(end[0]-start[0]),(end[1]-start[1])*Math.cos(end[0]*Math.PI/180))*180/Math.PI;const arrow=element('span','battle-arrow','➤');arrow.style.color=color;arrow.style.transform=`rotate(${angle}deg)`;L.marker(end,{...opts,keyboard:false,icon:L.divIcon({className:'battle-arrow-icon',html:arrow,iconSize:[20,20],iconAnchor:[10,10]})}).addTo(battle);}}
     for(const unit of g.units) {
       const marker=element('div','battle-unit');
-      marker.style.color=battleColor(unit.side); marker.style.opacity=opacity;
-      const kind = /砲阵|配重砲/.test(unit.label) ? 'artillery' : /洞车/.test(unit.label) ? 'siege' : /甬道|双壕|备用城门/.test(unit.label) ? 'wall' : /将台/.test(unit.label) && unit.kind !== 'fire' ? 'platform' :  /铁浮屠|重甲骑/.test(unit.label) ? 'heavyCavalry' : /骑兵|骑军|骑士|骑队|赤心队|拐子马/.test(unit.label) ? 'cavalry' : /弓弩手|弓箭手|弩兵/.test(unit.label) ? 'archers' : unit.kind;
+      marker.style.color=battleColor(unit.side); marker.style.opacity=opacity*(unit.context?.72:1);
+      const kind = unit.kind==='fire'?'fire': /砲阵|配重砲/.test(unit.label) ? 'artillery' : /洞车/.test(unit.label) ? 'siege' : /甬道|双壕|备用城门/.test(unit.label) ? 'wall' : /将台/.test(unit.label) && unit.kind !== 'fire' ? 'platform' :  /铁浮屠|重甲骑/.test(unit.label) ? 'heavyCavalry' : /骑兵|骑军|骑士|骑队|赤心队|拐子马/.test(unit.label) ? 'cavalry' : /弓弩手|弓箭手|弩兵/.test(unit.label) ? 'archers' : unit.kind;
       const formation=['troops','cavalry','heavyCavalry','archers'].includes(kind);
       if(formation) marker.classList.add('battle-formation');
       marker.append(battleSymbol(kind));
       if(byId('battle-names').checked) marker.append(element('span','battle-unit-name',unit.label));
-      L.marker(unit.point,{...opts,keyboard:false,zIndexOffset:100,icon:L.divIcon({className:'battle-unit-icon',html:marker,iconSize:formation?[54,36]:[30,30],iconAnchor:formation?[27,18]:[15,15]})}).addTo(battle);
+      L.marker(unit.point,{...opts,keyboard:false,zIndexOffset:100,icon:L.divIcon({className:'battle-unit-icon',html:marker,iconSize:formation?[76,38]:[30,30],iconAnchor:formation?[38,19]:[15,15]})}).addTo(battle);
     }
     for(const node of g.nodes) {
       L.marker(node.point,{pane:'battle-points',icon:L.divIcon({className:'battle-point-icon',html:element('span','battle-point-dot'),iconSize:[16,16],iconAnchor:[8,8]}),alt:node.label}).bindPopup(element('span','',node.label)).addTo(battle);

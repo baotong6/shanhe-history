@@ -21,8 +21,31 @@ export function battleSeries(events, event) {
 export function battleName(event) {return battleKey(event)==='nanyang'?'南阳—白河战场':battleKey(event)==='huai'?'下蔡—八公山战场':battleKey(event)==='shaosong-liangshan'?'梁山泊—缩头滩战场':event.schematic.title;}
 export function battleForPlace(events, id) {return events.find(e=>e.schematic&&(e.placeId===id||(battleKey(e)==='nanyang'&&id==='shaosong-nanyang')||(battleKey(e)==='huai'&&['shaosong-xiacai','shaosong-bagong'].includes(id))));}
 // All Huai scenes use the same illustrative coordinate frame.
+// Persistent positions supplement the focal scene, not its troop counts.
+function nanyangUnits(event) {
+  const n=Number(event.id.split('-').at(-1)), units=[...(event.schematic.units??[])];
+  const add=(x,y,label,side,kind)=>{if(!units.some(u=>Math.hypot(u.x-x,u.y-y)<14))units.push({x,y,label,side,kind,context:true});};
+  add(121,85,'城西守军','song','troops');
+  add(168,108,'城东守军','song','troops');
+  add(140,119,'城南守军','song','troops');
+  add(140,74,'城北守军','song','troops');
+  if(n>=565&&n<713){
+    add(112,17,'金军北营','jin','camp');add(173,17,'金军北营','jin','camp');
+    add(83,27,'金军北营骑兵','jin','cavalry');
+  }
+  if(n>=567&&n<683){add(225,102,'张遇东寨','jin','camp');add(239,82,'张遇部','jin','troops');}
+  if(n>=594&&n<608){add(75,95,'西面甬道','jin','wall');add(145,142,'南面甬道','jin','wall');add(120,43,'北面甬道','jin','wall');add(170,43,'北面甬道','jin','wall');}
+  if(n>=620&&n<=627){add(190,35,'金军砲阵','jin','artillery');add(210,35,'金军砲阵','jin','artillery');}
+  if(n>=623){add(127,99,'宋军砲阵','song','artillery');add(162,87,'宋军砲阵','song','artillery');}
+  if(n>=635&&n<713)add(55,75,'金军西面部署','jin','camp');
+  if(n>=674&&n<683){add(280,145,'张景援军营寨','song','camp');add(298,160,'张景援军','song','troops');}
+  if(n>=683&&n<726)add(225,102,'宋军东寨','song','camp');
+  if(n>=726)add(225,102,'金军东寨','jin','camp');
+  if(n>=718&&n<=725){add(132,151,'白河浮桥','song','bridge');add(145,151,'白河浮桥','song','bridge');add(158,151,'白河浮桥','song','bridge');}
+  return units;
+}
 export function sharedGeometry(event) {
-  if(battleKey(event)==='nanyang') return schematicGeometry({...event,place:{anchor:{lat:33,lon:112.53}},schematic:{...event.schematic,widthKm:24,origin:[145,95]}});
+  if(battleKey(event)==='nanyang') return schematicGeometry({...event,place:{anchor:{lat:33,lon:112.53}},schematic:{...event.schematic,widthKm:24,origin:[145,95],units:nanyangUnits(event)}});
   if(battleKey(event)!=='huai') return schematicGeometry(event);
   return schematicGeometry({...event,place:{anchor:{lat:32.71,lon:116.71}},schematic:{...event.schematic,widthKm:36,origin:[130,65],river:[[0,125],[85,120],[155,130],[230,125],[340,140]]}});
 }
