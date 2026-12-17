@@ -12,7 +12,7 @@ function matchScore(fields, query) {
   return best;
 }
 
-export const placeTitle = place => place.groupName ?? place.ancientName;
+export const placeTitle = place => place.parentPlaceId ? (place.sceneName ?? place.ancientName) : (place.groupName ?? place.ancientName);
 
 // Use explicit parent IDs, never infer relationships from names or distance.
 export function groupPlaceRows(places, allPlaces = places) {

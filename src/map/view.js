@@ -3,6 +3,7 @@ import {personHref} from '../utils/links.js';
 import {byId, element} from '../utils/dom.js';
 import {isLiterary} from '../utils/catalog.js';
 import {clusterPoints, collapseSceneGroups} from './clustering.js';
+import {placeTitle} from '../search/index.js';
 import {validPlaceAtTime} from '../utils/local-places.js';
 
 const NATIONAL = [[17.5, 73], [54, 135]];
@@ -386,7 +387,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
       const literary = !gazetteer && anchor.events.every(isLiterary);
       const child = Boolean(anchor.place.parentPlaceId);
       const mainPlace = Boolean(anchor.place.groupName) && !child;
-      const name = anchor.place.groupName ?? anchor.place.ancientName;
+      const name = placeTitle(anchor.place);
       const title = gazetteer ? `${name}，历史地名` : `${name}，${anchor.events.length} 条记录`;
       const zoom = map.getZoom();
       const label = zoom >= 8 && anchor.events.length > 1 ? `${name} · ${anchor.events.length}` : name;
@@ -405,7 +406,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
       marker.bindTooltip(element('span','',label), {permanent, direction:'right', offset:[12,0], className:child?'history-label scene-label':'history-label'});
       marker.on('click', () => {
         onPlace(anchor.place, anchor.events);
-        if(anchor.place.groupName && map.getZoom()<10) focusPoint(point,10);
+        if(mainPlace && map.getZoom()<10) focusPoint(point,10);
       });
     }
     activeGroup = byPlace;

@@ -96,7 +96,7 @@ export function battleRoster(events,current,people=[]) {
 
 export function battleName(event) {return battlefields[battleKey(event)]?.name ?? (battleKey(event)==='nanyang'?'南阳—白河战场':battleKey(event)==='huai'?'下蔡—八公山战场':battleKey(event)==='shaosong-liangshan'?'梁山泊—缩头滩战场':event.schematic.title);}
 // A place may belong to several shared frames. Prefer the frame centered
-// on that place, then direct event matches, but expose every related frame.
+// on that place, then direct event matches within the frame.
 export function battlesForPlace(events,id) {
   const matches=new Map();
   for(const event of events){
@@ -107,7 +107,7 @@ export function battlesForPlace(events,id) {
     const related=frame?.places.includes(id)
       || (key==='nanyang'&&id==='shaosong-nanyang')
       || (key==='huai'&&['shaosong-xiacai','shaosong-bagong'].includes(id));
-    if(!direct&&!related)continue;
+    if(frame ? !related : !direct&&!related)continue;
     const priority=id===`shaosong-${key}`?2:direct?1:0;
     if(!matches.has(key)||matches.get(key).priority<priority)matches.set(key,{event,priority});
   }

@@ -51,3 +51,8 @@ test('坊州地点同时提供坊州及雕阴山战场入口，坊州优先',()=
  assert.equal(battleKey(battleForPlace(c.events,'shaosong-fangzhou')),'fangzhou');
  assert.equal(battleDirectory(c.events).find(g=>g.key==='fangzhou').events.length,11);
 });
+
+ test('洛阳不因外地战事关联而出现陕州战场入口',()=>{
+ assert.deepEqual(battlesForPlace(c.events,'shaosong-luoyang').map(battleKey),['luoyang']);
+ assert.ok(battlesForPlace(c.events,'shaosong-shanzhou').some(e=>battleKey(e)==='shanzhou'));
+});
