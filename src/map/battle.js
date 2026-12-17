@@ -95,11 +95,26 @@ export function battleRoster(events,current,people=[]) {
 }
 
 export function battleName(event) {return battlefields[battleKey(event)]?.name ?? (battleKey(event)==='nanyang'?'南阳—白河战场':battleKey(event)==='huai'?'下蔡—八公山战场':battleKey(event)==='shaosong-liangshan'?'梁山泊—缩头滩战场':event.schematic.title);}
+// A place may belong to several shared frames. Prefer the frame centered
+// on that place, then direct event matches, but expose every related frame.
+export function battlesForPlace(events,id) {
+  const matches=new Map();
+  for(const event of events){
+    const key=battleKey(event);
+    if(!key)continue;
+    const frame=battlefields[key];
+    const direct=event.placeId===id;
+    const related=frame?.places.includes(id)
+      || (key==='nanyang'&&id==='shaosong-nanyang')
+      || (key==='huai'&&['shaosong-xiacai','shaosong-bagong'].includes(id));
+    if(!direct&&!related)continue;
+    const priority=id===`shaosong-${key}`?2:direct?1:0;
+    if(!matches.has(key)||matches.get(key).priority<priority)matches.set(key,{event,priority});
+  }
+  return [...matches.values()].sort((a,b)=>b.priority-a.priority).map(x=>x.event);
+}
 export function battleForPlace(events,id) {
-  return events.find(e=>e.schematic&&e.placeId===id)
-    ?? events.find(e=>e.schematic&&(battlefields[battleKey(e)]?.places.includes(id)
-      || (battleKey(e)==='nanyang'&&id==='shaosong-nanyang')
-      || (battleKey(e)==='huai'&&['shaosong-xiacai','shaosong-bagong'].includes(id))));
+  return battlesForPlace(events,id)[0];
 }
 export function battleBackground(event) {return battlefields[battleKey(event)]?.background;}
 // All Huai scenes use the same illustrative coordinate frame.
