@@ -41,7 +41,7 @@ test('public cache canonicalizes deep links, rejects out-of-scope URLs and priva
   assert.equal(publicCacheKey(scope+'data/sgz/corpus/65.json',scope),scope+'data/sgz/corpus/65.json');
   for(const url of [
     scope+'dataverse_files/v6_time_cnty_pts_utf_wgs84.zip',
-    scope+'chgis-research/CHGIS_V6_private.sqlite',
+    scope+'local-research/private.sqlite',
     scope+'data/gazetteer/private.csv',
     scope+'data/gazetteer/private.json',
     scope+'data/sgz/corpus/66.json',
@@ -117,7 +117,7 @@ test('actual worker handlers use online updates without a worker version change,
     assert.match(await(await request(scope+'?event=sgz-cao-rui-mobei-233','navigate')).text(),/index\.html first$/);
     assert.equal(notifications.at(-1).type,'CHRONOATLAS_CACHED_CONTENT');
     assert.equal((await request(scope+'data/sgz/corpus/65.json')).type,'error');
-    assert.equal(request(scope+'dataverse_files/CHGIS_V6_private.sqlite'),undefined);
+    assert.equal(request(scope+'dataverse_files/private.sqlite'),undefined);
     assert.equal(request('https://tile.openstreetmap.org/5/20/12.png'),undefined);
     assert.equal(request(data,'cors','HEAD'),undefined);
     network='server-error';

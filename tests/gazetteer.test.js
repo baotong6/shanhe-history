@@ -7,7 +7,7 @@ import {createCatalog} from '../src/utils/catalog.js';
 import {addSgz} from '../src/utils/sgz.js';
 import {addGazetteer} from '../src/utils/gazetteer.js';
 import {addAdministrative} from '../src/utils/administrative.js';
-import {importChgis,parseCSV,validPlaceAtTime,placeLayer} from '../src/utils/chgis.js';
+import {importLocalPlaces,parseCSV,validPlaceAtTime,placeLayer} from '../src/utils/local-places.js';
 import {searchCatalog,matchesPlaceQuery} from '../src/search/index.js';
 
 const read = async name=> JSON.parse(await readFile(new URL('../data/gazetteer/'+name+'.json',import.meta.url),'utf8'));
@@ -53,7 +53,7 @@ test('independent source transcription: hierarchy, source locators, reuse and pa
   assert.ok(searchCatalog(catalog,'頓丘',true).some(r=>r.data.id==='dunqiu'));
 });
 
-// Synthetic test rows; no actual CHGIS records are redistributed.
+// Synthetic test rows; no actual local gazetteer records are redistributed.
 const header='record_key,layer,sys_id,name,traditional_name,pinyin,feature_type,start_year,end_year,modern_location,attribute_longitude,attribute_latitude,shape_longitude,shape_latitude,coordinate_status,coordinate_difference_km';
 const row=(id,start,end,shapeLon,status='agreement_within_1km')=>
   [id,'county',id,'测试县','測試縣','test','县',start,end,'"假设地点, 非真实地名"',100,20,shapeLon,20,status,''].join(',');
@@ -61,27 +61,27 @@ const csv=lines=>[header,...lines].join('\r\n');
 
 test('local CSV preserves temporal records, aliases and uncertain coordinates',()=>{
   const input='\uFEFF'+csv([row('a',180,200,100.001),row('b',201,290,101,'conflict'),row('c',1,10,100)]);
-  const records=importChgis(input);
+  const records=importLocalPlaces(input);
   assert.equal(records.length,2);
   assert.notEqual(records[0].id,records[1].id);
   assert.deepEqual(records[0].anchor,{lon:100,lat:20});
   assert.equal(records[1].anchor,null);
-  assert.equal(records[1].chgis.shape.lon,101);
-  assert.ok(records[1].chgis.differenceKm>1);
+  assert.equal(records[1].localPlace.shape.lon,101);
+  assert.ok(records[1].localPlace.differenceKm>1);
   assert.ok(matchesPlaceQuery(records[0],'測試'));
   assert.ok(matchesPlaceQuery(records[1],'假设地点'));
   assert.equal(placeLayer(records[0]),'county');
   assert.equal(validPlaceAtTime(records[0],{start:200,end:200}),true);
   assert.equal(validPlaceAtTime(records[0],{start:201,end:201}),false);
   assert.equal(validPlaceAtTime(records[1],{start:201,end:201}),true);
-  const local={places:[],people:[],modern:[],events:[],privateChgis:records};
+  const local={places:[],people:[],modern:[],events:[],importedPlaces:records};
   assert.equal(searchCatalog(local,'测试',true).length,2);
   assert.equal(parseCSV(input)[0].modern_location,'假设地点, 非真实地名');
 });
 test('local import rejects malformed or duplicated data and does not trust a conflicting status',()=>{
-  assert.throws(()=>importChgis(csv([row('x',200,190,100)])));
-  assert.throws(()=>importChgis(csv([row('x',180,200,100),row('x',201,250,100)])),/重复/);
+  assert.throws(()=>importLocalPlaces(csv([row('x',200,190,100)])));
+  assert.throws(()=>importLocalPlaces(csv([row('x',180,200,100),row('x',201,250,100)])),/重复/);
   assert.throws(()=>parseCSV(header+'\n"unclosed'),/引号/);
-  assert.equal(importChgis(csv([row('x',180,200,101)]))[0].anchor,null);
-  assert.equal(importChgis(csv([row('x',180,200,100,'conflict')]))[0].anchor,null);
+  assert.equal(importLocalPlaces(csv([row('x',180,200,101)]))[0].anchor,null);
+  assert.equal(importLocalPlaces(csv([row('x',180,200,100,'conflict')]))[0].anchor,null);
 });

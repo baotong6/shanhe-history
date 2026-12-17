@@ -1,4 +1,4 @@
-import {placeSubtitle} from '../utils/chgis.js';
+import {placeSubtitle} from '../utils/local-places.js';
 const normalize = value => String(value??'').normalize('NFKC').toLowerCase().replace(/\s+/g, '');
 
 function matchScore(fields, query) {
@@ -21,7 +21,7 @@ export function searchCatalog(catalog, text, ancientOnly = false) {
     if (score) results.push({kind, data, title, subtitle, score});
   }
   for (const place of catalog.places) add('ancient',place,place.ancientName,placeSubtitle(place),placeFields(place));
-  for (const place of catalog.privateChgis??[]) add('ancient',place,place.ancientName,placeSubtitle(place),placeFields(place));
+  for (const place of catalog.importedPlaces??[]) add('ancient',place,place.ancientName,placeSubtitle(place),placeFields(place));
   for (const place of catalog.gazetteer?.indexedNames??[]) add('ancient',place,place.ancientName,'原文提及 · 待核',placeFields(place));
   if (ancientOnly) return results.sort((a,b) => b.score - a.score).slice(0,12);
   for (const place of catalog.modern) add('modern', place, place.name, '现代地图定位', [place.name, ...place.aliases]);
@@ -33,7 +33,7 @@ export function searchCatalog(catalog, text, ancientOnly = false) {
 }
 export function placeFields(place) {
   return [place.ancientName,...(place.aliases??[]),...(place.candidates??[]).map(x=>x.name),
-    ...(place.gazetteer?.modern??[]).map(x=>x.name),place.chgis?.modern_location??''];
+    ...(place.gazetteer?.modern??[]).map(x=>x.name),place.localPlace?.modern_location??''];
 }
 export function matchesPlaceQuery(place,text) {
   return !normalize(text)||matchScore(placeFields(place),normalize(text))>0;

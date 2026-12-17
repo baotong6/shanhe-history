@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Extract corpus mentions and audit CHGIS matches using a private local index."""
+"""Extract corpus mentions and audit historical place matches using a private local index."""
 import argparse
 from collections import Counter, defaultdict
 import hashlib
@@ -216,8 +216,7 @@ def public_index(grouped, editorial, legacy):
 def event_cases(legacy):
     # The baseline supplied named county evidence and separately authored regional
     # anchors. Limit automated promotion to those reviewed historical county sites.
-    legacy_places = {place['id']: place for place in legacy if place['anchor'] and any(
-        item['sourceId'] == 'chgis-v6-county-points' for item in place['evidence'])}
+    legacy_places = {place['id']: place for place in legacy if place['anchor'] and place.get('countyTimeReviewed')}
     cases = []
     for event in load(DATA / 'events/three-kingdoms.json'):
         place = legacy_places.get(event['placeId'])
@@ -243,7 +242,16 @@ def main():
     args.research_dir.mkdir(parents=True, exist_ok=True)
     editorial = load(GAZ / 'review.json')
     legacy = load(DATA / 'places/three-kingdoms.json')
-    with sqlite3.connect(args.research_dir / 'chgis-v6.sqlite') as connection:
+    database = args.research_dir / 'gazetteer.sqlite'
+    if not database.exists() and not args.county:
+        for candidate in sorted(args.research_dir.glob('*.sqlite')):
+            with sqlite3.connect(candidate.resolve().as_uri() + '?mode=ro', uri=True) as db:
+                if db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='gaz'").fetchone():
+                    database = candidate
+                    break
+        else:
+            parser.error('No existing gazetteer index. Supply both input layers to build it.')
+    with sqlite3.connect(database) as connection:
         connection.row_factory = sqlite3.Row
         if args.county or args.prefecture:
             if not args.county or not args.prefecture:

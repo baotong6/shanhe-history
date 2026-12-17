@@ -1,7 +1,7 @@
 import {byId, element} from '../utils/dom.js';
 import {isLiterary} from '../utils/catalog.js';
 import {clusterPoints} from './clustering.js';
-import {validPlaceAtTime} from '../utils/chgis.js';
+import {validPlaceAtTime} from '../utils/local-places.js';
 
 const NATIONAL = [[17.5, 73], [54, 135]];
 const FOCUS = [[24, 98], [44, 124]];
@@ -202,7 +202,7 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
       const label = zoom >= 8 && anchor.events.length > 1 ? `${name} · ${anchor.events.length}` : name;
       const marker = L.marker(point, {
         icon:L.divIcon({
-          className:`marker${gazetteer ? ' gazetteer' : literary ? ' literary' : ''}${anchor.place.chgis ? ' chgis-marker' : ''}${picked ? ' selected' : ''}`,
+          className:`marker${gazetteer ? ' gazetteer' : literary ? ' literary' : ''}${anchor.place.localPlace ? ' localPlace-marker' : ''}${picked ? ' selected' : ''}`,
           html:element('span','marker-body'), iconSize:[26,26],
         }),
         title, alt:title, zIndexOffset:picked ? 1000 : 0,

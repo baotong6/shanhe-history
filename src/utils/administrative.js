@@ -1,4 +1,4 @@
-// independently transcribed administrative facts, not CHGIS records
+// Independently transcribed administrative facts.
 export function addAdministrative(catalog,data) {
   const places=catalog.gazetteer.places;
   const rows=new Map(data.places.map(row=>[row.id,row]));

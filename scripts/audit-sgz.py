@@ -16,7 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data'
 AUDIT = DATA / 'sgz/audit'
-DEFAULT_DB = Path.home() / 'shanhe-chgis-private/CHGIS_V6_private.sqlite'
+DEFAULT_DB = Path.home() / '.shanhe-place-index.sqlite'
 
 
 def load(name):

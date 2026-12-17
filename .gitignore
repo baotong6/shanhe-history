@@ -4,11 +4,13 @@ __pycache__/
 *.pyc
 node_modules/
 dataverse_files/
-chgis-research/
-chgis-private/
-CHGIS_V6_*private*
+*-research/
+*-private/
+*private*.csv
 v6_time_*.zip
 *.sqlite
 *.sqlite-journal
 *.sqlite-wal
 *.sqlite-shm
+
+/Archive.zip

@@ -210,7 +210,7 @@ export function validateData(data) {
     counts:{
       historicalEvents:events.length, stories:literature.stories.length, people:people.length, peopleWithBiography:people.filter(p => p.bio).length,
       peopleWithRecords:attachedPeople.size, places:places.length, placesWithAnchor:places.filter(p => p.anchor).length,
-      unlocatedPlaces:places.filter(p => !p.anchor).map(p => p.id), geographicalChecks:places.filter(p => p.evidence.length).length,
+      unlocatedPlaces:places.filter(p => !p.anchor).map(p => p.id), geographicalChecks:places.filter(p => p.evidence.length || p.countyTimeReviewed).length,
       primaryCitationWorks:countBy(events,event => documents.get(event.citations?.[0]?.sourceId)?.workId ?? 'missing'),
       historicalWorksUsed:countBy(events.flatMap(event => [...(event.citations ?? []),...(event.accounts ?? []).flatMap(a => a.citations)]),
         citation => documents.get(citation.sourceId)?.workId ?? 'missing'),

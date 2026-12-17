@@ -5,7 +5,7 @@ import {openComparison} from './comparison.js';
 import {referenceList} from './references.js';
 import {geographyRole} from '../utils/sgz.js';
 import {gazetteerReference, placeHref} from '../utils/gazetteer.js';
-import {intervalLabel} from '../utils/chgis.js';
+import {intervalLabel} from '../utils/local-places.js';
 
 const PRECISION = {regional:'区域定位', approximate:'近似点位', exact:'经考证点位', literary:'文学关联区域', unknown:'位置待考'};
 const TIME_KINDS = {event:'发生', duration:'持续', activity:'活动'};
@@ -86,8 +86,8 @@ function renderAdministrative(content,place,catalog,choosePlace){
   content.append(block);
 }
 function renderPrivatePlace(content,place,catalog,choosePlace){
-  const c=place.chgis;
-  heading(content,'CHGIS V6 · 私有研究地名',place.ancientName);
+  const c=place.localPlace;
+  heading(content,'本地导入地名',place.ancientName);
   content.append(element('p','',`${c.feature_type||'类型待核'} · ${intervalLabel(c.startYear,c.endYear)}`),
     element('p','profile-muted',`来源记录 ID：${c.sys_id} · ${c.layer==='county'?'县级数据层':'郡级数据层'}`),
     element('p','',place.geographyStatus));
@@ -100,22 +100,19 @@ function renderPrivatePlace(content,place,catalog,choosePlace){
     element('p','profile-muted','1 km 为初筛阈值。坐标一致亦不表示古址、郡界已经考证。历史辖属须另行核证。'));
   content.append(geo);
   const forms=new Set([place.ancientName,...place.aliases]);
-  const siblings=catalog.privateChgis.filter(p=>p.id!==place.id&&p.ancientName===place.ancientName);
+  const siblings=catalog.importedPlaces.filter(p=>p.id!==place.id&&p.ancientName===place.ancientName);
   const publicMatches=[...catalog.places,...catalog.gazetteer.indexedNames].filter(p=>[p.ancientName,...p.aliases].some(n=>forms.has(n)));
   if(siblings.length||publicMatches.length) {
     const related=section('同名与文献线索（待消歧）');
     related.append(element('p','profile-muted','同名或别名相符不等于同一历史地理实体；未自动合并史事。'));
     const list=element('ul','reference-list');
     for(const p of [...siblings,...publicMatches]){
-      const item=element('li');item.append(placeLink(p,p.chgis?`${p.ancientName} · ${intervalLabel(p.chgis.startYear,p.chgis.endYear)}`:
+      const item=element('li');item.append(placeLink(p,p.localPlace?`${p.ancientName} · ${intervalLabel(p.localPlace.startYear,p.localPlace.endYear)}`:
         `${p.ancientName} · 公开档案／原文线索`,choosePlace));list.append(item);
     }
     related.append(list);content.append(related);
   }
-  const source=section('来源与许可');
-  source.append(element('p','','CHGIS V6，Harvard University 与 Fudan University，2016。仅供私有研究；不得擅自再分发。'),
-    referenceList([{label:'CHGIS V6 项目说明',url:'https://chgis.fas.harvard.edu/data/chgis/v6/'}]));
-  content.append(source);
+
 }
 function renderGazetteer(content, place, catalog, choose, choosePlace) {
   renderAdministrative(content,place,catalog,choosePlace);
@@ -259,7 +256,7 @@ export function renderDetail(selection, catalog, shown, choose, choosePlace) {
   content.replaceChildren();
   if (!selection) return;
   const {kind, data} = selection;
-  if(kind==='ancient'&&data.chgis){renderPrivatePlace(content,data,catalog,choosePlace);return;}
+  if(kind==='ancient'&&data.localPlace){renderPrivatePlace(content,data,catalog,choosePlace);return;}
   if (kind === 'event') {
     const nearby = data.placeId ? shown.filter(item => item.placeId === data.placeId && item.id !== data.id) : [];
     renderEvent(content, data, nearby, choose, catalog);

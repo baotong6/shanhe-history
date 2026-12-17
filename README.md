@@ -6,22 +6,7 @@
 
 地图左侧可切换「历史事件／历史地名」，地名不再依赖已有事件。地名浏览支持名称与别名检索、来源、层级、定位状态及时间筛选。《郡国志》公开基准先收录完整兖州与魏郡（106 个区划单位，11 个沿用旧 ID）；部分冀州仅用于组织魏郡，并非全县录入。区划基准不等同于任意三国年份的辖区，也不等同于古址坐标。
 
-CHGIS V6 下载文件只用于个人学术研究，原包许可不允许再分发。不得将其原始 ZIP、SQLite、CSV、坐标或派生索引发布到 GitHub Pages。前端可以选择**本地** CSV，只读取到当前页面内存，不上传、不持久保存；刷新需重新导入。请在绑定本机回环地址的本地预览中使用。生成脚本不需要额外 Python 库。
-
-假设两个 WGS84 ZIP 与 README 已在本项目的 `dataverse_files/` 中：
-
-```sh
-mkdir -p "$HOME/shanhe-chgis-private"
-python3 scripts/build-chgis-index.py \
-  --county dataverse_files/v6_time_cnty_pts_utf_wgs84.zip \
-  --prefecture dataverse_files/v6_time_pref_pts_utf_wgs84.zip \
-  --readme dataverse_files/CHGIS_V6_README.txt \
-  --output "$HOME/shanhe-chgis-private/CHGIS_V6_private.sqlite" \
-  --csv "$HOME/shanhe-chgis-private/CHGIS_V6_184-280_private.csv" \
-  --mentions data/gazetteer/mentions.json
-```
-
-生成后打开本地网页，切换「历史地名」，点击「载入本地 CHGIS」，选择生成的 CSV。SQLite 保留完整源记录，CSV 保留与 184—280 年相交的记录；按日期区分同名、迁治或改隶记录。两套源坐标相差超过 1 km、缺失或未通过一致性判断的记录仍可检索，但不绘制候选点。候选点不是已独立考证的古址，不能自动合并为正史地点。使用时遵守原数据许可。
+「导入本地地名」可读取含有效年代的地名 CSV。刷新页面后需重新导入。[本地数据准备说明](docs/data_sources.md#本地地名研究环境)
 
 发布前检查 `git ls-files dataverse_files` 必须为空，同时检查 `git status --short`，只提交公开代码及具有明确来源的独立公开整理数据。若受限文件已被跟踪或发布，停止推送并处理历史记录；.gitignore 不会移除已被跟踪的文件。
 
@@ -75,7 +60,7 @@ node scripts/validate-sgz.js --write
 
 网站支持以独立窗口安装到 Android（Chrome）和 iPhone（Safari）的主屏幕。访问上述 HTTPS 发布地址，使用页面顶部的「安装」入口或浏览器安装菜单。安装后从桌面打开；不需要独立的数据服务器，也不需要为每次史料更新重新安装应用。
 
-应用联网优先请求公开网站资源；已打开的页面可检测更新并由用户选择刷新。离线时使用已经缓存的页面、数据及地形，未访问的文献卷次和在线地图瓦片可能不可用。本地 CHGIS 文件仍不上传、不缓存。详见 [安装、更新与维护](docs/pwa.md)。
+应用联网优先请求公开网站资源；已打开的页面可检测更新并由用户选择刷新。离线时使用已经缓存的页面、数据及地形，未访问的文献卷次和在线地图瓦片可能不可用。本地地名文件仍不上传、不缓存。详见 [安装、更新与维护](docs/pwa.md)。
 
 ## 代码组织
 
@@ -117,7 +102,7 @@ python3 scripts/audit-sgz.py --check
 node --test
 ```
 
-地名核查可直接读取本机的私有 CHGIS SQLite。下例检查《武帝纪》第二段，再单查某一有据年份。可用 `--db` 指定其他同结构文件。
+地名核查可直接读取本机的私有地名 SQLite。下例检查《武帝纪》第二段，再单查某一有据年份。可用 `--db` 指定其他同结构文件。
 
 ```sh
 python3 scripts/audit-sgz.py --places sgz-v01-p0002

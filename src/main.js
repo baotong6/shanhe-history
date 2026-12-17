@@ -7,7 +7,7 @@ import {historyStages} from './timeline/stages.js';
 import {byId, element, icon} from './utils/dom.js';
 import {isLiterary, loadCatalog, yearText} from './utils/catalog.js';
 import {eventHref} from './utils/links.js';
-import {importChgis, validPlaceAtTime, placeSubtitle, placeLayer} from './utils/chgis.js';
+import {importLocalPlaces, validPlaceAtTime, placeSubtitle, placeLayer} from './utils/local-places.js';
 import {matchesPlaceQuery} from './search/index.js';
 
 async function start() {
@@ -26,7 +26,7 @@ async function start() {
   const linked = catalog.eventIndex.get(params.get('event'));
   const linkedPerson = catalog.personIndex.get(params.get('person'));
   const linkedPlace = catalog.gazetteer.places.get(params.get('place'));
-  catalog.privateChgis=[];
+  catalog.importedPlaces=[];
   let browseMode=linkedPlace?'places':'events', matchedPlaces=[], placeLimit=100;
   const placeQuery=byId('place-query'), placeSource=byId('place-source'), placeLevel=byId('place-level'), placeStatus=byId('place-status');
   const mentionsIds=new Set(catalog.gazetteer.indexedNames.map(place=>place.id));
@@ -74,7 +74,7 @@ async function start() {
       map.setHistoricalPlaces(catalog.gazetteer.reviewed);
       map.setEvents(shown, activePlace);
     }
-    byId('chgis-legend').hidden=browseMode!=='places'||!matchedPlaces.some(place=>place.chgis&&place.anchor);
+    byId('localPlace-legend').hidden=browseMode!=='places'||!matchedPlaces.some(place=>place.localPlace&&place.anchor);
   }
 
   function markSelected() {
@@ -132,13 +132,13 @@ async function start() {
     }
   }
   function filterPlaces(){
-    return [...catalog.places,...catalog.gazetteer.indexedNames,...catalog.privateChgis].filter(place=>{
-      const source=place.chgis?'chgis':mentionsIds.has(place.id)?'mentions':'public';
+    return [...catalog.places,...catalog.gazetteer.indexedNames,...catalog.importedPlaces].filter(place=>{
+      const source=place.localPlace?'localPlace':mentionsIds.has(place.id)?'mentions':'public';
       return validPlaceAtTime(place,time)&&matchesPlaceQuery(place,placeQuery.value)&&
         (!placeSource.value||placeSource.value===source)&&(!placeLevel.value||placeLevel.value===placeLayer(place))&&
         (!placeStatus.value||(placeStatus.value==='mapped')===Boolean(place.anchor));
     }).sort((a,b)=>a.ancientName.localeCompare(b.ancientName,'zh-CN')||
-      (a.chgis?.startYear??0)-(b.chgis?.startYear??0));
+      (a.localPlace?.startYear??0)-(b.localPlace?.startYear??0));
   }
   function setBrowseMode(mode){
     browseMode=mode;
@@ -237,35 +237,35 @@ async function start() {
   byId('mode-places').onclick=()=>setBrowseMode('places');
   placeQuery.oninput=()=>{placeLimit=100;applyFilters();};
   for(const field of [placeSource,placeLevel,placeStatus])field.onchange=()=>{placeLimit=100;applyFilters();};
-  const chgisFile=byId('chgis-file'), chgisButton=byId('import-chgis'), chgisStatus=byId('chgis-status');
-  chgisButton.onclick=()=>chgisFile.click();
-  chgisFile.onchange=async()=>{
-    const file=chgisFile.files?.[0];
+  const localPlaceFile=byId('localPlace-file'), localPlaceButton=byId('import-localPlace'), localPlaceStatus=byId('localPlace-status');
+  localPlaceButton.onclick=()=>localPlaceFile.click();
+  localPlaceFile.onchange=async()=>{
+    const file=localPlaceFile.files?.[0];
     if(!file)return;
-    chgisButton.disabled=true;
-    chgisStatus.textContent='正在读取本地文件…';
+    localPlaceButton.disabled=true;
+    localPlaceStatus.textContent='正在读取本地文件…';
     try {
       if(file.size>15*1024*1024)throw Error('文件过大，请选择转换脚本生成的三国时期 CSV。');
-      const data=importChgis(await file.text(),catalog.periods[0].startYear,catalog.periods.at(-1).endYear);
-      catalog.privateChgis=data;
+      const data=importLocalPlaces(await file.text(),catalog.periods[0].startYear,catalog.periods.at(-1).endYear);
+      catalog.importedPlaces=data;
       selection=null;
       placeQuery.value=placeLevel.value=placeStatus.value='';
-      placeSource.value='chgis';
-      byId('clear-chgis').hidden=false;
+      placeSource.value='localPlace';
+      byId('clear-localPlace').hidden=false;
       map.useRelief();
       timeline.reset();setBrowseMode('places');
-      chgisStatus.textContent=`已载入 ${data.length} 条私有记录；${data.filter(p=>p.anchor).length} 条可作为地图候选点。未上传文件。`;
+      localPlaceStatus.textContent=`已载入 ${data.length} 条私有记录；${data.filter(p=>p.anchor).length} 条可作为地图候选点。未上传文件。`;
     } catch (error) {
-      chgisStatus.textContent=`读取失败：${error.message}${catalog.privateChgis.length?'（保留上次载入的数据）':''}`;
-    } finally {chgisButton.disabled=false;chgisFile.value='';}
+      localPlaceStatus.textContent=`读取失败：${error.message}${catalog.importedPlaces.length?'（保留上次载入的数据）':''}`;
+    } finally {localPlaceButton.disabled=false;localPlaceFile.value='';}
   };
-  byId('clear-chgis').onclick=()=>{
-    catalog.privateChgis=[];
-    if(selection?.data?.chgis)selection=null;
+  byId('clear-localPlace').onclick=()=>{
+    catalog.importedPlaces=[];
+    if(selection?.data?.localPlace)selection=null;
     if(selection?.kind==='cluster')selection=null;
-    byId('clear-chgis').hidden=true;
-    chgisStatus.textContent='已卸载私有数据。选择 CSV 可以重新载入。';
-    if(placeSource.value==='chgis')placeSource.value='';
+    byId('clear-localPlace').hidden=true;
+    localPlaceStatus.textContent='已卸载私有数据。选择 CSV 可以重新载入。';
+    if(placeSource.value==='localPlace')placeSource.value='';
     applyFilters();
   };
 
