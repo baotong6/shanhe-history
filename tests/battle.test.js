@@ -12,3 +12,15 @@ test('shared Huai region keeps a fixed frame across places and sorts stages',()=
  const a={id:'a',chapter:27,placeId:'shaosong-xiacai',schematic:{nodes:[]}},b={id:'b',chapter:36,placeId:'shaosong-bagong',schematic:{nodes:[]}};
  assert.deepEqual(battleSeries([b,a],b),[a,b]);assert.deepEqual(sharedGeometry(a).bounds,sharedGeometry(b).bounds);assert.equal(battleForPlace([a],b.placeId),a);
 });
+
+import {battleGroups} from '../src/map/battle.js';
+import {readFileSync} from 'node:fs';
+test('only Huai scenes remain, all six phases ordered and events preserved',()=>{
+ const p=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
+ const scenes=p.events.filter(e=>e.schematic);
+ assert.equal(p.events.length,114);assert.equal(scenes.length,15);
+ assert.ok(scenes.every(e=>['shaosong-xiacai','shaosong-bagong'].includes(e.placeId)));
+ const groups=battleGroups(battleSeries(scenes,scenes[0]));
+ assert.equal(groups.length,6);assert.equal(groups.flatMap(g=>g.items).length,15);
+ assert.equal(battleGroups([]).length,0);
+});

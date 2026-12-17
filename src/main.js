@@ -21,6 +21,9 @@ async function start() {
   const polity = byId('polity');
   const personFilter = byId('person-filter');
   const region = byId('region');
+  const battleOnly=byId("battle-only");
+  byId("battle-filter-label").hidden=!catalog.events.some(e=>e.schematic);
+  battleOnly.onchange=applyFilters;
   const facets = [category, polity, personFilter, region];
   const types = byId('source-filters');
   const params = new URLSearchParams(location.search);
@@ -73,7 +76,9 @@ async function start() {
     const before = detail.scrollTop;
     renderDetail(selection, catalog, shown, event => chooseEvent(event, true), choosePlace, event => {
       if(!shown.some(e=>e.id===event.id)) return;
-      select(null); setExplore(false); map.showBattle(event, shown);
+      const saved=selection, wasOpen=!explore.hidden, scroll=detail.scrollTop;
+      select(null); setExplore(false);
+      map.showBattle(event, shown, ()=>{setExplore(wasOpen);selection=saved;refreshDetail();markSelected();refreshMap();detail.scrollTop=scroll;});
     });
     detail.scrollTop = before;
   }
@@ -171,6 +176,7 @@ async function start() {
 
   function applyFilters() {
     shown = catalog.events.filter(event => matchesTime(event, time) &&
+      (!battleOnly.checked || event.schematic) &&
       (!chapterLimit.value || event.chapter <= Number(chapterLimit.value)) &&
       (!sourceType || event.kind === sourceType) && (!category.value || event.category === category.value) &&
       (!polity.value || event.polityIds.includes(polity.value)) &&
@@ -235,6 +241,7 @@ async function start() {
   fillOptions(personFilter, [...catalog.people].sort((a,b) => a.name.localeCompare(b.name,'zh-CN')).map(value => [value.id,value.name]));
   byId('clear-facets').onclick = () => {
     for (const facet of facets) facet.value = '';
+    battleOnly.checked=false;
     sourceType = '';
     applyFilters();
   };
@@ -249,6 +256,7 @@ async function start() {
     applyFilters();
   }, () => {
     for (const facet of facets) facet.value = '';
+    battleOnly.checked=false;
     sourceType = 'literary';
     selection = null;
     setBrowseMode('events');
@@ -294,6 +302,7 @@ async function start() {
     if (shown.some(predicate) || !catalog.events.some(predicate)) return;
     sourceType = '';
     for (const facet of facets) facet.value = '';
+    battleOnly.checked=false;
     timeline.reset();
   }
 

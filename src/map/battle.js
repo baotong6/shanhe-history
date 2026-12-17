@@ -24,3 +24,16 @@ export function sharedGeometry(event) {
   if(battleKey(event)!=='huai') return schematicGeometry(event);
   return schematicGeometry({...event,place:{anchor:{lat:32.71,lon:116.71}},schematic:{...event.schematic,widthKm:36,origin:[130,65],river:[[0,125],[85,120],[155,130],[230,125],[340,140]]}});
 }
+
+export const huaiPhases = [
+  [27,30,'宋军溃退与下蔡兵乱'],[31,35,'整军与淮河对峙'],[36,38,'除夕雪渡'],
+  [39,47,'金军劝降与渡河准备'],[48,50,'淮河浮桥水战'],[54,56,'水寨夜战']
+];
+export function battlePhase(event) {
+  return battleKey(event)==='huai' ? huaiPhases.find(p=>event.chapter>=p[0]&&event.chapter<=p[1])?.[2] ?? '其他事件' : '局部事件';
+}
+export function battleGroups(events) {
+  const groups=new Map();
+  events.forEach((event,index)=>{const name=battlePhase(event);if(!groups.has(name))groups.set(name,[]);groups.get(name).push({event,index});});
+  return [...groups].map(([name,items])=>({name,items}));
+}

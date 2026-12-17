@@ -1,4 +1,4 @@
-import {sharedGeometry, battleSeries, battleName, battleForPlace} from './battle.js';
+import {sharedGeometry, battleSeries, battleName, battleForPlace, battleGroups, battlePhase} from './battle.js';
 import {byId, element} from '../utils/dom.js';
 import {isLiterary} from '../utils/catalog.js';
 import {clusterPoints} from './clustering.js';
@@ -46,10 +46,10 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
   map.getPane('battle-overlay').style.pointerEvents = 'none';
   const battle = L.layerGroup().addTo(map);
   const battlePanel = byId('battle-panel');
-  let battleEvent = null, series = [], previousView = null;
+  let battleEvent = null, series = [], previousView = null, onReturn = null;
   const closeButton=byId("battle-close");
-  function restoreBattle(){clearBattle();}
-  function clearBattle() { battle.clearLayers(); battleEvent = null; battlePanel.hidden = true; if(previousView){const v=previousView;previousView=null;map.setView(v.center,v.zoom,{animate:false});} }
+  function restoreBattle(){const callback=onReturn;clearBattle();callback?.();}
+  function clearBattle() { onReturn=null; battle.clearLayers(); battleEvent = null; battlePanel.hidden = true; if(previousView){const v=previousView;previousView=null;map.setView(v.center,v.zoom,{animate:false});} }
   function drawBattle() {
     battle.clearLayers();
     if (!battleEvent) return;
@@ -67,11 +67,11 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
   }
   byId('battle-opacity').oninput=drawBattle;
   closeButton.onclick=restoreBattle;
-  function step(i){if(!series[i])return; battleEvent=series[i]; byId('battle-title').textContent=battleName(battleEvent); byId('battle-note').textContent=battleEvent.schematic.note; byId('battle-stage').textContent=`第${battleEvent.chapter??'—'}章 · ${battleEvent.title}`; byId('battle-progress').textContent=`${i+1} / ${series.length}`; byId('battle-select').value=String(i); byId('battle-prev').disabled=i===0; byId('battle-next').disabled=i===series.length-1; drawBattle();}
+  function step(i){if(!series[i])return; battleEvent=series[i]; byId('battle-title').textContent=battleName(battleEvent); byId('battle-note').textContent=battleEvent.schematic.note; byId('battle-stage').textContent=`第${battleEvent.chapter??'—'}章 · ${battleEvent.title}`; byId('battle-progress').textContent=`${i+1} / ${series.length}`; byId('battle-select').value=String(i); byId('battle-prev').disabled=i===0; byId('battle-next').disabled=i===series.length-1; byId('battle-summary').textContent=battleEvent.summary??''; for(const button of byId('battle-list').querySelectorAll('button'))button.setAttribute('aria-current',String(Number(button.dataset.index)===i)); drawBattle();}
   byId('battle-prev').onclick=()=>step(series.indexOf(battleEvent)-1);
   byId('battle-next').onclick=()=>step(series.indexOf(battleEvent)+1);
   byId('battle-select').onchange=()=>step(Number(byId('battle-select').value));
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&battleEvent)clearBattle();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&battleEvent)restoreBattle();});
   byId('battle-refocus').onclick=()=>{if(battleEvent) map.fitBounds(sharedGeometry(battleEvent).bounds,{padding:[45,45],maxZoom:15});};
   const trajectories = L.layerGroup().addTo(map);
   const boundaryLayer = L.geoJSON(null, {interactive:false, style:{color:'#aacc9d', weight:1.5, fillOpacity:.07}}).addTo(map);
@@ -329,11 +329,16 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
   fit(FOCUS);
   return {
     clearBattle,
-    showBattle(event, events) {
+    showBattle(event, events, callback) {
       const g=sharedGeometry(event); if(!g) return;
       if(!previousView)previousView={center:map.getCenter(),zoom:map.getZoom()};
+      onReturn=callback;
       series=battleSeries(events,event); if(!series.length)series=[event];
-      byId('battle-select').replaceChildren(...series.map((e,i)=>new Option(`第${e.chapter??'—'}章 · ${e.title}`,String(i))));
+      const groups=battleGroups(series);
+      const list=byId('battle-list');list.replaceChildren();
+      byId('battle-select').replaceChildren(...groups.map(group=>{const opt=document.createElement('optgroup');opt.label=group.name;for(const {event,index} of group.items)opt.append(new Option(`第${event.chapter}章 · ${event.title}`,String(index)));return opt;}));
+      for(const group of groups){list.append(element('h4','',group.name));for(const {event,index} of group.items){const button=element('button','battle-scene',`第${event.chapter}章 · ${event.title}`);button.type='button';button.dataset.index=index;button.onclick=()=>step(index);list.append(button);}}
+      byId('battle-scenes').open=map.getSize().x>=760;
       battlePanel.hidden=false; step(Math.max(0,series.findIndex(e=>e.id===event.id)));
       map.fitBounds(g.bounds,{padding:[45,45],maxZoom:15});
     },
@@ -350,7 +355,7 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
       updateView();
     },
     setEvents(events, activePlaceId) {
-      if(battleEvent && !events.some(e=>e.id===battleEvent.id)) clearBattle();
+      if(battleEvent && (events.length!==visible.length || events.some((e,i)=>e.id!==visible[i]?.id))) clearBattle();
       visible = events;
       selected = activePlaceId;
       updateView();
