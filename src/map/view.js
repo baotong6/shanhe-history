@@ -45,17 +45,18 @@ export function mountMap({modern, historicalPlaces = [], scenePlaces = [], onPla
   const markers = L.layerGroup().addTo(map);
   map.createPane('battle-overlay').style.zIndex = 550;
   map.getPane('battle-overlay').style.pointerEvents = 'none';
+  map.createPane('battle-points').style.zIndex = 560;
   const battle = L.layerGroup().addTo(map);
   const battlePanel = byId('battle-panel');
   let battleEvent = null, series = [], previousView = null, onReturn = null;
   const closeButton=byId("battle-close");
   function restoreBattle(){const callback=onReturn;clearBattle();callback?.();}
-  function clearBattle() { onReturn=null; battle.clearLayers(); battleEvent = null; series = []; if(battlePanel) battlePanel.hidden = true; if(previousView){const v=previousView;previousView=null;map.setView(v.center,v.zoom,{animate:false});} }
+  function clearBattle() { onReturn=null; battle.clearLayers(); battleEvent = null; series = []; if(battlePanel) battlePanel.hidden = true; if(previousView){const v=previousView;previousView=null;map.setView(v.center,v.zoom,{animate:false});drawMarkers();drawLabels();} }
   function battleColor(side){return ({song:'#285e89',jin:'#a23f30',neutral:'#a36b28'})[side]??'#a36b28';}
   function battleSymbol(kind){
     const ns='http://www.w3.org/2000/svg', svg=document.createElementNS(ns,'svg');
     svg.setAttribute('viewBox','0 0 32 32');svg.setAttribute('aria-hidden','true');
-    const shapes={ship:'M3 21 Q16 34 29 21Z M16 20V3L27 18H16Z',fire:'M16 29C2 27 3 16 12 7Q11 17 17 14L21 3Q35 24 16 29Z',person:'M16 3a5 5 0 1 0 0 10a5 5 0 1 0 0 -10 M6 29V23Q16 10 26 23V29Z',troops:'M4 8H28V25H4Z M4 8L28 25M28 8L4 25',camp:'M2 27L16 4L30 27Z M16 4V27',bridge:'M3 8H29V24H3Z M9 8V24M16 8V24M23 8V24'};
+    const shapes={artillery:'M3 28H29 M7 27L16 10L25 27 M16 10L28 4 M16 10L5 17 M4 17H10V23H4Z M27 4L29 10', siege:'M3 27H29 M5 23V13L16 5L27 13V23Z M8 27a3 3 0 1 0 6 0a3 3 0 1 0 -6 0 M20 27a3 3 0 1 0 6 0a3 3 0 1 0 -6 0', wall:'M2 25V10H7V15H12V10H17V15H22V10H30V25Z', cavalry:'M3 25L9 13L16 16L22 5L28 9L25 17L29 25H23L19 20L13 25Z', platform:'M3 12H29V16H3Z M7 16V28H10V16 M22 16V28H25V16 M16 12V2L27 6L16 8', ship:'M3 21 Q16 34 29 21Z M16 20V3L27 18H16Z',fire:'M16 29C2 27 3 16 12 7Q11 17 17 14L21 3Q35 24 16 29Z',person:'M16 3a5 5 0 1 0 0 10a5 5 0 1 0 0 -10 M6 29V23Q16 10 26 23V29Z',troops:'M4 8H28V25H4Z M4 8L28 25M28 8L4 25',camp:'M2 3H30V29H2Z M4 15L10 6L16 15Z M16 15L22 6L28 15Z M4 26L10 17L16 26Z M16 26L22 17L28 26Z',bridge:'M3 8H29V24H3Z M9 8V24M16 8V24M23 8V24'};
     const path=document.createElementNS(ns,'path');path.setAttribute('d',shapes[kind]??shapes.person);path.setAttribute('fill','currentColor');path.setAttribute('stroke','#fff5dc');path.setAttribute('stroke-width','1.4');path.setAttribute('stroke-linejoin','round');svg.append(path);return svg;
   }
   function drawBattle() {
@@ -73,13 +74,13 @@ export function mountMap({modern, historicalPlaces = [], scenePlaces = [], onPla
     for(const unit of g.units) {
       const marker=element('div','battle-unit');
       marker.style.color=battleColor(unit.side); marker.style.opacity=opacity;
-      marker.append(battleSymbol(unit.kind));
+      const kind = /砲阵|配重砲/.test(unit.label) ? 'artillery' : /洞车/.test(unit.label) ? 'siege' : /甬道|双壕|备用城门/.test(unit.label) ? 'wall' : /将台/.test(unit.label) && unit.kind !== 'fire' ? 'platform' : /铁浮屠|骑士|赤心队/.test(unit.label) ? 'cavalry' : unit.kind;
+      marker.append(battleSymbol(kind));
       if(byId('battle-names').checked) marker.append(element('span','battle-unit-name',unit.label));
       L.marker(unit.point,{...opts,keyboard:false,zIndexOffset:100,icon:L.divIcon({className:'battle-unit-icon',html:marker,iconSize:[30,30],iconAnchor:[15,15]})}).addTo(battle);
     }
     for(const node of g.nodes) {
-      L.circleMarker(node.point,{...opts,radius:5,color:'#fff',fillColor:'#a35a26',fillOpacity:opacity}).addTo(battle);
-      L.marker(node.point,{...opts,keyboard:false,icon:L.divIcon({className:'battle-label',html:element('span','',node.label),iconSize:[0,0],iconAnchor:[-9,8]})}).addTo(battle);
+      L.marker(node.point,{pane:'battle-points',icon:L.divIcon({className:'battle-point-icon',html:element('span','battle-point-dot'),iconSize:[16,16],iconAnchor:[8,8]}),alt:node.label}).bindPopup(element('span','',node.label)).addTo(battle);
     }
   }
   // Shared by initial entry, the chapter list, and previous/next navigation.
@@ -193,7 +194,7 @@ export function mountMap({modern, historicalPlaces = [], scenePlaces = [], onPla
 
   function drawLabels() {
     labels.clearLayers();
-    if (map.hasLayer(streets) && tileLoads && !tileErrors) return;
+    if (battleEvent || (map.hasLayer(streets) && tileLoads && !tileErrors)) return;
     const zoom = map.getZoom();
     const bounds = map.getBounds();
     const candidates = [
@@ -243,6 +244,16 @@ export function mountMap({modern, historicalPlaces = [], scenePlaces = [], onPla
         const {x, y} = map.latLngToLayerPoint([group.place.anchor.lat, group.place.anchor.lon]);
         return {...group, x, y};
       });
+    if (battleEvent) {
+      for (const item of points) {
+        const point=[item.place.anchor.lat,item.place.anchor.lon];
+        const content=element('div','battle-place-popup');
+        content.append(element('strong','',item.place.ancientName));
+        for (const event of item.events) content.append(element('div','',event.title));
+        L.marker(point,{pane:'battle-points',icon:L.divIcon({className:'battle-point-icon',html:element('span','battle-point-dot'),iconSize:[16,16],iconAnchor:[8,8]}),alt:item.place.ancientName}).bindPopup(content,{maxHeight:180}).addTo(markers);
+      }
+      activeGroup=byPlace;return;
+    }
     const groups = clusterPoints(points, map.getZoom() < 7 ? 47 : 32);
     const usedLabels = [];
     const overlaps = (a,b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
@@ -388,6 +399,7 @@ export function mountMap({modern, historicalPlaces = [], scenePlaces = [], onPla
       map.invalidateSize({pan:false,animate:false});
       byId('battle-scenes').open=map.getSize().x>=760;
       showBattleStage(Math.max(0,series.findIndex(e=>e.id===event.id)));
+      drawMarkers();drawLabels();
       map.fitBounds(sharedGeometry(battleEvent).bounds,{padding:[45,45],maxZoom:15,animate:false});
     },
     setHistoricalPlaces(places,independent=false) {

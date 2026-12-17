@@ -6,4 +6,10 @@
 <g fill="none"><rect x="99" y="57" width="92" height="76" rx="4" stroke="#7fa8b9" stroke-width="3"/><rect x="104" y="62" width="82" height="66" stroke="#a58e65" stroke-width="2"/><rect x="109" y="67" width="72" height="56" stroke="#7fa8b9" stroke-width="3"/></g>
 <rect x="115" y="72" width="60" height="48" fill="#c9b18a" stroke="#796749" stroke-width="3"/><rect x="120" y="77" width="50" height="38" fill="#e0cfac"/><path d="M140 72h10M140 120h10M175 90v10M115 90v10" stroke="#f2e5c8" stroke-width="4"/>
 <g fill="#a9b894" stroke="#859872"><path d="M205 50l12-18 10 8 12-17 17 27Z"/><path d="M12 65l15-22 12 9 15-17 18 30Z"/></g>
-<g font-family="sans-serif" font-size="7" fill="#67543b" paint-order="stroke" stroke="#f2ead5" stroke-width="1.5"><text x="145" y="108" text-anchor="middle">南阳城</text><text x="100" y="52">双壕与羊马墙</text><text x="145" y="12" text-anchor="middle">北营方向</text><text x="210" y="81">东寨区域</text><text x="220" y="22">豫山方向</text><text x="108" y="177">南渡浮桥</text><text x="280" y="119" fill="#386e83">白河</text><text x="310" y="15">北 ↑</text></g></svg>
+<g fill="none" stroke="#806a49" stroke-width=".8">
+<!-- Low outer defensive wall, crenellations and gate towers. -->
+<path d="M104 62h82v66h-82Z" stroke-width="2" stroke-dasharray="3 1"/>
+<path d="M115 72h60v48h-60Z" stroke-width="2" stroke-dasharray="2 1"/>
+<g fill="#a88b63"><rect x="112" y="69" width="6" height="6"/><rect x="172" y="69" width="6" height="6"/><rect x="112" y="117" width="6" height="6"/><rect x="172" y="117" width="6" height="6"/></g>
+<path d="M139 67v-5h12v5M139 123v5h12v-5M109 90h-5v10h5M181 90h5v10h-5"/>
+</g><g font-family="sans-serif" font-size="7" fill="#67543b" paint-order="stroke" stroke="#f2ead5" stroke-width="1.5"><text x="145" y="108" text-anchor="middle">南阳城</text><text x="280" y="119" fill="#386e83">白河</text><text x="310" y="15">北 ↑</text></g></svg>

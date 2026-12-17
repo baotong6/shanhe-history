@@ -534,3 +534,8 @@ body {
 .marker.scene-marker .marker-body { border: 0; }
 .marker.scene-marker .marker-body::after { width: 8px; height: 8px; border-radius: 1px; transform: rotate(45deg); }
 .marker.scene-marker.selected .marker-body::after { width: 12px; height: 12px; }
+/* Quiet, click-only geographical points in tactical view. */
+.battle-point-icon {background:transparent;border:0;display:grid;place-items:center;}
+.battle-point-dot {width:6px;height:6px;border:1px solid #fff9e8;border-radius:50%;background:#806b4e;opacity:.72;}
+.battle-point-icon:hover .battle-point-dot,.battle-point-icon:focus .battle-point-dot {opacity:1;outline:2px solid #a68b64;}
+.battle-place-popup {font-size:12px;line-height:1.6;}
