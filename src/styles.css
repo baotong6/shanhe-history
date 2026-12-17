@@ -502,3 +502,9 @@ body {
 /* Reopen the existing sidebar without resetting its filters. */
 #reopen-explore { position: absolute; top: 52px; left: 16px; z-index: 1005; padding: 9px 13px; font-size: 14px; font-weight: 600; background: var(--panel); color: var(--green); border: 1px solid var(--border); }
 .map-stage:has(#battle-panel:not([hidden])) #reopen-explore { display: none; }
+
+#chapter-list.volume-index { display: block; }
+.chapter-volume { margin: 8px 0; border: 1px solid var(--border); border-radius: 6px; padding: 8px; }
+.chapter-volume summary { font-size: 15px; font-weight: 700; }
+.volume-chapters { display: grid; grid-template-columns: repeat(auto-fit,minmax(140px,1fr)); gap: 8px; list-style: none; padding: 8px 0 0; }
+.chapter-volume-pending { color: var(--muted); padding: 8px; }

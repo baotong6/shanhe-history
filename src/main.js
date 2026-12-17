@@ -47,7 +47,23 @@ async function start() {
     byId('explore-title').textContent = '绍宋纪事';
     chapterLimit.hidden = false;
     chapterLimit.append(new Option('全部已录章回',''));
-    for (const chapter of catalog.chapters) chapterLimit.append(new Option(chapter.reference.label,String(chapter.number)));
+    const groups = new Map();
+    for (const chapter of catalog.chapters) {
+      const volume = chapter.volume ?? 1;
+      if (!groups.has(volume)) {
+        const group = element('optgroup');
+        group.label = `第${volume}卷`;
+        groups.set(volume, group);
+        chapterLimit.append(group);
+      }
+      groups.get(volume).append(new Option(chapter.title ?? chapter.reference.label, String(chapter.number)));
+    }
+    byId('open-chapters').hidden = false;
+    byId('open-chapters').onclick = () => {
+      byId('chapter-index-title').parentElement.open = true;
+      about.showModal();
+      byId('chapter-index-title').scrollIntoView({block:'start'});
+    };
     chapterLimit.onchange = () => { catalog.chapterLimit = Number(chapterLimit.value); selection = null; applyFilters(); };
   }
   const corpusNav = byId('stage-source-nav');
@@ -362,7 +378,27 @@ async function start() {
   const chapterWork = catalog.chapters[0]?.reference;
   const chapterWorkTitle = chapterWork?.workTitle;
   byId('chapter-index-title').textContent = chapterWorkTitle ? `《${chapterWorkTitle}》章回索引` : '章回索引';
+  const chapterLists = new Map();
+  const chapterList = byId('chapter-list');
+  if (catalog.world === 'shaosong') chapterList.classList.add('volume-index');
   for (const chapter of catalog.chapters) {
+    let target = chapterList;
+    if (catalog.world === 'shaosong') {
+      const volume = chapter.volume ?? 1;
+      if (!chapterLists.has(volume)) {
+        const wrapper = element('li','chapter-volume');
+        const disclosure = element('details');
+        disclosure.open = chapterLists.size === 0;
+        const count = catalog.chapters.filter(c => (c.volume ?? 1) === volume).length;
+        disclosure.append(element('summary','',`第${volume}卷 · ${count}章`));
+        const list = element('ol','volume-chapters');
+        disclosure.append(list);
+        wrapper.append(disclosure);
+        chapterList.append(wrapper);
+        chapterLists.set(volume,list);
+      }
+      target = chapterLists.get(volume);
+    }
     const row = element('li');
     const link = element('a','',chapterWorkTitle ? chapter.reference.label.replace(`《${chapterWorkTitle}》`, '') : chapter.reference.label);
     if (chapter.reference.url) link.href = chapter.reference.url;
@@ -375,7 +411,10 @@ async function start() {
       detailLink.href = eventHref(story.id);
       row.append(detailLink);
     }
-    byId('chapter-list').append(row);
+    target.append(row);
+  }
+  if (catalog.world === 'shaosong' && !chapterLists.has(2)) {
+    chapterList.append(element('li','chapter-volume-pending','第2卷 · 待收录'));
   }
   map.resetOverview();
   timeline.showOverview(home);
