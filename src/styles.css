@@ -655,3 +655,12 @@ body {
 #battle-resize:focus-visible {outline:2px solid currentColor;}
 #battle-panel .battle-nav .filter {font-size:12px;padding-inline:2px;}
 @media(max-width:760px){#battle-panel {width:min(235px,calc(100% - 16px));}#battle-resize {width:36px;height:28px;}#battle-panel {padding-bottom:30px;}}
+
+#month-controls { margin-top:12px; }
+#month-controls[hidden] { display:none; }
+.month-heading { display:flex; align-items:center; gap:10px; font-size:12px; }
+.month-heading span { color:var(--muted); }
+#month-slider { width:100%; accent-color:#a4c49b; }
+#month-ticks { display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); }
+#month-ticks button { padding:3px 0; border:0; background:transparent; color:var(--muted); font-size:11px; cursor:pointer; }
+@media(max-width:760px) { #month-ticks button { font-size:9px; } }

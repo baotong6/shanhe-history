@@ -1,11 +1,17 @@
 import {byId, element, icon} from '../utils/dom.js';
 import {isLiterary, yearText} from '../utils/catalog.js';
 import {historyStages, novelStages, stageRange} from './stages.js';
-import {nearestHandle, nextPlaybackYear} from './model.js';
+import {nearestHandle, nextPlaybackYear, monthIndex, fromMonthIndex, monthLabel, eventMonthBounds} from './model.js';
 
 export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOverview = () => {}) {
   const first = Math.min(...catalog.periods.map(period => period.startYear));
   const last = Math.max(...catalog.periods.map(period => period.endYear));
+  const monthly = catalog.world === 'shaosong';
+  const min = monthly ? monthIndex(first,1) : first;
+  const max = monthly ? monthIndex(last,12) : last;
+  const encode = (year,month=1) => monthly ? monthIndex(year,month) : year;
+  const decode = value => monthly ? fromMonthIndex(value) : {year:value};
+  const label = value => { const d=decode(value); return monthly ? `${d.year}年${monthLabel(d.month)}` : yearText(value); };
   const mode = byId('time-mode');
   const start = byId('year-start');
   const end = byId('year-end');
@@ -14,8 +20,12 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOvervi
   const scrubber = byId('scrubber');
   const track = byId('time-track');
   const yearNumber = value => Number(value) || 1;
-  const position = year => (year - first) / Math.max(1,last - first) * 100;
+  const position = year => (year - min) / Math.max(1,max - min) * 100;
   const ticks = [first, 184, 200, 220, 240, 260, last].filter(year => year >= first && year <= last);
+  if(monthly) {
+    mode.options[1].textContent='具体月份';
+    mode.options[2].textContent='截至月份';
+  }
   let periodId = '';
   let timer;
   const toggle = byId('history-toggle');
@@ -91,8 +101,8 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOvervi
   });
 
   for (const range of [start, end]) {
-    range.min = first;
-    range.max = last;
+    range.min = min;
+    range.max = max;
   }
   periods.style.gridTemplateColumns = catalog.periods.map(p => `minmax(0, ${p.endYear - p.startYear + 1}fr)`).join(' ');
   for (const period of catalog.periods) {
@@ -105,40 +115,46 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOvervi
       stop();
       periodId = period.id;
       mode.value = 'range';
-      start.value = period.startYear;
-      end.value = period.endYear;
+      start.value = encode(period.startYear);
+      end.value = encode(period.endYear,12);
       update();
     };
     periods.append(button);
   }
   for (const year of new Set(ticks)) {
     const tick = element('span', year === 200 || year === 260 ? 'minor' : '', yearText(year));
-    tick.style.left = `${position(year)}%`;
+    tick.style.left = `${position(encode(year))}%`;
     byId('year-ticks').append(tick);
   }
   for (const event of catalog.events) {
-    const length = position(event.time.endYear) - position(event.time.startYear);
+    const [a,b] = monthly ? eventMonthBounds(event.time) : [1,12];
+    const eventStart=encode(event.time.startYear,a), eventEnd=encode(event.time.endYear,b);
+    const length = position(eventEnd) - position(eventStart);
     const dot = element('i', `time-event${isLiterary(event) ? ' literary' : ''}${length > 0 ? ` time-span ${event.time.kind}` : ''}`);
     if (event.time.inferredWindow) dot.classList.add('estimated-window');
-    dot.style.left = `${position(event.time.startYear)}%`;
+    dot.style.left = `${position(eventStart)}%`;
     if (length > 0) dot.style.width = `${length}%`;
     byId('time-events').append(dot);
   }
 
   function update() {
     const upper = yearNumber(end.value);
-    const lower = mode.value === 'year' ? upper : mode.value === 'through' ? first : yearNumber(start.value);
+    const lower = mode.value === 'year' ? upper : mode.value === 'through' ? min : yearNumber(start.value);
     const low = position(lower);
     const high = position(upper);
     start.hidden = mode.value !== 'range';
-    end.setAttribute('aria-label', mode.value === 'range' ? '结束年份' : '所选年份');
-    start.setAttribute('aria-valuetext', yearText(lower));
-    end.setAttribute('aria-valuetext', yearText(upper));
+    end.setAttribute('aria-label', mode.value === 'range' ? (monthly?'结束月份':'结束年份') : (monthly?'所选月份':'所选年份'));
+    start.setAttribute('aria-valuetext', label(lower));
+    end.setAttribute('aria-valuetext', label(upper));
     track.style.background = `linear-gradient(90deg, #576a5c ${low}%, #a4c49b ${low}% ${high}%, #576a5c ${high}%)`;
-    if (!overviewOpen) byId('year-display').textContent = lower === upper ? `公元 ${yearText(upper)} 年` :
-      mode.value === 'through' ? `截至 ${yearText(upper)} 年` : `公元 ${yearText(lower)} — ${yearText(upper)} 年`;
+    if (!overviewOpen && monthly) byId('year-display').textContent = mode.value === 'through' ? `截至 ${label(upper)}` : lower === upper ? label(upper) : `${label(lower)} — ${label(upper)}`;
+    else if (!overviewOpen) byId('year-display').textContent = lower === upper ? `公元 ${label(upper)} 年` :
+      mode.value === 'through' ? `截至 ${label(upper)} 年` : `公元 ${label(lower)} — ${label(upper)} 年`;
     for (const button of periods.children) button.setAttribute('aria-pressed', String(button.dataset.period === periodId));
-    onChange({mode: mode.value, start: lower, end: upper, periodId});
+    const a=decode(lower), b=decode(upper);
+    onChange({mode: mode.value, start:a.year, end:b.year, periodId,
+      ...(monthly ? {startMonth:a.month,endMonth:b.month} : {})});
+    if(monthly) { monthYear.value=String(b.year); monthSlider.value=String(b.month); monthOutput.textContent=monthLabel(b.month); }
   }
 
   function stop() {
@@ -153,8 +169,8 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOvervi
     stop();
     periodId = '';
     mode.value = 'range';
-    start.value = first;
-    end.value = last;
+    start.value = min;
+    end.value = max;
     update();
   }
 
@@ -172,7 +188,7 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOvervi
   scrubber.addEventListener('pointerdown', event => {
     if (event.target instanceof HTMLInputElement || event.button !== 0) return;
     const box = scrubber.getBoundingClientRect();
-    const year = yearNumber(Math.round(first + (event.clientX - box.left) / box.width * (last - first)));
+    const year = yearNumber(Math.round(min + (event.clientX - box.left) / box.width * (max - min)));
     const nearStart = mode.value === 'range' && nearestHandle(year, Number(start.value), Number(end.value)) === 'start';
     const active = nearStart ? start : end;
     active.value = year;
@@ -182,15 +198,15 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOvervi
   play.onclick = () => {
     if (timer) return stop();
     const playbackPeriod = catalog.periods.find(p => p.id === periodId);
-    const lower = playbackPeriod?.startYear ?? (mode.value === 'range' ? Number(start.value) : first);
-    const upper = playbackPeriod?.endYear ?? (mode.value === 'range' ? Number(end.value) : last);
+    const lower = playbackPeriod ? encode(playbackPeriod.startYear) : (mode.value === 'range' ? Number(start.value) : min);
+    const upper = playbackPeriod ? encode(playbackPeriod.endYear,12) : (mode.value === 'range' ? Number(end.value) : max);
     if (mode.value !== 'through') mode.value = 'year';
     if (!playbackPeriod && lower === upper) {
-      end.value = lower === last ? first : lower;
+      end.value = lower === max ? min : lower;
     } else if (Number(end.value) >= upper) {
       end.value = lower;
     }
-    const finalYear = lower === upper && !playbackPeriod ? last : upper;
+    const finalYear = lower === upper && !playbackPeriod ? max : upper;
     play.replaceChildren(icon('pause'));
     play.title = '暂停时间轴';
     play.setAttribute('aria-label', play.title);
@@ -198,11 +214,19 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOvervi
     timer = setInterval(() => {
       const year = Number(end.value);
       if (year >= finalYear) return stop();
-      end.value = nextPlaybackYear(year);
+      end.value = monthly ? year+1 : nextPlaybackYear(year);
       update();
     }, 360);
   };
 
+  const monthControls=byId('month-controls'), monthYear=byId('month-year'), monthSlider=byId('month-slider'), monthOutput=byId('month-output');
+  if(monthly) {
+    monthControls.hidden=false;
+    for(let y=first;y<=last;y++) { const option=element('option','',`${y}年`); option.value=y; monthYear.append(option); }
+    const choose=()=>{ mode.value='year'; end.value=encode(Number(monthYear.value),Number(monthSlider.value)); input(end); };
+    monthYear.onchange=choose; monthSlider.oninput=choose;
+    for(let m=1;m<=12;m++) { const button=element('button','',monthLabel(m)); button.type='button'; button.onclick=()=>{monthSlider.value=m;choose();}; byId('month-ticks').append(button); }
+  }
   reset();
   return {reset, stop, showOverview, setCollapsed};
 }
