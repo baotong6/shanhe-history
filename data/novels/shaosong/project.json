@@ -718,6 +718,41 @@
       "volumeChapter": 40,
       "title": "第四十章 呵斥",
       "sourceId": "shaosong-ch-126"
+    },
+    {
+      "number": 127,
+      "volume": 2,
+      "volumeChapter": 41,
+      "title": "第四十一章 选诗",
+      "sourceId": "shaosong-ch-127"
+    },
+    {
+      "number": 128,
+      "volume": 2,
+      "volumeChapter": 42,
+      "title": "第四十二章 铸刀",
+      "sourceId": "shaosong-ch-128"
+    },
+    {
+      "number": 129,
+      "volume": 2,
+      "volumeChapter": 43,
+      "title": "第四十三章 五河",
+      "sourceId": "shaosong-ch-129"
+    },
+    {
+      "number": 130,
+      "volume": 2,
+      "volumeChapter": 44,
+      "title": "第四十四章 三里",
+      "sourceId": "shaosong-ch-130"
+    },
+    {
+      "number": 131,
+      "volume": 2,
+      "volumeChapter": 45,
+      "title": "第四十五章 四丈",
+      "sourceId": "shaosong-ch-131"
     }
   ],
   "events": [
@@ -19571,6 +19606,2023 @@
       "polityIds": [
         "shaosong-song"
       ]
+    },
+    {
+      "id": "shaosong-event-507",
+      "title": "王亦兵变占据江宁府",
+      "summary": "南京失陷后李纲调兵北上，王亦部未渡江便脱离指挥，占据江宁，李纲转而处理兵变。消息重阳日抵南阳。",
+      "detail": "南京失陷后李纲调兵北上，王亦部未渡江便脱离指挥，占据江宁，李纲转而处理兵变。消息重阳日抵南阳。",
+      "chapter": 127,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年九月初九以前（军报追述）"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-jiangning",
+      "geography": {
+        "precision": "regional",
+        "note": "今南京城区区域索引。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-127",
+          "locator": "第二卷·第四十一章 选诗"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-508",
+      "title": "万俟卨与胡闳休上豫山报军情",
+      "summary": "胡闳休追上奉命候驾的万俟卨，同行上山报告江宁兵变，赵玖暂搁此事并邀二人同坐。",
+      "detail": "胡闳休追上奉命候驾的万俟卨，同行上山报告江宁兵变，赵玖暂搁此事并邀二人同坐。",
+      "chapter": 127,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎二年九月初九"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-nanyang-yushan-summit",
+      "geography": {
+        "precision": "regional",
+        "note": "豫山大营附近。 小说空间示意。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-127",
+          "locator": "第二卷·第四十一章 选诗"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-509",
+      "title": "豫山重阳宴评选诗词",
+      "summary": "众人评议重阳诗词，推王维诗与李清照词为佳作，继而讨论为何难以找到合乎当前战局的篇章。李清照仅为作品作者，并未赴宴。",
+      "detail": "众人评议重阳诗词，推王维诗与李清照词为佳作，继而讨论为何难以找到合乎当前战局的篇章。李清照仅为作品作者，并未赴宴。",
+      "chapter": 127,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎二年九月初九"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-nanyang-yushan-summit",
+      "geography": {
+        "precision": "regional",
+        "note": "豫山大营附近。 小说空间示意。"
+      },
+      "category": "文化",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-127",
+          "locator": "第二卷·第四十一章 选诗"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-510",
+      "title": "胡闳休借诗进谏",
+      "summary": "胡闳休借岑参登高诗表达忧虑；赵玖允其进言，继而选高适诗感怀战争。",
+      "detail": "胡闳休借岑参登高诗表达忧虑；赵玖允其进言，继而选高适诗感怀战争。",
+      "chapter": 127,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎二年九月初九"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-nanyang-yushan-summit",
+      "geography": {
+        "precision": "regional",
+        "note": "豫山大营附近。 小说空间示意。"
+      },
+      "category": "政治",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-127",
+          "locator": "第二卷·第四十一章 选诗"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-511",
+      "title": "赵玖决定令韩世忠北上郾城",
+      "summary": "赵玖考虑东京危急与淮西部队休整情况，最终命万俟卨、胡闳休下山传旨，令韩世忠北进郾城。本条记录发令地，而非韩军已经抵达。",
+      "detail": "赵玖考虑东京危急与淮西部队休整情况，最终命万俟卨、胡闳休下山传旨，令韩世忠北进郾城。本条记录发令地，而非韩军已经抵达。",
+      "chapter": 127,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎二年九月初九"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-nanyang-yushan-summit",
+      "geography": {
+        "precision": "regional",
+        "note": "豫山大营附近。 小说空间示意。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-127",
+          "locator": "第二卷·第四十一章 选诗"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-512",
+      "title": "郑州全境沦陷",
+      "summary": "九月南阳收到郑州州县相继失守的报告，具体各城陷落日未逐一列出。",
+      "detail": "九月南阳收到郑州州县相继失守的报告，具体各城陷落日未逐一列出。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "duration",
+        "original": "建炎二年九月间"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-zhengzhou",
+      "geography": {
+        "precision": "regional",
+        "note": "今郑州城区区域参照；不推定行军路径。 小说空间示意。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-513",
+      "title": "开封府外围多座城邑失守",
+      "summary": "九月金军在开封府外围夺取多个县城；此时东京主城仍由宋军控制，不与主城陷落混同。",
+      "detail": "九月金军在开封府外围夺取多个县城；此时东京主城仍由宋军控制，不与主城陷落混同。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "duration",
+        "original": "建炎二年九月间（军报汇总）"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-bian",
+      "geography": {
+        "precision": "regional",
+        "note": "东京开封府（今河南开封）；采用现代城区区域参照，非具体衙署坐标。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-514",
+      "title": "汜水关失守获确认",
+      "summary": "南阳九月军报确认汜水关失守，与前章关于东面突袭的军情相接续。",
+      "detail": "南阳九月军报确认汜水关失守，与前章关于东面突袭的军情相接续。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年九月间（军报汇总）"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-sishui",
+      "geography": {
+        "precision": "regional",
+        "note": "今荥阳汜水镇区域参照；第四十章提及完颜拔里速由郑州西侧汜水关突袭，具体古关址未核。 小说空间示意。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-515",
+      "title": "河南府诸城相继陷落",
+      "summary": "河南府多城失守，正文为府域汇总，地图不指认洛阳主城必在此时失陷。",
+      "detail": "河南府多城失守，正文为府域汇总，地图不指认洛阳主城必在此时失陷。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "duration",
+        "original": "建炎二年九月间（军报汇总）"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-luoyang",
+      "geography": {
+        "precision": "regional",
+        "note": "今洛阳城区附近区域索引；不代表宋西京城垣或具体战斗位置。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-516",
+      "title": "延安府南部失陷",
+      "summary": "军报称混川以南失陷；混川确址不明，不据今同名地推定。",
+      "detail": "军报称混川以南失陷；混川确址不明，不据今同名地推定。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "duration",
+        "original": "建炎二年九月间（军报汇总）"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-yanan",
+      "geography": {
+        "precision": "regional",
+        "note": "今陕西延安市区域索引，未定位宋府署。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-517",
+      "title": "滑州韦城失陷",
+      "summary": "韦城失守并遭焚毁；此次仅标韦城，不视作滑州全境已陷。",
+      "detail": "韦城失守并遭焚毁；此次仅标韦城，不视作滑州全境已陷。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年九月间（军报汇总）"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-weicheng-hua",
+      "geography": {
+        "precision": "regional",
+        "note": "滑州东南区域示意，韦城旧址待考。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-518",
+      "title": "刘宝在鹿邑战败",
+      "summary": "张俊部将刘宝在亳州鹿邑受挫，城中遭到严重破坏。",
+      "detail": "张俊部将刘宝在亳州鹿邑受挫，城中遭到严重破坏。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年九月间（军报汇总）"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-luyi",
+      "geography": {
+        "precision": "regional",
+        "note": "鹿邑城区区域索引，区别于明道宫场景。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-519",
+      "title": "南阳汇集京西与京东战报",
+      "summary": "南阳持续接获城池失守及京东大部沦陷的消息，金军招降政策使留守司部队在外围活动受制。 本章所称顺天府（南京商丘）沿用已建南京应天府档案，不另设同址。",
+      "detail": "南阳持续接获城池失守及京东大部沦陷的消息，金军招降政策使留守司部队在外围活动受制。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "duration",
+        "original": "建炎二年九月间"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-nanyang",
+      "geography": {
+        "precision": "regional",
+        "note": "今河南南阳市城区区域索引，仅收录未明确细地点或全城性剧情；行宫、城防、城外各场景另设示意点。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-520",
+      "title": "韩世忠进驻郾城牵制金军",
+      "summary": "御营左军依重阳旨意前移，韩世忠亲驻郾城，东京外围金军行动一度放缓。",
+      "detail": "御营左军依重阳旨意前移，韩世忠亲驻郾城，东京外围金军行动一度放缓。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年九月中下旬"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-yancheng",
+      "geography": {
+        "precision": "regional",
+        "note": "今河南漯河市郾城区一带区域参照，守城设施未核。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-521",
+      "title": "金军击败曹成王善并攻破中牟",
+      "summary": "十月初金兀术再度推进东京方向，击败曹成、王善部后攻克中牟。",
+      "detail": "十月初金兀术再度推进东京方向，击败曹成、王善部后攻克中牟。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎二年十月初"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-zhongmou",
+      "geography": {
+        "precision": "regional",
+        "note": "今中牟县区域索引。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-522",
+      "title": "完颜娄室攻取延安并留活女驻守",
+      "summary": "李彦仙与宇文虚中先后报告延安失陷，完颜娄室命其子完颜活女留下，而自己继续北进。",
+      "detail": "李彦仙与宇文虚中先后报告延安失陷，完颜娄室命其子完颜活女留下，而自己继续北进。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年九月至十月初（军报追述）"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-yanan",
+      "geography": {
+        "precision": "regional",
+        "note": "今陕西延安市区域索引，未定位宋府署。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-523",
+      "title": "金军北上攻下绥德军",
+      "summary": "完颜娄室部由延安向北攻克绥德军，转向更北的边地。",
+      "detail": "完颜娄室部由延安向北攻克绥德军，转向更北的边地。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十月初前后（军报追述）"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-suide",
+      "geography": {
+        "precision": "regional",
+        "note": "今绥德区域索引。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-524",
+      "title": "娄室军经西夏右厢神勇军司",
+      "summary": "金军绕开晋宁军，经小说附注所指榆林地区推进府麟丰三州。",
+      "detail": "金军绕开晋宁军，经小说附注所指榆林地区推进府麟丰三州。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十月初前后（军报追述）"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-yulin-xixia",
+      "geography": {
+        "precision": "regional",
+        "note": "依小说附注取榆林区域，非军司确址。"
+      },
+      "category": "行军",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-525",
+      "title": "府州折氏受围后出现降金消息",
+      "summary": "府州、麟州、丰州同时遭受围攻，折氏城堡迅速失陷；军报根据折可求随后现身劝降判断其已归金。",
+      "detail": "府州、麟州、丰州同时遭受围攻，折氏城堡迅速失陷；军报根据折可求随后现身劝降判断其已归金。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十月初前后（军报追述）"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-fuzhou-shaanxi",
+      "geography": {
+        "precision": "regional",
+        "note": "今府谷一带区域索引。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-526",
+      "title": "麟州遭金军包围",
+      "summary": "府麟丰三州同时受围，原文未单列麟州陷落日，不录为已经攻克。",
+      "detail": "府麟丰三州同时受围，原文未单列麟州陷落日，不录为已经攻克。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十月初前后（军报追述）"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-linzhou",
+      "geography": {
+        "precision": "regional",
+        "note": "神木一带区域索引，州城确址待细核。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-527",
+      "title": "丰州遭金军包围",
+      "summary": "府麟丰三州同时受围，丰州守军具体行动未详。",
+      "detail": "府麟丰三州同时受围，丰州守军具体行动未详。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十月初前后（军报追述）"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-fengzhou-border",
+      "geography": {
+        "precision": "regional",
+        "note": "府麟丰相邻边地示意，州治待考。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-528",
+      "title": "徐徽言在晋宁军拒绝折可求劝降",
+      "summary": "折可求到晋宁军招降，守臣徐徽言登城斥责，折可求未能得逞。",
+      "detail": "折可求到晋宁军招降，守臣徐徽言登城斥责，折可求未能得逞。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十月初前后（军报追述）"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-jinningjun",
+      "geography": {
+        "precision": "regional",
+        "note": "今佳县区域索引。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-529",
+      "title": "宇文虚中报告曲端不听王庶节制",
+      "summary": "南阳获报曲端违抗经略使王庶指挥，宇文虚中已遣人催劝，曲端所在具体地点未明。",
+      "detail": "南阳获报曲端违抗经略使王庶指挥，宇文虚中已遣人催劝，曲端所在具体地点未明。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十月初前后"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-nanyang",
+      "geography": {
+        "precision": "regional",
+        "note": "今河南南阳市城区区域索引，仅收录未明确细地点或全城性剧情；行宫、城防、城外各场景另设示意点。"
+      },
+      "category": "政治",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-530",
+      "title": "赵玖亲书旨意令韩世忠北援东京",
+      "summary": "中牟及西北新军报抵达后，赵玖放弃固守南阳东北等待敌军的设想，发旨要求韩世忠主动救援东京。",
+      "detail": "中牟及西北新军报抵达后，赵玖放弃固守南阳东北等待敌军的设想，发旨要求韩世忠主动救援东京。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十月上旬"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-nanyang",
+      "geography": {
+        "precision": "regional",
+        "note": "今河南南阳市城区区域索引，仅收录未明确细地点或全城性剧情；行宫、城防、城外各场景另设示意点。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-531",
+      "title": "韩世忠进驻长社",
+      "summary": "韩世忠接旨后率军北上，十月十一日抵颍昌府治长社。",
+      "detail": "韩世忠接旨后率军北上，十月十一日抵颍昌府治长社。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎二年十月十一日"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-yingchang",
+      "geography": {
+        "precision": "regional",
+        "note": "今河南许昌城区区域参照；本章所述各地武装观望，不能指认为府城内某处。宋颍昌府领长社等县：https://wk.100ke.info/zh-hans/%E6%AC%BD%E5%AE%9A%E7%BA%8C%E6%96%87%E7%8D%BB%E9%80%9A%E8%80%83_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7234"
+      },
+      "category": "行军",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-532",
+      "title": "韩世忠留梁夫人及后援于长社",
+      "summary": "韩世忠安排长社留守兵马及家眷，随后继续引军向东北推进。",
+      "detail": "韩世忠安排长社留守兵马及家眷，随后继续引军向东北推进。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎二年十月十三日"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-yingchang",
+      "geography": {
+        "precision": "regional",
+        "note": "今河南许昌城区区域参照；本章所述各地武装观望，不能指认为府城内某处。宋颍昌府领长社等县：https://wk.100ke.info/zh-hans/%E6%AC%BD%E5%AE%9A%E7%BA%8C%E6%96%87%E7%8D%BB%E9%80%9A%E8%80%83_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7234"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-533",
+      "title": "韩世忠前移长葛",
+      "summary": "御营左军主力由长社抵达长葛，继续准备救援东京。",
+      "detail": "御营左军主力由长社抵达长葛，继续准备救援东京。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎二年十月十三日"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-changge",
+      "geography": {
+        "precision": "regional",
+        "note": "长葛城区区域索引。"
+      },
+      "category": "行军",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-534",
+      "title": "御营左军渡洧水抵朱家曲镇",
+      "summary": "十月十四日韩世忠所部东渡洧水，进入开封府地界，当晚抵朱家曲镇。",
+      "detail": "十月十四日韩世忠所部东渡洧水，进入开封府地界，当晚抵朱家曲镇。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎二年十月十四日"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-zhujiqu",
+      "geography": {
+        "precision": "regional",
+        "note": "开封府南部朱曲一带示意，古镇址未核。"
+      },
+      "category": "行军",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-535",
+      "title": "朱家曲镇中军宅院仓促应敌",
+      "summary": "金军夜间来袭，韩世忠与成闵、解元等在中军驻宅察觉军情，部署部队撤离。",
+      "detail": "金军夜间来袭，韩世忠与成闵、解元等在中军驻宅察觉军情，部署部队撤离。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎二年十月十四日夜"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-zhujiqu-house",
+      "geography": {
+        "precision": "regional",
+        "note": "镇内宅院。小说空间示意。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-536",
+      "title": "完颜宗弼在朱家曲镇北观战",
+      "summary": "金兀术在镇北缓坡与新降文士交谈，观察战况。文士未具名，不另造身份。",
+      "detail": "金兀术在镇北缓坡与新降文士交谈，观察战况。文士未具名，不另造身份。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎二年十月十四日夜"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-zhujiqu-north",
+      "geography": {
+        "precision": "regional",
+        "note": "镇北数里。小说空间示意。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-537",
+      "title": "御营左军在朱家曲镇作战后撤",
+      "summary": "宋军遭金军突袭后分散撤离，韩世忠所部向南脱离战场，次日回长社。",
+      "detail": "宋军遭金军突袭后分散撤离，韩世忠所部向南脱离战场，次日回长社。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎二年十月十四日夜至十五日"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-zhujiqu-south",
+      "geography": {
+        "precision": "regional",
+        "note": "镇南区域。小说空间示意。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-538",
+      "title": "完颜宗弼转向长社并命拔里速先行",
+      "summary": "天明后金将报告当夜战果，完颜宗弼决定继续向长社进军而非直接攻东京，命完颜拔里速先行。",
+      "detail": "天明后金将报告当夜战果，完颜宗弼决定继续向长社进军而非直接攻东京，命完颜拔里速先行。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎二年十月十五日晨"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-zhujiqu-north",
+      "geography": {
+        "precision": "regional",
+        "note": "镇北数里。小说空间示意。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-539",
+      "title": "韩世忠负伤回长社并命铸短刀",
+      "summary": "韩世忠退回长社，梁夫人照料其伤势；韩世忠令铁匠将取出的箭头铸刀以振军心，铸造结果本章未载。",
+      "detail": "韩世忠退回长社，梁夫人照料其伤势；韩世忠令铁匠将取出的箭头铸刀以振军心，铸造结果本章未载。",
+      "chapter": 128,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎二年十月十五日晚"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-yingchang-residence",
+      "geography": {
+        "precision": "regional",
+        "note": "城内驻所。小说空间示意。"
+      },
+      "category": "人物活动",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-540",
+      "title": "长葛城失守",
+      "summary": "原文称金军次后已攻破长葛，继而南下长社；具体攻破时刻未载。",
+      "detail": "原文称金军次后已攻破长葛，继而南下长社；具体攻破时刻未载。",
+      "chapter": 129,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十月十五至十六日"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-changge",
+      "geography": {
+        "precision": "regional",
+        "note": "长葛城区区域索引。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-129",
+          "locator": "第二卷·第四十三章 五河"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-541",
+      "title": "金军抵长社并在潩水畔问军情",
+      "summary": "完颜宗弼抵达城下，与拔里速在潩水畔相询，获知韩世忠已进城及城池预先加固。",
+      "detail": "完颜宗弼抵达城下，与拔里速在潩水畔相询，获知韩世忠已进城及城池预先加固。",
+      "chapter": 129,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十月十六日前后（隔一日）"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-yingchang-river",
+      "geography": {
+        "precision": "regional",
+        "note": "城外潩水畔。小说空间示意。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-129",
+          "locator": "第二卷·第四十三章 五河"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-542",
+      "title": "王胜部撤抵鄢陵",
+      "summary": "金方侦报王胜率部退入长社以东的鄢陵；按军报记录，兵额为小说估计。",
+      "detail": "金方侦报王胜率部退入长社以东的鄢陵；按军报记录，兵额为小说估计。",
+      "chapter": 129,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十月十五至十六日（侦报）"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-yanling",
+      "geography": {
+        "precision": "regional",
+        "note": "鄢陵区域索引。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-129",
+          "locator": "第二卷·第四十三章 五河"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-543",
+      "title": "金方查知五河诸城设防",
+      "summary": "拔里速汇报五河诸城预先修缮及守将配置，闾勍守襄城、翟冲守西平、许世安守郾城、王善守长社；本条为军情报告。",
+      "detail": "拔里速汇报五河诸城预先修缮及守将配置，闾勍守襄城、翟冲守西平、许世安守郾城、王善守长社；本条为军情报告。",
+      "chapter": 129,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十月十六日前后"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-yingchang-river",
+      "geography": {
+        "precision": "regional",
+        "note": "城外潩水畔。小说空间示意。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-129",
+          "locator": "第二卷·第四十三章 五河"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-544",
+      "title": "长社守军拒绝金军招降",
+      "summary": "完颜宗弼派新降文士入城招降，王善拒绝并处置来使。",
+      "detail": "完颜宗弼派新降文士入城招降，王善拒绝并处置来使。",
+      "chapter": 129,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十月十六日前后"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-yingchang-wall",
+      "geography": {
+        "precision": "regional",
+        "note": "城墙及护城河。小说空间示意。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-129",
+          "locator": "第二卷·第四十三章 五河"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-545",
+      "title": "长社城外金营讨论五河防线",
+      "summary": "韩常指出诸城构成宋军第二道防线，金将讨论围城可能造成的持续消耗。",
+      "detail": "韩常指出诸城构成宋军第二道防线，金将讨论围城可能造成的持续消耗。",
+      "chapter": 129,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十月十六日前后"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-yingchang-jin-camp",
+      "geography": {
+        "precision": "regional",
+        "note": "城外营区。小说空间示意。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-129",
+          "locator": "第二卷·第四十三章 五河"
+        }
+      ],
+      "polityIds": [
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-546",
+      "title": "完颜宗弼遣使向濮州求援",
+      "summary": "完颜宗弼令拔里速派使请挞懒调兵，拟由其接管东京及五河方向防务，自己谋取南阳。发令地为长社金营。",
+      "detail": "完颜宗弼令拔里速派使请挞懒调兵，拟由其接管东京及五河方向防务，自己谋取南阳。发令地为长社金营。",
+      "chapter": 129,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十月中旬"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-yingchang-jin-camp",
+      "geography": {
+        "precision": "regional",
+        "note": "城外营区。小说空间示意。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-129",
+          "locator": "第二卷·第四十三章 五河"
+        }
+      ],
+      "polityIds": [
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-547",
+      "title": "金军继续围困陈留",
+      "summary": "挞懒转移之前留一部继续围攻东京以东的陈留，并请大名方面增援滑州。",
+      "detail": "挞懒转移之前留一部继续围攻东京以东的陈留，并请大名方面增援滑州。",
+      "chapter": 130,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十月底"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-chenliu",
+      "geography": {
+        "precision": "regional",
+        "note": "今开封陈留镇一带区域索引。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-130",
+          "locator": "第二卷·第四十四章 三里"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-548",
+      "title": "完颜挞懒沿黄河移军郑州",
+      "summary": "挞懒由京东方面转移战场，经黄河水路抵郑州并继续向京西南下。",
+      "detail": "挞懒由京东方面转移战场，经黄河水路抵郑州并继续向京西南下。",
+      "chapter": 130,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十月底"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-zhengzhou",
+      "geography": {
+        "precision": "regional",
+        "note": "今郑州城区区域参照；不推定行军路径。 小说空间示意。"
+      },
+      "category": "行军",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-130",
+          "locator": "第二卷·第四十四章 三里"
+        }
+      ],
+      "polityIds": [
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-549",
+      "title": "挞懒与宗弼在五河地区会师",
+      "summary": "十一月初两支金军在五河之间汇合，战略重心明显向京西转移。",
+      "detail": "十一月初两支金军在五河之间汇合，战略重心明显向京西转移。",
+      "chapter": 130,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十一月初"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-wuhe-region",
+      "geography": {
+        "precision": "regional",
+        "note": "五河之间广域索引，非单一城池。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-130",
+          "locator": "第二卷·第四十四章 三里"
+        }
+      ],
+      "polityIds": [
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-550",
+      "title": "张遇献城附金",
+      "summary": "金军再次招降后，张遇杀害反对投降者并开城归附。原文没有明确城名，以五河防区示意，不指定临颍或其他城邑。",
+      "detail": "金军再次招降后，张遇杀害反对投降者并开城归附。原文没有明确城名，以五河防区示意，不指定临颍或其他城邑。",
+      "chapter": 130,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十一月初"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-wuhe-region",
+      "geography": {
+        "precision": "regional",
+        "note": "五河之间广域索引，非单一城池。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-130",
+          "locator": "第二卷·第四十四章 三里"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-551",
+      "title": "韩世忠长社守军与南阳失去联系",
+      "summary": "张遇献城使防线出现缺口，长社继续抵抗金军，却与淮西及南阳交通受阻。",
+      "detail": "张遇献城使防线出现缺口，长社继续抵抗金军，却与淮西及南阳交通受阻。",
+      "chapter": 130,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "duration",
+        "original": "建炎二年十一月初"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-yingchang",
+      "geography": {
+        "precision": "regional",
+        "note": "今河南许昌城区区域参照；本章所述各地武装观望，不能指认为府城内某处。宋颍昌府领长社等县：https://wk.100ke.info/zh-hans/%E6%AC%BD%E5%AE%9A%E7%BA%8C%E6%96%87%E7%8D%BB%E9%80%9A%E8%80%83_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7234"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-130",
+          "locator": "第二卷·第四十四章 三里"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-552",
+      "title": "闾勍据襄城拒降",
+      "summary": "襄城守将闾勍拒绝新一轮招降，坚持防守。",
+      "detail": "襄城守将闾勍拒绝新一轮招降，坚持防守。",
+      "chapter": 130,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十一月初"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-xiangcheng-xu",
+      "geography": {
+        "precision": "regional",
+        "note": "今河南襄城县区域参照，区别于襄阳；宋城址未细核。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-130",
+          "locator": "第二卷·第四十四章 三里"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-553",
+      "title": "许世安据郾城拒降",
+      "summary": "郾城守将许世安拒绝新一轮招降，坚持防守。",
+      "detail": "郾城守将许世安拒绝新一轮招降，坚持防守。",
+      "chapter": 130,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十一月初"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-yancheng",
+      "geography": {
+        "precision": "regional",
+        "note": "今河南漯河市郾城区一带区域参照，守城设施未核。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-130",
+          "locator": "第二卷·第四十四章 三里"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-554",
+      "title": "翟冲据西平拒降",
+      "summary": "西平守将翟冲拒绝新一轮招降，坚持防守。",
+      "detail": "西平守将翟冲拒绝新一轮招降，坚持防守。",
+      "chapter": 130,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十一月初"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-xiping",
+      "geography": {
+        "precision": "regional",
+        "note": "今河南西平县一带，小说翟氏义军起兵区域；非庄寨确址。蔡州属县参见《钦定续文献通考》卷234：https://wk.100ke.info/zh-hans/%E6%AC%BD%E5%AE%9A%E7%BA%8C%E6%96%87%E7%8D%BB%E9%80%9A%E8%80%83_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7234"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-130",
+          "locator": "第二卷·第四十四章 三里"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-555",
+      "title": "病关索李宝据舞阳拒降",
+      "summary": "宗泽部李宝拒绝金军招降，坚守舞阳；此人为病关索，与此前濮州水军李宝不同。",
+      "detail": "宗泽部李宝拒绝金军招降，坚守舞阳；此人为病关索，与此前濮州水军李宝不同。",
+      "chapter": 130,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十一月初"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-wuyang",
+      "geography": {
+        "precision": "regional",
+        "note": "今河南舞阳县区域索引，非城防工程精确位置。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-130",
+          "locator": "第二卷·第四十四章 三里"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-556",
+      "title": "完颜宗弼由五河地区引军南下",
+      "summary": "完颜宗弼委托挞懒接管北面战区，选定随军万户，并以张遇为向导离开五河方向。",
+      "detail": "完颜宗弼委托挞懒接管北面战区，选定随军万户，并以张遇为向导离开五河方向。",
+      "chapter": 130,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十一月上旬"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-wuhe-region",
+      "geography": {
+        "precision": "regional",
+        "note": "五河之间广域索引，非单一城池。"
+      },
+      "category": "行军",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-130",
+          "locator": "第二卷·第四十四章 三里"
+        }
+      ],
+      "polityIds": [
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-557",
+      "title": "乌林答泰欲留兵围方城",
+      "summary": "金军途经方城未立即强攻，完颜宗弼将乌林答泰欲留下对峙呼延通守军。",
+      "detail": "金军途经方城未立即强攻，完颜宗弼将乌林答泰欲留下对峙呼延通守军。",
+      "chapter": 130,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十一月上旬"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-fangcheng-city",
+      "geography": {
+        "precision": "regional",
+        "note": "第二卷第三十一章明确方城修城，与第十一至十二章方城山下城外朝会区域分离；具体城址和墙段未考。 小说空间示意。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-130",
+          "locator": "第二卷·第四十四章 三里"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-558",
+      "title": "完颜宗弼抵南阳城下遣使送信",
+      "summary": "十一月初十金军抵南阳。完颜宗弼在城外派使送物与书信，收到赵玖回书；原文没有注明使者经哪座城门。",
+      "detail": "十一月初十金军抵南阳。完颜宗弼在城外派使送物与书信，收到赵玖回书；原文没有注明使者经哪座城门。",
+      "chapter": 130,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎二年十一月初十"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-nanyang-citygate-unknown",
+      "geography": {
+        "precision": "regional",
+        "note": "城门方位未详。小说空间示意。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-130",
+          "locator": "第二卷·第四十四章 三里"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-559",
+      "title": "南阳城外金军下令连续攻城",
+      "summary": "完颜宗弼在中军寨内宣布攻城决定，诸将承命。次日才发生首轮交战。",
+      "detail": "完颜宗弼在中军寨内宣布攻城决定，诸将承命。次日才发生首轮交战。",
+      "chapter": 130,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎二年十一月初十"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-nanyang-jin-camp",
+      "geography": {
+        "precision": "regional",
+        "note": "城北营区。小说空间示意。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-130",
+          "locator": "第二卷·第四十四章 三里"
+        }
+      ],
+      "polityIds": [
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-560",
+      "title": "梁红玉赴南阳报告长社战事",
+      "summary": "韩世忠兵败后仍守长社，梁红玉亲自赴南阳通报，引发朝廷对撤往襄阳的争议。",
+      "detail": "韩世忠兵败后仍守长社，梁红玉亲自赴南阳通报，引发朝廷对撤往襄阳的争议。",
+      "chapter": 131,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十月下旬至十一月初（追述）"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-nanyang",
+      "geography": {
+        "precision": "regional",
+        "note": "今河南南阳市城区区域索引，仅收录未明确细地点或全城性剧情；行宫、城防、城外各场景另设示意点。"
+      },
+      "category": "行军",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-131",
+          "locator": "第二卷·第四十五章 四丈"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-561",
+      "title": "南阳士民动摇与豫山营军纪整顿",
+      "summary": "前线败报传来后出现南撤风潮，豫山营发生逃兵及惩处事件；原文未给具体执行者和日子。",
+      "detail": "前线败报传来后出现南撤风潮，豫山营发生逃兵及惩处事件；原文未给具体执行者和日子。",
+      "chapter": 131,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "duration",
+        "original": "建炎二年十月下旬至十一月初（追述）"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-nanyang-camp",
+      "geography": {
+        "precision": "regional",
+        "note": "城东豫山脚下白水之畔。 小说空间示意。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-131",
+          "locator": "第二卷·第四十五章 四丈"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-562",
+      "title": "赵玖在吕颐浩支持下决意守南阳",
+      "summary": "赵玖否决朝廷中主张先行襄阳的意见，吕颐浩支持留守，但赵玖不许扩大内部惩罚。讨论发生在南阳中枢，未详具体殿室。",
+      "detail": "赵玖否决朝廷中主张先行襄阳的意见，吕颐浩支持留守，但赵玖不许扩大内部惩罚。讨论发生在南阳中枢，未详具体殿室。",
+      "chapter": 131,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十一月初十以前（追述）"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-nanyang-offices",
+      "geography": {
+        "precision": "regional",
+        "note": "城内官署。 小说空间示意。"
+      },
+      "category": "政治",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-131",
+          "locator": "第二卷·第四十五章 四丈"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-563",
+      "title": "汪伯彦被遣往襄阳",
+      "summary": "十五日登楼叙述提到汪伯彦因支持撤往襄阳被赵玖遣送，此处为遣送决定地点，不视作已知其抵达日期和具体住处。",
+      "detail": "十五日登楼叙述提到汪伯彦因支持撤往襄阳被赵玖遣送，此处为遣送决定地点，不视作已知其抵达日期和具体住处。",
+      "chapter": 131,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "approximate",
+        "kind": "event",
+        "original": "建炎二年十一月初至十五日（追述）"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-nanyang-offices",
+      "geography": {
+        "precision": "regional",
+        "note": "城内官署。 小说空间示意。"
+      },
+      "category": "政治",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-131",
+          "locator": "第二卷·第四十五章 四丈"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-564",
+      "title": "南阳城下初次攻守交战",
+      "summary": "十一月十一日至十三日，金军开始强迫民夫填河，城上守军加以阻止。赵玖在城内巡视安抚，完颜宗弼监督筑营，两人并未亲临这几日前线。",
+      "detail": "十一月十一日至十三日，金军开始强迫民夫填河，城上守军加以阻止。赵玖在城内巡视安抚，完颜宗弼监督筑营，两人并未亲临这几日前线。",
+      "chapter": 131,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "exact",
+        "kind": "duration",
+        "original": "建炎二年十一月十一至十三日"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-nanyang",
+      "geography": {
+        "precision": "regional",
+        "note": "今河南南阳市城区区域索引，仅收录未明确细地点或全城性剧情；行宫、城防、城外各场景另设示意点。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-131",
+          "locator": "第二卷·第四十五章 四丈"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-565",
+      "title": "南阳城北金军大营逐步建成",
+      "summary": "完颜宗弼监督城外营造，十四日金营基本建成；同期间赵玖在城中巡视，未到金营。",
+      "detail": "完颜宗弼监督城外营造，十四日金营基本建成；同期间赵玖在城中巡视，未到金营。",
+      "chapter": 131,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "exact",
+        "kind": "duration",
+        "original": "建炎二年十一月十一至十四日"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-nanyang-jin-camp",
+      "geography": {
+        "precision": "regional",
+        "note": "城北营区。小说空间示意。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-131",
+          "locator": "第二卷·第四十五章 四丈"
+        }
+      ],
+      "polityIds": [
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-566",
+      "title": "赵玖等登城北瓮城望楼观敌",
+      "summary": "十五日清晨赵玖与吕颐浩、吕好问登城北望楼，刘子羽讲解城外包围态势与金军布置。",
+      "detail": "十五日清晨赵玖与吕颐浩、吕好问登城北望楼，刘子羽讲解城外包围态势与金军布置。",
+      "chapter": 131,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎二年十一月十五日晨"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-nanyang-north-barbican",
+      "geography": {
+        "precision": "regional",
+        "note": "城北瓮城。小说空间示意。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-131",
+          "locator": "第二卷·第四十五章 四丈"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-567",
+      "title": "张遇部驻南阳城东",
+      "summary": "刘子羽在望楼报告张遇部与工匠民夫均在城东，金军可能利用空置豫山大营作为后勤据点；后者是宋方推断，不立为确认占领。",
+      "detail": "刘子羽在望楼报告张遇部与工匠民夫均在城东，金军可能利用空置豫山大营作为后勤据点；后者是宋方推断，不立为确认占领。",
+      "chapter": 131,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎二年十一月十五日（望楼报告）"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-nanyang-east-camp",
+      "geography": {
+        "precision": "regional",
+        "note": "城东营区。小说空间示意。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-131",
+          "locator": "第二卷·第四十五章 四丈"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-568",
+      "title": "城北望楼讨论护城河水位及守城措施",
+      "summary": "刘子羽介绍护城河水位下降及结冰、陈规要求拆除望楼，赵玖支持陈规守城安排，吕颐浩提出质疑。",
+      "detail": "刘子羽介绍护城河水位下降及结冰、陈规要求拆除望楼，赵玖支持陈规守城安排，吕颐浩提出质疑。",
+      "chapter": 131,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎二年十一月十五日晨"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-nanyang-north-barbican",
+      "geography": {
+        "precision": "regional",
+        "note": "城北瓮城。小说空间示意。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-131",
+          "locator": "第二卷·第四十五章 四丈"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-569",
+      "title": "完颜宗弼等登城北土台观战",
+      "summary": "完颜宗弼与金将登城外土台观察南阳城北，拔里速对城墙高度表示疑惑。",
+      "detail": "完颜宗弼与金将登城外土台观察南阳城北，拔里速对城墙高度表示疑惑。",
+      "chapter": 131,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎二年十一月十五日"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-nanyang-north-earthwork",
+      "geography": {
+        "precision": "regional",
+        "note": "城北外土台。小说空间示意。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-131",
+          "locator": "第二卷·第四十五章 四丈"
+        }
+      ],
+      "polityIds": [
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-570",
+      "title": "金军试攻南阳城北",
+      "summary": "金军在南阳城北发起试探性攻势，双方统帅分别观察。本章止于城墙高度议论，后续战果未载。",
+      "detail": "金军在南阳城北发起试探性攻势，双方统帅分别观察。本章止于城墙高度议论，后续战果未载。",
+      "chapter": 131,
+      "time": {
+        "startYear": 1128,
+        "endYear": 1128,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎二年十一月十五日"
+      },
+      "periodId": "shaosong-v2-1128",
+      "placeId": "shaosong-nanyang-north-moat",
+      "geography": {
+        "precision": "regional",
+        "note": "城北护城河。小说空间示意。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-131",
+          "locator": "第二卷·第四十五章 四丈"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
     }
   ],
   "people": [
@@ -21906,6 +23958,172 @@
           "locator": "第二卷·第三十九章 不断"
         }
       ]
+    },
+    {
+      "id": "shaosong-person-184",
+      "name": "曹成",
+      "aliases": [],
+      "bio": "东京方向统制官，金军攻中牟前与王善所部一同受挫。（小说人物档案，非正史定论。）",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-185",
+      "name": "王善",
+      "aliases": [],
+      "bio": "东京留守司统制官，后守长社并拒绝金军招降。与韩世忠部王胜不同。（小说人物档案，非正史定论。）",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-186",
+      "name": "完颜活女",
+      "aliases": [],
+      "bio": "完颜娄室之子，金军攻破延安后受命留驻当地。（小说人物档案，非正史定论。）",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-187",
+      "name": "折可求",
+      "aliases": [],
+      "bio": "府州折氏家主，小说叙述其在三州受围后出面为金军劝降晋宁军。（小说人物档案，非正史定论。）",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-188",
+      "name": "徐徽言",
+      "aliases": [],
+      "bio": "晋宁军守臣，面对折可求劝降坚决拒绝。（小说人物档案，非正史定论。）",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-189",
+      "name": "梁红玉",
+      "aliases": [
+        "梁夫人",
+        "梁氏"
+      ],
+      "bio": "韩世忠夫人，朱家曲战前留长社，战败后照料负伤的韩世忠，继而赴南阳报告军情。（小说人物档案，非正史定论。）",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-128",
+          "locator": "第二卷·第四十二章 铸刀"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-190",
+      "name": "许世安",
+      "aliases": [],
+      "bio": "韩世忠部后军统制，领军守郾城，拒绝金军劝降。（小说人物档案，非正史定论。）",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-129",
+          "locator": "第二卷·第四十三章 五河"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-191",
+      "name": "韩常",
+      "aliases": [],
+      "bio": "完颜宗弼心腹万户，在长社城外参与金军议事，后随军南下。（小说人物档案，非正史定论。）",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-129",
+          "locator": "第二卷·第四十三章 五河"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-192",
+      "name": "大?（底本文字缺损）",
+      "aliases": [
+        "大氏万户"
+      ],
+      "bio": "大挞不野之弟，兄死后升万户，参与长社议事。底本名字后一字为问号，暂不补写。（小说人物档案，非正史定论。）",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-129",
+          "locator": "第二卷·第四十三章 五河"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-193",
+      "name": "张遇",
+      "aliases": [
+        "一窝蜂"
+      ],
+      "bio": "东京留守司统制官，献城附金后为完颜宗弼南下提供向导，后参与南阳围城。（小说人物档案，非正史定论。）",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-130",
+          "locator": "第二卷·第四十四章 三里"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-194",
+      "name": "李宝（病关索）",
+      "aliases": [
+        "李宝",
+        "病关索"
+      ],
+      "bio": "宗泽部统制官，驻守舞阳并拒绝招降。不同于濮州助岳飞西进的水军李宝。（小说人物档案，非正史定论。）",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-130",
+          "locator": "第二卷·第四十四章 三里"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-195",
+      "name": "赤盏晖",
+      "aliases": [],
+      "bio": "金军万户，完颜宗弼由五河地区南下时选入随军。（小说人物档案，非正史定论。）",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-130",
+          "locator": "第二卷·第四十四章 三里"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-196",
+      "name": "乌林答泰欲",
+      "aliases": [],
+      "bio": "金军万户，随完颜宗弼南下，途中留军围方城。（小说人物档案，非正史定论。）",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-130",
+          "locator": "第二卷·第四十四章 三里"
+        }
+      ]
     }
   ],
   "places": [
@@ -22696,7 +24914,8 @@
       "candidates": [],
       "evidence": [],
       "region": "中原与两河",
-      "geographyStatus": "今河南许昌城区区域参照；本章所述各地武装观望，不能指认为府城内某处。宋颍昌府领长社等县：https://wk.100ke.info/zh-hans/%E6%AC%BD%E5%AE%9A%E7%BA%8C%E6%96%87%E7%8D%BB%E9%80%9A%E8%80%83_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7234"
+      "geographyStatus": "今河南许昌城区区域参照；本章所述各地武装观望，不能指认为府城内某处。宋颍昌府领长社等县：https://wk.100ke.info/zh-hans/%E6%AC%BD%E5%AE%9A%E7%BA%8C%E6%96%87%E7%8D%BB%E9%80%9A%E8%80%83_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7234",
+      "groupName": "长社"
     },
     {
       "id": "shaosong-nanyang-nw",
@@ -24401,6 +26620,464 @@
       "geographyStatus": "豫山大营附近。 小说空间示意。",
       "parentPlaceId": "shaosong-nanyang",
       "sceneName": "豫山登高处"
+    },
+    {
+      "id": "shaosong-jiangning",
+      "ancientName": "江宁府",
+      "aliases": [
+        "江宁",
+        "建康"
+      ],
+      "anchor": {
+        "lat": 32.05,
+        "lon": 118.78
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "东南",
+      "geographyStatus": "今南京城区区域索引。"
+    },
+    {
+      "id": "shaosong-weicheng-hua",
+      "ancientName": "滑州·韦城",
+      "aliases": [
+        "韦城"
+      ],
+      "anchor": {
+        "lat": 35.43,
+        "lon": 114.77
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "滑州东南区域示意，韦城旧址待考。"
+    },
+    {
+      "id": "shaosong-luyi",
+      "ancientName": "亳州·鹿邑城",
+      "aliases": [
+        "鹿邑"
+      ],
+      "anchor": {
+        "lat": 33.864,
+        "lon": 115.475
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "鹿邑城区区域索引，区别于明道宫场景。"
+    },
+    {
+      "id": "shaosong-zhongmou",
+      "ancientName": "开封府·中牟",
+      "aliases": [
+        "中牟"
+      ],
+      "anchor": {
+        "lat": 34.73,
+        "lon": 113.98
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "今中牟县区域索引。"
+    },
+    {
+      "id": "shaosong-suide",
+      "ancientName": "绥德军",
+      "aliases": [
+        "绥德"
+      ],
+      "anchor": {
+        "lat": 37.51,
+        "lon": 110.26
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "关陇",
+      "geographyStatus": "今绥德区域索引。"
+    },
+    {
+      "id": "shaosong-yulin-xixia",
+      "ancientName": "西夏右厢神勇军司",
+      "aliases": [
+        "榆林"
+      ],
+      "anchor": {
+        "lat": 38.3,
+        "lon": 109.73
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "关陇",
+      "geographyStatus": "依小说附注取榆林区域，非军司确址。"
+    },
+    {
+      "id": "shaosong-fuzhou-shaanxi",
+      "ancientName": "府州",
+      "aliases": [
+        "府谷",
+        "府州城"
+      ],
+      "anchor": {
+        "lat": 39.03,
+        "lon": 111.07
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "关陇",
+      "geographyStatus": "今府谷一带区域索引。"
+    },
+    {
+      "id": "shaosong-linzhou",
+      "ancientName": "麟州",
+      "aliases": [
+        "麟州城",
+        "神木"
+      ],
+      "anchor": {
+        "lat": 38.84,
+        "lon": 110.48
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "关陇",
+      "geographyStatus": "神木一带区域索引，州城确址待细核。"
+    },
+    {
+      "id": "shaosong-fengzhou-border",
+      "ancientName": "丰州",
+      "aliases": [
+        "丰州城"
+      ],
+      "anchor": {
+        "lat": 39.13,
+        "lon": 110.54
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "关陇",
+      "geographyStatus": "府麟丰相邻边地示意，州治待考。"
+    },
+    {
+      "id": "shaosong-jinningjun",
+      "ancientName": "晋宁军",
+      "aliases": [
+        "晋宁军城",
+        "佳县"
+      ],
+      "anchor": {
+        "lat": 38.02,
+        "lon": 110.5
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "关陇",
+      "geographyStatus": "今佳县区域索引。"
+    },
+    {
+      "id": "shaosong-changge",
+      "ancientName": "颍昌府·长葛",
+      "aliases": [
+        "长葛"
+      ],
+      "anchor": {
+        "lat": 34.22,
+        "lon": 113.77
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "长葛城区区域索引。"
+    },
+    {
+      "id": "shaosong-zhujiqu",
+      "ancientName": "朱家曲镇",
+      "aliases": [
+        "朱家曲",
+        "朱曲"
+      ],
+      "anchor": {
+        "lat": 34.31,
+        "lon": 114.08
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "开封府南部朱曲一带示意，古镇址未核。",
+      "groupName": "朱家曲镇"
+    },
+    {
+      "id": "shaosong-zhujiqu-house",
+      "ancientName": "朱家曲镇·中军宅院",
+      "aliases": [],
+      "anchor": {
+        "lat": 34.312,
+        "lon": 114.085
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "镇内宅院。小说空间示意。",
+      "parentPlaceId": "shaosong-zhujiqu",
+      "sceneName": "中军宅院"
+    },
+    {
+      "id": "shaosong-zhujiqu-north",
+      "ancientName": "朱家曲镇北·缓坡",
+      "aliases": [],
+      "anchor": {
+        "lat": 34.35,
+        "lon": 114.08
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "镇北数里。小说空间示意。",
+      "parentPlaceId": "shaosong-zhujiqu",
+      "sceneName": "镇北缓坡"
+    },
+    {
+      "id": "shaosong-zhujiqu-south",
+      "ancientName": "朱家曲镇南·突围区域",
+      "aliases": [],
+      "anchor": {
+        "lat": 34.278,
+        "lon": 114.079
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "镇南区域。小说空间示意。",
+      "parentPlaceId": "shaosong-zhujiqu",
+      "sceneName": "镇南突围区域"
+    },
+    {
+      "id": "shaosong-yingchang-residence",
+      "ancientName": "长社城内·韩世忠驻所",
+      "aliases": [],
+      "anchor": {
+        "lat": 34.033,
+        "lon": 113.844
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "城内驻所。小说空间示意。",
+      "parentPlaceId": "shaosong-yingchang",
+      "sceneName": "韩世忠驻所"
+    },
+    {
+      "id": "shaosong-yingchang-river",
+      "ancientName": "长社城外·潩水畔",
+      "aliases": [
+        "潩水畔"
+      ],
+      "anchor": {
+        "lat": 34.045,
+        "lon": 113.867
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "城外潩水畔。小说空间示意。",
+      "parentPlaceId": "shaosong-yingchang",
+      "sceneName": "潩水畔"
+    },
+    {
+      "id": "shaosong-yingchang-jin-camp",
+      "ancientName": "长社城外·金军营寨",
+      "aliases": [],
+      "anchor": {
+        "lat": 34.062,
+        "lon": 113.854
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "城外营区。小说空间示意。",
+      "parentPlaceId": "shaosong-yingchang",
+      "sceneName": "金军营寨"
+    },
+    {
+      "id": "shaosong-yingchang-wall",
+      "ancientName": "长社城垣·护城河",
+      "aliases": [],
+      "anchor": {
+        "lat": 34.042,
+        "lon": 113.85
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "城墙及护城河。小说空间示意。",
+      "parentPlaceId": "shaosong-yingchang",
+      "sceneName": "城垣·护城河"
+    },
+    {
+      "id": "shaosong-yanling",
+      "ancientName": "颍昌东·鄢陵",
+      "aliases": [
+        "鄢陵"
+      ],
+      "anchor": {
+        "lat": 34.1,
+        "lon": 114.18
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "鄢陵区域索引。"
+    },
+    {
+      "id": "shaosong-wuhe-region",
+      "ancientName": "五河防区",
+      "aliases": [
+        "颍洧潩商汝",
+        "五河七城",
+        "五河六城"
+      ],
+      "anchor": {
+        "lat": 33.99,
+        "lon": 113.85
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "五河之间广域索引，非单一城池。"
+    },
+    {
+      "id": "shaosong-chenliu",
+      "ancientName": "开封府·陈留",
+      "aliases": [
+        "陈留"
+      ],
+      "anchor": {
+        "lat": 34.72,
+        "lon": 114.52
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "今开封陈留镇一带区域索引。"
+    },
+    {
+      "id": "shaosong-nanyang-jin-camp",
+      "ancientName": "南阳城北·金军中军大营",
+      "aliases": [],
+      "anchor": {
+        "lat": 33.073,
+        "lon": 112.532
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "荆襄",
+      "geographyStatus": "城北营区。小说空间示意。",
+      "parentPlaceId": "shaosong-nanyang",
+      "sceneName": "城北金军大营"
+    },
+    {
+      "id": "shaosong-nanyang-north-barbican",
+      "ancientName": "南阳城北·瓮城望楼",
+      "aliases": [],
+      "anchor": {
+        "lat": 33.033,
+        "lon": 112.53
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "荆襄",
+      "geographyStatus": "城北瓮城。小说空间示意。",
+      "parentPlaceId": "shaosong-nanyang",
+      "sceneName": "城北瓮城·望楼"
+    },
+    {
+      "id": "shaosong-nanyang-north-earthwork",
+      "ancientName": "南阳城北·金军观战土台",
+      "aliases": [],
+      "anchor": {
+        "lat": 33.042,
+        "lon": 112.533
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "荆襄",
+      "geographyStatus": "城北外土台。小说空间示意。",
+      "parentPlaceId": "shaosong-nanyang",
+      "sceneName": "城北金军土台"
+    },
+    {
+      "id": "shaosong-nanyang-north-moat",
+      "ancientName": "南阳城北·护城河外",
+      "aliases": [],
+      "anchor": {
+        "lat": 33.036,
+        "lon": 112.529
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "荆襄",
+      "geographyStatus": "城北护城河。小说空间示意。",
+      "parentPlaceId": "shaosong-nanyang",
+      "sceneName": "城北护城河"
+    },
+    {
+      "id": "shaosong-nanyang-east-camp",
+      "ancientName": "南阳城东·张遇营区",
+      "aliases": [],
+      "anchor": {
+        "lat": 33.023,
+        "lon": 112.589
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "荆襄",
+      "geographyStatus": "城东营区。小说空间示意。",
+      "parentPlaceId": "shaosong-nanyang",
+      "sceneName": "城东张遇营区"
+    },
+    {
+      "id": "shaosong-nanyang-citygate-unknown",
+      "ancientName": "南阳城外·金使往来处",
+      "aliases": [],
+      "anchor": {
+        "lat": 33.052,
+        "lon": 112.512
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "荆襄",
+      "geographyStatus": "城门方位未详。小说空间示意。",
+      "parentPlaceId": "shaosong-nanyang",
+      "sceneName": "城外金使往来处"
     }
   ],
   "parallels": [],
@@ -38516,12 +41193,1475 @@
       "subjectId": "shaosong-event-506",
       "presence": "unspecified",
       "context": "literary"
+    },
+    {
+      "id": "shaosong-event-507--shaosong-person-113",
+      "personId": "shaosong-person-113",
+      "subjectId": "shaosong-event-507",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-507--shaosong-person-07",
+      "personId": "shaosong-person-07",
+      "subjectId": "shaosong-event-507",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-507--shaosong-person-158",
+      "personId": "shaosong-person-158",
+      "subjectId": "shaosong-event-507",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-508--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-508",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-508--shaosong-person-160",
+      "personId": "shaosong-person-160",
+      "subjectId": "shaosong-event-508",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-508--shaosong-person-114",
+      "personId": "shaosong-person-114",
+      "subjectId": "shaosong-event-508",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-508--shaosong-person-131",
+      "personId": "shaosong-person-131",
+      "subjectId": "shaosong-event-508",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-508--shaosong-person-45",
+      "personId": "shaosong-person-45",
+      "subjectId": "shaosong-event-508",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-508--shaosong-person-01",
+      "personId": "shaosong-person-01",
+      "subjectId": "shaosong-event-508",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-508--shaosong-person-113",
+      "personId": "shaosong-person-113",
+      "subjectId": "shaosong-event-508",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-508--shaosong-person-07",
+      "personId": "shaosong-person-07",
+      "subjectId": "shaosong-event-508",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-508--shaosong-person-09",
+      "personId": "shaosong-person-09",
+      "subjectId": "shaosong-event-508",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-509--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-509",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-509--shaosong-person-160",
+      "personId": "shaosong-person-160",
+      "subjectId": "shaosong-event-509",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-509--shaosong-person-114",
+      "personId": "shaosong-person-114",
+      "subjectId": "shaosong-event-509",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-509--shaosong-person-131",
+      "personId": "shaosong-person-131",
+      "subjectId": "shaosong-event-509",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-509--shaosong-person-45",
+      "personId": "shaosong-person-45",
+      "subjectId": "shaosong-event-509",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-509--shaosong-person-01",
+      "personId": "shaosong-person-01",
+      "subjectId": "shaosong-event-509",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-509--shaosong-person-126",
+      "personId": "shaosong-person-126",
+      "subjectId": "shaosong-event-509",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-510--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-510",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-510--shaosong-person-114",
+      "personId": "shaosong-person-114",
+      "subjectId": "shaosong-event-510",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-510--shaosong-person-160",
+      "personId": "shaosong-person-160",
+      "subjectId": "shaosong-event-510",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-510--shaosong-person-131",
+      "personId": "shaosong-person-131",
+      "subjectId": "shaosong-event-510",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-510--shaosong-person-45",
+      "personId": "shaosong-person-45",
+      "subjectId": "shaosong-event-510",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-510--shaosong-person-01",
+      "personId": "shaosong-person-01",
+      "subjectId": "shaosong-event-510",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-511--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-511",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-511--shaosong-person-160",
+      "personId": "shaosong-person-160",
+      "subjectId": "shaosong-event-511",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-511--shaosong-person-114",
+      "personId": "shaosong-person-114",
+      "subjectId": "shaosong-event-511",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-511--shaosong-person-131",
+      "personId": "shaosong-person-131",
+      "subjectId": "shaosong-event-511",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-511--shaosong-person-45",
+      "personId": "shaosong-person-45",
+      "subjectId": "shaosong-event-511",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-511--shaosong-person-01",
+      "personId": "shaosong-person-01",
+      "subjectId": "shaosong-event-511",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-511--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-511",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-511--shaosong-person-03",
+      "personId": "shaosong-person-03",
+      "subjectId": "shaosong-event-511",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-511--shaosong-person-09",
+      "personId": "shaosong-person-09",
+      "subjectId": "shaosong-event-511",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-511--shaosong-person-158",
+      "personId": "shaosong-person-158",
+      "subjectId": "shaosong-event-511",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-512--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-512",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-512--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-512",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-513--shaosong-person-03",
+      "personId": "shaosong-person-03",
+      "subjectId": "shaosong-event-513",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-513--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-513",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-513--shaosong-person-168",
+      "personId": "shaosong-person-168",
+      "subjectId": "shaosong-event-513",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-514--shaosong-person-95",
+      "personId": "shaosong-person-95",
+      "subjectId": "shaosong-event-514",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-515--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-515",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-516--shaosong-person-86",
+      "personId": "shaosong-person-86",
+      "subjectId": "shaosong-event-516",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-516--shaosong-person-138",
+      "personId": "shaosong-person-138",
+      "subjectId": "shaosong-event-516",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-518--shaosong-person-52",
+      "personId": "shaosong-person-52",
+      "subjectId": "shaosong-event-518",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-518--shaosong-person-31",
+      "personId": "shaosong-person-31",
+      "subjectId": "shaosong-event-518",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-519--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-519",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-519--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-519",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-519--shaosong-person-168",
+      "personId": "shaosong-person-168",
+      "subjectId": "shaosong-event-519",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-519--shaosong-person-86",
+      "personId": "shaosong-person-86",
+      "subjectId": "shaosong-event-519",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-519--shaosong-person-03",
+      "personId": "shaosong-person-03",
+      "subjectId": "shaosong-event-519",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-520--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-520",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-520--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-520",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-520--shaosong-person-03",
+      "personId": "shaosong-person-03",
+      "subjectId": "shaosong-event-520",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-521--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-521",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-521--shaosong-person-184",
+      "personId": "shaosong-person-184",
+      "subjectId": "shaosong-event-521",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-521--shaosong-person-185",
+      "personId": "shaosong-person-185",
+      "subjectId": "shaosong-event-521",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-521--shaosong-person-03",
+      "personId": "shaosong-person-03",
+      "subjectId": "shaosong-event-521",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-522--shaosong-person-86",
+      "personId": "shaosong-person-86",
+      "subjectId": "shaosong-event-522",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-522--shaosong-person-186",
+      "personId": "shaosong-person-186",
+      "subjectId": "shaosong-event-522",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-522--shaosong-person-99",
+      "personId": "shaosong-person-99",
+      "subjectId": "shaosong-event-522",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-522--shaosong-person-42",
+      "personId": "shaosong-person-42",
+      "subjectId": "shaosong-event-522",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-523--shaosong-person-86",
+      "personId": "shaosong-person-86",
+      "subjectId": "shaosong-event-523",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-524--shaosong-person-86",
+      "personId": "shaosong-person-86",
+      "subjectId": "shaosong-event-524",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-525--shaosong-person-86",
+      "personId": "shaosong-person-86",
+      "subjectId": "shaosong-event-525",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-525--shaosong-person-187",
+      "personId": "shaosong-person-187",
+      "subjectId": "shaosong-event-525",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-526--shaosong-person-86",
+      "personId": "shaosong-person-86",
+      "subjectId": "shaosong-event-526",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-526--shaosong-person-187",
+      "personId": "shaosong-person-187",
+      "subjectId": "shaosong-event-526",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-527--shaosong-person-86",
+      "personId": "shaosong-person-86",
+      "subjectId": "shaosong-event-527",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-527--shaosong-person-187",
+      "personId": "shaosong-person-187",
+      "subjectId": "shaosong-event-527",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-528--shaosong-person-188",
+      "personId": "shaosong-person-188",
+      "subjectId": "shaosong-event-528",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-528--shaosong-person-187",
+      "personId": "shaosong-person-187",
+      "subjectId": "shaosong-event-528",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-528--shaosong-person-86",
+      "personId": "shaosong-person-86",
+      "subjectId": "shaosong-event-528",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-529--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-529",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-529--shaosong-person-42",
+      "personId": "shaosong-person-42",
+      "subjectId": "shaosong-event-529",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-529--shaosong-person-135",
+      "personId": "shaosong-person-135",
+      "subjectId": "shaosong-event-529",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-529--shaosong-person-138",
+      "personId": "shaosong-person-138",
+      "subjectId": "shaosong-event-529",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-530--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-530",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-530--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-530",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-530--shaosong-person-03",
+      "personId": "shaosong-person-03",
+      "subjectId": "shaosong-event-530",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-531--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-531",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-532--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-532",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-532--shaosong-person-189",
+      "personId": "shaosong-person-189",
+      "subjectId": "shaosong-event-532",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-533--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-533",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-534--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-534",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-535--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-535",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-535--shaosong-person-78",
+      "personId": "shaosong-person-78",
+      "subjectId": "shaosong-event-535",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-535--shaosong-person-70",
+      "personId": "shaosong-person-70",
+      "subjectId": "shaosong-event-535",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-535--shaosong-person-67",
+      "personId": "shaosong-person-67",
+      "subjectId": "shaosong-event-535",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-536--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-536",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-536--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-536",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-536--shaosong-person-167",
+      "personId": "shaosong-person-167",
+      "subjectId": "shaosong-event-536",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-537--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-537",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-537--shaosong-person-95",
+      "personId": "shaosong-person-95",
+      "subjectId": "shaosong-event-537",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-537--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-537",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-538--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-538",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-538--shaosong-person-95",
+      "personId": "shaosong-person-95",
+      "subjectId": "shaosong-event-538",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-538--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-538",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-538--shaosong-person-03",
+      "personId": "shaosong-person-03",
+      "subjectId": "shaosong-event-538",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-538--shaosong-person-168",
+      "personId": "shaosong-person-168",
+      "subjectId": "shaosong-event-538",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-539--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-539",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-539--shaosong-person-189",
+      "personId": "shaosong-person-189",
+      "subjectId": "shaosong-event-539",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-540--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-540",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-540--shaosong-person-95",
+      "personId": "shaosong-person-95",
+      "subjectId": "shaosong-event-540",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-541--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-541",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-541--shaosong-person-95",
+      "personId": "shaosong-person-95",
+      "subjectId": "shaosong-event-541",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-541--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-541",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-541--shaosong-person-185",
+      "personId": "shaosong-person-185",
+      "subjectId": "shaosong-event-541",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-542--shaosong-person-67",
+      "personId": "shaosong-person-67",
+      "subjectId": "shaosong-event-542",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-542--shaosong-person-95",
+      "personId": "shaosong-person-95",
+      "subjectId": "shaosong-event-542",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-543--shaosong-person-95",
+      "personId": "shaosong-person-95",
+      "subjectId": "shaosong-event-543",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-543--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-543",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-543--shaosong-person-100",
+      "personId": "shaosong-person-100",
+      "subjectId": "shaosong-event-543",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-543--shaosong-person-90",
+      "personId": "shaosong-person-90",
+      "subjectId": "shaosong-event-543",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-543--shaosong-person-190",
+      "personId": "shaosong-person-190",
+      "subjectId": "shaosong-event-543",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-543--shaosong-person-185",
+      "personId": "shaosong-person-185",
+      "subjectId": "shaosong-event-543",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-543--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-543",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-544--shaosong-person-185",
+      "personId": "shaosong-person-185",
+      "subjectId": "shaosong-event-544",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-544--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-544",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-544--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-544",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-544--shaosong-person-95",
+      "personId": "shaosong-person-95",
+      "subjectId": "shaosong-event-544",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-545--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-545",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-545--shaosong-person-95",
+      "personId": "shaosong-person-95",
+      "subjectId": "shaosong-event-545",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-545--shaosong-person-191",
+      "personId": "shaosong-person-191",
+      "subjectId": "shaosong-event-545",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-545--shaosong-person-192",
+      "personId": "shaosong-person-192",
+      "subjectId": "shaosong-event-545",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-545--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-545",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-545--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-545",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-546--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-546",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-546--shaosong-person-95",
+      "personId": "shaosong-person-95",
+      "subjectId": "shaosong-event-546",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-546--shaosong-person-191",
+      "personId": "shaosong-person-191",
+      "subjectId": "shaosong-event-546",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-546--shaosong-person-192",
+      "personId": "shaosong-person-192",
+      "subjectId": "shaosong-event-546",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-546--shaosong-person-168",
+      "personId": "shaosong-person-168",
+      "subjectId": "shaosong-event-546",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-546--shaosong-person-03",
+      "personId": "shaosong-person-03",
+      "subjectId": "shaosong-event-546",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-546--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-546",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-546--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-546",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-547--shaosong-person-168",
+      "personId": "shaosong-person-168",
+      "subjectId": "shaosong-event-547",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-547--shaosong-person-163",
+      "personId": "shaosong-person-163",
+      "subjectId": "shaosong-event-547",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-548--shaosong-person-168",
+      "personId": "shaosong-person-168",
+      "subjectId": "shaosong-event-548",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-548--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-548",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-548--shaosong-person-163",
+      "personId": "shaosong-person-163",
+      "subjectId": "shaosong-event-548",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-549--shaosong-person-168",
+      "personId": "shaosong-person-168",
+      "subjectId": "shaosong-event-549",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-549--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-549",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-550--shaosong-person-193",
+      "personId": "shaosong-person-193",
+      "subjectId": "shaosong-event-550",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-550--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-550",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-550--shaosong-person-03",
+      "personId": "shaosong-person-03",
+      "subjectId": "shaosong-event-550",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-551--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-551",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-551--shaosong-person-193",
+      "personId": "shaosong-person-193",
+      "subjectId": "shaosong-event-551",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-551--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-551",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-551--shaosong-person-168",
+      "personId": "shaosong-person-168",
+      "subjectId": "shaosong-event-551",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-552--shaosong-person-100",
+      "personId": "shaosong-person-100",
+      "subjectId": "shaosong-event-552",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-553--shaosong-person-190",
+      "personId": "shaosong-person-190",
+      "subjectId": "shaosong-event-553",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-554--shaosong-person-90",
+      "personId": "shaosong-person-90",
+      "subjectId": "shaosong-event-554",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-555--shaosong-person-194",
+      "personId": "shaosong-person-194",
+      "subjectId": "shaosong-event-555",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-556--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-556",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-556--shaosong-person-95",
+      "personId": "shaosong-person-95",
+      "subjectId": "shaosong-event-556",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-556--shaosong-person-195",
+      "personId": "shaosong-person-195",
+      "subjectId": "shaosong-event-556",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-556--shaosong-person-191",
+      "personId": "shaosong-person-191",
+      "subjectId": "shaosong-event-556",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-556--shaosong-person-196",
+      "personId": "shaosong-person-196",
+      "subjectId": "shaosong-event-556",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-556--shaosong-person-193",
+      "personId": "shaosong-person-193",
+      "subjectId": "shaosong-event-556",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-556--shaosong-person-168",
+      "personId": "shaosong-person-168",
+      "subjectId": "shaosong-event-556",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-557--shaosong-person-196",
+      "personId": "shaosong-person-196",
+      "subjectId": "shaosong-event-557",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-557--shaosong-person-30",
+      "personId": "shaosong-person-30",
+      "subjectId": "shaosong-event-557",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-557--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-557",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-558--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-558",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-558--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-558",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-558--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-558",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-559--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-559",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-559--shaosong-person-95",
+      "personId": "shaosong-person-95",
+      "subjectId": "shaosong-event-559",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-559--shaosong-person-195",
+      "personId": "shaosong-person-195",
+      "subjectId": "shaosong-event-559",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-559--shaosong-person-191",
+      "personId": "shaosong-person-191",
+      "subjectId": "shaosong-event-559",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-560--shaosong-person-189",
+      "personId": "shaosong-person-189",
+      "subjectId": "shaosong-event-560",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-560--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-560",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-560--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-560",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-561--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-561",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-561--shaosong-person-189",
+      "personId": "shaosong-person-189",
+      "subjectId": "shaosong-event-561",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-562--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-562",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-562--shaosong-person-158",
+      "personId": "shaosong-person-158",
+      "subjectId": "shaosong-event-562",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-562--shaosong-person-09",
+      "personId": "shaosong-person-09",
+      "subjectId": "shaosong-event-562",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-562--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-562",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-562--shaosong-person-04",
+      "personId": "shaosong-person-04",
+      "subjectId": "shaosong-event-562",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-563--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-563",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-563--shaosong-person-09",
+      "personId": "shaosong-person-09",
+      "subjectId": "shaosong-event-563",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-564--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-564",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-564--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-564",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-565--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-565",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-565--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-565",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-566--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-566",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-566--shaosong-person-158",
+      "personId": "shaosong-person-158",
+      "subjectId": "shaosong-event-566",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-566--shaosong-person-02",
+      "personId": "shaosong-person-02",
+      "subjectId": "shaosong-event-566",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-566--shaosong-person-76",
+      "personId": "shaosong-person-76",
+      "subjectId": "shaosong-event-566",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-566--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-566",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-567--shaosong-person-193",
+      "personId": "shaosong-person-193",
+      "subjectId": "shaosong-event-567",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-567--shaosong-person-76",
+      "personId": "shaosong-person-76",
+      "subjectId": "shaosong-event-567",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-567--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-567",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-567--shaosong-person-158",
+      "personId": "shaosong-person-158",
+      "subjectId": "shaosong-event-567",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-567--shaosong-person-02",
+      "personId": "shaosong-person-02",
+      "subjectId": "shaosong-event-567",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-568--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-568",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-568--shaosong-person-158",
+      "personId": "shaosong-person-158",
+      "subjectId": "shaosong-event-568",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-568--shaosong-person-02",
+      "personId": "shaosong-person-02",
+      "subjectId": "shaosong-event-568",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-568--shaosong-person-76",
+      "personId": "shaosong-person-76",
+      "subjectId": "shaosong-event-568",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-568--shaosong-person-154",
+      "personId": "shaosong-person-154",
+      "subjectId": "shaosong-event-568",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-569--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-569",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-569--shaosong-person-95",
+      "personId": "shaosong-person-95",
+      "subjectId": "shaosong-event-569",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-569--shaosong-person-195",
+      "personId": "shaosong-person-195",
+      "subjectId": "shaosong-event-569",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-569--shaosong-person-191",
+      "personId": "shaosong-person-191",
+      "subjectId": "shaosong-event-569",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-570--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-570",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-570--shaosong-person-193",
+      "personId": "shaosong-person-193",
+      "subjectId": "shaosong-event-570",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-570--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-570",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-570--shaosong-person-154",
+      "personId": "shaosong-person-154",
+      "subjectId": "shaosong-event-570",
+      "presence": "unspecified",
+      "context": "literary"
     }
   ],
   "coverage": {
     "volume": 2,
-    "throughChapter": 126,
-    "throughVolumeChapter": 40,
-    "note": "第一卷全86章及第二卷前40章（全局87—126）；正文、追述、报告与命令分离，历史地理采用区域索引；第三十二章底本题作第三十二张，目录统一为章。城内外场景按原文方位使用独立示意锚点；未知方向明确标注绘图假设；张显改名张宪保留原ID，与张所之子同名档案分离。"
+    "throughChapter": 131,
+    "throughVolumeChapter": 45,
+    "note": "第一卷全86章及第二卷前45章（全局87—131）；正文、追述、报告与命令分离。采用主地点—子地点双层索引、独立区域示意坐标；张显改名张宪保留原ID，与张所之子分离；舞阳李宝（病关索）与濮州水军李宝分离；张遇献城具体城名不明。"
   }
 }
