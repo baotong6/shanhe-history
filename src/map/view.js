@@ -164,14 +164,42 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
         missionLegend=L.control({position:'bottomright'});
         missionLegend.onAdd=()=>{const panel=element('div','','');panel.style.cssText='background:#fffaf0ed;padding:9px 12px;border:1px solid #b9a98b;border-radius:5px;color:#382d20;font-size:12px;line-height:1.6';panel.append(element('strong','',flight?'逃亡路线图例':'出使路线图例'));for(const route of g.geoRoutes){const line=element('div','','');const sw=element('span','','');sw.style.cssText=`display:inline-block;width:25px;margin-right:7px;vertical-align:middle;border-top:3px ${route.dash?'dashed':'solid'} ${route.color}`;line.append(sw,document.createTextNode(route.label));panel.append(line);}L.DomEvent.disableClickPropagation(panel);return panel;};missionLegend.addTo(map);
       }
+      const routePlaceLabels=[];
       for(const node of g.nodes){
         const label=element('span','','● '+node.label);label.style.cssText='white-space:nowrap;font-weight:700;color:#382d20;text-shadow:1px 1px 2px white,-1px -1px 2px white;background:#fff9e6d9;padding:2px 4px;border-radius:3px';
         L.marker(node.point,{pane:'battle-points',icon:L.divIcon({className:'battle-point-icon',html:byId('battle-names').checked?label:element('span','battle-point-dot'),iconSize:[16,16],iconAnchor:[8,8]})}).bindPopup(node.label).addTo(battle);
+        if(byId('battle-names').checked)routePlaceLabels.push(label);
       }
       if(mission||flight){
+        const peopleLabels=[];
+        function layoutPeople(){
+          const occupied=routePlaceLabels.filter(el=>el.isConnected).map(el=>el.getBoundingClientRect());
+          const frame=map.getContainer().getBoundingClientRect();
+          for(const {marker,el,line} of peopleLabels){
+            const p=map.latLngToContainerPoint(marker.getLatLng());
+            const x=frame.left+p.x,y=frame.top+p.y;
+            const w=el.offsetWidth,h=el.offsetHeight;
+            const candidates=[];
+            for(let r=12;r<=240;r+=16)candidates.push([r,-h-r],[-w-r,-h-r],[r,r],[-w-r,r],[-w/2,-h-r],[-w/2,r],[r,-h/2],[-w-r,-h/2]);
+            const fits=([dx,dy])=>!occupied.some(b=>x+dx<b.right+5&&x+dx+w>b.left-5&&y+dy<b.bottom+5&&y+dy+h>b.top-5);
+            const inside=([dx,dy])=>x+dx>=frame.left+4&&x+dx+w<=frame.right-4&&y+dy>=frame.top+4&&y+dy+h<=frame.bottom-4;
+            const pos=candidates.find(v=>fits(v)&&inside(v))??candidates.find(fits);
+            el.style.visibility=pos?'visible':'hidden';
+            if(!pos){line.setLatLngs([]);continue;}
+            const [dx,dy]=pos;
+            el.style.transform=`translate(${dx}px,${dy}px)`;
+            occupied.push({left:x+dx,right:x+dx+w,top:y+dy,bottom:y+dy+h});
+            line.setLatLngs([marker.getLatLng(),map.containerPointToLatLng(L.point(p.x+Math.max(dx,Math.min(0,dx+w)),p.y+Math.max(dy,Math.min(0,dy+h))))]);
+          }
+        }
         function person(point,name,color){
           const el=element('span','',name);el.style.cssText=`display:inline-block;white-space:nowrap;background:#fffaf0;border:2px solid ${color};color:${color};border-radius:12px;padding:3px 7px;font-weight:bold;box-shadow:0 1px 4px #0004`;
-          return L.marker(point,{pane:'battle-points',zIndexOffset:900,icon:L.divIcon({className:'mission-person',html:el,iconSize:[0,0],iconAnchor:[0,20]})}).addTo(battle);
+          const marker=L.marker(point,{pane:'battle-points',zIndexOffset:900,icon:L.divIcon({className:'mission-person',html:el,iconSize:[0,0],iconAnchor:[0,0]})}).addTo(battle);
+          const line=L.polyline([],{...opts,color,weight:1.2,opacity:.8}).addTo(battle);
+          peopleLabels.push({marker,el,line});
+          marker.on('move',layoutPeople);
+          layoutPeople();
+          return marker;
         }
         if(flight){
           const count=eventNo<=1779?'两三百骑':eventNo===1780?'仅余二三十骑':eventNo>=1782?'二十三名随从':'余部南返';
