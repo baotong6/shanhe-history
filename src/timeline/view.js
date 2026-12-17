@@ -21,7 +21,7 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOvervi
   const track = byId('time-track');
   const yearNumber = value => Number(value) || 1;
   const position = year => (year - min) / Math.max(1,max - min) * 100;
-  const ticks = [first, 184, 200, 220, 240, 260, last].filter(year => year >= first && year <= last);
+  const ticks = monthly ? Array.from({length:last-first+1},(_,i)=>first+i) : [first, 184, 200, 220, 240, 260, last].filter(year => year >= first && year <= last);
   if(monthly) {
     mode.options[1].textContent='具体月份';
     mode.options[2].textContent='截至月份';
@@ -103,6 +103,7 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOvervi
   for (const range of [start, end]) {
     range.min = min;
     range.max = max;
+    range.step = 1;
   }
   periods.style.gridTemplateColumns = catalog.periods.map(p => `minmax(0, ${p.endYear - p.startYear + 1}fr)`).join(' ');
   for (const period of catalog.periods) {
@@ -154,7 +155,6 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOvervi
     const a=decode(lower), b=decode(upper);
     onChange({mode: mode.value, start:a.year, end:b.year, periodId,
       ...(monthly ? {startMonth:a.month,endMonth:b.month} : {})});
-    if(monthly) { monthYear.value=String(b.year); monthSlider.value=String(b.month); monthOutput.textContent=monthLabel(b.month); }
   }
 
   function stop() {
@@ -219,14 +219,6 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOvervi
     }, 360);
   };
 
-  const monthControls=byId('month-controls'), monthYear=byId('month-year'), monthSlider=byId('month-slider'), monthOutput=byId('month-output');
-  if(monthly) {
-    monthControls.hidden=false;
-    for(let y=first;y<=last;y++) { const option=element('option','',`${y}年`); option.value=y; monthYear.append(option); }
-    const choose=()=>{ mode.value='year'; end.value=encode(Number(monthYear.value),Number(monthSlider.value)); input(end); };
-    monthYear.onchange=choose; monthSlider.oninput=choose;
-    for(let m=1;m<=12;m++) { const button=element('button','',monthLabel(m)); button.type='button'; button.onclick=()=>{monthSlider.value=m;choose();}; byId('month-ticks').append(button); }
-  }
   reset();
   return {reset, stop, showOverview, setCollapsed};
 }

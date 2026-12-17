@@ -25,15 +25,16 @@ async function start() {
   const novel=catalog.world==='shaosong';
   document.body.classList.toggle('novel-world',novel);
   const listToggle=byId('toggle-event-list'), eventList=byId('event-list');
-  let eventsExpanded=!novel;
+  const listExpanded={events:!novel,places:!novel,battles:true};
+  const listMode=()=>browseMode==='places'?'places':battleOnly.checked?'battles':'events';
   function syncListDisclosure() {
-    const expanded=browseMode==='places'||battleOnly.checked||eventsExpanded;
+    const expanded=listExpanded[listMode()];
     eventList.hidden=!expanded;
     listToggle.setAttribute('aria-expanded',String(expanded));
   }
   listToggle.onclick=()=>{
-    if(browseMode==='places'||battleOnly.checked)return;
-    eventsExpanded=!eventsExpanded;syncListDisclosure();
+    const key=listMode();
+    listExpanded[key]=!listExpanded[key];syncListDisclosure();
   };
   const sidebarGrip=byId('explore-resize');
   let sidebarDrag=null;
@@ -391,7 +392,7 @@ async function start() {
   });
   byId('mode-events').onclick=()=>setBrowseMode('events');
   byId('mode-places').onclick=()=>setBrowseMode('places');
-  placeQuery.oninput=()=>{placeLimit=100;applyFilters();};
+  placeQuery.oninput=()=>{placeLimit=100;if(placeQuery.value.trim())listExpanded.places=true;applyFilters();};
   for(const field of [placeSource,placeLevel,placeStatus])field.onchange=()=>{placeLimit=100;applyFilters();};
   const localPlaceFile=byId('localPlace-file'), localPlaceButton=byId('import-localPlace'), localPlaceStatus=byId('localPlace-status');
   localPlaceButton.onclick=()=>localPlaceFile.click();
