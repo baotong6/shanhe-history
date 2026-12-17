@@ -606,5 +606,63 @@ export const battlefields = {
     ]
   ],
   "background": "diaoyin-battle.svg"
+},
+  "fangzhou": {
+  "name": "坊州—桥山—花沟战场",
+  "anchor": {
+    "lat": 35.58,
+    "lon": 109.26
+  },
+  "places": [
+    "shaosong-fangzhou",
+    "shaosong-fangzhou-bridgehill",
+    "shaosong-fangzhou-bridge",
+    "shaosong-fangzhou-huagou",
+    "shaosong-fangzhou-slope",
+    "shaosong-beiluo-camp"
+  ],
+  "widthKm": 24,
+  "origin": [
+    65,
+    135
+  ],
+  "nodes": [
+    [
+      65,
+      135,
+      "坊州城"
+    ],
+    [
+      65,
+      104,
+      "北门吊桥"
+    ],
+    [
+      65,
+      65,
+      "桥山军寨"
+    ],
+    [
+      110,
+      91,
+      "山前阵地"
+    ],
+    [
+      155,
+      75,
+      "金军前营"
+    ],
+    [
+      225,
+      70,
+      "花沟"
+    ],
+    [
+      310,
+      85,
+      "河口大营方向"
+    ]
+  ],
+  "background": "fangzhou-battle.svg"
 }
 };

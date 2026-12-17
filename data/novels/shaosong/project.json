@@ -52401,7 +52401,91 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "fangzhou",
+        "title": "坊州—桥山—花沟战场",
+        "phase": "突合速攻桥山受伤",
+        "widthKm": 24,
+        "origin": [
+          65,
+          135
+        ],
+        "units": [
+          {
+            "x": 48,
+            "y": 52,
+            "label": "吴玠",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 48,
+            "y": 150,
+            "label": "坊州守军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 83,
+            "y": 68,
+            "label": "桥山弩队",
+            "side": "song",
+            "kind": "archers"
+          },
+          {
+            "x": 133,
+            "y": 85,
+            "label": "突合速",
+            "side": "jin",
+            "kind": "commander"
+          },
+          {
+            "x": 112,
+            "y": 79,
+            "label": "金军甲士",
+            "side": "jin",
+            "kind": "troops"
+          },
+          {
+            "x": 230,
+            "y": 85,
+            "label": "花沟金营",
+            "side": "jin",
+            "kind": "camp"
+          }
+        ],
+        "routes": [
+          [
+            [
+              155,
+              75
+            ],
+            [
+              110,
+              91
+            ],
+            [
+              85,
+              75
+            ]
+          ],
+          [
+            [
+              110,
+              91
+            ],
+            [
+              225,
+              70
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin",
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1291",
@@ -52463,7 +52547,84 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "fangzhou",
+        "title": "坊州—桥山—花沟战场",
+        "phase": "王喜夜袭花沟",
+        "widthKm": 24,
+        "origin": [
+          65,
+          135
+        ],
+        "units": [
+          {
+            "x": 48,
+            "y": 52,
+            "label": "吴玠",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 48,
+            "y": 150,
+            "label": "坊州守军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 83,
+            "y": 68,
+            "label": "桥山弩队",
+            "side": "song",
+            "kind": "archers"
+          },
+          {
+            "x": 65,
+            "y": 118,
+            "label": "王喜",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 230,
+            "y": 85,
+            "label": "花沟金营",
+            "side": "jin",
+            "kind": "camp"
+          },
+          {
+            "x": 133,
+            "y": 85,
+            "label": "突合速",
+            "side": "jin",
+            "kind": "commander"
+          }
+        ],
+        "routes": [
+          [
+            [
+              65,
+              65
+            ],
+            [
+              110,
+              91
+            ],
+            [
+              155,
+              75
+            ],
+            [
+              225,
+              70
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1293",
@@ -52494,7 +52655,76 @@
       ],
       "polityIds": [
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "fangzhou",
+        "title": "坊州—桥山—花沟战场",
+        "phase": "突合速败归河口",
+        "widthKm": 24,
+        "origin": [
+          65,
+          135
+        ],
+        "units": [
+          {
+            "x": 48,
+            "y": 52,
+            "label": "吴玠",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 48,
+            "y": 150,
+            "label": "坊州守军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 83,
+            "y": 68,
+            "label": "桥山弩队",
+            "side": "song",
+            "kind": "archers"
+          },
+          {
+            "x": 230,
+            "y": 85,
+            "label": "花沟金营",
+            "side": "jin",
+            "kind": "camp"
+          },
+          {
+            "x": 300,
+            "y": 65,
+            "label": "娄室",
+            "side": "jin",
+            "kind": "commander"
+          },
+          {
+            "x": 260,
+            "y": 80,
+            "label": "突合速残部",
+            "side": "jin",
+            "kind": "troops"
+          }
+        ],
+        "routes": [
+          [
+            [
+              225,
+              70
+            ],
+            [
+              310,
+              85
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1294",
@@ -52525,7 +52755,87 @@
       ],
       "polityIds": [
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "fangzhou",
+        "title": "坊州—桥山—花沟战场",
+        "phase": "撒离喝分设营寨",
+        "widthKm": 24,
+        "origin": [
+          65,
+          135
+        ],
+        "units": [
+          {
+            "x": 48,
+            "y": 52,
+            "label": "吴玠",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 48,
+            "y": 150,
+            "label": "坊州守军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 83,
+            "y": 68,
+            "label": "桥山弩队",
+            "side": "song",
+            "kind": "archers"
+          },
+          {
+            "x": 300,
+            "y": 65,
+            "label": "娄室",
+            "side": "jin",
+            "kind": "commander"
+          },
+          {
+            "x": 150,
+            "y": 55,
+            "label": "撒离喝",
+            "side": "jin",
+            "kind": "commander"
+          },
+          {
+            "x": 230,
+            "y": 85,
+            "label": "花沟金营",
+            "side": "jin",
+            "kind": "camp"
+          },
+          {
+            "x": 155,
+            "y": 95,
+            "label": "金军攻击基地",
+            "side": "jin",
+            "kind": "camp"
+          }
+        ],
+        "routes": [
+          [
+            [
+              310,
+              85
+            ],
+            [
+              225,
+              70
+            ],
+            [
+              155,
+              75
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1295",
@@ -52556,7 +52866,120 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "fangzhou",
+        "title": "坊州—桥山—花沟战场",
+        "phase": "金军三线攻寨受挫",
+        "widthKm": 24,
+        "origin": [
+          65,
+          135
+        ],
+        "units": [
+          {
+            "x": 48,
+            "y": 52,
+            "label": "吴玠",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 48,
+            "y": 150,
+            "label": "坊州守军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 83,
+            "y": 68,
+            "label": "桥山弩队",
+            "side": "song",
+            "kind": "archers"
+          },
+          {
+            "x": 150,
+            "y": 55,
+            "label": "撒离喝",
+            "side": "jin",
+            "kind": "commander"
+          },
+          {
+            "x": 230,
+            "y": 85,
+            "label": "花沟金营",
+            "side": "jin",
+            "kind": "camp"
+          },
+          {
+            "x": 112,
+            "y": 79,
+            "label": "金军甲士",
+            "side": "jin",
+            "kind": "troops"
+          },
+          {
+            "x": 120,
+            "y": 115,
+            "label": "沿河工事",
+            "side": "jin",
+            "kind": "troops"
+          },
+          {
+            "x": 92,
+            "y": 30,
+            "label": "绕山金军",
+            "side": "jin",
+            "kind": "troops"
+          }
+        ],
+        "routes": [
+          [
+            [
+              155,
+              75
+            ],
+            [
+              110,
+              91
+            ],
+            [
+              85,
+              75
+            ]
+          ],
+          [
+            [
+              155,
+              75
+            ],
+            [
+              120,
+              115
+            ]
+          ],
+          [
+            [
+              155,
+              75
+            ],
+            [
+              130,
+              30
+            ],
+            [
+              92,
+              30
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin",
+          "jin",
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1296",
@@ -52618,7 +53041,110 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "fangzhou",
+        "title": "坊州—桥山—花沟战场",
+        "phase": "吴玠王喜两路反击",
+        "widthKm": 24,
+        "origin": [
+          65,
+          135
+        ],
+        "units": [
+          {
+            "x": 103,
+            "y": 85,
+            "label": "吴玠·紫旗",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 100,
+            "y": 111,
+            "label": "王喜·红旗",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 83,
+            "y": 68,
+            "label": "桥山弩队",
+            "side": "song",
+            "kind": "archers"
+          },
+          {
+            "x": 48,
+            "y": 150,
+            "label": "坊州守军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 150,
+            "y": 55,
+            "label": "撒离喝",
+            "side": "jin",
+            "kind": "commander"
+          },
+          {
+            "x": 135,
+            "y": 99,
+            "label": "谷赤皮",
+            "side": "jin",
+            "kind": "commander"
+          },
+          {
+            "x": 230,
+            "y": 85,
+            "label": "花沟金营",
+            "side": "jin",
+            "kind": "camp"
+          }
+        ],
+        "routes": [
+          [
+            [
+              65,
+              65
+            ],
+            [
+              65,
+              104
+            ],
+            [
+              110,
+              91
+            ],
+            [
+              155,
+              75
+            ]
+          ],
+          [
+            [
+              65,
+              135
+            ],
+            [
+              65,
+              104
+            ],
+            [
+              110,
+              91
+            ],
+            [
+              155,
+              75
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1298",
@@ -52649,7 +53175,76 @@
       ],
       "polityIds": [
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "fangzhou",
+        "title": "坊州—桥山—花沟战场",
+        "phase": "撒离喝退入花沟",
+        "widthKm": 24,
+        "origin": [
+          65,
+          135
+        ],
+        "units": [
+          {
+            "x": 48,
+            "y": 52,
+            "label": "吴玠",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 48,
+            "y": 150,
+            "label": "坊州守军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 83,
+            "y": 68,
+            "label": "桥山弩队",
+            "side": "song",
+            "kind": "archers"
+          },
+          {
+            "x": 240,
+            "y": 55,
+            "label": "撒离喝",
+            "side": "jin",
+            "kind": "commander"
+          },
+          {
+            "x": 230,
+            "y": 85,
+            "label": "花沟金营",
+            "side": "jin",
+            "kind": "camp"
+          },
+          {
+            "x": 215,
+            "y": 100,
+            "label": "汉军弓弩手",
+            "side": "jin",
+            "kind": "archers"
+          }
+        ],
+        "routes": [
+          [
+            [
+              155,
+              75
+            ],
+            [
+              225,
+              70
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1299",
@@ -52711,7 +53306,94 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "fangzhou",
+        "title": "坊州—桥山—花沟战场",
+        "phase": "桥山三队弩手轮射",
+        "widthKm": 24,
+        "origin": [
+          65,
+          135
+        ],
+        "units": [
+          {
+            "x": 48,
+            "y": 52,
+            "label": "吴玠",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 48,
+            "y": 150,
+            "label": "坊州守军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 53,
+            "y": 70,
+            "label": "第一队齐射",
+            "side": "song",
+            "kind": "archers"
+          },
+          {
+            "x": 53,
+            "y": 49,
+            "label": "第二队待射",
+            "side": "song",
+            "kind": "archers"
+          },
+          {
+            "x": 53,
+            "y": 28,
+            "label": "第三队上弩",
+            "side": "song",
+            "kind": "archers"
+          },
+          {
+            "x": 150,
+            "y": 55,
+            "label": "撒离喝",
+            "side": "jin",
+            "kind": "commander"
+          },
+          {
+            "x": 112,
+            "y": 79,
+            "label": "金军甲士",
+            "side": "jin",
+            "kind": "troops"
+          },
+          {
+            "x": 132,
+            "y": 105,
+            "label": "金军盾阵",
+            "side": "jin",
+            "kind": "troops"
+          }
+        ],
+        "routes": [
+          [
+            [
+              155,
+              75
+            ],
+            [
+              110,
+              91
+            ],
+            [
+              85,
+              75
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1301",
@@ -52742,7 +53424,76 @@
       ],
       "polityIds": [
         "shaosong-jin"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "fangzhou",
+        "title": "坊州—桥山—花沟战场",
+        "phase": "金军停止攻寨",
+        "widthKm": 24,
+        "origin": [
+          65,
+          135
+        ],
+        "units": [
+          {
+            "x": 48,
+            "y": 52,
+            "label": "吴玠",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 48,
+            "y": 150,
+            "label": "坊州守军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 83,
+            "y": 68,
+            "label": "桥山弩队",
+            "side": "song",
+            "kind": "archers"
+          },
+          {
+            "x": 230,
+            "y": 85,
+            "label": "花沟金营",
+            "side": "jin",
+            "kind": "camp"
+          },
+          {
+            "x": 210,
+            "y": 55,
+            "label": "撒离喝",
+            "side": "jin",
+            "kind": "commander"
+          },
+          {
+            "x": 300,
+            "y": 65,
+            "label": "娄室",
+            "side": "jin",
+            "kind": "commander"
+          }
+        ],
+        "routes": [
+          [
+            [
+              110,
+              91
+            ],
+            [
+              225,
+              70
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1302",
@@ -52773,7 +53524,76 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "fangzhou",
+        "title": "坊州—桥山—花沟战场",
+        "phase": "娄室亲临，烧山未果",
+        "widthKm": 24,
+        "origin": [
+          65,
+          135
+        ],
+        "units": [
+          {
+            "x": 48,
+            "y": 52,
+            "label": "吴玠",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 48,
+            "y": 150,
+            "label": "坊州守军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 83,
+            "y": 68,
+            "label": "桥山弩队",
+            "side": "song",
+            "kind": "archers"
+          },
+          {
+            "x": 150,
+            "y": 55,
+            "label": "娄室、拔离速",
+            "side": "jin",
+            "kind": "commander"
+          },
+          {
+            "x": 105,
+            "y": 35,
+            "label": "金军纵火",
+            "side": "jin",
+            "kind": "troops"
+          },
+          {
+            "x": 230,
+            "y": 85,
+            "label": "花沟金营",
+            "side": "jin",
+            "kind": "camp"
+          }
+        ],
+        "routes": [
+          [
+            [
+              310,
+              85
+            ],
+            [
+              155,
+              75
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1303",
@@ -52990,7 +53810,73 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "fangzhou",
+        "title": "坊州—桥山—花沟战场",
+        "phase": "坊州坚守，金军分兵南下",
+        "widthKm": 24,
+        "origin": [
+          65,
+          135
+        ],
+        "units": [
+          {
+            "x": 48,
+            "y": 52,
+            "label": "吴玠",
+            "side": "song",
+            "kind": "commander"
+          },
+          {
+            "x": 48,
+            "y": 150,
+            "label": "坊州守军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 83,
+            "y": 68,
+            "label": "桥山弩队",
+            "side": "song",
+            "kind": "archers"
+          },
+          {
+            "x": 300,
+            "y": 65,
+            "label": "撒离喝留守河口",
+            "side": "jin",
+            "kind": "commander"
+          },
+          {
+            "x": 310,
+            "y": 140,
+            "label": "娄室南下",
+            "side": "jin",
+            "kind": "commander"
+          }
+        ],
+        "routes": [
+          [
+            [
+              310,
+              85
+            ],
+            [
+              310,
+              140
+            ],
+            [
+              330,
+              180
+            ]
+          ]
+        ],
+        "routeSides": [
+          "jin"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1310",
