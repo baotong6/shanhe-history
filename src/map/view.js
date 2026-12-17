@@ -55,7 +55,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
   let battleEvent = null, series = [], previousView = null, onReturn = null;
   const closeButton=byId("battle-close");
   function restoreBattle(){const callback=onReturn;clearBattle();callback?.();}
-  function clearBattle() { clearMissionLegend(); onReturn=null; battle.clearLayers(); battleEvent = null; series = []; if(battlePanel) battlePanel.hidden = true; if(previousView){const v=previousView;previousView=null;map.setView(v.center,v.zoom,{animate:false});drawMarkers();drawLabels();} }
+  function clearBattle() { cancelAnimationFrame(missionAnimation); missionPrevious=null; clearMissionLegend(); onReturn=null; battle.clearLayers(); battleEvent = null; series = []; if(battlePanel) battlePanel.hidden = true; if(previousView){const v=previousView;previousView=null;map.setView(v.center,v.zoom,{animate:false});drawMarkers();drawLabels();} }
   function battleColor(side){return ({song:'#285e89',jin:'#a23f30',qi:'#895069',neutral:'#a36b28'})[side]??'#a36b28';}
   function battleSymbol(kind){
     const ns='http://www.w3.org/2000/svg', svg=document.createElementNS(ns,'svg');
@@ -87,7 +87,11 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
     const shapes={artillery:'M3 28H29 M7 27L16 10L25 27 M16 10L28 4 M16 10L5 17 M4 17H10V23H4Z M27 4L29 10', siege:'M3 27H29 M5 23V13L16 5L27 13V23Z M8 27a3 3 0 1 0 6 0a3 3 0 1 0 -6 0 M20 27a3 3 0 1 0 6 0a3 3 0 1 0 -6 0', wall:'M2 25V10H7V15H12V10H17V15H22V10H30V25Z', cavalry:'M3 25L9 13L16 16L22 5L28 9L25 17L29 25H23L19 20L13 25Z', platform:'M3 12H29V16H3Z M7 16V28H10V16 M22 16V28H25V16 M16 12V2L27 6L16 8', ship:'M3 21 Q16 34 29 21Z M16 20V3L27 18H16Z',fire:'M16 29C2 27 3 16 12 7Q11 17 17 14L21 3Q35 24 16 29Z',person:'M16 3a5 5 0 1 0 0 10a5 5 0 1 0 0 -10 M6 29V23Q16 10 26 23V29Z',troops:'M4 8H28V25H4Z M4 8L28 25M28 8L4 25',camp:'M2 3H30V29H2Z M4 15L10 6L16 15Z M16 15L22 6L28 15Z M4 26L10 17L16 26Z M16 26L22 17L28 26Z',bridge:'M3 8H29V24H3Z M9 8V24M16 8V24M23 8V24'};
     const path=document.createElementNS(ns,'path');path.setAttribute('d',shapes[kind]??shapes.person);path.setAttribute('fill','currentColor');path.setAttribute('stroke','#fff5dc');path.setAttribute('stroke-width','1.4');path.setAttribute('stroke-linejoin','round');svg.append(path);return svg;
   }
+  // Mission progress follows the selected narrative event, not the chapter alone.
+  const missionStops={1792:0,1793:0,1794:1,1795:2,1796:3,1797:4,1798:5,1799:9,1800:9,1801:10,1802:10,1803:11,1804:12,1805:13,1806:14,1808:14,1809:14,1810:15,1814:15,1815:15,1816:15,1838:15};
+  let missionPrevious=null, missionAnimation=0;
   function drawBattle() {
+    cancelAnimationFrame(missionAnimation);
     battle.clearLayers();
     if (!battleEvent) return;
     const g = sharedGeometry(battleEvent);
@@ -95,7 +99,18 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
     const opts = {pane:'battle-overlay',interactive:false,opacity};
     if(!g.geographic)clearMissionLegend();
     if(g.geographic){
-      if(byId('battle-routes').checked) for(const route of g.geoRoutes){
+      const mission=battleEvent.schematic?.battlefield==='hongxiu-mission';
+      const eventNo=Number(String(battleEvent.id).split('-').at(-1));
+      const stop=missionStops[eventNo]??0;
+      const returning=eventNo>=1838;
+      const outbound=g.geoRoutes[0].points;
+      const current=returning?g.geoRoutes[1].points.at(-1):outbound[stop];
+      const routes=mission?g.geoRoutes.flatMap((r,i)=>{
+        if(i===0)return [{...r,points:r.points.slice(0,stop+1),past:returning}];
+        if(i===4)return eventNo>=1800?[r]:[];
+        return returning?[r]:[];
+      }):g.geoRoutes;
+      if(byId('battle-routes').checked) for(const route of routes){
         for(let i=1;i<route.points.length;i++){
           const a=map.latLngToLayerPoint(route.points[i-1]), b=map.latLngToLayerPoint(route.points[i]);
           const dx=b.x-a.x,dy=b.y-a.y,len=Math.hypot(dx,dy); if(len<1)continue;
@@ -109,7 +124,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
           }else{
             const t=1-head/len, left=[],right=[];
             for(let j=0;j<=16;j++){const u=t*j/16,w=width*(1-.65*j/16);left.push(geo(point(u,w)));right.push(geo(point(u,-w)));}
-            L.polygon([...left,geo(point(t,width*1.35)),geo(b),geo(point(t,-width*1.35)),...right.reverse()],{...opts,color:route.color,weight:.7,fillColor:route.color,fillOpacity:opacity*.38,opacity:opacity*.8}).addTo(battle);
+            L.polygon([...left,geo(point(t,width*1.35)),geo(b),geo(point(t,-width*1.35)),...right.reverse()],{...opts,color:route.color,weight:.7,fillColor:route.color,fillOpacity:opacity*(route.past?.13:.38),opacity:opacity*(route.past?.35:.8)}).addTo(battle);
           }
           if(route.dash){const t=1-head/len;L.polyline([geo(point(t,width*1.6)),geo(b),geo(point(t,-width*1.6))],{...opts,color:route.color,weight:2}).addTo(battle);}
         }
@@ -121,6 +136,25 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
       for(const node of g.nodes){
         const label=element('span','','● '+node.label);label.style.cssText='white-space:nowrap;font-weight:700;color:#382d20;text-shadow:1px 1px 2px white,-1px -1px 2px white;background:#fff9e6d9;padding:2px 4px;border-radius:3px';
         L.marker(node.point,{pane:'battle-points',icon:L.divIcon({className:'battle-point-icon',html:byId('battle-names').checked?label:element('span','battle-point-dot'),iconSize:[16,16],iconAnchor:[8,8]})}).bindPopup(node.label).addTo(battle);
+      }
+      if(mission){
+        function person(point,name,color){
+          const el=element('span','',name);el.style.cssText=`display:inline-block;white-space:nowrap;background:#fffaf0;border:2px solid ${color};color:${color};border-radius:12px;padding:3px 7px;font-weight:bold;box-shadow:0 1px 4px #0004`;
+          return L.marker(point,{pane:'battle-points',zIndexOffset:900,icon:L.divIcon({className:'mission-person',html:el,iconSize:[0,0],iconAnchor:[0,20]})}).addTo(battle);
+        }
+        const marker=person(current,returning?'胡闳休 · 卓罗城（最后确认）':'胡闳休',returning?'#167c9b':'#b52f38');
+        if(eventNo>=1799)person(outbound[9],eventNo>=1800?'梁嘉颖 · 分队后位置未详':'梁嘉颖','#ad842b');
+        if(eventNo>=1816)person(outbound[15],'耶律余睹 · 留高昌','#785b90');
+        const prev=missionPrevious;
+        missionPrevious={eventNo,stop,returning,current};
+        if(prev && prev.eventNo!==eventNo && eventNo>prev.eventNo && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+          const path=returning&&!prev.returning?[prev.current,...g.geoRoutes[1].points]:!returning&&!prev.returning?outbound.slice(prev.stop,stop+1):[];
+          if(path.length>1){
+            const lengths=path.slice(1).map((p,i)=>map.distance(path[i],p));
+            const total=lengths.reduce((a,b)=>a+b,0);let start;
+            if(total>0){marker.setLatLng(path[0]);const tick=now=>{start??=now;let d=Math.min(1,(now-start)/900)*total;let i=0;while(i<lengths.length-1&&d>lengths[i])d-=lengths[i++];const t=lengths[i]?d/lengths[i]:1;marker.setLatLng(L.latLng(path[i][0]+(path[i+1][0]-path[i][0])*t,path[i][1]+(path[i+1][1]-path[i][1])*t));if(now-start<900)missionAnimation=requestAnimationFrame(tick);};missionAnimation=requestAnimationFrame(tick);}
+          }
+        }
       }
       return;
     }
