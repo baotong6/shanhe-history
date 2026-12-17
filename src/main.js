@@ -382,7 +382,7 @@ async function start() {
   if(linkedPlace)setBrowseMode('places');
   if (linked) map.focusPlace(linked.place);
   if (linkedPlace) map.focusPlace(linkedPlace);
-  if (linkedPerson) map.fitPlaces(shown.filter(event => !isLiterary(event)).map(event => event.place));
+  if (linkedPerson) map.fitPlaces(shown.filter(event => catalog.world === 'shaosong' || !isLiterary(event)).map(event => event.place));
 }
 
 start().catch(error => {

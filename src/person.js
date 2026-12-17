@@ -1,6 +1,6 @@
 import {referenceList} from './components/references.js';
 import {mountMap} from './map/view.js';
-import {getActivities, getTrajectory} from './utils/activities.js';
+import {getActivities, getTrajectory, getNovelTrajectory} from './utils/activities.js';
 import {dateText, isLiterary, loadCatalog} from './utils/catalog.js';
 import {byId, element} from './utils/dom.js';
 import {eventHref, personHref} from './utils/links.js';
@@ -51,22 +51,39 @@ async function start() {
   }
 
   document.title = `${person.name} · 人物档案 · 千古舆图 · ChronoAtlas`;
+  const novel = catalog.world === 'shaosong';
   const profile = catalog.sgz.profilesByPerson.get(person.id);
   byId('person-name').textContent = person.name;
   byId('person-aliases').textContent = (person.aliases ?? []).join(' · ');
   byId('person-bio').textContent = person.bio ?? (profile ?
     `《三国志》${profile.category}人物。档案依卷内原文与已提取史事整理。` : '现有档案按下列可追溯的史事整理。');
   if (profile) showBiography(profile);
+  if (novel) {
+    document.querySelector('.corpus-nav').hidden = true;
+    document.querySelector('.profile-topbar .current').href = './?world=shaosong';
+    byId('person-world').textContent = '《绍宋》人物档案';
+    byId('life-title').textContent = '小说经历时间轴';
+    byId('activity-title').textContent = '小说活动地点与轨迹';
+    byId('activity-key').textContent = '虚线连接章回顺序明确且单章仅有一处在地记录的地点；不是实际行军路线。';
+    byId('historical-profile').hidden = false;
+    const history = person.historicalProfile;
+    byId('historical-bio').textContent = history?.bio ?? '历史原型及真实生平尚待史料核查；下方小说经历不作为真实史事。';
+    for (const [label,key] of [['字','courtesyName'],['籍贯','nativePlace'],['生年','birth'],['卒年','death']]) {
+      if (history?.[key]) byId('historical-facts').append(element('dt','',label),element('dd','',String(history[key])));
+    }
+    if (history?.sources?.length) byId('historical-sources').append(referenceList(history.sources));
+  }
   byId('person-atlas').href = `./?person=${encodeURIComponent(person.id)}`;
   if (person.citations?.length) byId('person-sources').append(referenceList(person.citations.map(catalog.resolveCitation)));
 
   const records = catalog.eventsByPerson.get(person.id) ?? [];
-  const historical = records.filter(event => !isLiterary(event));
-  const literature = records.filter(isLiterary);
+  const historical = novel ? [...records].sort((a,b)=>a.chapter-b.chapter) : records.filter(event => !isLiterary(event));
+  const literature = novel ? [] : records.filter(isLiterary);
   const activities = getActivities(records, person.id);
-  const segments = getTrajectory(activities);
+  const segments = novel ? getNovelTrajectory(activities) : getTrajectory(activities);
   const visited = new Set(activities.map(event => event.placeId));
   byId('life-range').textContent = historical.length ? `数据库关联 ${historical.length} 条历史记录。` : '当前暂无已录入的历史记录。';
+  if (novel) byId('life-range').textContent = `已关联 ${records.length} 条小说记录，展示全部已收录章回。`;
   byId('activity-summary').textContent = visited.size ?
     `${visited.size} 处可上图地点 · ${activities.length} 条有在地依据的记录` : '当前暂无同时具备在地依据和地图坐标的记录。';
   for (const story of literature) {
@@ -122,6 +139,7 @@ async function start() {
       location.href = placeHref(place.id);
       copy.append(location);
     }
+    if (novel) copy.append(element('span','profile-muted',`第${event.chapter}章 · ${event.time.original ?? ''}`));
     const roles = event.participations.find(edge => edge.personId === person.id)?.roles;
     if (roles?.length) copy.append(element('span','profile-muted',roles.join(' · ')));
     if (['range','unknown','sequence'].includes(event.time.precision) && event.time.original) {

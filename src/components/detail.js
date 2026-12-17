@@ -144,7 +144,7 @@ function renderGazetteer(content, place, catalog, choose, choosePlace) {
     content.append(element('p','','此地点暂无已关联的历史事件或文学记录。'));
     return;
   }
-  const persons = new Map(records.filter(row => !isLiterary(row.event))
+  const persons = new Map(records.filter(row => catalog.world === 'shaosong' || !isLiterary(row.event))
     .flatMap(row => row.event.people.map(person => [person.id,person])));
   if (persons.size) {
     const people = section('相关人物');

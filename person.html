@@ -31,7 +31,7 @@
   <main id="profile" class="profile-layout" hidden>
     <article class="profile-copy">
       <header class="profile-intro">
-        <p class="eyebrow">人物档案</p>
+        <p class="eyebrow" id="person-world">人物档案</p>
         <h1 id="person-name"></h1>
         <p id="person-aliases" class="profile-muted"></p>
         <p id="person-bio"></p>
@@ -41,6 +41,12 @@
         <div id="person-sources"></div>
         <a id="person-atlas" class="nav-button current" href="./">在地图中筛选此人 ↗</a>
       </header>
+      <section class="detail-section" id="historical-profile" hidden>
+        <h2>历史原型与真实生平</h2>
+        <p id="historical-bio"></p>
+        <dl id="historical-facts" class="person-facts"></dl>
+        <div id="historical-sources"></div>
+      </section>
       <section class="detail-section" id="person-timeline" aria-labelledby="life-title">
         <h2 id="life-title">生平时间轴</h2>
         <p id="life-range" class="profile-muted"></p>
@@ -85,7 +91,7 @@
           </fieldset>
         </div>
       </section>
-      <p class="activity-key"><span aria-hidden="true"></span>虚线连接史料可定位、先后可判定的活动地点。沿途路线及停靠地点待考。</p>
+      <p class="activity-key" id="activity-key"><span aria-hidden="true"></span>虚线连接史料可定位、先后可判定的活动地点。沿途路线及停靠地点待考。</p>
       <section id="activity-selection" class="detail-section" aria-live="polite" hidden>
         <h3 id="activity-selection-title"></h3>
         <ul id="activity-links"></ul>

@@ -49,7 +49,7 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
   let battleEvent = null, series = [], previousView = null, onReturn = null;
   const closeButton=byId("battle-close");
   function restoreBattle(){const callback=onReturn;clearBattle();callback?.();}
-  function clearBattle() { onReturn=null; battle.clearLayers(); battleEvent = null; battlePanel.hidden = true; if(previousView){const v=previousView;previousView=null;map.setView(v.center,v.zoom,{animate:false});} }
+  function clearBattle() { onReturn=null; battle.clearLayers(); battleEvent = null; if(battlePanel) battlePanel.hidden = true; if(previousView){const v=previousView;previousView=null;map.setView(v.center,v.zoom,{animate:false});} }
   function battleColor(side){return ({song:'#285e89',jin:'#a23f30',neutral:'#a36b28'})[side]??'#a36b28';}
   function battleSymbol(kind){
     const ns='http://www.w3.org/2000/svg', svg=document.createElementNS(ns,'svg');
@@ -80,6 +80,7 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
       L.marker(node.point,{...opts,keyboard:false,icon:L.divIcon({className:'battle-label',html:element('span','',node.label),iconSize:[0,0],iconAnchor:[-9,8]})}).addTo(battle);
     }
   }
+  if (battlePanel) {
   byId('battle-opacity').oninput=drawBattle;
   byId('battle-names').onchange=drawBattle;
   byId('battle-routes').onchange=drawBattle;
@@ -90,6 +91,7 @@ export function mountMap({modern, historicalPlaces = [], onPlace, onCluster, onE
   byId('battle-select').onchange=()=>step(Number(byId('battle-select').value));
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&battleEvent)restoreBattle();});
   byId('battle-refocus').onclick=()=>{if(battleEvent) map.fitBounds(sharedGeometry(battleEvent).bounds,{padding:[45,45],maxZoom:15});};
+  }
   const trajectories = L.layerGroup().addTo(map);
   const boundaryLayer = L.geoJSON(null, {interactive:false, style:{color:'#aacc9d', weight:1.5, fillOpacity:.07}}).addTo(map);
   let mode = 'auto';
