@@ -177,6 +177,18 @@ function renderEvent(content, event, related, choose, catalog) {
   }
   if (event.detail !== event.summary) content.append(element('p','',event.detail));
   if (isLiterary(event)) content.append(element('p','','本条属于小说叙述，年代为阅读索引。'));
+  if (event.schematic) {
+    const d = event.schematic, block = section(d.title);
+    const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
+    svg.setAttribute('viewBox','0 0 340 190'); svg.setAttribute('width','100%');
+    svg.setAttribute('role','img'); svg.setAttribute('aria-label',d.title);
+    const add = (tag,attrs,label) => {const x=document.createElementNS(svg.namespaceURI,tag); for(const [k,v] of Object.entries(attrs)) x.setAttribute(k,v); if(label)x.textContent=label;svg.append(x);};
+    if(d.river) add('polyline',{points:d.river.map(p=>p.join(',')).join(' '),fill:'none',stroke:'#659db5','stroke-width':12,opacity:0.65});
+    for(const route of d.routes) add('polyline',{points:route.map(p=>p.join(',')).join(' '),fill:'none',stroke:'currentColor','stroke-width':2,'stroke-dasharray':'5 4'});
+    for(const [x,y,label] of d.nodes){add('circle',{cx:x,cy:y,r:5,fill:'currentColor'});add('text',{x,y:y-10,'text-anchor':'middle',fill:'currentColor','font-size':11},label);}
+    add('text',{x:320,y:18,fill:'currentColor','font-size':11},'北 ↑');
+    block.append(svg,element('p','profile-muted',d.note));content.append(block);
+  }
   const personLinks = element('div','detail-people');
   for (const {person,roles} of event.participations) {
     const link = element('a','',person.name);

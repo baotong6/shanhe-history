@@ -58,6 +58,56 @@
       "number": 10,
       "title": "第十章 天日昭昭",
       "sourceId": "shaosong-ch-010"
+    },
+    {
+      "number": 11,
+      "title": "第十一章 天日昭昭（续）",
+      "sourceId": "shaosong-ch-011"
+    },
+    {
+      "number": 12,
+      "title": "第十二章 界沟",
+      "sourceId": "shaosong-ch-012"
+    },
+    {
+      "number": 13,
+      "title": "第十三章 界沟（续）",
+      "sourceId": "shaosong-ch-013"
+    },
+    {
+      "number": 14,
+      "title": "第十四章 金兀术来了！",
+      "sourceId": "shaosong-ch-014"
+    },
+    {
+      "number": 15,
+      "title": "第十五章 韩世忠反了！",
+      "sourceId": "shaosong-ch-015"
+    },
+    {
+      "number": 16,
+      "title": "第十六章 官家走投无路了！（上）",
+      "sourceId": "shaosong-ch-016"
+    },
+    {
+      "number": 17,
+      "title": "第十七章 官家走投无路了！（下）",
+      "sourceId": "shaosong-ch-017"
+    },
+    {
+      "number": 18,
+      "title": "第十八章 平叛",
+      "sourceId": "shaosong-ch-018"
+    },
+    {
+      "number": 19,
+      "title": "第十九章 扶腰",
+      "sourceId": "shaosong-ch-019"
+    },
+    {
+      "number": 20,
+      "title": "第二十章 一问",
+      "sourceId": "shaosong-ch-020"
     }
   ],
   "events": [
@@ -720,6 +770,794 @@
       "polityIds": [
         "shaosong-song"
       ]
+    },
+    {
+      "id": "shaosong-event-023",
+      "title": "岳飞离开王彦山寨",
+      "summary": "岳飞与王彦分开，途中与张显、汤怀会合。",
+      "detail": "岳飞与王彦分开，途中与张显、汤怀会合。",
+      "chapter": 11,
+      "time": {
+        "startYear": 1127,
+        "endYear": 1127,
+        "precision": "exact",
+        "kind": "event"
+      },
+      "periodId": "shaosong-1127",
+      "placeId": "shaosong-shimen",
+      "geography": {
+        "precision": "regional",
+        "note": "候选区域：今辉县上八里镇石门口一带。《辉县志》卷五载石门山在县西五十里；与小说营寨是否同址尚待核。坐标为区域示意。https://www.shidianguji.com/book/NLG312001058543/chapter/1l34g28uvnktu"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-011",
+          "locator": "第十一章 天日昭昭（续）"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-024",
+      "title": "岳飞决定南返",
+      "summary": "岳飞与王贵商议，放弃北返相州探亲，决定渡河南下协助宗泽。",
+      "detail": "岳飞与王贵商议，放弃北返相州探亲，决定渡河南下协助宗泽。",
+      "chapter": 11,
+      "time": {
+        "startYear": 1127,
+        "endYear": 1127,
+        "precision": "exact",
+        "kind": "event"
+      },
+      "periodId": "shaosong-1127",
+      "placeId": "shaosong-taihang",
+      "geography": {
+        "precision": "regional",
+        "note": "新乡西北、辉县附近南太行山麓区域示意；小说第十章未明确撤退路线，非具体营寨。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-011",
+          "locator": "第十一章 天日昭昭（续）"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-025",
+      "title": "岳飞部渡河南下",
+      "summary": "张显在汤怀协助下登船，岳飞部南返。",
+      "detail": "张显在汤怀协助下登船，岳飞部南返。",
+      "chapter": 12,
+      "time": {
+        "startYear": 1127,
+        "endYear": 1127,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎元年十月中旬"
+      },
+      "periodId": "shaosong-1127",
+      "placeId": "shaosong-huanghe",
+      "geography": {
+        "precision": "regional",
+        "note": "新乡以南至开封方向黄河区域，小说未明确渡口。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-012",
+          "locator": "第十二章 界沟"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-026",
+      "title": "行在抵达界沟附近",
+      "summary": "赵玖离开明道宫西南行，因丁进阻断道路停驻颍水旁。",
+      "detail": "赵玖离开明道宫西南行，因丁进阻断道路停驻颍水旁。",
+      "chapter": 12,
+      "time": {
+        "startYear": 1127,
+        "endYear": 1127,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎元年十月中旬"
+      },
+      "periodId": "shaosong-1127",
+      "placeId": "shaosong-jiegou",
+      "geography": {
+        "precision": "regional",
+        "note": "项城与万寿之间的颍水沿岸；暂取沈丘至界首河段区域锚点，镇址待考。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-012",
+          "locator": "第十二章 界沟"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-027",
+      "title": "行在调韩世忠来援",
+      "summary": "朝廷决定调韩世忠护卫行在，张俊赴寿春。",
+      "detail": "朝廷决定调韩世忠护卫行在，张俊赴寿春。",
+      "chapter": 12,
+      "time": {
+        "startYear": 1127,
+        "endYear": 1127,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎元年十月十七日"
+      },
+      "periodId": "shaosong-1127",
+      "placeId": "shaosong-jiegou",
+      "geography": {
+        "precision": "regional",
+        "note": "项城与万寿之间的颍水沿岸；暂取沈丘至界首河段区域锚点，镇址待考。"
+      },
+      "category": "政治",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-012",
+          "locator": "第十二章 界沟"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-028",
+      "title": "赵玖访乡野与界沟河堤",
+      "summary": "赵玖询问民生，随后在镇西南侧颍水河堤观察市集和渡口。",
+      "detail": "赵玖询问民生，随后在镇西南侧颍水河堤观察市集和渡口。",
+      "chapter": 13,
+      "time": {
+        "startYear": 1127,
+        "endYear": 1127,
+        "precision": "exact",
+        "kind": "event"
+      },
+      "periodId": "shaosong-1127",
+      "placeId": "shaosong-jiegou",
+      "geography": {
+        "precision": "regional",
+        "note": "项城与万寿之间的颍水沿岸；暂取沈丘至界首河段区域锚点，镇址待考。"
+      },
+      "category": "人物活动",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-013",
+          "locator": "第十三章 界沟（续）"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ],
+      "schematic": {
+        "title": "界沟渡口与河堤",
+        "note": "第十三章明确河堤在镇西南、渡河向西；其余形状与距离均为示意。",
+        "river": [
+          [
+            110,
+            10
+          ],
+          [
+            115,
+            90
+          ],
+          [
+            90,
+            180
+          ]
+        ],
+        "nodes": [
+          [
+            190,
+            65,
+            "界沟镇"
+          ],
+          [
+            145,
+            100,
+            "渡口"
+          ],
+          [
+            105,
+            145,
+            "西南河堤"
+          ],
+          [
+            35,
+            100,
+            "西岸"
+          ]
+        ],
+        "routes": [
+          [
+            [
+              190,
+              65
+            ],
+            [
+              145,
+              100
+            ],
+            [
+              35,
+              100
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "shaosong-event-029",
+      "title": "韩世忠平单州叛乱",
+      "summary": "韩世忠平定单州叛乱，随后应刘光世之召协助平叛。",
+      "detail": "韩世忠平定单州叛乱，随后应刘光世之召协助平叛。",
+      "chapter": 14,
+      "time": {
+        "startYear": 1127,
+        "endYear": 1127,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎元年十月"
+      },
+      "periodId": "shaosong-1127",
+      "placeId": "shaosong-danzhou",
+      "geography": {
+        "precision": "regional",
+        "note": "小说指今山东单县，城区区域参照。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-014",
+          "locator": "第十四章 金兀术来了！"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-030",
+      "title": "韩世忠抵明道宫",
+      "summary": "韩世忠接令后率军折返，三十日已有抵达明道宫的报告。",
+      "detail": "韩世忠接令后率军折返，三十日已有抵达明道宫的报告。",
+      "chapter": 14,
+      "time": {
+        "startYear": 1127,
+        "endYear": 1127,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎元年十月三十日"
+      },
+      "periodId": "shaosong-1127",
+      "placeId": "shaosong-mingdao",
+      "geography": {
+        "precision": "regional",
+        "note": "北宋末亳州卫真县（今河南鹿邑）；采用现代鹿邑城区区域参照，非明道宫或九龙井实测坐标。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-014",
+          "locator": "第十四章 金兀术来了！"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-031",
+      "title": "金军渡黄河南侵",
+      "summary": "行在接报完颜宗弼率先锋渡河，京东东路告急。",
+      "detail": "行在接报完颜宗弼率先锋渡河，京东东路告急。",
+      "chapter": 14,
+      "time": {
+        "startYear": 1127,
+        "endYear": 1127,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎元年十月末"
+      },
+      "periodId": "shaosong-1127",
+      "placeId": "shaosong-yellow",
+      "geography": {
+        "precision": "regional",
+        "note": "小说只明确梁山泊以东黄河沿线；区域锚点，非渡口。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-014",
+          "locator": "第十四章 金兀术来了！"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-032",
+      "title": "赵玖议抗金方略",
+      "summary": "赵玖主张先询问韩世忠能否作战，朝廷决定招抚与进兵并行。",
+      "detail": "赵玖主张先询问韩世忠能否作战，朝廷决定招抚与进兵并行。",
+      "chapter": 15,
+      "time": {
+        "startYear": 1127,
+        "endYear": 1127,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎元年十一月初二"
+      },
+      "periodId": "shaosong-1127",
+      "placeId": "shaosong-jiegou",
+      "geography": {
+        "precision": "regional",
+        "note": "项城与万寿之间的颍水沿岸；暂取沈丘至界首河段区域锚点，镇址待考。"
+      },
+      "category": "政治",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-015",
+          "locator": "第十五章 韩世忠反了！"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-033",
+      "title": "丁进聚兵光州",
+      "summary": "朝议获悉丁进在光州聚兵，阻碍南行。",
+      "detail": "朝议获悉丁进在光州聚兵，阻碍南行。",
+      "chapter": 15,
+      "time": {
+        "startYear": 1127,
+        "endYear": 1127,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎元年十一月初"
+      },
+      "periodId": "shaosong-1127",
+      "placeId": "shaosong-guangzhou",
+      "geography": {
+        "precision": "regional",
+        "note": "今河南潢川城区；丁进聚兵区域参照。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-015",
+          "locator": "第十五章 韩世忠反了！"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-034",
+      "title": "行在南移税子步",
+      "summary": "行在沿颍水南下，傍晚抵税子步镇。",
+      "detail": "行在沿颍水南下，傍晚抵税子步镇。",
+      "chapter": 15,
+      "time": {
+        "startYear": 1127,
+        "endYear": 1127,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎元年十一月初二"
+      },
+      "periodId": "shaosong-1127",
+      "placeId": "shaosong-shuizibu",
+      "geography": {
+        "precision": "regional",
+        "note": "小说指今太和县北部；暂取县城北侧区域，镇址待考。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-015",
+          "locator": "第十五章 韩世忠反了！"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-035",
+      "title": "百尺镇军士侵害御史",
+      "summary": "韩世忠前军部分军士逼迫赵鼎、牛御史入水，牛御史溺亡，赵鼎逃回。",
+      "detail": "韩世忠前军部分军士逼迫赵鼎、牛御史入水，牛御史溺亡，赵鼎逃回。",
+      "chapter": 15,
+      "time": {
+        "startYear": 1127,
+        "endYear": 1127,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎元年十一月初二"
+      },
+      "periodId": "shaosong-1127",
+      "placeId": "shaosong-baichi",
+      "geography": {
+        "precision": "regional",
+        "note": "小说属万寿县，在税子步以东；仅为颍州北部候选区域，镇址待考。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-015",
+          "locator": "第十五章 韩世忠反了！"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-036",
+      "title": "赵玖拒绝独自避乱",
+      "summary": "李纲建议赵玖过河避险，赵玖顾虑随行人员而拒绝。",
+      "detail": "李纲建议赵玖过河避险，赵玖顾虑随行人员而拒绝。",
+      "chapter": 16,
+      "time": {
+        "startYear": 1127,
+        "endYear": 1127,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎元年十一月初二"
+      },
+      "periodId": "shaosong-1127",
+      "placeId": "shaosong-shuizibu",
+      "geography": {
+        "precision": "regional",
+        "note": "小说指今太和县北部；暂取县城北侧区域，镇址待考。"
+      },
+      "category": "政治",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-016",
+          "locator": "第十六章 官家走投无路了！（上）"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-037",
+      "title": "赵玖夜赴斤沟",
+      "summary": "赵玖请赵鼎引路，前往韩世忠中军求援。",
+      "detail": "赵玖请赵鼎引路，前往韩世忠中军求援。",
+      "chapter": 17,
+      "time": {
+        "startYear": 1127,
+        "endYear": 1127,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎元年十一月初二夜"
+      },
+      "periodId": "shaosong-1127",
+      "placeId": "shaosong-jingou",
+      "geography": {
+        "precision": "regional",
+        "note": "小说称在万寿县后方，距行在四十里；区域示意，镇址待考。"
+      },
+      "category": "人物活动",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-017",
+          "locator": "第十七章 官家走投无路了！（下）"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-038",
+      "title": "韩世忠平百尺镇兵变",
+      "summary": "韩世忠亲赴百尺镇处置作乱统领，随后回中军复命。",
+      "detail": "韩世忠亲赴百尺镇处置作乱统领，随后回中军复命。",
+      "chapter": 18,
+      "time": {
+        "startYear": 1127,
+        "endYear": 1127,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎元年十一月初二至初三"
+      },
+      "periodId": "shaosong-1127",
+      "placeId": "shaosong-baichi",
+      "geography": {
+        "precision": "regional",
+        "note": "小说属万寿县，在税子步以东；仅为颍州北部候选区域，镇址待考。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-018",
+          "locator": "第十八章 平叛"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-039",
+      "title": "赵玖处分韩世忠并赐玉带",
+      "summary": "赵鼎弹劾韩世忠，赵玖降其官衔而保留统兵权，并亲赐玉带。",
+      "detail": "赵鼎弹劾韩世忠，赵玖降其官衔而保留统兵权，并亲赐玉带。",
+      "chapter": 19,
+      "time": {
+        "startYear": 1127,
+        "endYear": 1127,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎元年十一月初"
+      },
+      "periodId": "shaosong-1127",
+      "placeId": "shaosong-jingou",
+      "geography": {
+        "precision": "regional",
+        "note": "小说称在万寿县后方，距行在四十里；区域示意，镇址待考。"
+      },
+      "category": "政治",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-019",
+          "locator": "第十九章 扶腰"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-040",
+      "title": "行在进入顺昌府",
+      "summary": "韩世忠护送赵玖抵府城并在城外驻军，李纲患病。",
+      "detail": "韩世忠护送赵玖抵府城并在城外驻军，李纲患病。",
+      "chapter": 20,
+      "time": {
+        "startYear": 1127,
+        "endYear": 1127,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎元年十一月初五"
+      },
+      "periodId": "shaosong-1127",
+      "placeId": "shaosong-shunchang",
+      "geography": {
+        "precision": "regional",
+        "note": "今安徽阜阳城区，府城区域参照。"
+      },
+      "category": "政治",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-020",
+          "locator": "第二十章 一问"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-041",
+      "title": "刘豫举济南降金",
+      "summary": "汪伯彦报告刘豫毒杀关胜、举济南降金；事件早于报告。",
+      "detail": "汪伯彦报告刘豫毒杀关胜、举济南降金；事件早于报告。",
+      "chapter": 20,
+      "time": {
+        "startYear": 1127,
+        "endYear": 1127,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎元年十月末前后"
+      },
+      "periodId": "shaosong-1127",
+      "placeId": "shaosong-jinan",
+      "geography": {
+        "precision": "regional",
+        "note": "今济南城区，府城区域参照。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-020",
+          "locator": "第二十章 一问"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-042",
+      "title": "赵明诚弃淄州",
+      "summary": "赵明诚率部撤往青州，淄州陷落；十三日消息传至行在。",
+      "detail": "赵明诚率部撤往青州，淄州陷落；十三日消息传至行在。",
+      "chapter": 20,
+      "time": {
+        "startYear": 1127,
+        "endYear": 1127,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎元年十一月上旬"
+      },
+      "periodId": "shaosong-1127",
+      "placeId": "shaosong-zizhou",
+      "geography": {
+        "precision": "regional",
+        "note": "今淄博淄川城区，州治区域参照。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-020",
+          "locator": "第二十章 一问"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-043",
+      "title": "青淄交界野战失利",
+      "summary": "刘洪道汇集军民，郑宗孟率军在青淄交界迎战金军而败。",
+      "detail": "刘洪道汇集军民，郑宗孟率军在青淄交界迎战金军而败。",
+      "chapter": 20,
+      "time": {
+        "startYear": 1127,
+        "endYear": 1127,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎元年十一月"
+      },
+      "periodId": "shaosong-1127",
+      "placeId": "shaosong-qingzi",
+      "geography": {
+        "precision": "regional",
+        "note": "两州之间区域示意，战场未详。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-020",
+          "locator": "第二十章 一问"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ],
+      "schematic": {
+        "title": "青淄交界野战",
+        "note": "第二十章仅交代两州交界野战；地形、路线及距离未载，图仅示意两州与交战区域。",
+        "nodes": [
+          [
+            55,
+            90,
+            "淄州"
+          ],
+          [
+            175,
+            90,
+            "交战区域"
+          ],
+          [
+            285,
+            90,
+            "青州"
+          ]
+        ],
+        "routes": []
+      }
+    },
+    {
+      "id": "shaosong-event-044",
+      "title": "青州失守",
+      "summary": "张侃殉国，刘洪道与赵明诚南逃。",
+      "detail": "张侃殉国，刘洪道与赵明诚南逃。",
+      "chapter": 20,
+      "time": {
+        "startYear": 1127,
+        "endYear": 1127,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎元年十一月"
+      },
+      "periodId": "shaosong-1127",
+      "placeId": "shaosong-qingzhou",
+      "geography": {
+        "precision": "regional",
+        "note": "今山东青州城区，州治区域参照。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-020",
+          "locator": "第二十章 一问"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-045",
+      "title": "赵玖问韩世忠能否一战",
+      "summary": "赵玖出城至颍水边军营，询问韩世忠能否正面抗金。",
+      "detail": "赵玖出城至颍水边军营，询问韩世忠能否正面抗金。",
+      "chapter": 20,
+      "time": {
+        "startYear": 1127,
+        "endYear": 1127,
+        "precision": "exact",
+        "kind": "event",
+        "original": "建炎元年十一月中旬"
+      },
+      "periodId": "shaosong-1127",
+      "placeId": "shaosong-shunchang",
+      "geography": {
+        "precision": "regional",
+        "note": "今安徽阜阳城区，府城区域参照。"
+      },
+      "category": "政治",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-020",
+          "locator": "第二十章 一问"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
     }
   ],
   "people": [
@@ -890,6 +1728,174 @@
           "locator": "首次关联记录"
         }
       ]
+    },
+    {
+      "id": "shaosong-person-15",
+      "name": "张显",
+      "aliases": [],
+      "bio": "《绍宋》小说人物；本档案仅依据已录入章回。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-011",
+          "locator": "第十一章 天日昭昭（续）"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-16",
+      "name": "汤怀",
+      "aliases": [],
+      "bio": "《绍宋》小说人物；本档案仅依据已录入章回。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-011",
+          "locator": "第十一章 天日昭昭（续）"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-17",
+      "name": "王贵",
+      "aliases": [],
+      "bio": "《绍宋》小说人物；本档案仅依据已录入章回。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-011",
+          "locator": "第十一章 天日昭昭（续）"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-18",
+      "name": "韩世忠",
+      "aliases": [],
+      "bio": "《绍宋》小说人物；本档案仅依据已录入章回。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-014",
+          "locator": "第十四章 金兀术来了！"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-19",
+      "name": "完颜宗弼",
+      "aliases": [],
+      "bio": "《绍宋》小说人物；本档案仅依据已录入章回。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-014",
+          "locator": "第十四章 金兀术来了！"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-20",
+      "name": "丁进",
+      "aliases": [],
+      "bio": "《绍宋》小说人物；本档案仅依据已录入章回。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-015",
+          "locator": "第十五章 韩世忠反了！"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-21",
+      "name": "赵鼎",
+      "aliases": [],
+      "bio": "《绍宋》小说人物；本档案仅依据已录入章回。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-015",
+          "locator": "第十五章 韩世忠反了！"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-22",
+      "name": "牛御史",
+      "aliases": [],
+      "bio": "《绍宋》小说人物；本档案仅依据已录入章回。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-015",
+          "locator": "第十五章 韩世忠反了！"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-23",
+      "name": "刘豫",
+      "aliases": [],
+      "bio": "《绍宋》小说人物；本档案仅依据已录入章回。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-020",
+          "locator": "第二十章 一问"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-24",
+      "name": "关胜",
+      "aliases": [],
+      "bio": "《绍宋》小说人物；本档案仅依据已录入章回。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-020",
+          "locator": "第二十章 一问"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-25",
+      "name": "赵明诚",
+      "aliases": [],
+      "bio": "《绍宋》小说人物；本档案仅依据已录入章回。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-020",
+          "locator": "第二十章 一问"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-26",
+      "name": "刘洪道",
+      "aliases": [],
+      "bio": "《绍宋》小说人物；本档案仅依据已录入章回。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-020",
+          "locator": "第二十章 一问"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-27",
+      "name": "郑宗孟",
+      "aliases": [],
+      "bio": "《绍宋》小说人物；本档案仅依据已录入章回。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-020",
+          "locator": "第二十章 一问"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-28",
+      "name": "张侃",
+      "aliases": [],
+      "bio": "《绍宋》小说人物；本档案仅依据已录入章回。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-020",
+          "locator": "第二十章 一问"
+        }
+      ]
     }
   ],
   "places": [
@@ -1004,6 +2010,188 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "新乡西北、辉县附近南太行山麓区域示意；小说第十章未明确撤退路线，非具体营寨。"
+    },
+    {
+      "id": "shaosong-jiegou",
+      "ancientName": "界沟镇",
+      "aliases": [],
+      "anchor": {
+        "lat": 33.42,
+        "lon": 115.08
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "项城与万寿之间的颍水沿岸；暂取沈丘至界首河段区域锚点，镇址待考。"
+    },
+    {
+      "id": "shaosong-shuizibu",
+      "ancientName": "税子步镇",
+      "aliases": [],
+      "anchor": {
+        "lat": 33.3,
+        "lon": 115.63
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "小说指今太和县北部；暂取县城北侧区域，镇址待考。"
+    },
+    {
+      "id": "shaosong-baichi",
+      "ancientName": "百尺镇",
+      "aliases": [],
+      "anchor": {
+        "lat": 33.4,
+        "lon": 115.5
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "小说属万寿县，在税子步以东；仅为颍州北部候选区域，镇址待考。"
+    },
+    {
+      "id": "shaosong-jingou",
+      "ancientName": "斤沟镇",
+      "aliases": [],
+      "anchor": {
+        "lat": 33.48,
+        "lon": 115.62
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "小说称在万寿县后方，距行在四十里；区域示意，镇址待考。"
+    },
+    {
+      "id": "shaosong-shunchang",
+      "ancientName": "顺昌府·颍州",
+      "aliases": [],
+      "anchor": {
+        "lat": 32.9,
+        "lon": 115.81
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "今安徽阜阳城区，府城区域参照。"
+    },
+    {
+      "id": "shaosong-danzhou",
+      "ancientName": "单州",
+      "aliases": [],
+      "anchor": {
+        "lat": 34.79,
+        "lon": 116.09
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "小说指今山东单县，城区区域参照。"
+    },
+    {
+      "id": "shaosong-yellow",
+      "ancientName": "黄河下游·梁山泊以东",
+      "aliases": [],
+      "anchor": {
+        "lat": 35.8,
+        "lon": 116.15
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "小说只明确梁山泊以东黄河沿线；区域锚点，非渡口。"
+    },
+    {
+      "id": "shaosong-jinan",
+      "ancientName": "济南府",
+      "aliases": [],
+      "anchor": {
+        "lat": 36.67,
+        "lon": 117.02
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "今济南城区，府城区域参照。"
+    },
+    {
+      "id": "shaosong-zizhou",
+      "ancientName": "淄州",
+      "aliases": [],
+      "anchor": {
+        "lat": 36.64,
+        "lon": 117.97
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "今淄博淄川城区，州治区域参照。"
+    },
+    {
+      "id": "shaosong-qingzhou",
+      "ancientName": "青州",
+      "aliases": [],
+      "anchor": {
+        "lat": 36.68,
+        "lon": 118.48
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "今山东青州城区，州治区域参照。"
+    },
+    {
+      "id": "shaosong-qingzi",
+      "ancientName": "青州与淄州交界",
+      "aliases": [],
+      "anchor": {
+        "lat": 36.69,
+        "lon": 118.2
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "两州之间区域示意，战场未详。"
+    },
+    {
+      "id": "shaosong-huanghe",
+      "ancientName": "黄河渡口（岳飞部）",
+      "aliases": [],
+      "anchor": {
+        "lat": 35.05,
+        "lon": 114.05
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "新乡以南至开封方向黄河区域，小说未明确渡口。"
+    },
+    {
+      "id": "shaosong-guangzhou",
+      "ancientName": "光州",
+      "aliases": [],
+      "anchor": {
+        "lat": 32.13,
+        "lon": 115.05
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [],
+      "region": "中原与两河",
+      "geographyStatus": "今河南潢川城区；丁进聚兵区域参照。"
     }
   ],
   "parallels": [],
@@ -1462,11 +2650,389 @@
       "subjectId": "shaosong-event-022",
       "presence": "attested",
       "context": "literary"
+    },
+    {
+      "id": "shaosong-event-023--shaosong-person-04",
+      "personId": "shaosong-person-04",
+      "subjectId": "shaosong-event-023",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-023--shaosong-person-10",
+      "personId": "shaosong-person-10",
+      "subjectId": "shaosong-event-023",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-023--shaosong-person-15",
+      "personId": "shaosong-person-15",
+      "subjectId": "shaosong-event-023",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-023--shaosong-person-16",
+      "personId": "shaosong-person-16",
+      "subjectId": "shaosong-event-023",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-024--shaosong-person-04",
+      "personId": "shaosong-person-04",
+      "subjectId": "shaosong-event-024",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-024--shaosong-person-17",
+      "personId": "shaosong-person-17",
+      "subjectId": "shaosong-event-024",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-025--shaosong-person-04",
+      "personId": "shaosong-person-04",
+      "subjectId": "shaosong-event-025",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-025--shaosong-person-15",
+      "personId": "shaosong-person-15",
+      "subjectId": "shaosong-event-025",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-025--shaosong-person-16",
+      "personId": "shaosong-person-16",
+      "subjectId": "shaosong-event-025",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-026--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-026",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-026--shaosong-person-07",
+      "personId": "shaosong-person-07",
+      "subjectId": "shaosong-event-026",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-027--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-027",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-027--shaosong-person-07",
+      "personId": "shaosong-person-07",
+      "subjectId": "shaosong-event-027",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-028--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-028",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-028--shaosong-person-08",
+      "personId": "shaosong-person-08",
+      "subjectId": "shaosong-event-028",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-028--shaosong-person-01",
+      "personId": "shaosong-person-01",
+      "subjectId": "shaosong-event-028",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-029--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-029",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-030--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-030",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-031--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-031",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-032--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-032",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-032--shaosong-person-07",
+      "personId": "shaosong-person-07",
+      "subjectId": "shaosong-event-032",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-033--shaosong-person-20",
+      "personId": "shaosong-person-20",
+      "subjectId": "shaosong-event-033",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-034--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-034",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-034--shaosong-person-07",
+      "personId": "shaosong-person-07",
+      "subjectId": "shaosong-event-034",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-035--shaosong-person-21",
+      "personId": "shaosong-person-21",
+      "subjectId": "shaosong-event-035",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-035--shaosong-person-22",
+      "personId": "shaosong-person-22",
+      "subjectId": "shaosong-event-035",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-036--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-036",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-036--shaosong-person-07",
+      "personId": "shaosong-person-07",
+      "subjectId": "shaosong-event-036",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-036--shaosong-person-06",
+      "personId": "shaosong-person-06",
+      "subjectId": "shaosong-event-036",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-036--shaosong-person-08",
+      "personId": "shaosong-person-08",
+      "subjectId": "shaosong-event-036",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-037--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-037",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-037--shaosong-person-21",
+      "personId": "shaosong-person-21",
+      "subjectId": "shaosong-event-037",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-037--shaosong-person-08",
+      "personId": "shaosong-person-08",
+      "subjectId": "shaosong-event-037",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-037--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-037",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-038--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-038",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-039--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-039",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-039--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-039",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-039--shaosong-person-21",
+      "personId": "shaosong-person-21",
+      "subjectId": "shaosong-event-039",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-039--shaosong-person-06",
+      "personId": "shaosong-person-06",
+      "subjectId": "shaosong-event-039",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-040--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-040",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-040--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-040",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-040--shaosong-person-07",
+      "personId": "shaosong-person-07",
+      "subjectId": "shaosong-event-040",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-040--shaosong-person-02",
+      "personId": "shaosong-person-02",
+      "subjectId": "shaosong-event-040",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-041--shaosong-person-23",
+      "personId": "shaosong-person-23",
+      "subjectId": "shaosong-event-041",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-041--shaosong-person-24",
+      "personId": "shaosong-person-24",
+      "subjectId": "shaosong-event-041",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-042--shaosong-person-25",
+      "personId": "shaosong-person-25",
+      "subjectId": "shaosong-event-042",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-043--shaosong-person-26",
+      "personId": "shaosong-person-26",
+      "subjectId": "shaosong-event-043",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-043--shaosong-person-27",
+      "personId": "shaosong-person-27",
+      "subjectId": "shaosong-event-043",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-043--shaosong-person-19",
+      "personId": "shaosong-person-19",
+      "subjectId": "shaosong-event-043",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-044--shaosong-person-28",
+      "personId": "shaosong-person-28",
+      "subjectId": "shaosong-event-044",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-044--shaosong-person-26",
+      "personId": "shaosong-person-26",
+      "subjectId": "shaosong-event-044",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-044--shaosong-person-25",
+      "personId": "shaosong-person-25",
+      "subjectId": "shaosong-event-044",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-045--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-045",
+      "presence": "attested",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-045--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-045",
+      "presence": "attested",
+      "context": "literary"
     }
   ],
   "coverage": {
     "volume": 1,
-    "throughChapter": 10,
-    "note": "第一卷前十章主要事件；全部事件具有地理锚点。坐标为区域参照或候选地点，不代表精确遗址；章回顺序不等于事件发生顺序。"
+    "throughChapter": 20,
+    "note": "第一卷前二十章主要事件；全部事件具有地理锚点。候选点与局部示意不代表精确遗址。"
   }
 }
