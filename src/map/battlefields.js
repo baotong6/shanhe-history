@@ -761,7 +761,7 @@ export const battlefields = {
   "background": "yaoshan-battle.svg"
 },
   "tuling": {
-    "name": "土岭之战",
+    "name": "兴国—土岭—固石洞之战",
     "anchor": {
       "lat": 26.4,
       "lon": 115.37
@@ -773,91 +773,72 @@ export const battlefields = {
       "shaosong-xingguo-west",
       "shaosong-xingguo-east",
       "shaosong-xingguo-south",
-      "shaosong-xingguo-ferry"
+      "shaosong-xingguo-ferry",
+      "shaosong-xingguo-gushidong"
     ],
-    "widthKm": 24,
+    "widthKm": 36,
     "origin": [
-      145,
-      65
+      106.2,
+      74.8
     ],
     "nodes": [
       [
-        145,
-        65,
+        106.2,
+        74.8,
         "红土岭"
       ],
       [
-        145,
-        20,
+        106.2,
+        42.4,
         "衣锦乡"
       ],
       [
-        45,
-        62,
+        41.2,
+        72.6,
         "西面谷口"
       ],
       [
-        145,
-        135,
+        106.2,
+        125.2,
         "兴国县城"
       ],
       [
-        225,
-        105,
+        158.2,
+        103.6,
         "平江渡口"
       ],
       [
-        270,
-        90,
+        187.5,
+        92.8,
         "平江东岸"
       ],
       [
-        165,
-        175,
+        119.2,
+        154.0,
         "平江下游"
-      ]
-    ],
-    "background": "tuling-battle.svg"
-  },
-  "gushidong": {
-    "name": "固石洞之战",
-    "anchor": {
-      "lat": 26.39,
-      "lon": 115.48
-    },
-    "places": [
-      "shaosong-xingguo-gushidong",
-      "shaosong-xingguo-east",
-      "shaosong-xingguo-ferry"
-    ],
-    "widthKm": 3,
-    "origin": [
-      190,
-      85
-    ],
-    "nodes": [
+      ],
       [
-        190,
-        85,
+        280.8,
+        78.7,
         "山寨"
       ],
       [
-        245,
-        65,
+        298.4,
+        66.3,
         "固石洞"
       ],
       [
-        90,
-        135,
+        248.8,
+        109.7,
         "入寨道路"
       ],
       [
-        220,
-        35,
+        290.4,
+        47.7,
         "侧后悬崖"
       ]
     ],
-    "background": "gushidong-battle.svg"
+    "background": "xingguo-battle.svg"
   },
   "zichuan": {
   "name": "淄川之战",
