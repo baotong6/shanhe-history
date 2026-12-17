@@ -90,9 +90,9 @@ test('第二卷16至20章：襄阳讨逆、邓城地名异文与辛氏名单订�
  assert.equal(c.events.filter(e=>e.chapter<=101).length,277);
  for(const row of rows){assert.equal(row.citations[0].sourceId,`shaosong-ch-${String(row.chapter).padStart(3,'0')}`);assert.ok(row.participations.every(x=>x.person&&x.context==='literary'));}
  const plan=rows.find(e=>e.title.includes('林景默请缨'));
- assert.equal(plan.placeId,'shaosong-nanyang');
+ assert.equal(plan.placeId,'shaosong-nanyang-palace');
  const arrived=rows.find(e=>e.title.includes('王俊接洽林景默'));
- assert.equal(arrived.placeId,'shaosong-xiangyang');
+ assert.equal(arrived.placeId,'shaosong-xiangyang-wang-residence');
  const surrender=rows.find(e=>e.title==='邓州城开门归降');
  assert.equal(surrender.placeId,'shaosong-dengzhou');
  assert.match(surrender.time.original,/四月十二/);
@@ -139,10 +139,10 @@ test('第二卷26至30章：河东军情与白河郊游',()=>{
    assert.equal(event.participations.find(x=>x.person.name==='李彦仙').presence,'attested');
  }
  const appointment=rows.find(e=>e.title.includes('加授李彦仙永兴军路'));
- assert.equal(appointment.placeId,'shaosong-nanyang');
+ assert.equal(appointment.placeId,'shaosong-nanyang-palace');
  assert.equal(appointment.participations.find(x=>x.person.name==='李彦仙').presence,'unspecified');
  const verdict=rows.find(e=>e.title.includes('获准贬临高'));
- assert.equal(verdict.placeId,'shaosong-nanyang-baihe');
+ assert.equal(verdict.placeId,'shaosong-nanyang-baihe-outing');
  assert.ok(c.places.find(x=>x.id==='shaosong-lingao'));
  assert.ok(!rows.some(e=>e.placeId==='shaosong-lingao'));
  assert.ok(c.people.find(x=>x.name==='吴娘子').aliases.includes('吴瑜'));
@@ -167,4 +167,30 @@ test('第二卷31至35章：金廷任命、战时行在与未执行军令分离'
  assert.equal(order.participations.find(x=>x.person.name==='牛皋').presence,'unspecified');
  assert.equal(rows.find(x=>x.title==='赵玖移驻豫山大营').participations.find(x=>x.person.name==='赵玖').presence,'attested');
  assert.equal(rows.find(x=>x.title==='长安军情揭露曲端隐瞒军功').participations.find(x=>x.person.name==='曲端').presence,'unspecified');
+});
+
+test('绍宋不同地点不得复用完全相同的坐标；明确相对方位须反映在锚点上',()=>{
+ const p=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
+ const places=new Map(p.places.map(x=>[x.id,x]));
+ const used=new Map();
+ for(const x of p.places.filter(x=>x.anchor)){
+  const key=`${x.anchor.lat},${x.anchor.lon}`;
+  assert.ok(!used.has(key),`重复坐标：${used.get(key)} / ${x.id}`);
+  used.set(key,x.id);
+ }
+ const anchor=id=>places.get('shaosong-'+id).anchor;
+ assert.ok(anchor('nanyang-camp').lon>anchor('nanyang').lon);
+ assert.ok(anchor('nanyang-baihe').lon>anchor('nanyang').lon);
+ assert.ok(anchor('xiangyang-west').lon<anchor('xiangyang').lon);
+ assert.ok(anchor('xiangyang-south').lat<anchor('xiangyang').lat);
+ assert.ok(anchor('xiangyang-han-north').lat>anchor('xiangyang').lat);
+ assert.notDeepEqual(anchor('xiangyang-arsenal'),anchor('xiangyang-south'));
+ assert.notDeepEqual(anchor('nanyang-baihe-outing'),anchor('nanyang-baihe'));
+ const ids=new Map(p.events.map(x=>[x.id,x]));
+ for(const [number,location] of [[272,'nanyang-palace-street'],[339,'nanyang-palace-grove'],[388,'xiangyang-arsenal'],[389,'nanyang-workshop'],[390,'nanyang-wall'],[391,'fangcheng-city'],[285,'xiangyang-prefecture'],[418,'yanjing-dalan-residence']]){
+  const event=ids.get(`shaosong-event-${String(number).padStart(3,'0')}`);
+  assert.equal(event.placeId,'shaosong-'+location);
+  assert.match(event.geography.note,/小说空间示意/);
+ }
+ assert.equal(p.events.length,445);
 });
