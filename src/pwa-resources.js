@@ -1,9 +1,9 @@
 // Explicitly allowlist only the public resources used by the app. Do not
 // precache directories, local research imports, or third-party map tiles.
-export const CACHE_VERSION = 'v53';
+export const CACHE_VERSION = 'v54';
 export const SHELL = [
   'index.html','person.html','sgz.html','offline.html','manifest.webmanifest',
-  'assets/map/dongping-battle.svg','assets/map/jiangning-battle.svg','assets/map/changshe-battle.svg','assets/map/wuhe-battle.svg','assets/map/luoyang-battle.svg','assets/map/shanzhou-battle.svg','assets/map/huai-battle.svg','assets/map/nanyang-battle.svg','assets/map/liangshan-0.svg','assets/map/liangshan-1.svg','assets/map/liangshan-2.svg','assets/map/liangshan-3.svg','assets/mark.svg','assets/icons.svg','assets/map/relief.webp','assets/map/world.webp',
+  'assets/map/xiaowusao-battle.svg','assets/map/dongping-battle.svg','assets/map/jiangning-battle.svg','assets/map/changshe-battle.svg','assets/map/wuhe-battle.svg','assets/map/luoyang-battle.svg','assets/map/shanzhou-battle.svg','assets/map/huai-battle.svg','assets/map/nanyang-battle.svg','assets/map/liangshan-0.svg','assets/map/liangshan-1.svg','assets/map/liangshan-2.svg','assets/map/liangshan-3.svg','assets/mark.svg','assets/icons.svg','assets/map/relief.webp','assets/map/world.webp',
   'assets/app-icons/icon-192.png','assets/app-icons/icon-512.png',
   'assets/app-icons/maskable-512.png','assets/app-icons/apple-touch-180.png',
   'assets/vendor/leaflet/leaflet.css','assets/vendor/leaflet/leaflet.js',

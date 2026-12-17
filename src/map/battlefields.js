@@ -493,5 +493,53 @@ export const battlefields = {
       [255, 70, "刘麟大营"]
     ],
     "background": "dongping-battle.svg"
-  }
+  },
+  "xiaowusao": {
+  "name": "濮阳—小吴埽战场",
+  "anchor": {
+    "lat": 35.72,
+    "lon": 114.93
+  },
+  "places": [
+    "shaosong-puyang-xiaowusao",
+    "shaosong-puyang-oldlevee",
+    "shaosong-puyang-harbor",
+    "shaosong-puyang-eastlevee",
+    "shaosong-puyang-ne-road",
+    "shaosong-puyang"
+  ],
+  "widthKm": 24,
+  "origin": [
+    170,
+    95
+  ],
+  "nodes": [
+    [
+      180,
+      75,
+      "小吴埽水寨"
+    ],
+    [
+      145,
+      110,
+      "黄河旧堤"
+    ],
+    [
+      230,
+      125,
+      "东南登陆处"
+    ],
+    [
+      290,
+      25,
+      "濮阳方向"
+    ],
+    [
+      60,
+      155,
+      "黄河主流"
+    ]
+  ],
+  "background": "xiaowusao-battle.svg"
+}
 };
