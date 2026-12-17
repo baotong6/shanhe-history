@@ -35,6 +35,7 @@ async function start() {
   const placeQuery=byId('place-query'), placeSource=byId('place-source'), placeLevel=byId('place-level'), placeStatus=byId('place-status');
   const mentionsIds=new Set(catalog.gazetteer.indexedNames.map(place=>place.id));
   let sourceType = params.get('literary') ? 'literary' : '';
+  let home = false;
   let shown = catalog.events;
   let time;
   let selection = linked ? {kind:'event', data:linked} : linkedPerson ? {kind:'person', data:linkedPerson} :
@@ -84,6 +85,7 @@ async function start() {
   }
 
   function refreshMap() {
+    if (home) { map.setHistoricalPlaces([]); map.setEvents([], ''); map.setTrajectory([]); return; }
     const activePlace = selection?.kind === 'event' ? selection.data.placeId : selection?.kind === 'ancient' ? selection.data.id : '';
     if(browseMode==='places') {
       map.setHistoricalPlaces(matchedPlaces,true);
@@ -261,6 +263,13 @@ async function start() {
     selection = null;
     setBrowseMode('events');
     applyFilters();
+  }, open => {
+    home = open;
+    document.body.classList.toggle('atlas-home', open);
+    corpusNav.hidden = open || !activeStage?.source;
+    if (open) { selection = null; map.clearBattle(); map.clearSelectionPoint(); setExplore(false); map.resetOverview(); }
+    else setExplore(!mobile.matches);
+    refreshDetail(); refreshMap();
   });
   byId('mode-events').onclick=()=>setBrowseMode('events');
   byId('mode-places').onclick=()=>setBrowseMode('places');
@@ -308,6 +317,7 @@ async function start() {
 
   mountSearch(catalog, result => {
     const {kind, data} = result;
+    if (home && kind !== 'modern') timeline.showOverview(false);
     if (mobile.matches) setExplore(false);
     if (kind === 'modern') {
       select(kind, data);
@@ -334,8 +344,8 @@ async function start() {
   }
 
   setExplore(!mobile.matches);
-  mobile.onchange = event => setExplore(!event.matches);
-  byId('toggle-explore').onclick = () => setExplore(explore.hidden);
+  mobile.onchange = event => setExplore(!home && !event.matches);
+  byId('toggle-explore').onclick = () => { if (home) timeline.showOverview(false); else setExplore(explore.hidden); };
   byId('close-explore').onclick = () => setExplore(false);
   byId('close-detail').onclick = () => {
     select(null);
@@ -359,6 +369,7 @@ async function start() {
     byId('chapter-list').append(row);
   }
   map.resetOverview();
+  if (!catalog.world && !linked && !linkedPerson && !linkedPlace && !params.has('literary') && !params.has('stage')) timeline.showOverview(true);
   if(linkedPlace)setBrowseMode('places');
   if (linked) map.focusPlace(linked.place);
   if (linkedPlace) map.focusPlace(linkedPlace);

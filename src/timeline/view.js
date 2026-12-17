@@ -3,7 +3,7 @@ import {isLiterary, yearText} from '../utils/catalog.js';
 import {historyStages, novelStages, stageRange} from './stages.js';
 import {nearestHandle, nextPlaybackYear} from './model.js';
 
-export function mountTimeline(catalog, onChange, onLiterary = () => {}) {
+export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOverview = () => {}) {
   const first = Math.min(...catalog.periods.map(period => period.startYear));
   const last = Math.max(...catalog.periods.map(period => period.endYear));
   const mode = byId('time-mode');
@@ -43,7 +43,7 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}) {
       button.append(element('strong', '', stage.label), element('small', '', range), element('small', 'stage-status', stage.available ? '当前开放' : '待建设'));
       if (stage.available) button.onclick = () => {
         if (stage.action === 'shaosong') { location.href = './?world=shaosong'; return; }
-        if (catalog.world) { location.href = './' + (novels ? '?literary=1' : ''); return; }
+        if (catalog.world) { location.href = './' + (novels ? '?literary=1' : '?stage=three-kingdoms'); return; }
         showOverview(false);
         if (novels && stage.action === 'literary-filter') { reset(); onLiterary(); }
         toggle.focus();
@@ -60,13 +60,15 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}) {
     local.hidden = open;
     options.hidden = open;
     toggle.setAttribute('aria-expanded', String(open));
-    toggle.textContent = open ? (catalog.world ? '返回绍宋 ↙' : '返回三国 ↙') : '历史总览 ↗';
+    toggle.textContent = open ? '历史总览' : '历史总览 ↗';
+    toggle.hidden = open;
+    onOverview(open);
     if (open) renderOverview();
     else update();
   }
   toggle.onclick = () => showOverview(!overviewOpen);
   overview.addEventListener('keydown', event => {
-    if (event.key === 'Escape') { showOverview(false); toggle.focus(); }
+    if (event.key === 'Escape' && !toggle.hidden) { showOverview(false); toggle.focus(); }
   });
 
   for (const range of [start, end]) {
@@ -183,5 +185,5 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}) {
   };
 
   reset();
-  return {reset, stop};
+  return {reset, stop, showOverview};
 }
