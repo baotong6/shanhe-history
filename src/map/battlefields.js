@@ -409,7 +409,14 @@ export const battlefields = {
       "shaosong-pingyin-rescue",
       "shaosong-pingyin-stable",
       "shaosong-pingyin-huajiakou",
-      "shaosong-pingyin-fujiaan"
+      "shaosong-pingyin-fujiaan",
+      "shaosong-changqing",
+      "shaosong-pingyin-plain",
+      "shaosong-pingyin-yue-camp",
+      "shaosong-pingyin-liu-camp",
+      "shaosong-pingyin-ridge",
+      "shaosong-yanggu-westwall",
+      "shaosong-yanggu-southgate"
     ],
     "anchor": {
       "lat": 36.2,
@@ -480,7 +487,10 @@ export const battlefields = {
         280,
         38,
         "傅家岸"
-      ]
+      ],
+      [305, 30, "长清"],
+      [290, 65, "岳飞大营"],
+      [255, 70, "刘麟大营"]
     ],
     "background": "dongping-battle.svg"
   }

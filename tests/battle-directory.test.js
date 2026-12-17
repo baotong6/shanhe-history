@@ -10,7 +10,7 @@ const c=createCatalog(novelInput(p));
 test('战场目录每个共享战场只列出一次，保持筛选和章回顺序',()=>{
   const directory=battleDirectory(c.events);
   assert.equal(directory.length,10);
-  assert.equal(directory.reduce((n,g)=>n+g.events.length,0),139);
+  assert.equal(directory.reduce((n,g)=>n+g.events.length,0),148);
   assert.deepEqual(directory.map(g=>g.key),['huai','shaosong-liangshan','shaosong-cai-ruyang','shanzhou','nanyang','changshe','wuhe','luoyang','jiangning','dongping']);
   assert.deepEqual(battleDirectory(c.events.filter(e=>e.chapter<=80)).map(g=>g.key),['huai','shaosong-liangshan']);
   assert.deepEqual(battleDirectory([]),[]);

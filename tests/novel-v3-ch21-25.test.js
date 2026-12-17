@@ -26,7 +26,7 @@ test('第21—25章连续、引用与新增人物地点完整',()=>{
 });
 test('东平共享战场跨地点切换稳定且新增背景离线可用',()=>{
  const group=battleDirectory(c.events).find(g=>g.key==='dongping');
- assert.equal(group.events.length,15);
+ assert.equal(group.events.filter(e=>e.chapter<=191).length,15);
  const base=sharedGeometry(group.events[0]);
  for(const e of group.events){
   const g=sharedGeometry(e);assert.deepEqual(g.bounds,base.bounds);assert.deepEqual(g.nodes,base.nodes);
