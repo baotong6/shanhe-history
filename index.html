@@ -96,7 +96,6 @@
           <label><input type="checkbox" id="historical-places-layer"> 历史地名（史事模式）</label>
         </fieldset>
       </div>
-      <div id="map-legend" aria-label="地图图例"><span><i class="legend-dot"></i>历史地点</span><span><i class="legend-dot literary"></i>文学故事</span><span><i class="legend-region"></i>区域定位</span><span id="localPlace-legend" hidden><i class="legend-dot localPlace"></i>本地候选点</span></div>
       <aside id="detail" aria-label="地点与事件详情" hidden>
         <button id="close-detail" class="icon-button subtle" type="button" aria-label="关闭详情" title="关闭详情"><svg class="icon"><use href="./assets/icons.svg#close"></use></svg></button>
         <div id="detail-content"></div>
@@ -111,6 +110,7 @@
         <div class="time-options">
           <label class="sr-only" for="time-mode">时间筛选方式</label>
           <select id="time-mode"><option value="range">时间区间</option><option value="year">具体年份</option><option value="through">截至年份</option></select>
+          <select id="chapter-limit" aria-label="阅读章回" hidden></select>
           <button id="reset-time" type="button" class="text-button">全时段</button>
         </div>
       </div>

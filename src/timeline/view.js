@@ -14,7 +14,7 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}) {
   const scrubber = byId('scrubber');
   const track = byId('time-track');
   const yearNumber = value => Number(value) || 1;
-  const position = year => (year - first) / (last - first) * 100;
+  const position = year => (year - first) / Math.max(1,last - first) * 100;
   const ticks = [first, 184, 200, 220, 240, 260, last].filter(year => year >= first && year <= last);
   let periodId = '';
   let timer;
@@ -23,7 +23,7 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}) {
   const local = byId('local-timeline');
   const options = mode.closest('.time-options');
   let overviewOpen = false;
-  let overviewMode = 'history';
+  let overviewMode = catalog.world ? 'novels' : 'history';
   const historyButton = byId('overview-history');
   const novelsButton = byId('overview-novels');
   function renderOverview() {
@@ -42,6 +42,8 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}) {
       button.title = `${stage.label} · ${range}${stage.available ? '' : ' · 待建设'}`;
       button.append(element('strong', '', stage.label), element('small', '', range), element('small', 'stage-status', stage.available ? '当前开放' : '待建设'));
       if (stage.available) button.onclick = () => {
+        if (stage.action === 'shaosong') { location.href = './?world=shaosong'; return; }
+        if (catalog.world) { location.href = './' + (novels ? '?literary=1' : ''); return; }
         showOverview(false);
         if (novels && stage.action === 'literary-filter') { reset(); onLiterary(); }
         toggle.focus();
@@ -58,7 +60,7 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}) {
     local.hidden = open;
     options.hidden = open;
     toggle.setAttribute('aria-expanded', String(open));
-    toggle.textContent = open ? '返回三国 ↙' : '历史总览 ↗';
+    toggle.textContent = open ? (catalog.world ? '返回绍宋 ↙' : '返回三国 ↙') : '历史总览 ↗';
     if (open) renderOverview();
     else update();
   }

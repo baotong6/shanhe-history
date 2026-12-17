@@ -27,6 +27,7 @@ export function searchCatalog(catalog, text, ancientOnly = false) {
   for (const place of catalog.modern) add('modern', place, place.name, '现代地图定位', [place.name, ...place.aliases]);
   for (const person of catalog.people) add('person', person, person.name, '相关历史记录', [person.name, ...person.aliases]);
   for (const event of catalog.records ?? catalog.events) {
+    if (catalog.chapterLimit && event.chapter > catalog.chapterLimit) continue;
     add('event', event, event.title, event.place.ancientName, [event.title, event.summary, event.detail]);
   }
   return results.sort((a,b) => b.score - a.score).slice(0, 12);

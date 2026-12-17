@@ -21,5 +21,5 @@ export function stageRange({startYear,endYear}) {
 // Literary worlds are separate from historical browsing windows.
 export const novelStages = [
   {id:'three-kingdoms-romance',label:'三国演义',setting:'汉末三国',available:true,action:'literary-filter'},
-  {id:'shaosong',label:'绍宋',setting:'南宋初年',available:false,action:null},
+  {id:'shaosong',label:'绍宋',setting:'南宋初年',available:true,action:'shaosong'},
 ];

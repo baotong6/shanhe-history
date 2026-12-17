@@ -30,12 +30,20 @@ async function start() {
   let browseMode=linkedPlace?'places':'events', matchedPlaces=[], placeLimit=100;
   const placeQuery=byId('place-query'), placeSource=byId('place-source'), placeLevel=byId('place-level'), placeStatus=byId('place-status');
   const mentionsIds=new Set(catalog.gazetteer.indexedNames.map(place=>place.id));
-  let sourceType = '';
+  let sourceType = params.get('literary') ? 'literary' : '';
   let shown = catalog.events;
   let time;
   let selection = linked ? {kind:'event', data:linked} : linkedPerson ? {kind:'person', data:linkedPerson} :
     linkedPlace ? {kind:'ancient', data:linkedPlace} : null;
-  const activeStage = historyStages.find(stage => stage.available);
+  const activeStage = catalog.world ? null : historyStages.find(stage => stage.available);
+  const chapterLimit = byId('chapter-limit');
+  if (catalog.world) {
+    byId('explore-title').textContent = '绍宋纪事';
+    chapterLimit.hidden = false;
+    chapterLimit.append(new Option('全部已录章回',''));
+    for (const chapter of catalog.chapters) chapterLimit.append(new Option(chapter.reference.label,String(chapter.number)));
+    chapterLimit.onchange = () => { catalog.chapterLimit = Number(chapterLimit.value); selection = null; applyFilters(); };
+  }
   const corpusNav = byId('stage-source-nav');
   corpusNav.hidden = !activeStage?.source;
   if (activeStage?.source) {
@@ -74,7 +82,6 @@ async function start() {
       map.setHistoricalPlaces(catalog.gazetteer.reviewed);
       map.setEvents(shown, activePlace);
     }
-    byId('localPlace-legend').hidden=browseMode!=='places'||!matchedPlaces.some(place=>place.localPlace&&place.anchor);
   }
 
   function markSelected() {
@@ -147,7 +154,7 @@ async function start() {
     byId('place-controls').hidden=mode!=='places';
     byId('mode-events').setAttribute('aria-pressed',String(mode==='events'));
     byId('mode-places').setAttribute('aria-pressed',String(mode==='places'));
-    byId('explore-title').textContent=mode==='places'?'历史地名':'三国纪事';
+    byId('explore-title').textContent=mode==='places'?'历史地名':catalog.world?'绍宋纪事':'三国纪事';
     byId('event-list-label').textContent=mode==='places'?'地名记录':'历史记录';
     applyFilters();
   }
@@ -158,6 +165,7 @@ async function start() {
 
   function applyFilters() {
     shown = catalog.events.filter(event => matchesTime(event, time) &&
+      (!chapterLimit.value || event.chapter <= Number(chapterLimit.value)) &&
       (!sourceType || event.kind === sourceType) && (!category.value || event.category === category.value) &&
       (!polity.value || event.polityIds.includes(polity.value)) &&
       (!personFilter.value || event.personIds.includes(personFilter.value)) &&
@@ -318,11 +326,11 @@ async function start() {
     byId('map').focus({preventScroll:true});
   };
   byId('open-about').onclick = () => about.showModal();
-  byId('catalog-about').textContent = `三国数据库收录 ${catalog.historicalEvents.length + catalog.sgz.facts.events.length} 条历史事件与 ${catalog.stories.length} 条文学故事。年代未详的条目可从搜索、人物档案及《三国志》文献目录阅读。`;
+  byId('catalog-about').textContent = catalog.world ? `《绍宋》第一卷前10章，已录入 ${catalog.events.length} 条小说事件。地点为区域参照或待考，不是史实。` : `三国数据库收录 ${catalog.historicalEvents.length + catalog.sgz.facts.events.length} 条历史事件与 ${catalog.stories.length} 条文学故事。年代未详的条目可从搜索、人物档案及《三国志》文献目录阅读。`;
   for (const chapter of catalog.chapters) {
     const row = element('li');
     const link = element('a','',chapter.reference.label.replace('《三国演义》',''));
-    link.href = chapter.reference.url;
+    if (chapter.reference.url) link.href = chapter.reference.url;
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
     row.append(link);

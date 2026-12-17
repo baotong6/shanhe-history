@@ -138,7 +138,7 @@ function renderGazetteer(content, place, catalog, choose, choosePlace) {
     block.append(disclosure);
     content.append(block);
   }
-  const records = [...(catalog.gazetteer.recordsByPlace.get(place.id)?.values() ?? [])];
+  const records = [...(catalog.gazetteer.recordsByPlace.get(place.id)?.values() ?? [])].filter(row => !catalog.chapterLimit || row.event.chapter <= catalog.chapterLimit);
   if (!records.length) {
     content.append(element('p','','此地点暂无已关联的历史事件或文学记录。'));
     return;

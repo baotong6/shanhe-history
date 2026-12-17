@@ -1,3 +1,5 @@
+import {isShaosong, novelInput} from './novel.js';
+import {addGazetteer} from './gazetteer.js';
 import {addSgz, readSgz} from './sgz.js';
 import {loadGazetteer} from './gazetteer.js';
 
@@ -109,6 +111,16 @@ export function createCatalog({events, places, modern, people, periods, polities
 }
 
 export async function loadCatalog() {
+  if (isShaosong(new URLSearchParams(globalThis.location?.search ?? ''))) {
+    const response = await fetch(new URL('../../data/novels/shaosong/project.json', import.meta.url));
+    if (!response.ok) throw Error('绍宋数据加载失败');
+    const project = await response.json();
+    const catalog = createCatalog(novelInput(project));
+    catalog.world = 'shaosong'; catalog.records = catalog.events;
+    catalog.sgz = {profilesByPerson:new Map(),facts:{events:[]}};
+    catalog.importedPlaces = [];
+    return addGazetteer(catalog,{places:[],eventLinks:[]},[],{});
+  }
   const datasets = Promise.all(Object.entries(DATASETS).map(async ([key, file]) => {
     const response = await fetch(new URL(`../../data/${file}.json`, import.meta.url),{cache:"no-cache"});
     if (!response.ok) throw new Error(`${file} HTTP ${response.status}`);
