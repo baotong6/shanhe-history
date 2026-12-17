@@ -9,12 +9,12 @@ test('绍宋独立目录与引用完整',()=>{
  const p=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
  assert.equal(historyStages.filter(s=>s.available).length,1);
  assert.equal(novelStages.find(s=>s.id==='shaosong').available,true);
- assert.equal(p.chapters.length,101);
+ assert.equal(p.chapters.length,106);
  const c=createCatalog(novelInput(p)); c.records=c.events;
  addGazetteer(c,{places:[],eventLinks:[]},[],{});
- assert.equal(c.events.length,277);
- assert.equal(new Set(c.events.map(e=>e.id)).size,277);
- for(const e of c.events){assert.ok(e.place&&e.period&&e.references.length);assert.ok(e.people.every(Boolean));assert.ok(e.chapter<=101);assert.equal(e.kind,'literary');}
+ assert.equal(c.events.length,307);
+ assert.equal(new Set(c.events.map(e=>e.id)).size,307);
+ for(const e of c.events){assert.ok(e.place&&e.period&&e.references.length);assert.ok(e.people.every(Boolean));assert.ok(e.chapter<=106);assert.equal(e.kind,'literary');}
  assert.ok(isShaosong(new URLSearchParams('event=shaosong-event-001')));
  assert.ok(!isShaosong(new URLSearchParams('event=peach-oath')));
 });
@@ -27,11 +27,11 @@ test('绍宋所有已录事件均有有效地理锚点及说明',()=>{
 test('绍宋第二卷保持全局章回编号、独立卷次和出处',()=>{
  const p=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
  const c=createCatalog(novelInput(p));
- assert.deepEqual(c.chapters.slice(86).map(x=>[x.number,x.volume,x.volumeChapter]),Array.from({length:15},(_,i)=>[87+i,2,i+1]));
- assert.equal(new Set(c.chapters.map(x=>x.sourceId)).size,101);
- assert.equal(p.coverage.throughChapter,101);assert.equal(p.coverage.throughVolumeChapter,15);
+ assert.deepEqual(c.chapters.slice(86).map(x=>[x.number,x.volume,x.volumeChapter]),Array.from({length:20},(_,i)=>[87+i,2,i+1]));
+ assert.equal(new Set(c.chapters.map(x=>x.sourceId)).size,106);
+ assert.equal(p.coverage.throughChapter,106);assert.equal(p.coverage.throughVolumeChapter,20);
  const records=c.events.filter(e=>e.chapter>86);
- assert.equal(records.length,99);
+ assert.equal(records.length,129);
  for(const row of c.chapters.slice(86)) assert.ok(records.some(e=>e.chapter===row.number&&e.references[0].sourceId===row.sourceId));
  for(const row of records){assert.ok(row.references[0].label.includes('第二卷'));assert.ok(row.place&&row.period);assert.ok(row.polities.every(Boolean));assert.ok(row.participations.every(x=>x.person));}
  assert.equal(c.events.filter(e=>e.chapter<=86).length,178);
@@ -46,7 +46,7 @@ test('第二卷6至10章：报道、人物在地与尚未执行的命令分离',
  assert.equal(rows.length,30);
  assert.equal(c.events.filter(e=>e.chapter<=91).length,211);
  assert.deepEqual([92,93,94,95,96].map(n=>rows.filter(e=>e.chapter===n).length),[13,4,5,4,4]);
- for(const row of rows){assert.ok(row.citations.every(x=>x.sourceId===`shaosong-ch-${String(row.chapter).padStart(3,'0')}`));assert.ok(row.participations.every(x=>x.person&&x.context==='literary'));}
+ for(const row of rows){assert.ok(row.citations[0].sourceId===`shaosong-ch-${String(row.chapter).padStart(3,'0')}`);assert.ok(row.participations.every(x=>x.person&&x.context==='literary'));}
  const report=rows.find(e=>e.title.includes('宗泽奏报北方军情'));
  assert.equal(report.participations.find(x=>x.person.name==='宗泽').presence,'unspecified');
  const journey=rows.find(e=>e.title.includes('比阳获悉'));
@@ -60,11 +60,11 @@ test('第二卷6至10章：报道、人物在地与尚未执行的命令分离',
 
 test('第二卷11至15章：方城改制、南阳陪都与命令地点',()=>{
  const p=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
- const c=createCatalog(novelInput(p)), rows=c.events.filter(e=>e.chapter>=97);
+ const c=createCatalog(novelInput(p)), rows=c.events.filter(e=>e.chapter>=97&&e.chapter<=101);
  assert.equal(rows.length,36);
  assert.equal(c.events.filter(e=>e.chapter<=96).length,241);
  assert.deepEqual([97,98,99,100,101].map(n=>rows.filter(e=>e.chapter===n).length),[10,9,7,3,7]);
- for(const row of rows){assert.ok(row.citations.every(x=>x.sourceId===`shaosong-ch-${String(row.chapter).padStart(3,'0')}`));assert.ok(row.participations.every(x=>x.person&&x.context==='literary'));}
+ for(const row of rows){assert.ok(row.citations[0].sourceId===`shaosong-ch-${String(row.chapter).padStart(3,'0')}`);assert.ok(row.participations.every(x=>x.person&&x.context==='literary'));}
  const appoint=rows.find(e=>e.title.includes('任李彦仙陕州镇抚使'));
  assert.equal(appoint.placeId,'shaosong-fangcheng');
  assert.equal(appoint.participations.find(x=>x.person.name==='李彦仙').presence,'unspecified');
@@ -81,4 +81,28 @@ test('第二卷11至15章：方城改制、南阳陪都与命令地点',()=>{
  assert.ok(c.people.find(x=>x.name==='裴祖德').aliases.includes('裴德祖'));
  assert.ok(rows.some(e=>e.placeId==='shaosong-nanyang-camp'));
  assert.equal(new Set(p.participations.map(x=>x.id)).size,p.participations.length);
+});
+
+test('第二卷16至20章：襄阳讨逆、邓城地名异文与辛氏名单订正',()=>{
+ const p=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
+ const c=createCatalog(novelInput(p)), rows=c.events.filter(e=>e.chapter>=102);
+ assert.deepEqual([102,103,104,105,106].map(n=>rows.filter(e=>e.chapter===n).length),[5,3,2,8,12]);
+ assert.equal(c.events.filter(e=>e.chapter<=101).length,277);
+ for(const row of rows){assert.equal(row.citations[0].sourceId,`shaosong-ch-${String(row.chapter).padStart(3,'0')}`);assert.ok(row.participations.every(x=>x.person&&x.context==='literary'));}
+ const plan=rows.find(e=>e.title.includes('林景默请缨'));
+ assert.equal(plan.placeId,'shaosong-nanyang');
+ const arrived=rows.find(e=>e.title.includes('王俊接洽林景默'));
+ assert.equal(arrived.placeId,'shaosong-xiangyang');
+ const surrender=rows.find(e=>e.title==='邓州城开门归降');
+ assert.equal(surrender.placeId,'shaosong-dengzhou');
+ assert.match(surrender.time.original,/四月十二/);
+ const places=new Map(c.places.map(x=>[x.id,x]));
+ assert.notDeepEqual(places.get('shaosong-dengcheng').anchor,places.get('shaosong-dengzhou').anchor);
+ assert.match(places.get('shaosong-dengzhou').geographyStatus,/确址待核/);
+ const earlier=c.events.find(e=>e.id==='shaosong-event-271');
+ assert.equal(earlier.participations.find(x=>x.person.name==='辛企宗').presence,'unspecified');
+ assert.ok(earlier.citations.some(x=>x.sourceId==='shaosong-ch-105'));
+ const request=rows.find(e=>e.title.includes('讨逆分工'));
+ assert.equal(request.participations.find(x=>x.person.name==='辛永宗').presence,'attested');
+ assert.ok(!rows.some(e=>e.placeId==='shaosong-niushou'));
 });
