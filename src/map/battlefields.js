@@ -858,5 +858,60 @@ export const battlefields = {
       ]
     ],
     "background": "gushidong-battle.svg"
-  }
+  },
+  "zichuan": {
+  "name": "淄川之战",
+  "anchor": {
+    "lat": 36.64,
+    "lon": 118.055
+  },
+  "places": [
+    "shaosong-zichuan",
+    "shaosong-zishui-cross",
+    "shaosong-zichuan-east",
+    "shaosong-zichuan-south",
+    "shaosong-zichuan-road",
+    "shaosong-zichuan-north",
+    "shaosong-zichuan-longwater",
+    "shaosong-zichuan-west"
+  ],
+  "widthKm": 30,
+  "origin": [
+    170,
+    95
+  ],
+  "nodes": [
+    [
+      65,
+      75,
+      "淄川城"
+    ],
+    [
+      170,
+      95,
+      "中央大道"
+    ],
+    [
+      170,
+      22,
+      "北侧丘陵"
+    ],
+    [
+      170,
+      180,
+      "南侧丘陵"
+    ],
+    [
+      35,
+      20,
+      "笼水下游"
+    ],
+    [
+      300,
+      95,
+      "淄水渡口"
+    ]
+  ],
+  "background": "zichuan-battle.svg"
+}
 };

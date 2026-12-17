@@ -73246,7 +73246,101 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "zichuan",
+        "title": "淄川之战",
+        "phase": "两军接近",
+        "widthKm": 30,
+        "origin": [
+          170,
+          95
+        ],
+        "units": [
+          {
+            "x": 115,
+            "y": 43,
+            "label": "齐军左翼骑兵",
+            "side": "qi",
+            "kind": "cavalry"
+          },
+          {
+            "x": 120,
+            "y": 95,
+            "label": "李成中军步兵",
+            "side": "qi",
+            "kind": "troops"
+          },
+          {
+            "x": 115,
+            "y": 147,
+            "label": "齐军右翼骑兵",
+            "side": "qi",
+            "kind": "cavalry"
+          },
+          {
+            "x": 145,
+            "y": 162,
+            "label": "金军猛安",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 240,
+            "y": 42,
+            "label": "王贵部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 225,
+            "y": 95,
+            "label": "张宪骑军",
+            "side": "song",
+            "kind": "cavalry"
+          },
+          {
+            "x": 195,
+            "y": 150,
+            "label": "田师中部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 270,
+            "y": 110,
+            "label": "岳飞中军",
+            "side": "song",
+            "kind": "troops"
+          }
+        ],
+        "routes": [
+          [
+            [
+              290,
+              95
+            ],
+            [
+              245,
+              95
+            ]
+          ],
+          [
+            [
+              75,
+              95
+            ],
+            [
+              120,
+              95
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "qi"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1668",
@@ -73277,7 +73371,59 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "zichuan",
+        "title": "淄川之战",
+        "phase": "两军接近",
+        "widthKm": 30,
+        "origin": [
+          170,
+          95
+        ],
+        "units": [
+          {
+            "x": 170,
+            "y": 85,
+            "label": "齐军哨骑",
+            "side": "qi",
+            "kind": "cavalry"
+          },
+          {
+            "x": 195,
+            "y": 105,
+            "label": "宋军哨骑",
+            "side": "song",
+            "kind": "cavalry"
+          }
+        ],
+        "routes": [
+          [
+            [
+              125,
+              85
+            ],
+            [
+              170,
+              85
+            ]
+          ],
+          [
+            [
+              240,
+              105
+            ],
+            [
+              195,
+              105
+            ]
+          ]
+        ],
+        "routeSides": [
+          "qi",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1669",
@@ -73308,7 +73454,63 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "zichuan",
+        "title": "淄川之战",
+        "phase": "骑步布阵",
+        "widthKm": 30,
+        "origin": [
+          170,
+          95
+        ],
+        "units": [
+          {
+            "x": 115,
+            "y": 43,
+            "label": "齐军左翼骑兵",
+            "side": "qi",
+            "kind": "cavalry"
+          },
+          {
+            "x": 120,
+            "y": 95,
+            "label": "李成中军步兵",
+            "side": "qi",
+            "kind": "troops"
+          },
+          {
+            "x": 115,
+            "y": 147,
+            "label": "齐军右翼骑兵",
+            "side": "qi",
+            "kind": "cavalry"
+          },
+          {
+            "x": 145,
+            "y": 162,
+            "label": "金军猛安",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 145,
+            "y": 65,
+            "label": "徐文部",
+            "side": "qi",
+            "kind": "cavalry"
+          },
+          {
+            "x": 80,
+            "y": 110,
+            "label": "李成帅旗",
+            "side": "qi",
+            "kind": "troops"
+          }
+        ],
+        "routes": [],
+        "routeSides": []
+      }
     },
     {
       "id": "shaosong-event-1670",
@@ -73339,7 +73541,112 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "zichuan",
+        "title": "淄川之战",
+        "phase": "骑步布阵",
+        "widthKm": 30,
+        "origin": [
+          170,
+          95
+        ],
+        "units": [
+          {
+            "x": 115,
+            "y": 43,
+            "label": "齐军左翼骑兵",
+            "side": "qi",
+            "kind": "cavalry"
+          },
+          {
+            "x": 120,
+            "y": 95,
+            "label": "李成中军步兵",
+            "side": "qi",
+            "kind": "troops"
+          },
+          {
+            "x": 115,
+            "y": 147,
+            "label": "齐军右翼骑兵",
+            "side": "qi",
+            "kind": "cavalry"
+          },
+          {
+            "x": 145,
+            "y": 162,
+            "label": "金军猛安",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 240,
+            "y": 42,
+            "label": "王贵部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 225,
+            "y": 95,
+            "label": "张宪骑军",
+            "side": "song",
+            "kind": "cavalry"
+          },
+          {
+            "x": 195,
+            "y": 150,
+            "label": "田师中部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 270,
+            "y": 110,
+            "label": "岳飞中军",
+            "side": "song",
+            "kind": "troops"
+          }
+        ],
+        "routes": [
+          [
+            [
+              240,
+              150
+            ],
+            [
+              195,
+              150
+            ]
+          ],
+          [
+            [
+              270,
+              95
+            ],
+            [
+              225,
+              95
+            ]
+          ],
+          [
+            [
+              280,
+              42
+            ],
+            [
+              240,
+              42
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "song",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1671",
@@ -73370,7 +73677,73 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "zichuan",
+        "title": "淄川之战",
+        "phase": "南翼先战",
+        "widthKm": 30,
+        "origin": [
+          170,
+          95
+        ],
+        "units": [
+          {
+            "x": 155,
+            "y": 145,
+            "label": "金齐骑兵",
+            "side": "qi",
+            "kind": "cavalry"
+          },
+          {
+            "x": 175,
+            "y": 165,
+            "label": "金军猛安",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 190,
+            "y": 140,
+            "label": "田师中重步",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 245,
+            "y": 150,
+            "label": "宋军后续步兵",
+            "side": "song",
+            "kind": "troops"
+          }
+        ],
+        "routes": [
+          [
+            [
+              225,
+              140
+            ],
+            [
+              170,
+              140
+            ]
+          ],
+          [
+            [
+              115,
+              145
+            ],
+            [
+              165,
+              145
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "qi"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1672",
@@ -73401,7 +73774,62 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "zichuan",
+        "title": "淄川之战",
+        "phase": "中央冲阵",
+        "widthKm": 30,
+        "origin": [
+          170,
+          95
+        ],
+        "units": [
+          {
+            "x": 135,
+            "y": 95,
+            "label": "齐军步阵",
+            "side": "qi",
+            "kind": "troops"
+          },
+          {
+            "x": 190,
+            "y": 95,
+            "label": "张宪骑军",
+            "side": "song",
+            "kind": "cavalry"
+          },
+          {
+            "x": 235,
+            "y": 45,
+            "label": "王贵部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 170,
+            "y": 145,
+            "label": "田师中部",
+            "side": "song",
+            "kind": "troops"
+          }
+        ],
+        "routes": [
+          [
+            [
+              230,
+              95
+            ],
+            [
+              145,
+              95
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1673",
@@ -73432,7 +73860,66 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "zichuan",
+        "title": "淄川之战",
+        "phase": "中央冲阵",
+        "widthKm": 30,
+        "origin": [
+          170,
+          95
+        ],
+        "units": [
+          {
+            "x": 145,
+            "y": 48,
+            "label": "齐军北翼骑兵",
+            "side": "qi",
+            "kind": "cavalry"
+          },
+          {
+            "x": 195,
+            "y": 50,
+            "label": "王贵步兵",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 170,
+            "y": 95,
+            "label": "张宪骑军",
+            "side": "song",
+            "kind": "cavalry"
+          }
+        ],
+        "routes": [
+          [
+            [
+              130,
+              40
+            ],
+            [
+              165,
+              80
+            ]
+          ],
+          [
+            [
+              230,
+              50
+            ],
+            [
+              175,
+              60
+            ]
+          ]
+        ],
+        "routeSides": [
+          "qi",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1674",
@@ -73494,7 +73981,73 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "zichuan",
+        "title": "淄川之战",
+        "phase": "主帅前压",
+        "widthKm": 30,
+        "origin": [
+          170,
+          95
+        ],
+        "units": [
+          {
+            "x": 100,
+            "y": 105,
+            "label": "李成亲军",
+            "side": "qi",
+            "kind": "troops"
+          },
+          {
+            "x": 150,
+            "y": 95,
+            "label": "齐军步阵",
+            "side": "qi",
+            "kind": "troops"
+          },
+          {
+            "x": 180,
+            "y": 95,
+            "label": "张宪骑军",
+            "side": "song",
+            "kind": "cavalry"
+          },
+          {
+            "x": 230,
+            "y": 110,
+            "label": "岳飞中军",
+            "side": "song",
+            "kind": "troops"
+          }
+        ],
+        "routes": [
+          [
+            [
+              80,
+              105
+            ],
+            [
+              135,
+              105
+            ]
+          ],
+          [
+            [
+              270,
+              110
+            ],
+            [
+              200,
+              110
+            ]
+          ]
+        ],
+        "routeSides": [
+          "qi",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1676",
@@ -73525,7 +74078,48 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "zichuan",
+        "title": "淄川之战",
+        "phase": "主帅前压",
+        "widthKm": 30,
+        "origin": [
+          170,
+          95
+        ],
+        "units": [
+          {
+            "x": 165,
+            "y": 95,
+            "label": "郭仲威长刀骑兵",
+            "side": "qi",
+            "kind": "cavalry"
+          },
+          {
+            "x": 220,
+            "y": 110,
+            "label": "岳飞亲军",
+            "side": "song",
+            "kind": "troops"
+          }
+        ],
+        "routes": [
+          [
+            [
+              120,
+              95
+            ],
+            [
+              215,
+              110
+            ]
+          ]
+        ],
+        "routeSides": [
+          "qi"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1677",
@@ -73556,7 +74150,84 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "zichuan",
+        "title": "淄川之战",
+        "phase": "南翼夹击",
+        "widthKm": 30,
+        "origin": [
+          170,
+          95
+        ],
+        "units": [
+          {
+            "x": 165,
+            "y": 145,
+            "label": "田师中部",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 205,
+            "y": 125,
+            "label": "岳飞中军",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 120,
+            "y": 155,
+            "label": "金军猛安",
+            "side": "jin",
+            "kind": "cavalry"
+          },
+          {
+            "x": 135,
+            "y": 95,
+            "label": "齐军中军",
+            "side": "qi",
+            "kind": "troops"
+          }
+        ],
+        "routes": [
+          [
+            [
+              225,
+              105
+            ],
+            [
+              160,
+              145
+            ]
+          ],
+          [
+            [
+              145,
+              155
+            ],
+            [
+              80,
+              165
+            ]
+          ],
+          [
+            [
+              210,
+              95
+            ],
+            [
+              120,
+              95
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "jin",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1678",
@@ -73587,7 +74258,77 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "zichuan",
+        "title": "淄川之战",
+        "phase": "全军追击",
+        "widthKm": 30,
+        "origin": [
+          170,
+          95
+        ],
+        "units": [
+          {
+            "x": 115,
+            "y": 95,
+            "label": "齐军溃兵",
+            "side": "qi",
+            "kind": "troops"
+          },
+          {
+            "x": 170,
+            "y": 95,
+            "label": "张宪骑军",
+            "side": "song",
+            "kind": "cavalry"
+          },
+          {
+            "x": 175,
+            "y": 145,
+            "label": "宋军南翼",
+            "side": "song",
+            "kind": "troops"
+          }
+        ],
+        "routes": [
+          [
+            [
+              140,
+              95
+            ],
+            [
+              55,
+              95
+            ]
+          ],
+          [
+            [
+              190,
+              95
+            ],
+            [
+              100,
+              95
+            ]
+          ],
+          [
+            [
+              175,
+              145
+            ],
+            [
+              90,
+              145
+            ]
+          ]
+        ],
+        "routeSides": [
+          "qi",
+          "song",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1679",
@@ -73618,7 +74359,66 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "zichuan",
+        "title": "淄川之战",
+        "phase": "全军追击",
+        "widthKm": 30,
+        "origin": [
+          170,
+          95
+        ],
+        "units": [
+          {
+            "x": 100,
+            "y": 65,
+            "label": "徐文帅旗",
+            "side": "qi",
+            "kind": "troops"
+          },
+          {
+            "x": 145,
+            "y": 75,
+            "label": "张宪、杨再兴",
+            "side": "song",
+            "kind": "cavalry"
+          },
+          {
+            "x": 75,
+            "y": 35,
+            "label": "李成逃兵",
+            "side": "qi",
+            "kind": "troops"
+          }
+        ],
+        "routes": [
+          [
+            [
+              115,
+              75
+            ],
+            [
+              65,
+              25
+            ]
+          ],
+          [
+            [
+              170,
+              90
+            ],
+            [
+              100,
+              65
+            ]
+          ]
+        ],
+        "routeSides": [
+          "qi",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1680",
@@ -73680,7 +74480,59 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "zichuan",
+        "title": "淄川之战",
+        "phase": "收降与追逃",
+        "widthKm": 30,
+        "origin": [
+          170,
+          95
+        ],
+        "units": [
+          {
+            "x": 75,
+            "y": 75,
+            "label": "张宪骑军",
+            "side": "song",
+            "kind": "cavalry"
+          },
+          {
+            "x": 95,
+            "y": 105,
+            "label": "李逵部",
+            "side": "song",
+            "kind": "troops"
+          }
+        ],
+        "routes": [
+          [
+            [
+              150,
+              95
+            ],
+            [
+              65,
+              75
+            ]
+          ],
+          [
+            [
+              125,
+              110
+            ],
+            [
+              65,
+              75
+            ]
+          ]
+        ],
+        "routeSides": [
+          "song",
+          "song"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1682",
@@ -73711,7 +74563,48 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "zichuan",
+        "title": "淄川之战",
+        "phase": "收降与追逃",
+        "widthKm": 30,
+        "origin": [
+          170,
+          95
+        ],
+        "units": [
+          {
+            "x": 35,
+            "y": 25,
+            "label": "李成",
+            "side": "qi",
+            "kind": "troops"
+          },
+          {
+            "x": 60,
+            "y": 40,
+            "label": "郭进",
+            "side": "song",
+            "kind": "cavalry"
+          }
+        ],
+        "routes": [
+          [
+            [
+              90,
+              65
+            ],
+            [
+              35,
+              25
+            ]
+          ]
+        ],
+        "routeSides": [
+          "qi"
+        ]
+      }
     },
     {
       "id": "shaosong-event-1683",
@@ -73742,7 +74635,35 @@
       ],
       "polityIds": [
         "shaosong-song"
-      ]
+      ],
+      "schematic": {
+        "battlefield": "zichuan",
+        "title": "淄川之战",
+        "phase": "收降与追逃",
+        "widthKm": 30,
+        "origin": [
+          170,
+          95
+        ],
+        "units": [
+          {
+            "x": 65,
+            "y": 75,
+            "label": "淄川收降",
+            "side": "song",
+            "kind": "troops"
+          },
+          {
+            "x": 145,
+            "y": 95,
+            "label": "宋军清理战场",
+            "side": "song",
+            "kind": "troops"
+          }
+        ],
+        "routes": [],
+        "routeSides": []
+      }
     },
     {
       "id": "shaosong-event-1684",
