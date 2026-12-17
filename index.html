@@ -18,7 +18,7 @@
   <script defer src="./assets/vendor/leaflet/leaflet.js"></script>
   <script type="module" src="./src/main.js"></script>
 </head>
-<body>
+<body class="atlas-home">
   <header class="topbar">
     <a class="brand" href="./" aria-label="千古舆图 · ChronoAtlas">
       <img src="./assets/mark.svg" width="36" height="36" alt="">
@@ -34,12 +34,12 @@
     </div>
     <nav class="top-actions" aria-label="主导航">
       <button id="toggle-explore" class="nav-button current" type="button" aria-label="探索地图" aria-controls="explore"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#compass"></use></svg><span>探索地图</span></button>
-      <a id="stage-source-nav" class="nav-button corpus-nav" href="./sgz.html">《三国志》</a>
+      <a id="stage-source-nav" hidden class="nav-button corpus-nav" href="./sgz.html">《三国志》</a>
       <button id="open-about" class="nav-button" type="button" aria-label="地图与史料"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#book"></use></svg><span>地图与史料</span></button>
     </nav>
   </header>
   <main class="atlas">
-    <aside id="explore" aria-labelledby="explore-title">
+    <aside id="explore" hidden aria-labelledby="explore-title">
       <div class="explore-head">
         <div class="eyebrow" id="atlas-years"></div>
         <div class="title-row"><h1 id="explore-title">三国纪事</h1><button id="close-explore" class="icon-button subtle" type="button" aria-label="关闭侧栏" title="关闭侧栏"><svg class="icon" style="width:20px;height:20px" aria-hidden="true"><use href="./assets/icons.svg#close"></use></svg></button></div>
@@ -113,16 +113,16 @@
     </section>
     <section class="timeline" aria-labelledby="timeline-title">
       <div class="timeline-header">
-        <h2 id="timeline-title"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#clock"></use></svg> 历史时间轴 <button id="history-toggle" class="text-button history-toggle" type="button" aria-expanded="false" aria-controls="history-overview">历史总览 ↗</button></h2>
-        <output id="year-display">公元 184 — 280 年</output>
-        <div class="time-options">
+        <h2 id="timeline-title"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#clock"></use></svg> 历史时间轴 <button id="history-toggle" hidden class="text-button history-toggle" type="button" aria-expanded="false" aria-controls="history-overview">历史总览 ↗</button></h2>
+        <output id="year-display">中国历史总览</output>
+        <div class="time-options" hidden>
           <label class="sr-only" for="time-mode">时间筛选方式</label>
           <select id="time-mode"><option value="range">时间区间</option><option value="year">具体年份</option><option value="through">截至年份</option></select>
           <select id="chapter-limit" aria-label="阅读章回" hidden></select>
           <button id="reset-time" type="button" class="text-button">全时段</button>
         </div>
       </div>
-      <div class="timeline-body" id="local-timeline">
+      <div class="timeline-body" id="local-timeline" hidden>
         <button id="play" class="icon-button play" type="button" aria-label="播放时间轴" title="播放时间轴"></button>
         <div class="timeline-scale">
           <div id="periods" class="periods" aria-label="朝代与时期"></div>
@@ -135,7 +135,7 @@
           <div id="year-ticks" class="year-ticks" aria-hidden="true"></div>
         </div>
       </div>
-      <div id="history-overview" hidden>
+      <div id="history-overview">
         <div class="overview-modes" role="group" aria-label="总览类型">
           <button type="button" class="filter" id="overview-history" aria-pressed="true">中国历史</button>
           <button type="button" class="filter" id="overview-novels" aria-pressed="false">历史小说</button>

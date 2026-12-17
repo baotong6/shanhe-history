@@ -35,7 +35,8 @@ async function start() {
   const placeQuery=byId('place-query'), placeSource=byId('place-source'), placeLevel=byId('place-level'), placeStatus=byId('place-status');
   const mentionsIds=new Set(catalog.gazetteer.indexedNames.map(place=>place.id));
   let sourceType = params.get('literary') ? 'literary' : '';
-  let home = false;
+  let home = !catalog.world && !linked && !linkedPerson && !linkedPlace && !params.has('literary') && !params.has('stage');
+  document.body.classList.toggle('atlas-home', home);
   let shown = catalog.events;
   let time;
   let selection = linked ? {kind:'event', data:linked} : linkedPerson ? {kind:'person', data:linkedPerson} :
@@ -50,7 +51,7 @@ async function start() {
     chapterLimit.onchange = () => { catalog.chapterLimit = Number(chapterLimit.value); selection = null; applyFilters(); };
   }
   const corpusNav = byId('stage-source-nav');
-  corpusNav.hidden = !activeStage?.source;
+  corpusNav.hidden = home || !activeStage?.source;
   if (activeStage?.source) {
     corpusNav.textContent = activeStage.source.label;
     corpusNav.href = activeStage.source.href;
@@ -59,7 +60,7 @@ async function start() {
 
   const map = mountMap({
     modern:catalog.modern,
-    historicalPlaces:catalog.gazetteer.reviewed,
+    historicalPlaces:home ? [] : catalog.gazetteer.reviewed,
     onPlace(place, events) {
       if (battleForPlace(shown,place.id)) select('ancient',place);
       else if (events.length === 1) chooseEvent(events[0]);
@@ -347,7 +348,7 @@ async function start() {
     if (!open && explore.contains(document.activeElement)) byId('toggle-explore').focus();
   }
 
-  setExplore(!mobile.matches);
+  setExplore(!home && !mobile.matches);
   mobile.onchange = event => setExplore(!home && !event.matches);
   byId('toggle-explore').onclick = () => { if (home) timeline.showOverview(false); else setExplore(explore.hidden); };
   byId('close-explore').onclick = () => { setExplore(false); if (!byId('reopen-explore').hidden) byId('reopen-explore').focus(); };
@@ -377,7 +378,7 @@ async function start() {
     byId('chapter-list').append(row);
   }
   map.resetOverview();
-  if (!catalog.world && !linked && !linkedPerson && !linkedPlace && !params.has('literary') && !params.has('stage')) timeline.showOverview(true);
+  timeline.showOverview(home);
   if(linkedPlace)setBrowseMode('places');
   if (linked) map.focusPlace(linked.place);
   if (linkedPlace) map.focusPlace(linkedPlace);
