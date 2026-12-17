@@ -91,6 +91,24 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
     const g = sharedGeometry(battleEvent);
     const opacity = Number(byId('battle-opacity').value)/100;
     const opts = {pane:'battle-overlay',interactive:false,opacity};
+    if(g.geographic){
+      if(byId('battle-routes').checked) for(const route of g.geoRoutes){
+        L.polyline(route.points,{...opts,color:'#fff7df',weight:12,opacity:opacity*.85,lineJoin:'round'}).addTo(battle);
+        L.polyline(route.points,{...opts,color:route.color,weight:8,dashArray:route.dash?'12 9':null,lineJoin:'round'}).addTo(battle);
+        for(let i=1;i<route.points.length;i++){
+          const a=route.points[i-1],b=route.points[i];
+          if(Math.hypot(b[0]-a[0],b[1]-a[1])<1.3 && i!==route.points.length-1)continue;
+          const angle=Math.atan2(-(b[0]-a[0]),(b[1]-a[1])*Math.cos(b[0]*Math.PI/180))*180/Math.PI;
+          const arrow=element('span','battle-arrow','➤');arrow.style.cssText=`display:block;color:${route.color};font-size:30px;line-height:32px;text-shadow:0 0 3px white;transform:rotate(${angle}deg)`;
+          L.marker([(a[0]+b[0])/2,(a[1]+b[1])/2],{...opts,keyboard:false,icon:L.divIcon({className:'battle-arrow-icon',html:arrow,iconSize:[32,32],iconAnchor:[16,16]})}).addTo(battle);
+        }
+      }
+      for(const node of g.nodes){
+        const label=element('span','','● '+node.label);label.style.cssText='white-space:nowrap;font-weight:700;color:#382d20;text-shadow:1px 1px 2px white,-1px -1px 2px white;background:#fff9e6d9;padding:2px 4px;border-radius:3px';
+        L.marker(node.point,{pane:'battle-points',icon:L.divIcon({className:'battle-point-icon',html:byId('battle-names').checked?label:element('span','battle-point-dot'),iconSize:[16,16],iconAnchor:[8,8]})}).bindPopup(node.label).addTo(battle);
+      }
+      return;
+    }
     L.rectangle(g.bounds,{...opts,color:'#9c783e',dashArray:'6 5',weight:2,fillOpacity:opacity*.12}).addTo(battle);
     if(battleName(battleEvent)==='梁山泊—缩头滩战场'){L.imageOverlay(new URL(`../../assets/map/liangshan-${battleEvent.schematic.waterStage}.svg`,import.meta.url).href,g.bounds,{pane:'battle-overlay',opacity:opacity*.95,interactive:false}).addTo(battle);}
     if(battleName(battleEvent)==='下蔡—八公山战场'){L.imageOverlay(new URL('../../assets/map/huai-battle.svg',import.meta.url).href,g.bounds,{pane:'battle-overlay',opacity:opacity*.9,interactive:false}).addTo(battle);}
@@ -147,7 +165,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
     byId('battle-select').value = String(i);
     byId('battle-prev').disabled = i === 0;
     byId('battle-next').disabled = i === series.length-1;
-    byId('battle-summary').textContent = battleEvent.summary ?? '';
+    byId('battle-summary').textContent = (battleEvent.summary ?? '') + (sharedGeometry(battleEvent)?.geographic ? ' ｜ 红：去程；蓝：河西返程；蓝虚线：赴兴庆府；紫虚线：传讯；金虚线：辎重计划。路线为概略重建。' : '');
     renderBattlePeople();
     for (const button of byId('battle-list').querySelectorAll('button')) {
       button.setAttribute('aria-current', String(Number(button.dataset.index) === i));
@@ -326,7 +344,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
   function drawMarkers() {
     markers.clearLayers();
     // These boards use their own fixed, click-only nodes; national anchors are not duplicated on the inset.
-    if(battleEvent && battleBackground(battleEvent)){activeGroup=new Map();return;}
+    if(battleEvent && (battleBackground(battleEvent)||sharedGeometry(battleEvent)?.geographic)){activeGroup=new Map();return;}
     const byPlace = new Map();
     for (const event of visible) {
       if (!event.place.anchor) continue;

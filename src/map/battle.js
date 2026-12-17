@@ -143,6 +143,7 @@ function nanyangUnits(event) {
 }
 export function sharedGeometry(event) {
   const frame=battlefields[battleKey(event)];
+  if(frame?.geographic) return {geographic:true,bounds:frame.bounds,nodes:frame.geoNodes,geoRoutes:frame.geoRoutes,units:[],routes:[]};
   if(frame) return schematicGeometry({...event,place:{anchor:frame.anchor},schematic:{
     ...event.schematic,widthKm:frame.widthKm,origin:frame.origin,nodes:frame.nodes
   }});

@@ -1,5 +1,303 @@
 // Shared frames for the four late Second Volume battlefields.
 export const battlefields = {
+  "hongxiu-mission": {
+  "name": "胡闳休出使西域 · 宋辽会盟",
+  "places": [
+    "shaosong-bian-wende",
+    "shaosong-bian",
+    "shaosong-changan",
+    "shaosong-lanzhou",
+    "shaosong-huangzhou-hehuang",
+    "shaosong-xining",
+    "shaosong-qinghai-lake",
+    "shaosong-dangjin-pass",
+    "shaosong-shazhou-dunhuang",
+    "shaosong-sanwei",
+    "shaosong-changle",
+    "shaosong-guazhou",
+    "shaosong-shule-desert",
+    "shaosong-hami",
+    "shaosong-gaochang",
+    "shaosong-gaochang-palace",
+    "shaosong-gaochang-camp",
+    "shaosong-zhuoluo",
+    "shaosong-xingqing"
+  ],
+  "geographic": true,
+  "bounds": [
+    [
+      33,
+      87.5
+    ],
+    [
+      44.5,
+      116
+    ]
+  ],
+  "geoNodes": [
+    {
+      "point": [
+        34.8,
+        114.31
+      ],
+      "label": "东京·开封"
+    },
+    {
+      "point": [
+        34.26,
+        108.94
+      ],
+      "label": "京兆府·长安"
+    },
+    {
+      "point": [
+        36.06,
+        103.83
+      ],
+      "label": "兰州"
+    },
+    {
+      "point": [
+        36.48,
+        102.4
+      ],
+      "label": "湟州"
+    },
+    {
+      "point": [
+        36.62,
+        101.78
+      ],
+      "label": "西宁州"
+    },
+    {
+      "point": [
+        36.8,
+        100.15
+      ],
+      "label": "西海湖"
+    },
+    {
+      "point": [
+        39.3,
+        94.3
+      ],
+      "label": "当金山口"
+    },
+    {
+      "point": [
+        40.05,
+        94.8
+      ],
+      "label": "三危山"
+    },
+    {
+      "point": [
+        40.35,
+        95.4
+      ],
+      "label": "常乐城"
+    },
+    {
+      "point": [
+        40.5,
+        95.8
+      ],
+      "label": "瓜州"
+    },
+    {
+      "point": [
+        42.82,
+        93.51
+      ],
+      "label": "哈密力"
+    },
+    {
+      "point": [
+        42.85,
+        89.53
+      ],
+      "label": "高昌"
+    },
+    {
+      "point": [
+        36.6,
+        103.3
+      ],
+      "label": "卓罗城"
+    },
+    {
+      "point": [
+        38.47,
+        106.27
+      ],
+      "label": "兴庆府"
+    }
+  ],
+  "geoRoutes": [
+    {
+      "label": "去程 · 青海道",
+      "color": "#b52f38",
+      "points": [
+        [
+          34.8,
+          114.31
+        ],
+        [
+          34.26,
+          108.94
+        ],
+        [
+          36.06,
+          103.83
+        ],
+        [
+          36.48,
+          102.4
+        ],
+        [
+          36.62,
+          101.78
+        ],
+        [
+          36.8,
+          100.15
+        ],
+        [
+          37.1,
+          99.5
+        ],
+        [
+          38.1,
+          97.0
+        ],
+        [
+          38.6,
+          95.3
+        ],
+        [
+          39.3,
+          94.3
+        ],
+        [
+          40.05,
+          94.8
+        ],
+        [
+          40.35,
+          95.4
+        ],
+        [
+          40.5,
+          95.8
+        ],
+        [
+          40.65,
+          95.7
+        ],
+        [
+          42.82,
+          93.51
+        ],
+        [
+          42.85,
+          89.53
+        ]
+      ]
+    },
+    {
+      "label": "返程 · 河西走廊（概略）",
+      "color": "#167c9b",
+      "points": [
+        [
+          42.85,
+          89.53
+        ],
+        [
+          42.82,
+          93.51
+        ],
+        [
+          40.5,
+          96
+        ],
+        [
+          39.77,
+          98.29
+        ],
+        [
+          38.93,
+          100.45
+        ],
+        [
+          37.93,
+          102.64
+        ],
+        [
+          36.6,
+          103.3
+        ]
+      ]
+    },
+    {
+      "label": "赴兴庆府 · 后续行程",
+      "color": "#167c9b",
+      "dash": true,
+      "points": [
+        [
+          36.6,
+          103.3
+        ],
+        [
+          37.5,
+          104.7
+        ],
+        [
+          38.47,
+          106.27
+        ]
+      ]
+    },
+    {
+      "label": "遣人回报 · 概略方向",
+      "color": "#8c5aab",
+      "dash": true,
+      "points": [
+        [
+          36.6,
+          103.3
+        ],
+        [
+          36.06,
+          103.83
+        ],
+        [
+          34.26,
+          108.94
+        ]
+      ]
+    },
+    {
+      "label": "辎重队计划路线",
+      "color": "#ad842b",
+      "dash": true,
+      "points": [
+        [
+          39.3,
+          94.3
+        ],
+        [
+          39.1,
+          92.4
+        ],
+        [
+          40.1,
+          89.8
+        ]
+      ]
+    }
+  ]
+},
   "shanzhou": {
     "name": "陕州—中条山战场",
     "anchor": {
