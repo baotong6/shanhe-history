@@ -18,7 +18,7 @@ const FEATURES = [
   {name:'南 海', lat:19.2, lon:115.1, min:3, max:8, water:true},
 ];
 
-export function mountMap({modern, historicalPlaces = [], scenePlaces = [], onPlace, onCluster, onEmpty, boundaryProvider}) {
+export function mountMap({modern, historicalPlaces = [], scenePlaces = [], onPlace, onCluster, onEmpty, boundaryProvider, chapterLabel=event=>`第${event.chapter??'—'}章`}) {
   const L = globalThis.L;
   const sceneIndex = new Map(scenePlaces.map(place=>[place.id,place]));
   const map = L.map('map', {
@@ -35,11 +35,11 @@ export function mountMap({modern, historicalPlaces = [], scenePlaces = [], onPla
     pane: 'world-relief',
   }).addTo(map);
   const relief = L.imageOverlay(new URL('../../assets/map/relief.webp', import.meta.url).href, RELIEF_BOUNDS, {
-    pane: 'relief', attribution: '<a href="https://www.naturalearthdata.com/">Natural Earth</a>',
+    pane: 'relief', attribution: '<a href="https://www.naturalearthdata.com/">地形资料</a>',
   }).addTo(map);
   const streets = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 18,
-    attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+    attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap 贡献者</a>',
   });
   const labels = L.layerGroup().addTo(map);
   const markers = L.layerGroup().addTo(map);
@@ -125,7 +125,7 @@ export function mountMap({modern, historicalPlaces = [], scenePlaces = [], onPla
     if (!series[i]) return;
     battleEvent = series[i];
     byId('battle-title').textContent = battleName(battleEvent);
-    byId('battle-stage').textContent = `第${battleEvent.chapter ?? '—'}章 · ${battleEvent.title}`;
+    byId('battle-stage').textContent = `${chapterLabel(battleEvent)} · ${battleEvent.title}`;
     byId('battle-progress').textContent = `${i+1} / ${series.length}`;
     byId('battle-select').value = String(i);
     byId('battle-prev').disabled = i === 0;
@@ -370,16 +370,25 @@ export function mountMap({modern, historicalPlaces = [], scenePlaces = [], onPla
   function focusPoint(latlng, zoom) {
     const size = map.getSize();
     const detail = byId('detail');
-    const offset = size.x >= 620 && detail && !detail.hidden ? [-(detail.offsetWidth + 65) / 3, 0] :
-      size.x < 620 && detail ? [0, -Math.min(90, size.y * .2)] : [0, 0];
+    let offset=[0,0];
+    if(detail&&!detail.hidden&&!detail.classList.contains('is-collapsed')){
+      if(size.x>=620)offset=[(detail.offsetLeft+detail.offsetWidth/2>size.x/2?-1:1)*Math.min(detail.offsetWidth/2,size.x*.22),0];
+      else offset=[0,(detail.offsetTop+detail.offsetHeight/2>size.y/2?-1:1)*Math.min(detail.offsetHeight/2,size.y*.24)];
+    }
     const center = map.unproject(map.project(latlng, zoom).subtract(offset), zoom);
     map.setView(center, zoom, {animate:!reduced});
   }
 
   function fit(bounds, animate = false) {
     const detail = byId('detail');
-    const right = map.getSize().x >= 700 && detail && !detail.hidden ? detail.offsetWidth + 75 : 20;
-    map.fitBounds(bounds, {paddingTopLeft:[22,25], paddingBottomRight:[right,36], animate:animate && !reduced});
+    const size=map.getSize();
+    const padLeft=[22,25],padRight=[20,36];
+    if(size.x>=700&&detail&&!detail.hidden&&!detail.classList.contains('is-collapsed')){
+      const padding=Math.min(detail.offsetWidth+20,size.x*.4);
+      if(detail.offsetLeft+detail.offsetWidth/2>size.x/2)padRight[0]=padding;
+      else padLeft[0]=padding;
+    }
+    map.fitBounds(bounds, {paddingTopLeft:padLeft, paddingBottomRight:padRight, animate:animate && !reduced});
   }
 
   function clearSelectionPoint() {
@@ -447,8 +456,8 @@ export function mountMap({modern, historicalPlaces = [], scenePlaces = [], onPla
       series=battleSeries(events,event); if(!series.length)series=[event];
       const groups=battleGroups(series);
       const list=byId('battle-list');list.replaceChildren();
-      byId('battle-select').replaceChildren(...groups.map(group=>{const opt=document.createElement('optgroup');opt.label=group.name;for(const {event,index} of group.items)opt.append(new Option(`第${event.chapter}章 · ${event.title}`,String(index)));return opt;}));
-      for(const group of groups){list.append(element('h4','',group.name));for(const {event,index} of group.items){const button=element('button','battle-scene',`第${event.chapter}章 · ${event.title}`);button.type='button';button.dataset.index=index;button.onclick=()=>showBattleStage(index);list.append(button);}}
+      byId('battle-select').replaceChildren(...groups.map(group=>{const opt=document.createElement('optgroup');opt.label=group.name;for(const {event,index} of group.items)opt.append(new Option(`${chapterLabel(event)} · ${event.title}`,String(index)));return opt;}));
+      for(const group of groups){list.append(element('h4','',group.name));for(const {event,index} of group.items){const button=element('button','battle-scene',`${chapterLabel(event)} · ${event.title}`);button.type='button';button.dataset.index=index;button.onclick=()=>showBattleStage(index);list.append(button);}}
       battlePanel.hidden=false;
       // The detail and explore panels have just closed. Measure the new map
       // dimensions before drawing and fitting the first selected scene.

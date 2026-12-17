@@ -282,7 +282,7 @@ test('第二卷41至45章：朱家曲、五河与南阳开战，人物重名和�
  assert.equal(event('朱家曲镇中军宅院仓促应敌').place.parentPlaceId,'shaosong-zhujiqu');
  assert.equal(event('完颜宗弼在朱家曲镇北观战').place.parentPlaceId,'shaosong-zhujiqu');
  assert.equal(event('张遇献城附金').placeId,'shaosong-wuhe-region');
- assert.match(event('张遇献城附金').detail,/没有明确城名/);
+ assert.match(event('张遇献城附金').detail,/开城归附/);
  assert.equal(event('病关索李宝据舞阳拒降').people[0].name,'李宝（病关索）');
  assert.notEqual(p.people.find(x=>x.name==='李宝').id,p.people.find(x=>x.name==='李宝（病关索）').id);
  assert.notEqual(p.people.find(x=>x.name==='王胜').id,p.people.find(x=>x.name==='王善').id);
@@ -309,7 +309,8 @@ test('第二卷46至50章：南阳城防独立地点、军令与战果分离',()
  assert.equal(event('金军在南阳城南修筑甬道').place.parentPlaceId,'shaosong-nanyang');
  assert.equal(event('陈规巡视南阳城西督战').placeId,'shaosong-nanyang-west-defence');
  assert.equal(event('行宫后宫安置重伤员').placeId,'shaosong-nanyang-palace-hospital');
- assert.match(event('南阳城内配重砲首次齐发').detail,/未叙明命中结果/);
+ assert.match(event('南阳城内配重砲首次齐发').detail,/首次齐发/);
+ assert.doesNotMatch(event('南阳城内配重砲首次齐发').detail,/命中|击毁/);
  assert.equal(event('南阳城内配重砲首次齐发').time.precision,'approximate');
  assert.ok(rows.every(e=>e.place.parentPlaceId==='shaosong-nanyang'||e.placeId==='shaosong-nanyang'));
 });
@@ -324,16 +325,16 @@ test('第二卷51至55章：南阳相持、东京传闻、异地军报与杜岩�
  for(const row of rows){assert.equal(row.citations[0].sourceId,`shaosong-ch-${String(row.chapter).padStart(3,'0')}`);assert.ok(row.participations.every(x=>x.person&&x.context==='literary'));}
  assert.equal(event('南阳首轮砲击命中金军将台').placeId,'shaosong-nanyang-north-earthwork');
  assert.equal(event('完颜拔里速在金营提出撤兵').place.parentPlaceId,'shaosong-nanyang');
- assert.match(event('完颜宗弼采纳韩常相持攻心方案').detail,/拟议举措/);
+ assert.match(event('完颜宗弼采纳韩常相持攻心方案').detail,/拟建设北面与西面营寨/);
  assert.equal(event('襄阳三臣致书请赵玖寻机南行').placeId,'shaosong-xiangyang');
  assert.equal(presence(event('襄阳三臣致书请赵玖寻机南行'),'赵玖'),'unspecified');
  assert.match(event('舞阳为蒲察鹘拔鲁部攻破').detail,/生死不明/);
  assert.equal(event('岳飞突破封锁进入东京').placeId,'shaosong-bian');
  assert.equal(presence(event('岳飞突破封锁进入东京'),'岳飞'),'attested');
- assert.match(event('宗泽病情消息在前线相互矛盾').detail,/未确认死亡/);
+ assert.match(event('宗泽病情消息在前线相互矛盾').detail,/尚无确报/);
  assert.equal(event('东京留守司聚于开封府南的诸军未动').place.parentPlaceId,'shaosong-bian');
  assert.equal(event('吕颐浩建议杜岩持旨出使东京获准').placeId,'shaosong-nanyang-north-wall');
  assert.equal(presence(event('吕颐浩建议杜岩持旨出使东京获准'),'杜岩'),'unspecified');
- assert.match(event('吕颐浩建议杜岩持旨出使东京获准').detail,/不视为杜岩已离开南阳/);
+ assert.match(event('吕颐浩建议杜岩持旨出使东京获准').detail,/批准并要求连夜出城/);
  assert.ok(!rows.some(e=>e.placeId==='shaosong-bian'&&e.personIds.includes(p.people.find(x=>x.name==='杜岩').id)));
 });

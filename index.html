@@ -104,8 +104,17 @@
           <label><input type="checkbox" id="historical-places-layer"> 历史地名（史事模式）</label>
         </fieldset>
       </div>
-      <aside id="detail" aria-label="地点与事件详情" hidden>
-        <button id="close-detail" class="icon-button subtle" type="button" aria-label="关闭详情" title="关闭详情"><svg class="icon"><use href="./assets/icons.svg#close"></use></svg></button>
+      <aside id="detail" aria-labelledby="detail-title" hidden>
+        <div class="detail-header">
+          <div id="detail-drag" title="拖动详情面板">
+            <div id="detail-location" class="detail-place"></div>
+            <h2 id="detail-title">事件详情</h2>
+          </div>
+          <div class="detail-header-actions">
+            <button id="toggle-detail" class="icon-button subtle" type="button" aria-expanded="true" aria-controls="detail-content" aria-label="收起详情" title="收起详情">−</button>
+            <button id="close-detail" class="icon-button subtle" type="button" aria-label="关闭详情" title="关闭详情"><svg class="icon"><use href="./assets/icons.svg#close"></use></svg></button>
+          </div>
+        </div>
         <div id="detail-content"></div>
       </aside>
       <noscript>请启用 JavaScript 以浏览地图与时间轴。</noscript>
@@ -122,6 +131,7 @@
           <select id="chapter-limit" aria-label="阅读章回" hidden></select>
           <button id="reset-time" type="button" class="text-button">全时段</button>
         </div>
+        <button id="toggle-timeline" type="button" class="filter timeline-toggle" aria-expanded="true" aria-controls="local-timeline history-overview">收起 ▾</button>
       </div>
       <div class="timeline-body" id="local-timeline" hidden>
         <button id="play" class="icon-button play" type="button" aria-label="播放时间轴" title="播放时间轴"></button>
@@ -151,9 +161,9 @@
     <div class="eyebrow">千古舆图 · ChronoAtlas</div>
     <h2 id="about-title">地图与史料</h2>
     <p id="catalog-about">数据库收录公元 184—280 年的三国史事。现代底图可放大至街道和乡镇级。</p>
-    <p>地图上的古地名关联现代区域。一处古地名可以对应多个候选地点，详情会列出定位精度和争议。文学演义按作品内容收录，并在条目中单独标明。</p>
-    <p>地形与河流来自 Natural Earth，街道底图来自 OpenStreetMap。页面使用现代地理底图，历史疆域尚未收录。</p>
-    <a href="./docs/data_sources.md">数据来源与授权 ↗</a>
+    <p id="about-geography">地图上的古地名关联现代区域。一处古地名可以对应多个候选地点，详情会列出定位精度和争议。文学演义按作品内容收录，并在条目中单独标明。</p>
+    <p id="about-attribution">地形与河流来自 Natural Earth，街道底图来自 OpenStreetMap。页面使用现代地理底图，历史疆域尚未收录。</p>
+    <details class="about-sources"><summary>地图授权</summary><a href="./docs/data_sources.md">数据来源与授权</a></details>
     <details class="chapter-index">
       <summary id="chapter-index-title">章回索引</summary>
       <ol id="chapter-list"></ol>

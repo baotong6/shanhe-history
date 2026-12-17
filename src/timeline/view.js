@@ -22,6 +22,23 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOvervi
   const overview = byId('history-overview');
   const local = byId('local-timeline');
   const options = mode.closest('.time-options');
+  const collapseButton=byId('toggle-timeline');
+  const timeline=collapseButton.closest('.timeline');
+  let collapsed=matchMedia('(max-width: 760px)').matches;
+  function syncVisibility() {
+    timeline.classList.toggle('is-collapsed',collapsed);
+    overview.hidden=collapsed||!overviewOpen;
+    local.hidden=collapsed||overviewOpen;
+    options.hidden=collapsed||overviewOpen;
+    collapseButton.setAttribute('aria-expanded',String(!collapsed));
+    collapseButton.textContent=collapsed?'展开 ▴':'收起 ▾';
+  }
+  function setCollapsed(value) {
+    collapsed=Boolean(value);
+    if(collapsed)stop();
+    syncVisibility();
+  }
+  collapseButton.onclick=()=>setCollapsed(!collapsed);
   let overviewOpen = false;
   let overviewMode = catalog.world ? 'novels' : 'history';
   const historyButton = byId('overview-history');
@@ -55,10 +72,12 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOvervi
   novelsButton.onclick = () => { overviewMode = 'novels'; renderOverview(); };
   function showOverview(open) {
     stop();
+    const wasOverview=overviewOpen;
     overviewOpen = open;
-    overview.hidden = !open;
-    local.hidden = open;
-    options.hidden = open;
+    // The landing overview is a navigation choice, not hidden on first entry.
+    if(open)collapsed=false;
+    else if(wasOverview&&matchMedia('(max-width: 760px)').matches)collapsed=true;
+    syncVisibility();
     toggle.setAttribute('aria-expanded', String(open));
     toggle.textContent = open ? '历史总览' : '历史总览 ↗';
     toggle.hidden = open;
@@ -185,5 +204,5 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOvervi
   };
 
   reset();
-  return {reset, stop, showOverview};
+  return {reset, stop, showOverview, setCollapsed};
 }

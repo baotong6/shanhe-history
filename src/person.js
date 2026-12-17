@@ -6,6 +6,7 @@ import {byId, element} from './utils/dom.js';
 import {eventHref, personHref} from './utils/links.js';
 import {placeHref} from './utils/gazetteer.js';
 import {biographyHref, paragraphHref} from './utils/sgz.js';
+import {novelDate,novelChapter,novelBio} from './utils/novel.js';
 
 const eventLink = event => {
   const link = element('a','',event.title);
@@ -53,6 +54,7 @@ async function start() {
   document.title = `${person.name} · 人物档案 · 千古舆图 · ChronoAtlas`;
   const novel = catalog.world === 'shaosong';
   const profile = catalog.sgz.profilesByPerson.get(person.id);
+  document.body.classList.toggle('novel-world',novel);
   byId('person-name').textContent = person.name;
   byId('person-aliases').textContent = (person.aliases ?? []).join(' · ');
   byId('person-bio').textContent = person.bio ?? (profile ?
@@ -64,17 +66,19 @@ async function start() {
     byId('person-world').textContent = '《绍宋》人物档案';
     byId('life-title').textContent = '小说经历时间轴';
     byId('activity-title').textContent = '小说活动地点与轨迹';
-    byId('activity-key').textContent = '虚线连接章回顺序明确且单章仅有一处在地记录的地点；不是实际行军路线。';
-    byId('historical-profile').hidden = false;
-    const history = person.historicalProfile;
-    byId('historical-bio').textContent = history?.bio ?? '历史原型及真实生平尚待史料核查；下方小说经历不作为真实史事。';
+    byId('activity-key').textContent = '虚线连接人物依章回先后出现的地点。';
+    byId('person-bio').textContent=novelBio(person.bio);
+    byId('person-bio').hidden=!byId('person-bio').textContent;
+    const history=person.historicalProfile;
+    byId('historical-profile').hidden=!history;
+    byId('historical-bio').textContent = history?.bio ?? '';
     for (const [label,key] of [['字','courtesyName'],['籍贯','nativePlace'],['生年','birth'],['卒年','death']]) {
       if (history?.[key]) byId('historical-facts').append(element('dt','',label),element('dd','',String(history[key])));
     }
     if (history?.sources?.length) byId('historical-sources').append(referenceList(history.sources));
   }
   byId('person-atlas').href = `./?person=${encodeURIComponent(person.id)}`;
-  if (person.citations?.length) byId('person-sources').append(referenceList(person.citations.map(catalog.resolveCitation)));
+  if (!novel && person.citations?.length) byId('person-sources').append(referenceList(person.citations.map(catalog.resolveCitation)));
 
   const records = catalog.eventsByPerson.get(person.id) ?? [];
   const historical = novel ? [...records].sort((a,b)=>a.chapter-b.chapter) : records.filter(event => !isLiterary(event));
@@ -85,7 +89,7 @@ async function start() {
   byId('life-range').textContent = historical.length ? `数据库关联 ${historical.length} 条历史记录。` : '当前暂无已录入的历史记录。';
   if (novel) byId('life-range').textContent = `已关联 ${records.length} 条小说记录，展示全部已收录章回。`;
   byId('activity-summary').textContent = visited.size ?
-    `${visited.size} 处可上图地点 · ${activities.length} 条有在地依据的记录` : '当前暂无同时具备在地依据和地图坐标的记录。';
+    `${visited.size} 处地点 · ${activities.length} 条活动记录` : '当前暂无活动地点。';
   for (const story of literature) {
     const row = element('li'); row.append(eventLink(story));
     byId('literature-list').append(row);
@@ -139,13 +143,13 @@ async function start() {
       location.href = placeHref(place.id);
       copy.append(location);
     }
-    if (novel) copy.append(element('span','profile-muted',`第${event.chapter}章 · ${event.time.original ?? ''}`));
+    if (novel) copy.append(element('span','profile-muted',novelChapter(event,catalog)));
     const roles = event.participations.find(edge => edge.personId === person.id)?.roles;
     if (roles?.length) copy.append(element('span','profile-muted',roles.join(' · ')));
-    if (['range','unknown','sequence'].includes(event.time.precision) && event.time.original) {
+    if (!novel && ['range','unknown','sequence'].includes(event.time.precision) && event.time.original) {
       copy.append(element('span','profile-muted',event.time.original));
     }
-    row.append(element('time','',dateText(event.time)), copy);
+    row.append(element('time','',(novel?novelDate(event):dateText(event.time))), copy);
     if (activityIds.has(event.id)) {
       const locate = element('button','text-button life-location','定位');
       locate.type = 'button';
@@ -161,7 +165,7 @@ async function start() {
     byId(event.time.startYear === null ? 'person-undated-list' : 'person-events').append(row);
     if (['任官','辞免','离任','封立'].includes(event.category)) {
       const office = element('li');
-      office.append(element('time','profile-muted',dateText(event.time) + ' · '),eventLink(event));
+      office.append(element('time','profile-muted',(novel?novelDate(event):dateText(event.time)) + ' · '),eventLink(event));
       byId('offices-list').append(office);
     }
   }

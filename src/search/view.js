@@ -39,11 +39,11 @@ export function mountSearch(catalog, choose) {
     const hasQuery = !!input.value.trim();
     if (!items.length && hasQuery) {
       const message = element('p','empty','本地索引暂无匹配。');
-      const link = element('a','', ' 在 OpenStreetMap 搜索现代地名 ↗');
+      const link = element('a','', ' 查看现代地名 ↗');
       link.href = `https://www.openstreetmap.org/search?query=${encodeURIComponent(input.value.trim())}`;
       link.target = '_blank';
       link.rel = 'noopener noreferrer';
-      if (!ancientOnly) message.append(link);
+      if (!ancientOnly && catalog.world!=='shaosong') message.append(link);
       popup.append(message);
     }
     popup.hidden = !hasQuery;
@@ -55,7 +55,7 @@ export function mountSearch(catalog, choose) {
   scope.onclick = () => {
     const active = scope.getAttribute('aria-pressed') !== 'true';
     scope.setAttribute('aria-pressed', String(active));
-    input.placeholder = active ? '搜索全部历史地名' : '搜索地名、人物或事件';
+    input.placeholder = active ? (catalog.world==='shaosong'?'搜索地点':'搜索全部历史地名') : '搜索地名、人物或事件';
     input.setAttribute('aria-label', input.placeholder);
     input.focus();
     render();

@@ -8,14 +8,21 @@ import {geographyRole} from '../utils/sgz.js';
 import {gazetteerReference, placeHref} from '../utils/gazetteer.js';
 import {placeTitle} from '../search/index.js';
 import {intervalLabel} from '../utils/local-places.js';
+import {novelDate, novelChapter} from '../utils/novel.js';
 
 const PRECISION = {regional:'区域定位', approximate:'近似点位', exact:'经考证点位', literary:'文学关联区域', unknown:'位置待考'};
 const TIME_KINDS = {event:'发生', duration:'持续', activity:'活动'};
 
 function heading(content, name, title) {
-  const location = element('div','detail-place');
-  location.append(icon('pin'), element('span','',name));
-  content.append(location, element('h2','',title));
+  const panelTitle=byId('detail-title'), panelLocation=byId('detail-location');
+  if(panelTitle&&panelLocation){
+    panelLocation.replaceChildren(icon('pin'),element('span','',name));
+    panelTitle.textContent=title;
+  } else {
+    const location=element('div','detail-place');
+    location.append(icon('pin'),element('span','',name));
+    content.append(location,element('h2','',title));
+  }
 }
 
 function section(title) {
@@ -24,11 +31,11 @@ function section(title) {
   return block;
 }
 
-function eventButtons(events, choose) {
+function eventButtons(events, choose, novel=false) {
   return events.map(event => {
     const button = element('button','detail-event');
     button.type = 'button';
-    button.append(element('span','',event.title), element('time','',dateText(event.time)));
+    button.append(element('span','',event.title), element('time','',novel?novelDate(event):dateText(event.time)));
     button.onclick = () => choose(event);
     return button;
   });
@@ -178,27 +185,29 @@ function renderGazetteer(content, place, catalog, choose, choosePlace) {
   }
   const events = section(`全部关联记录（${records.length}）`);
   for (const row of records) {
-    events.append(...eventButtons([row.event],choose),
-      element('p','profile-muted',children.length ? (row.event.place.sceneName??'主地点') : [...row.roles].map(geographyRole).join(' · ')));
+    events.append(...eventButtons([row.event],choose,catalog.world==='shaosong'));
+    if(children.length||catalog.world!=='shaosong')events.append(element('p','profile-muted',children.length ? (row.event.place.sceneName??'主地点') : [...row.roles].map(geographyRole).join(' · ')));
   }
   content.append(events);
 }
 
 function renderEvent(content, event, related, choose, catalog, showBattle) {
+  const novel=catalog.world==='shaosong';
   heading(content, event.place.ancientName, event.title);
   const meta = element('div','detail-meta');
-  const time = element('span','',TIME_KINDS[event.time.kind] + ' · ');
-  time.append(element('time','',dateText(event.time)));
-  meta.append(element('span',`badge${isLiterary(event) ? ' literary' : ''}`,event.sourceType),
-    time, element('span','',event.category));
+  const time = element('span','',novel?'':TIME_KINDS[event.time.kind] + ' · ');
+  time.append(element('time','',novel?novelDate(event):dateText(event.time)));
+  if(!novel)meta.append(element('span',`badge${isLiterary(event) ? ' literary' : ''}`,event.sourceType));
+  meta.append(time,element('span','',event.category));
+  if(novel)meta.append(element('span','',novelChapter(event,catalog)));
   content.append(meta, element('p','detail-summary',event.summary));
-  if (event.time.original && !['day','month'].includes(event.time.precision)) {
+  if (!novel && event.time.original && !['day','month'].includes(event.time.precision)) {
     content.append(element('p','',event.time.original));
   }
   if (event.detail !== event.summary) content.append(element('p','',event.detail));
-  if (isLiterary(event)) content.append(element('p','','本条属于小说叙述，年代为阅读索引。'));
+  if (!novel && isLiterary(event)) content.append(element('p','','本条属于小说叙述，年代为阅读索引。'));
   if (event.schematic) {
-    const d = event.schematic, block = section(d.title);
+    const d = event.schematic, block = section(novel?'局部战场':d.title);
     block.classList.add('battle-entry');
     const open=element('button','filter battle-entry-button');
     open.type='button';
@@ -206,7 +215,7 @@ function renderEvent(content, event, related, choose, catalog, showBattle) {
     open.append(element('strong','battle-entry-label','进入共享战场'),
       element('span','battle-entry-hint','阅读剧情演变'));
     open.onclick=()=>showBattle?.(event);
-    if(d.note) block.append(element('p','profile-muted',d.note)); if(showBattle && event.place.anchor) block.append(open);content.append(block);
+    if(d.note&&!novel) block.append(element('p','profile-muted',d.note)); if(showBattle && event.place.anchor) block.append(open);content.append(block);
   }
   const personLinks = element('div','detail-people');
   for (const {person,roles} of event.participations) {
@@ -216,8 +225,23 @@ function renderEvent(content, event, related, choose, catalog, showBattle) {
     personLinks.append(link);
   }
   content.append(personLinks);
-  if (event.unresolvedPeople?.length) content.append(element('p','',`待建关联 · ${event.unresolvedPeople.map(person => person.name).join('、')}`));
+  if (!novel && event.unresolvedPeople?.length) content.append(element('p','',`待建关联 · ${event.unresolvedPeople.map(person => person.name).join('、')}`));
 
+  if(novel){
+    if(event.place.parentPlaceId){
+      const parent=catalog.gazetteer.places.get(event.place.parentPlaceId);
+      if(parent){
+        const parentSection=section('所属地点');
+        parentSection.append(placeLink(parent,placeTitle(parent)));
+        content.append(parentSection);
+      }
+    }
+    if(related.length){
+      const more=section('此地其他事件');
+      more.append(...eventButtons(related,choose,true));content.append(more);
+    }
+    return;
+  }
   const geography = section(event.place.parentPlaceId ? '剧情地点 · 示意' : PRECISION[event.geography.precision]);
   geography.append(element('p','',event.place.parentPlaceId?event.geography.note.replace(/\s*小说空间示意。$/,''):event.geography.note));
   if(event.place.parentPlaceId) {
@@ -263,7 +287,9 @@ function renderEvent(content, event, related, choose, catalog, showBattle) {
     }
     sources.append(passages);
   }
-  content.append(geography, sources);
+  const sourceDetails=element('details','detail-section source-disclosure');
+  sourceDetails.append(element('summary','','史料与出处'),...Array.from(sources.children).slice(1));
+  content.append(geography,sourceDetails);
   const comparisons = catalog.parallels.get(event.id);
   if (comparisons?.length) {
     const compareSection = section('正史与演义对读');
@@ -288,6 +314,7 @@ export function renderDetail(selection, catalog, shown, choose, choosePlace, sho
   const panel = byId('detail');
   panel.hidden = !selection;
   const content = byId('detail-content');
+  const novel=catalog.world==='shaosong';
   content.replaceChildren();
   if (!selection) return;
   const {kind, data} = selection;
@@ -305,7 +332,7 @@ export function renderDetail(selection, catalog, shown, choose, choosePlace, sho
     const nearby = shown.filter(matches);
     if (nearby.length) {
       const related = section('此区域的关联记录');
-      related.append(...eventButtons(nearby, choose));
+      related.append(...eventButtons(nearby, choose,novel));
       content.append(related);
     } else {
       content.append(element('p','',catalog.events.some(matches) ? '当前筛选范围内暂无记录。' : '此位置暂无已收录的历史记录。'));
@@ -317,7 +344,7 @@ export function renderDetail(selection, catalog, shown, choose, choosePlace, sho
     kind === 'cluster' ? event => data.some(place => place.id === event.placeId) :
     event => event.placeId === data.id;
   const visible = shown.filter(matches);
-  heading(content, kind === 'person' ? '历史人物' : data.parentPlaceId ? '剧情子地点' : data.groupName ? '主地点' : '历史地点',
+  heading(content, kind === 'person' ? '人物' : data.parentPlaceId ? '子地点' : data.groupName ? '主地点' : novel?'地点':'历史地点',
     kind === 'cluster' ? `${data.length} 处历史地点` : data.name ?? placeTitle(data));
   if (kind === 'person') {
     const link = element('a','profile-link','查看人物档案与活动地图 ↗');
@@ -327,11 +354,13 @@ export function renderDetail(selection, catalog, shown, choose, choosePlace, sho
   if (kind === 'ancient') {
     const battleEvent=battleForPlace(shown,data.id);
     if(battleEvent && showBattle){const block=section('局部战场');block.classList.add('battle-entry');const open=element('button','filter battle-entry-button',`进入${battleName(battleEvent)} · ${battleSeries(shown,battleEvent).length} 个节点`);open.type='button';open.onclick=()=>showBattle(battleEvent);block.append(open);content.append(block);}
+    if(!novel){
     if (data.gazetteer) content.append(element('p','',data.gazetteer.kind));
     if (data.gazetteer?.anchor) content.append(element('p','',`${data.gazetteer.anchor.label}，古代地理实体确址待考。`));
     if (data.geographyStatus) content.append(element('p','',data.geographyStatus));
     if (!data.anchor) content.append(element('p','', '此地坐标待考。'));
     placeDetails(content, catalog, data);
+    }
     renderGazetteer(content,data,catalog,choose,choosePlace);
     return;
   }
@@ -345,7 +374,7 @@ export function renderDetail(selection, catalog, shown, choose, choosePlace, sho
     content.append(list);
   }
   if (visible.length) {
-    content.append(...eventButtons(visible, choose));
+    content.append(...eventButtons(visible, choose,novel));
   } else {
     const hasRecords = catalog.events.some(matches);
     content.append(element('p','',hasRecords ? '当前筛选范围内暂无记录。' : '此位置暂无已收录的历史记录。'));

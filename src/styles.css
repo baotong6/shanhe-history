@@ -568,3 +568,57 @@ body {
   .battle-unit.battle-mobile-formation,.battle-mobile-formation svg {width:56px;height:28px;}
   .battle-mobile-formation .battle-unit-name {top:28px;left:28px;}
 }
+
+/* Map details: header stays in sight; only the content scrolls. A moved
+   panel uses inline left/top coordinates clamped to the map, not the page. */
+#detail {
+  display:flex; flex-direction:column; gap:0; padding:0;
+  top:16px; bottom:auto; right:65px; left:auto;
+  width:min(340px,calc(100% - 16px)); max-height:calc(100% - 28px);
+  overflow:hidden;
+}
+.detail-header {display:flex;align-items:flex-start;gap:6px;padding:10px 10px 9px 13px;border-bottom:1px solid var(--border);flex:0 0 auto;}
+#detail-drag {flex:1;min-width:0;cursor:grab;touch-action:none;user-select:none;overflow-wrap:anywhere;}
+#detail-drag:active {cursor:grabbing;}
+#detail-location {margin:0;font-size:11px;line-height:1.35;}
+#detail #detail-title {font:700 19px/1.35 var(--serif);margin:3px 0 0;letter-spacing:0;}
+.detail-header-actions {display:flex;flex:0 0 auto;align-items:center;gap:2px;}
+#detail .detail-header-actions .icon-button {position:static;width:32px;height:32px;min-width:32px;border-radius:5px;font-size:21px;}
+#detail-content {min-height:0;overflow:auto;scrollbar-width:thin;padding:12px 14px 14px;overscroll-behavior:contain;}
+#detail.is-collapsed .detail-header {border-bottom:0;}
+#detail.is-collapsed {width:min(300px,calc(100% - 16px));}
+.source-disclosure>summary {cursor:pointer;color:var(--green);font-weight:650;}
+/* A compact bar keeps the selected range visible even while the full timeline
+   (including playback, options and overview cards) is folded. */
+.timeline-header {grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto;gap:8px;}
+.timeline-toggle {grid-column:4;white-space:nowrap;min-height:33px;justify-self:end;}
+.timeline.is-collapsed {padding:5px 16px;}
+.timeline.is-collapsed .timeline-header {grid-template-columns:minmax(0,1fr) auto auto;margin:0;}
+.timeline.is-collapsed #year-display {font-size:15px;}
+.timeline.is-collapsed .timeline-toggle {grid-column:3;}
+.novel-world .brand small {display:none;}
+.novel-world .timeline .history-note {display:none;}
+@media (max-width:760px) {
+  #detail {top:auto;bottom:23px;right:auto;left:8px;width:min(360px,calc(100% - 16px));max-height:min(65%,380px);}
+  #detail.is-collapsed {width:min(290px,calc(100% - 16px));}
+  #detail #detail-title {font-size:17px;}
+  .detail-header {padding:8px 8px 8px 11px;}
+  #detail .detail-header-actions .icon-button {width:40px;height:40px;min-width:40px;}
+  #detail-content {padding:10px 12px;}
+  .timeline-header,.timeline.is-collapsed .timeline-header {grid-template-columns:minmax(0,1fr) auto auto;gap:5px;}
+  .timeline-header h2 {grid-column:1;grid-row:1;white-space:nowrap;min-width:0;gap:3px;}
+  .timeline-header h2 .icon {display:none;}
+  .timeline-header #year-display,.timeline:has(#history-overview:not([hidden])) #year-display {grid-column:2;grid-row:1;font-size:13px;}
+  .timeline-toggle {grid-column:3;grid-row:1;min-height:38px;padding:3px 8px;}
+  .time-options {grid-column:1/-1;grid-row:2;flex-wrap:wrap;justify-content:center;gap:5px;}
+  .time-options select {max-width:100%;min-width:0;}
+  #chapter-limit {max-width:155px;}
+  .timeline.is-collapsed {padding:3px 8px;}
+  .timeline-header .history-toggle {font-size:0;padding:4px;min-width:24px;}
+  .timeline-header .history-toggle::after {content:"总览";font-size:11px;}
+}
+@media (max-width:360px) {
+  .timeline.is-collapsed #year-display,.timeline-header #year-display {font-size:12px;}
+  .timeline-header h2 {font-size:11px;}
+  .timeline-toggle {padding-inline:6px;font-size:11px;}
+}

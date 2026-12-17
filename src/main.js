@@ -1,5 +1,7 @@
 import {battleForPlace} from './map/battle.js';
 import {renderDetail} from './components/detail.js';
+import {mountFloatingPanel} from './components/floating-panel.js';
+import {novelChapter} from './utils/novel.js';
 import {mountMap} from './map/view.js';
 import {mountSearch} from './search/view.js';
 import {matchesTime} from './timeline/model.js';
@@ -15,7 +17,12 @@ async function start() {
   const catalog = await loadCatalog();
   const mobile = matchMedia('(max-width: 760px)');
   const explore = byId('explore');
-  const detail = byId('detail');
+  const detail=byId('detail');
+  const detailBody=byId('detail-content');
+  const floatingDetail=mountFloatingPanel({panel:detail,body:detailBody,handle:byId('detail-drag'),
+    toggle:byId('toggle-detail'),collapsed:mobile.matches});
+  const novel=catalog.world==='shaosong';
+  document.body.classList.toggle('novel-world',novel);
   const about = byId('about');
   const category = byId('category');
   const polity = byId('polity');
@@ -47,6 +54,16 @@ async function start() {
   const chapterLimit = byId('chapter-limit');
   if (catalog.world) {
     byId('explore-title').textContent = '绍宋纪事';
+    byId('mode-events').textContent='事件';
+    byId('mode-places').textContent='地点';
+    byId('place-source').parentElement.hidden=true;
+    byId('place-level').parentElement.hidden=true;
+    byId('place-status').parentElement.hidden=true;
+    document.querySelector('.private-import').hidden=true;
+    byId('about-geography').hidden=true;
+    byId('about-attribution').hidden=true;
+    byId('ancient-search').textContent='地点';
+    byId('historical-places-layer').parentElement.hidden=true;
     chapterLimit.hidden = false;
     chapterLimit.append(new Option('全部已录章回',''));
     const groups = new Map();
@@ -79,7 +96,8 @@ async function start() {
   const map = mountMap({
     modern:catalog.modern,
     historicalPlaces:home ? [] : catalog.gazetteer.reviewed,
-    scenePlaces:catalog.world==='shaosong'?catalog.places:[],
+    scenePlaces:novel?catalog.places:[],
+    chapterLabel:novel?event=>novelChapter(event,catalog):undefined,
     onPlace(place, events) {
       if (sceneGroups.has(place.id) || battleForPlace(shown,place.id)) select('ancient',place);
       else if (events.length === 1) chooseEvent(events[0]);
@@ -94,14 +112,15 @@ async function start() {
   });
 
   function refreshDetail() {
-    const before = detail.scrollTop;
+    const before = detailBody.scrollTop;
     renderDetail(selection, catalog, shown, event => chooseEvent(event, true), choosePlace, event => {
       if(!shown.some(e=>e.id===event.id)) return;
-      const saved=selection, wasOpen=!explore.hidden, scroll=detail.scrollTop;
+      const saved=selection, wasOpen=!explore.hidden, scroll=detailBody.scrollTop;
       select(null); setExplore(false);
-      map.showBattle(event, shown, ()=>{setExplore(wasOpen);selection=saved;refreshDetail();markSelected();refreshMap();detail.scrollTop=scroll;});
+      map.showBattle(event, shown, ()=>{setExplore(wasOpen);selection=saved;refreshDetail();markSelected();refreshMap();detailBody.scrollTop=scroll;});
     });
-    detail.scrollTop = before;
+    detailBody.scrollTop = before;
+    floatingDetail.clamp();
   }
 
   function refreshMap() {
@@ -128,7 +147,7 @@ async function start() {
     selection = kind && {kind, data};
     if (!['modern', 'point'].includes(kind)) map.clearSelectionPoint();
     refreshDetail();
-    detail.scrollTop = 0;
+    detailBody.scrollTop = 0;
     markSelected();
     refreshMap();
   }
@@ -156,7 +175,7 @@ async function start() {
     const list=byId('event-list');
     list.replaceChildren();
     const count=matchedPlaces.filter(place=>place.anchor).length;
-    byId('event-count').textContent=`${matchedPlaces.length} 条 · ${count} 有候选点`;
+    byId('event-count').textContent=novel?`${matchedPlaces.length} 处`:`${matchedPlaces.length} 条 · ${count} 有候选点`;
     if(!matchedPlaces.length)list.append(element('p','empty','当前筛选暂无地名。'));
     const groups=groupPlaceRows(matchedPlaces,catalog.places.concat(catalog.gazetteer.indexedNames,catalog.importedPlaces));
     const visibleGroups=groups.slice(0,placeLimit);
@@ -165,9 +184,9 @@ async function start() {
       const row=element('button',`event-row place-row${place.parentPlaceId?' place-child':''}${sceneGroups.has(place.id)?' place-parent':''}`);
       row.type='button';row.dataset.placeId=place.id;
       const copy=element('span'), name=element('strong','',place.sceneName??placeTitle(place));
-      name.append(element('span','place-status',place.parentPlaceId?'子地点':sceneGroups.has(place.id)?`${sceneGroups.get(place.id).length} 处子地点`:place.anchor?'可投图':'待考'));
+      if(!novel||place.parentPlaceId||sceneGroups.has(place.id))name.append(element('span','place-status',place.parentPlaceId?'子地点':sceneGroups.has(place.id)?`${sceneGroups.get(place.id).length} 处子地点`:place.anchor?'可投图':'待考'));
       copy.append(name);
-      if(!place.parentPlaceId&&!sceneGroups.has(place.id))copy.append(element('small','',mentionsIds.has(place.id)?'原文提及 · 待核':placeSubtitle(place)));
+      if(!novel&&!place.parentPlaceId&&!sceneGroups.has(place.id))copy.append(element('small','',mentionsIds.has(place.id)?'原文提及 · 待核':placeSubtitle(place)));
       row.append(copy,icon('chevron'));row.onclick=()=>choosePlace(place);
       list.append(row);
     }
@@ -193,8 +212,8 @@ async function start() {
     byId('place-controls').hidden=mode!=='places';
     byId('mode-events').setAttribute('aria-pressed',String(mode==='events'));
     byId('mode-places').setAttribute('aria-pressed',String(mode==='places'));
-    byId('explore-title').textContent=mode==='places'?'历史地名':catalog.world?'绍宋纪事':'三国纪事';
-    byId('event-list-label').textContent=mode==='places'?'地名记录':'历史记录';
+    byId('explore-title').textContent=mode==='places'?(novel?'地点':'历史地名'):catalog.world?'绍宋纪事':'三国纪事';
+    byId('event-list-label').textContent=mode==='places'?'地名记录':novel?'剧情事件':'历史记录';
     applyFilters();
   }
 
@@ -218,7 +237,7 @@ async function start() {
     list.replaceChildren();
     const mapped = new Set(shown.filter(event => event.place.anchor).map(event => event.placeId)).size;
     const unlocated = shown.filter(event => !event.place.anchor).length;
-    byId('event-count').textContent = `${shown.length} 条 · ${mapped} 地${unlocated ? ` · ${unlocated} 条待定位` : ''}`;
+    byId('event-count').textContent = novel?`${shown.length} 条 · ${mapped} 地`:`${shown.length} 条 · ${mapped} 地${unlocated ? ` · ${unlocated} 条待定位` : ''}`;
     if (!shown.length) list.append(element('p','empty','当前筛选条件下暂无记录。'));
     for (const event of shown) {
       const row = element('button', `event-row${isLiterary(event) ? ' is-literary' : ''}`);
@@ -226,13 +245,13 @@ async function start() {
       row.dataset.eventId = event.id;
       const copy = element('span');
       if(event.schematic) copy.append(element('small','battle-tag','▧ 局部战场'));
-      copy.append(element('strong','',event.title), element('small','',`${event.place.ancientName} · ${event.sourceType}`));
-      const year = element('time','',`${event.time.precision === 'approximate' ? '≈' : ''}${yearText(event.time.startYear)}`);
+      copy.append(element('strong','',event.title), element('small','',`${event.place.ancientName} · ${novel?novelChapter(event,catalog):event.sourceType}`));
+      const year = element('time','',`${!novel&&event.time.precision === 'approximate' ? '≈' : ''}${yearText(event.time.startYear)}`);
       if (event.time.inferredWindow && event.time.startYear !== event.time.endYear) {
         year.textContent = `${yearText(event.time.startYear)}—\n${yearText(event.time.endYear)}`;
         year.style.whiteSpace = 'pre-line';
         year.title = event.time.original;
-        copy.append(element('small','', '推定在此区间内发生'));
+        if(!novel)copy.append(element('small','', '推定在此区间内发生'));
       }
       row.append(year, copy, icon('chevron'));
       row.onclick = () => chooseEvent(event, true);
@@ -244,7 +263,8 @@ async function start() {
     refreshMap();
   }
 
-  for (const [type,label] of [['','全部史料'],['historical','历史文献'],['literary','文学演义']]) {
+  types.hidden=novel;
+  for (const [type,label] of novel?[]:[['','全部史料'],['historical','历史文献'],['literary','文学演义']]) {
     const button = element('button', 'filter', label);
     button.type = 'button';
     button.dataset.sourceType = type;
@@ -374,7 +394,7 @@ async function start() {
   }
 
   setExplore(!home && !mobile.matches);
-  mobile.onchange = event => setExplore(!home && !event.matches);
+  mobile.addEventListener('change',event=>{setExplore(!home && !event.matches);floatingDetail.clamp();});
   byId('toggle-explore').onclick = () => { if (home) timeline.showOverview(false); else setExplore(explore.hidden); };
   byId('close-explore').onclick = () => { setExplore(false); if (!byId('reopen-explore').hidden) byId('reopen-explore').focus(); };
   byId('reopen-explore').onclick = () => { setExplore(true); byId('close-explore').focus(); };
@@ -383,7 +403,7 @@ async function start() {
     byId('map').focus({preventScroll:true});
   };
   byId('open-about').onclick = () => about.showModal();
-  byId('catalog-about').textContent = catalog.world ? `《绍宋》第一卷已录入 ${catalog.events.length} 条小说事件。地点为区域参照或待考，不是史实。` : `三国数据库收录 ${catalog.historicalEvents.length + catalog.sgz.facts.events.length} 条历史事件与 ${catalog.stories.length} 条文学故事。年代未详的条目可从搜索、人物档案及《三国志》文献目录阅读。`;
+  byId('catalog-about').textContent = catalog.world ? `《绍宋》已收录 ${catalog.chapters.length} 章、${catalog.events.length} 条事件。` : `三国数据库收录 ${catalog.historicalEvents.length + catalog.sgz.facts.events.length} 条历史事件与 ${catalog.stories.length} 条文学故事。年代未详的条目可从搜索、人物档案及《三国志》文献目录阅读。`;
   const chapterWork = catalog.chapters[0]?.reference;
   const chapterWorkTitle = chapterWork?.workTitle;
   byId('chapter-index-title').textContent = chapterWorkTitle ? `《${chapterWorkTitle}》章回索引` : '章回索引';

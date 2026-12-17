@@ -42,13 +42,13 @@ export function searchCatalog(catalog, text, ancientOnly = false) {
     const score = Math.max(parentScore,...included.map(item=>item.score));
     if (!score) continue;
     const sub = parent.mentions && !catalog.places.includes(parent) ? '原文提及 · 待核' :
-      catalog.world==='shaosong'&&parent.anchor&&!parent.localPlace ? '区域定位' : placeSubtitle(parent);
+      catalog.world==='shaosong'&&!parent.localPlace ? '' : placeSubtitle(parent);
     const result = {kind:'ancient',data:parent,title:placeTitle(parent),
       subtitle:children.length ? `${children.length} 处子地点` : sub, score};
     if(children.length) {
       result.isParent=true;
       result.children=included.map(({data,score})=>({kind:'ancient',data,title:data.sceneName??data.ancientName,
-        subtitle:data.anchor?'':'位置待考',score,isChild:true,parentId:parent.id}));
+        subtitle:catalog.world==='shaosong'||data.anchor?'':'位置待考',score,isChild:true,parentId:parent.id}));
       // Enter goes to an exact child match, except when the parent itself matches.
       result.preferredChild = parentScore===3 ? null : result.children.find(item=>item.score===3);
     }
