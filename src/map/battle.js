@@ -17,7 +17,7 @@ export function battleSeries(events, event) {
   const key=battleKey(event);
   return key ? events.filter(e=>battleKey(e)===key).sort((a,b)=>(a.chapter??0)-(b.chapter??0)||a.id.localeCompare(b.id)) : [];
 }
-export function battleName(event) {return battleKey(event)==='huai'?'下蔡—八公山战场':event.schematic.title;}
+export function battleName(event) {return battleKey(event)==='huai'?'下蔡—八公山战场':battleKey(event)==='shaosong-liangshan'?'梁山泊—缩头滩战场':event.schematic.title;}
 export function battleForPlace(events, id) {return events.find(e=>e.schematic&&(e.placeId===id||(battleKey(e)==='huai'&&['shaosong-xiacai','shaosong-bagong'].includes(id))));}
 // All Huai scenes use the same illustrative coordinate frame.
 export function sharedGeometry(event) {
@@ -30,7 +30,7 @@ export const huaiPhases = [
   [39,47,'金军劝降与渡河准备'],[48,50,'淮河浮桥水战'],[54,56,'水寨夜战'],[71,75,'下蔡出城劫寨'],[76,80,'东寨决战']
 ];
 export function battlePhase(event) {
-  return battleKey(event)==='huai' ? huaiPhases.find(p=>event.chapter>=p[0]&&event.chapter<=p[1])?.[2] ?? '其他事件' : '局部事件';
+  return battleKey(event)==='huai' ? huaiPhases.find(p=>event.chapter>=p[0]&&event.chapter<=p[1])?.[2] ?? '其他事件' : battleKey(event)==='shaosong-liangshan' ? (event.chapter===65?'诱敌入滩':event.chapter===66?'舟师出击与涨水':'夜间围攻') : '局部事件';
 }
 export function battleGroups(events) {
   const groups=new Map();

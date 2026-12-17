@@ -17,7 +17,7 @@ import {battleGroups} from '../src/map/battle.js';
 import {readFileSync} from 'node:fs';
 test('only Huai scenes remain, all eight phases ordered and events preserved',()=>{
  const p=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
- const scenes=p.events.filter(e=>e.schematic);
+ const scenes=p.events.filter(e=>e.schematic&&['shaosong-xiacai','shaosong-bagong'].includes(e.placeId));
  assert.equal(p.events.length,145);assert.equal(scenes.length,25);
  assert.ok(scenes.every(e=>['shaosong-xiacai','shaosong-bagong'].includes(e.placeId)));
  const groups=battleGroups(battleSeries(scenes,scenes[0]));
@@ -27,7 +27,14 @@ test('only Huai scenes remain, all eight phases ordered and events preserved',()
 test('all Huai scenes have typed military symbols and route sides',()=>{
  const p=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
  for(const e of p.events.filter(e=>e.schematic)){
-  const g=sharedGeometry(e);assert.ok(g.units.length>0);assert.equal(g.routeSides.length,g.routes.length);
+  const g=sharedGeometry({...e,place:p.places.find(a=>a.id===e.placeId)});assert.ok(g.units.length>0);assert.equal(g.routeSides.length,g.routes.length);
   for(const u of g.units){assert.ok(u.point.every(Number.isFinite));assert.ok(['song','jin','neutral'].includes(u.side));assert.ok(['ship','fire','person','troops','camp','bridge'].includes(u.kind));assert.ok(u.label);}
  }
+});
+
+test('Liangshan has four ordered scenes and a fixed frame',()=>{
+ const p=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
+ const scenes=p.events.filter(e=>e.placeId==='shaosong-liangshan'&&e.schematic).map(e=>({...e,place:p.places.find(a=>a.id===e.placeId)}));
+ assert.equal(scenes.length,4);assert.deepEqual(battleSeries(scenes,scenes[0]),scenes);assert.equal(battleGroups(scenes).length,3);
+ for(const [i,e] of scenes.entries()){assert.equal(e.schematic.waterStage,i);assert.deepEqual(sharedGeometry(e).bounds,sharedGeometry(scenes[0]).bounds);assert.ok(readFileSync(new URL(`../assets/map/liangshan-${i}.svg`,import.meta.url)).length>0);}
 });
