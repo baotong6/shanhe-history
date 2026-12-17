@@ -89,7 +89,6 @@ export function mountMap({modern, historicalPlaces = [], scenePlaces = [], onPla
     if (!series[i]) return;
     battleEvent = series[i];
     byId('battle-title').textContent = battleName(battleEvent);
-    byId('battle-note').textContent = battleEvent.schematic.note;
     byId('battle-stage').textContent = `第${battleEvent.chapter ?? '—'}章 · ${battleEvent.title}`;
     byId('battle-progress').textContent = `${i+1} / ${series.length}`;
     byId('battle-select').value = String(i);
@@ -101,7 +100,26 @@ export function mountMap({modern, historicalPlaces = [], scenePlaces = [], onPla
     }
     drawBattle();
   }
+  function clampBattlePanel(left,top) {
+    if (!battlePanel || battlePanel.hidden) return;
+    const parent=battlePanel.offsetParent;
+    if (!parent) return;
+    const x=left??battlePanel.offsetLeft, y=top??battlePanel.offsetTop;
+    battlePanel.style.left=`${Math.max(0,Math.min(x,parent.clientWidth-battlePanel.offsetWidth))}px`;
+    battlePanel.style.top=`${Math.max(0,Math.min(y,parent.clientHeight-battlePanel.offsetHeight))}px`;
+  }
   if (battlePanel) {
+  const handle=byId('battle-drag');
+  let drag=null;
+  handle.addEventListener('pointerdown',e=>{
+    if (!e.isPrimary || e.button!==0) return;
+    drag={id:e.pointerId,x:e.clientX-battlePanel.offsetLeft,y:e.clientY-battlePanel.offsetTop};
+    handle.setPointerCapture(e.pointerId);e.preventDefault();e.stopPropagation();
+  });
+  handle.addEventListener('pointermove',e=>{if(drag?.id===e.pointerId)clampBattlePanel(e.clientX-drag.x,e.clientY-drag.y);});
+  for(const type of ['pointerup','pointercancel','lostpointercapture'])handle.addEventListener(type,()=>{drag=null;});
+  new ResizeObserver(()=>clampBattlePanel()).observe(battlePanel.parentElement);
+  new ResizeObserver(()=>clampBattlePanel()).observe(battlePanel);
   byId('battle-opacity').oninput=drawBattle;
   byId('battle-names').onchange=drawBattle;
   byId('battle-routes').onchange=drawBattle;
@@ -397,7 +415,9 @@ export function mountMap({modern, historicalPlaces = [], scenePlaces = [], onPla
       // The detail and explore panels have just closed. Measure the new map
       // dimensions before drawing and fitting the first selected scene.
       map.invalidateSize({pan:false,animate:false});
-      byId('battle-scenes').open=map.getSize().x>=760;
+      byId('battle-details').open=false;
+      byId('battle-scenes').open=false;
+      clampBattlePanel();
       showBattleStage(Math.max(0,series.findIndex(e=>e.id===event.id)));
       drawMarkers();drawLabels();
       map.fitBounds(sharedGeometry(battleEvent).bounds,{padding:[45,45],maxZoom:15,animate:false});

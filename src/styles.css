@@ -539,3 +539,20 @@ body {
 .battle-point-dot {width:6px;height:6px;border:1px solid #fff9e8;border-radius:50%;background:#806b4e;opacity:.72;}
 .battle-point-icon:hover .battle-point-dot,.battle-point-icon:focus .battle-point-dot {opacity:1;outline:2px solid #a68b64;}
 .battle-place-popup {font-size:12px;line-height:1.6;}
+
+/* Compact, movable shared battlefield navigator. */
+#battle-panel {width:min(300px,calc(100% - 24px));box-sizing:border-box;padding:8px 10px;max-height:calc(100% - 16px);overflow:auto;}
+#battle-panel[hidden] {display:none;}
+#battle-drag {display:flex;align-items:center;justify-content:space-between;gap:8px;cursor:grab;touch-action:none;user-select:none;}
+#battle-drag:active {cursor:grabbing;}
+#battle-title {margin:0;font-size:15px;}
+#battle-drag span {font-size:20px;color:#a6b6a4;}
+#battle-stage {font-size:12px;line-height:1.35;}
+#battle-panel .battle-nav .filter {padding:5px 8px;min-height:32px;}
+.battle-actions {float:right;margin-top:5px;}
+#battle-close {position:static;font-size:11px;padding:3px 6px;}
+#battle-details {margin-top:7px;}
+#battle-details>summary {cursor:pointer;min-height:26px;line-height:26px;}
+#battle-details[open] {clear:none;}
+#battle-details[open]>summary {margin-bottom:5px;}
+@media(max-width:760px){#battle-panel {width:min(270px,calc(100% - 64px));max-height:calc(100% - 16px);padding:7px 9px;}#battle-title {font-size:14px;}}
