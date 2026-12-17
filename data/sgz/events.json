@@ -301,6 +301,62 @@
             "quote": "以五官中郎將丕爲魏太子"
           },
           "summary": "本纪记建安二十二年十月曹丕立为魏太子，与文帝纪已收录条目合并。"
+        },
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "文帝为太子时"
+          },
+          "participants": [
+            {
+              "name": "武宣卞皇后",
+              "personId": "sgz-b05-01",
+              "role": "受贺",
+              "presence": "unspecified"
+            },
+            {
+              "name": "曹丕",
+              "personId": "p-0074",
+              "role": "被立",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0004",
+            "sectionId": "sgz-v05-s02",
+            "layer": "body",
+            "quote": "文帝爲太子，左右長御賀后"
+          },
+          "summary": "本传补记宫人向卞氏道贺，卞氏以曹丕年长解释其被立。"
+        },
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "曹丕定为嗣时"
+          },
+          "participants": [
+            {
+              "name": "文德郭皇后",
+              "personId": "sgz-b05-03",
+              "role": "参与谋议",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0015",
+            "sectionId": "sgz-v05-s04",
+            "layer": "body",
+            "quote": "文帝定為嗣，后有謀焉"
+          },
+          "summary": "正文未说明她提出何议。"
         }
       ]
     },
@@ -16639,7 +16695,37 @@
         "layer": "body",
         "quote": "以夫人卞氏爲王后"
       },
-      "summary": "曹操立卞夫人为王后，具体仪式地未详。"
+      "summary": "曹操立卞夫人为王后，具体仪式地未详。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 219,
+            "endYear": 219,
+            "polityId": "han",
+            "era": "建安",
+            "eraYear": 24,
+            "original": "建安二十四年"
+          },
+          "participants": [
+            {
+              "name": "武宣卞皇后",
+              "personId": "sgz-b05-01",
+              "role": "受册",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0005",
+            "sectionId": "sgz-v05-s02",
+            "layer": "body",
+            "quote": "今進位王后，太子諸侯陪位"
+          },
+          "summary": "策书并记群卿上寿、减国内死罪一等。"
+        }
+      ]
     },
     {
       "id": "sgz-zhong-yao-removed-219",
@@ -17935,7 +18021,43 @@
         "layer": "body",
         "quote": "尊王后曰王太后"
       },
-      "summary": "曹丕继魏王位后尊母卞氏为王太后。身份以卷五后妃传核对。"
+      "summary": "曹丕继魏王位后尊母卞氏为王太后。身份以卷五后妃传核对。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 220,
+            "endYear": 220,
+            "polityId": "han",
+            "era": "建安",
+            "eraYear": 25,
+            "original": "建安二十五年"
+          },
+          "participants": [
+            {
+              "name": "武宣卞皇后",
+              "personId": "sgz-b05-01",
+              "role": "受尊",
+              "presence": "unspecified"
+            },
+            {
+              "name": "曹丕",
+              "personId": "p-0074",
+              "role": "尊母",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0005",
+            "sectionId": "sgz-v05-s02",
+            "layer": "body",
+            "quote": "文帝即王位，尊后曰王太后"
+          },
+          "summary": "本传将即王位时的尊号与践阼后的尊号分叙。"
+        }
+      ]
     },
     {
       "id": "sgz-jia-xu-hua-xin-wang-lang-220",
@@ -18793,7 +18915,37 @@
         "layer": "body",
         "quote": "追尊皇祖太王曰太皇帝，考武王曰武皇帝，尊王太后曰皇太后"
       },
-      "summary": "建立魏朝后，曹丕追尊祖父为太皇帝、父为武皇帝、母为皇太后。"
+      "summary": "建立魏朝后，曹丕追尊祖父为太皇帝、父为武皇帝、母为皇太后。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 220,
+            "endYear": 220,
+            "polityId": "wei",
+            "era": "黄初",
+            "eraYear": 1,
+            "original": "黄初元年"
+          },
+          "participants": [
+            {
+              "name": "武宣卞皇后",
+              "personId": "sgz-b05-01",
+              "role": "受尊",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0005",
+            "sectionId": "sgz-v05-s02",
+            "layer": "body",
+            "quote": "及踐阼，尊后曰皇太后，稱永壽宮"
+          },
+          "summary": "曹丕践阼后尊母，称永寿宫。"
+        }
+      ]
     },
     {
       "id": "sgz-cao-pi-fanchang-establish-220",
@@ -19589,7 +19741,7 @@
         "layer": "body",
         "quote": "丁卯，夫人甄氏卒"
       },
-      "summary": "文帝纪只记甄夫人六月丁卯去世。具体地点及死因留待卷五后妃传补证。",
+      "summary": "文帝纪只记甄夫人六月丁卯去世。卷五正文作赐死，裴注另引《魏书》的病卒说。",
       "supportingEvidence": [
         {
           "time": {
@@ -19618,7 +19770,80 @@
             "layer": "body",
             "quote": "怨言。帝大怒，二年六月，遣使賜死，葬於鄴"
           },
-          "summary": "甄夫人去世。"
+          "summary": "陈寿记曹丕因甄氏有怨言而遣使赐死，葬于邺。",
+          "variantAccount": true
+        },
+        {
+          "time": {
+            "precision": "day",
+            "startYear": 221,
+            "endYear": 221,
+            "polityId": "wei",
+            "era": "黄初",
+            "eraYear": 2,
+            "original": "黄初二年六月丁卯",
+            "month": "六月",
+            "day": "丁卯"
+          },
+          "participants": [
+            {
+              "name": "文昭甄皇后",
+              "personId": "sgz-b05-02",
+              "role": "去世",
+              "presence": "attested"
+            }
+          ],
+          "locations": [
+            {
+              "name": "邺",
+              "role": "现场",
+              "placeId": "ye",
+              "precision": "historical-region"
+            }
+          ],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0010",
+            "sectionId": "sgz-v05-s03",
+            "layer": "annotation",
+            "quote": "會后疾遂篤，夏六月丁卯，崩於鄴",
+            "annotationId": "sgz-v05-p0010-n01",
+            "citedWork": "《魏书》"
+          },
+          "summary": "此为裴注保存的病卒说，正文记遣使赐死。具体干支从引书。",
+          "variantAccount": true
+        },
+        {
+          "time": {
+            "precision": "month",
+            "startYear": 221,
+            "endYear": 221,
+            "polityId": "wei",
+            "era": "黄初",
+            "eraYear": 2,
+            "original": "黄初二年六月",
+            "month": "六月"
+          },
+          "participants": [
+            {
+              "name": "文昭甄皇后",
+              "personId": "sgz-b05-02",
+              "role": "被论及",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0010",
+            "sectionId": "sgz-v05-s03",
+            "layer": "annotation",
+            "quote": "文帝之不立甄氏，及加殺害，事有明審",
+            "annotationId": "sgz-v05-p0010-n01",
+            "citedWork": "裴松之按语"
+          },
+          "summary": "裴松之认为曹丕杀甄氏有明证，批评《魏书》记为病卒是文饰。",
+          "variantAccount": true
         }
       ]
     },
@@ -20508,7 +20733,73 @@
         "layer": "body",
         "quote": "立皇后郭氏"
       },
-      "summary": "曹丕立郭氏为皇后，身份与卷五文德郭皇后传对应。册立地点未详。"
+      "summary": "曹丕立郭氏为皇后，身份与卷五文德郭皇后传对应。册立地点未详。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 222,
+            "endYear": 222,
+            "polityId": "wei",
+            "era": "黄初",
+            "eraYear": 3,
+            "original": "黄初三年"
+          },
+          "participants": [
+            {
+              "name": "文德郭皇后",
+              "personId": "sgz-b05-03",
+              "role": "受立",
+              "presence": "unspecified"
+            },
+            {
+              "name": "栈潜",
+              "personId": "sgz-b25-04",
+              "role": "进谏",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0015",
+            "sectionId": "sgz-v05-s04",
+            "layer": "body",
+            "quote": "文帝不從，遂立為皇后"
+          },
+          "summary": "栈潜以妾立为后有违旧礼上疏，曹丕未从。"
+        },
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 222,
+            "endYear": 222,
+            "polityId": "wei",
+            "era": "黄初",
+            "eraYear": 3,
+            "original": "黄初三年"
+          },
+          "participants": [
+            {
+              "name": "文德郭皇后",
+              "personId": "sgz-b05-03",
+              "role": "谢表",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0015",
+            "sectionId": "sgz-v05-s04",
+            "layer": "annotation",
+            "quote": "誠不足以假充女君之盛位",
+            "annotationId": "sgz-v05-p0015-n02",
+            "citedWork": "《魏书》"
+          },
+          "summary": "谢表用皇英、姜任作比，引书续叙其供养太后、调处宫中诸事。"
+        }
+      ]
     },
     {
       "id": "sgz-cao-pi-shouyang-plan-222",
@@ -22305,7 +22596,65 @@
         "layer": "body",
         "quote": "尊皇太后曰太皇太后，皇后曰皇太后"
       },
-      "summary": "曹叡即位后尊两代皇后；不将其称号解释为居处。"
+      "summary": "曹叡即位后尊两代皇后；不将其称号解释为居处。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 226,
+            "endYear": 226,
+            "polityId": "wei",
+            "era": "黄初",
+            "eraYear": 7,
+            "original": "黄初七年"
+          },
+          "participants": [
+            {
+              "name": "武宣卞皇后",
+              "personId": "sgz-b05-01",
+              "role": "受尊",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0005",
+            "sectionId": "sgz-v05-s02",
+            "layer": "body",
+            "quote": "明帝即位，尊太后曰太皇太后"
+          },
+          "summary": "本传补记曹叡即位后的尊号。"
+        },
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 226,
+            "endYear": 226,
+            "polityId": "wei",
+            "era": "黄初",
+            "eraYear": 7,
+            "original": "黄初七年"
+          },
+          "participants": [
+            {
+              "name": "文德郭皇后",
+              "personId": "sgz-b05-03",
+              "role": "受尊",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0018",
+            "sectionId": "sgz-v05-s04",
+            "layer": "body",
+            "quote": "尊后為皇太后，稱永安宮"
+          },
+          "summary": "永安宫为太后称号所系，不据此确定受尊现场。"
+        }
+      ]
     },
     {
       "id": "sgz-cao-rui-zhen-posthumous",
@@ -22346,7 +22695,67 @@
         "layer": "body",
         "quote": "追謚母甄夫人曰文昭皇后"
       },
-      "summary": "曹叡即位后追谥甄夫人为文昭皇后。"
+      "summary": "曹叡即位后追谥甄夫人为文昭皇后。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "明帝即位后"
+          },
+          "participants": [
+            {
+              "name": "王朗",
+              "personId": "sgz-b13-04",
+              "role": "持节",
+              "presence": "unspecified"
+            },
+            {
+              "name": "文昭甄皇后",
+              "personId": "sgz-b05-02",
+              "role": "受追谥",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0011",
+            "sectionId": "sgz-v05-s03",
+            "layer": "body",
+            "quote": "使司空王朗持節奉策以太牢告祠於陵"
+          },
+          "summary": "有司奏请后，王朗奉策告陵。"
+        },
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "明帝即位后"
+          },
+          "participants": [
+            {
+              "name": "文昭甄皇后",
+              "personId": "sgz-b05-02",
+              "role": "受追谥",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0011",
+            "sectionId": "sgz-v05-s03",
+            "layer": "annotation",
+            "quote": "宜上尊諡曰文昭皇后",
+            "annotationId": "sgz-v05-p0011-n01",
+            "citedWork": "《魏书》"
+          },
+          "summary": "奏议援引谥法解释“昭”字。"
+        }
+      ]
     },
     {
       "id": "sgz-cao-rui-brother-yangping-226",
@@ -23068,7 +23477,61 @@
         "layer": "body",
         "quote": "立文昭皇后寢廟於鄴"
       },
-      "summary": "魏在邺为甄后设寝庙。未记曹叡亲临。"
+      "summary": "魏在邺为甄后设寝庙。未记曹叡亲临。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "明帝即位后"
+          },
+          "participants": [
+            {
+              "name": "文昭甄皇后",
+              "personId": "sgz-b05-02",
+              "role": "受祀",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0011",
+            "sectionId": "sgz-v05-s03",
+            "layer": "body",
+            "quote": "又別立寢廟"
+          },
+          "summary": "本传将别立寝庙与追谥分叙，此段未明记建庙地点。"
+        },
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "追谥同月"
+          },
+          "participants": [
+            {
+              "name": "文昭甄皇后",
+              "personId": "sgz-b05-02",
+              "role": "受祀",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0011",
+            "sectionId": "sgz-v05-s03",
+            "layer": "annotation",
+            "quote": "先妣別立寢廟",
+            "annotationId": "sgz-v05-p0011-n01",
+            "citedWork": "《魏书》"
+          },
+          "summary": "引书录第二道奏议，记两奏并获准。"
+        }
+      ]
     },
     {
       "id": "sgz-cao-rui-sun-rite-227",
@@ -23190,7 +23653,38 @@
         "layer": "body",
         "quote": "初營宗廟"
       },
-      "summary": "卷三后文太和三年洛阳宗庙建成，按上下文关联洛阳宗庙区域，非亲临。"
+      "summary": "卷三后文太和三年洛阳宗庙建成，按上下文关联洛阳宗庙区域，非亲临。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "month",
+            "startYear": 227,
+            "endYear": 227,
+            "polityId": "wei",
+            "era": "太和",
+            "eraYear": 1,
+            "original": "太和元年四月",
+            "month": "四月"
+          },
+          "participants": [
+            {
+              "name": "曹叡",
+              "personId": "p-0124",
+              "role": "告庙",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0012",
+            "sectionId": "sgz-v05-s03",
+            "layer": "body",
+            "quote": "初營宗廟，掘地得玉璽"
+          },
+          "summary": "本传载玉玺尺寸与刻文，并记曹叡以太牢告庙。"
+        }
+      ]
     },
     {
       "id": "sgz-cao-rui-moon-rite-227",
@@ -24546,7 +25040,38 @@
         "layer": "body",
         "quote": "太皇太后崩"
       },
-      "summary": "卞太皇太后去世，未载地点。"
+      "summary": "卞太皇太后去世，未载地点。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "month",
+            "startYear": 230,
+            "endYear": 230,
+            "polityId": "wei",
+            "era": "太和",
+            "eraYear": 4,
+            "original": "太和四年五月",
+            "month": "五月"
+          },
+          "participants": [
+            {
+              "name": "武宣卞皇后",
+              "personId": "sgz-b05-01",
+              "role": "去世",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0006",
+            "sectionId": "sgz-v05-s02",
+            "layer": "body",
+            "quote": "其年五月，后崩"
+          },
+          "summary": "本传分别记五月崩及七月合葬。"
+        }
+      ]
     },
     {
       "id": "sgz-shangyong-abolished-230",
@@ -24888,7 +25413,51 @@
         "layer": "body",
         "quote": "改葬文昭甄后于朝陽陵"
       },
-      "summary": "甄后改葬朝阳陵，陵址待专题考证。"
+      "summary": "甄后改葬朝阳陵，陵址待专题考证。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "month",
+            "startYear": 230,
+            "endYear": 230,
+            "polityId": "wei",
+            "era": "太和",
+            "eraYear": 4,
+            "original": "太和四年十二月",
+            "month": "十二月"
+          },
+          "participants": [
+            {
+              "name": "甄像",
+              "personId": null,
+              "role": "奉命告后土",
+              "presence": "unspecified"
+            },
+            {
+              "name": "文昭甄皇后",
+              "personId": "sgz-b05-02",
+              "role": "改葬",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [
+            {
+              "name": "邺",
+              "role": "到达",
+              "placeId": "ye",
+              "precision": "historical-region"
+            }
+          ],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0012",
+            "sectionId": "sgz-v05-s03",
+            "layer": "body",
+            "quote": "持節詣鄴，昭告后土，十二月，改葬朝陽陵"
+          },
+          "summary": "十一月甄像奉命到邺，为十二月改葬作准备。"
+        }
+      ]
     },
     {
       "id": "sgz-cao-rui-select-230",
@@ -27164,6 +27733,80 @@
             "quote": "以為法。」青龍三年春，后崩於許昌，以終制營陵，三月庚寅，葬首陽陵西。帝進表"
           },
           "summary": "本传明确文德郭后崩于许昌。"
+        },
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 235,
+            "endYear": 235,
+            "polityId": "wei",
+            "era": "青龙",
+            "eraYear": 3,
+            "original": "青龙三年春"
+          },
+          "participants": [
+            {
+              "name": "文德郭皇后",
+              "personId": "sgz-b05-03",
+              "role": "去世",
+              "presence": "unspecified"
+            },
+            {
+              "name": "李夫人",
+              "personId": null,
+              "role": "陈述者",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0018",
+            "sectionId": "sgz-v05-s04",
+            "layer": "annotation",
+            "quote": "故太后以憂暴崩",
+            "annotationId": "sgz-v05-p0018-n01",
+            "citedWork": "《魏略》"
+          },
+          "summary": "《魏略》称郭后因忧虑而暴崩，李夫人在她死后才向明帝说明甄后遇谮一事。",
+          "variantAccount": true
+        },
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 235,
+            "endYear": 235,
+            "polityId": "wei",
+            "era": "青龙",
+            "eraYear": 3,
+            "original": "青龙三年春"
+          },
+          "participants": [
+            {
+              "name": "文德郭皇后",
+              "personId": "sgz-b05-03",
+              "role": "被逼",
+              "presence": "unspecified"
+            },
+            {
+              "name": "曹叡",
+              "personId": "p-0124",
+              "role": "被指逼杀",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0018",
+            "sectionId": "sgz-v05-s04",
+            "layer": "annotation",
+            "quote": "明帝怒，遂逼殺之",
+            "annotationId": "sgz-v05-p0018-n01",
+            "citedWork": "《汉晋春秋》"
+          },
+          "summary": "《汉晋春秋》称曹叡反复追问甄后死状，最终逼杀郭后，并命仿甄后旧例殡殓。",
+          "variantAccount": true
         }
       ]
     },
@@ -27263,7 +27906,91 @@
         "layer": "body",
         "quote": "葬文德郭后，營陵于首陽陵澗西"
       },
-      "summary": "郭后陵在首阳陵涧西，原陵位置尚未确定，保留关联但暂不标点。"
+      "summary": "郭后陵在首阳陵涧西，原陵位置尚未确定，保留关联但暂不标点。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "day",
+            "startYear": 235,
+            "endYear": 235,
+            "polityId": "wei",
+            "era": "青龙",
+            "eraYear": 3,
+            "original": "青龙三年三月庚寅",
+            "month": "三月",
+            "day": "庚寅"
+          },
+          "participants": [
+            {
+              "name": "文德郭皇后",
+              "personId": "sgz-b05-03",
+              "role": "被葬",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [
+            {
+              "name": "首阳陵西",
+              "role": "现场",
+              "placeId": null,
+              "precision": "unknown"
+            }
+          ],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0018",
+            "sectionId": "sgz-v05-s04",
+            "layer": "body",
+            "quote": "三月庚寅，葬首陽陵西"
+          },
+          "summary": "本传明记葬日，取与启殡不同的原历干支。"
+        },
+        {
+          "time": {
+            "precision": "day",
+            "startYear": 235,
+            "endYear": 235,
+            "polityId": "wei",
+            "era": "青龙",
+            "eraYear": 3,
+            "original": "青龙三年三月壬申",
+            "month": "三月",
+            "day": "壬申"
+          },
+          "participants": [
+            {
+              "name": "文德郭皇后",
+              "personId": "sgz-b05-03",
+              "role": "启殡",
+              "presence": "unspecified"
+            },
+            {
+              "name": "曹叡",
+              "personId": "p-0124",
+              "role": "致奠",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [
+            {
+              "name": "首阳陵西",
+              "role": "述及",
+              "placeId": null,
+              "precision": "unknown"
+            }
+          ],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0018",
+            "sectionId": "sgz-v05-s04",
+            "layer": "annotation",
+            "quote": "皇太后梓宮啟殯，將葬於首陽之西陵",
+            "annotationId": "sgz-v05-p0018-n01",
+            "citedWork": "《魏书》"
+          },
+          "summary": "哀策系启殡仪节，所记壬申与正文安葬之庚寅分别保留。"
+        }
+      ]
     },
     {
       "id": "sgz-cao-rui-luoyang-construction-235",
@@ -28697,7 +29424,49 @@
         "layer": "body",
         "quote": "皇后毛氏卒"
       },
-      "summary": "本纪只记毛氏卒；卷五详细记述待后续整理。"
+      "summary": "本纪只记毛氏卒；卷五详细记述待后续整理。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 237,
+            "endYear": 237,
+            "polityId": "wei",
+            "era": "景初",
+            "eraYear": 1,
+            "original": "景初元年"
+          },
+          "participants": [
+            {
+              "name": "曹叡",
+              "personId": "p-0124",
+              "role": "下令",
+              "presence": "unspecified"
+            },
+            {
+              "name": "明悼毛皇后",
+              "personId": "sgz-b05-04",
+              "role": "被赐死",
+              "presence": "unspecified"
+            },
+            {
+              "name": "明元郭皇后",
+              "personId": "p-0157",
+              "role": "请延毛后",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0021",
+            "sectionId": "sgz-v05-s05",
+            "layer": "body",
+            "quote": "所殺十餘人。賜后死"
+          },
+          "summary": "本传追叙禁泄北园游宴及事后问答，园中为宴会现场，赐死处未明。"
+        }
+      ]
     },
     {
       "id": "sgz-mao-minling-burial-237",
@@ -28746,7 +29515,44 @@
         "layer": "body",
         "quote": "葬悼毛后于愍陵"
       },
-      "summary": "愍陵的具体位置待证，不以魏都中心代陵址。"
+      "summary": "愍陵的具体位置待证，不以魏都中心代陵址。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 237,
+            "endYear": 237,
+            "polityId": "wei",
+            "era": "景初",
+            "eraYear": 1,
+            "original": "景初元年"
+          },
+          "participants": [
+            {
+              "name": "明悼毛皇后",
+              "personId": "sgz-b05-04",
+              "role": "被葬",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [
+            {
+              "name": "愍陵",
+              "role": "现场",
+              "placeId": null,
+              "precision": "unknown"
+            }
+          ],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0021",
+            "sectionId": "sgz-v05-s05",
+            "layer": "body",
+            "quote": "然猶加諡，葬愍陵"
+          },
+          "summary": "本传明记获谥与葬陵。"
+        }
+      ]
     },
     {
       "id": "sgz-weisu-altar-built-237",
@@ -28942,7 +29748,37 @@
         "layer": "body",
         "quote": "有司奏文昭皇后立廟京都"
       },
-      "summary": "有司奏在京都为文昭皇后立庙，区别于227年邺寝庙；不是曹叡亲临。"
+      "summary": "有司奏在京都为文昭皇后立庙，区别于227年邺寝庙；不是曹叡亲临。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 237,
+            "endYear": 237,
+            "polityId": "wei",
+            "era": "景初",
+            "eraYear": 1,
+            "original": "景初元年冬"
+          },
+          "participants": [
+            {
+              "name": "文昭甄皇后",
+              "personId": "sgz-b05-02",
+              "role": "受祀",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0013",
+            "sectionId": "sgz-v05-s03",
+            "layer": "body",
+            "quote": "於是與七廟議並勒金策，藏之金匱"
+          },
+          "summary": "奏议以姜嫄祀典为先例，定文昭庙不毁，与七庙议同刻金策。"
+        }
+      ]
     },
     {
       "id": "sgz-xiangyang-yiyang-transfer-237",
@@ -31731,7 +32567,45 @@
         "layer": "body",
         "quote": "特赦諸在益土者。庚申，葬明元郭后。三月丁丑，以司空王祥為太尉，征北將軍何曾"
       },
-      "summary": "魏廷安葬明元郭皇后。"
+      "summary": "魏廷安葬明元郭皇后。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "month",
+            "startYear": 264,
+            "endYear": 264,
+            "polityId": "wei",
+            "era": "景元",
+            "eraYear": 5,
+            "original": "景元五年二月",
+            "month": "二月"
+          },
+          "participants": [
+            {
+              "name": "明元郭皇后",
+              "personId": "p-0157",
+              "role": "被葬",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [
+            {
+              "name": "高平陵西",
+              "role": "现场",
+              "placeId": null,
+              "precision": "unknown"
+            }
+          ],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0022",
+            "sectionId": "sgz-v05-s06",
+            "layer": "body",
+            "quote": "五年二月，葬高平陵西"
+          },
+          "summary": "本传承景元四年书五年，以当年改元前的年号记月。"
+        }
+      ]
     },
     {
       "id": "sgz-wei-04-74-5",
@@ -31927,7 +32801,91 @@
         "layer": "body",
         "quote": "后留養姑。及冀州平，文帝納后於鄴，有寵，生明帝及東鄉公主"
       },
-      "summary": "曹丕在邺纳甄氏。"
+      "summary": "曹丕在邺纳甄氏。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "邺城破时"
+          },
+          "participants": [
+            {
+              "name": "文昭甄皇后",
+              "personId": "sgz-b05-02",
+              "role": "在场",
+              "presence": "attested"
+            },
+            {
+              "name": "曹丕",
+              "personId": "p-0074",
+              "role": "在场",
+              "presence": "attested"
+            }
+          ],
+          "locations": [
+            {
+              "name": "邺",
+              "role": "现场",
+              "placeId": "ye",
+              "precision": "historical-region"
+            }
+          ],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0009",
+            "sectionId": "sgz-v05-s03",
+            "layer": "annotation",
+            "quote": "及鄴城破，紹妻及后共坐皇堂上",
+            "annotationId": "sgz-v05-p0009-n01",
+            "citedWork": "《魏略》"
+          },
+          "summary": "此说称甄氏伏在婆母膝上，曹操闻曹丕之意为之迎娶。",
+          "variantAccount": true
+        },
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "曹操下邺时"
+          },
+          "participants": [
+            {
+              "name": "文昭甄皇后",
+              "personId": "sgz-b05-02",
+              "role": "在场",
+              "presence": "attested"
+            },
+            {
+              "name": "曹丕",
+              "personId": "p-0074",
+              "role": "在场",
+              "presence": "attested"
+            }
+          ],
+          "locations": [
+            {
+              "name": "邺",
+              "role": "现场",
+              "placeId": "ye",
+              "precision": "historical-region"
+            }
+          ],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0009",
+            "sectionId": "sgz-v05-s03",
+            "layer": "annotation",
+            "quote": "文帝先入袁尚府，有婦人被髮垢面",
+            "annotationId": "sgz-v05-p0009-n01",
+            "citedWork": "《世语》"
+          },
+          "summary": "此说称甄氏立于刘氏身后，刘氏为之拭面，与《魏略》细节有别。",
+          "variantAccount": true
+        }
+      ]
     },
     {
       "id": "sgz-wei-05-10-1",
@@ -43869,7 +44827,34 @@
         "layer": "body",
         "quote": "立皇后甄氏，大赦"
       },
-      "summary": "曹芳立甄氏为皇后并大赦。本纪原文为「立皇后甄氏，大赦」。"
+      "summary": "曹芳立甄氏为皇后并大赦。本纪原文为「立皇后甄氏，大赦」。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "齐王时"
+          },
+          "participants": [
+            {
+              "name": "甄俨",
+              "personId": null,
+              "role": "后之祖",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0014",
+            "sectionId": "sgz-v05-s03",
+            "layer": "body",
+            "quote": "后兄儼孫女為齊王皇后"
+          },
+          "summary": "本段说明其为甄俨孙女，与文昭甄皇后分人。"
+        }
+      ]
     },
     {
       "id": "sgz-v4-temple-command",
@@ -45115,7 +46100,40 @@
         "layer": "body",
         "quote": "立皇后卞氏，大赦"
       },
-      "summary": "曹髦立卞氏为皇后。本纪原文为「立皇后卞氏，大赦」。"
+      "summary": "曹髦立卞氏为皇后。本纪原文为「立皇后卞氏，大赦」。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "高贵乡公时"
+          },
+          "participants": [
+            {
+              "name": "卞隆",
+              "personId": null,
+              "role": "后父",
+              "presence": "unspecified"
+            },
+            {
+              "name": "曹髦",
+              "personId": "p-0155",
+              "role": "在位",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0007",
+            "sectionId": "sgz-v05-s02",
+            "layer": "body",
+            "quote": "蘭子隆女爲高貴鄉公皇后"
+          },
+          "summary": "本传补记卞后出自卞兰之子卞隆一支。"
+        }
+      ]
     },
     {
       "id": "sgz-v4-didao-orders",
@@ -46992,7 +48010,40 @@
         "layer": "body",
         "quote": "立皇后卞氏"
       },
-      "summary": "曹奂立卞氏为皇后。本纪原文为「立皇后卞氏」。"
+      "summary": "曹奂立卞氏为皇后。本纪原文为「立皇后卞氏」。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "陈留王时"
+          },
+          "participants": [
+            {
+              "name": "卞琳",
+              "personId": null,
+              "role": "已故后父",
+              "presence": "unspecified"
+            },
+            {
+              "name": "曹奂",
+              "personId": "p-0178",
+              "role": "在位",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0007",
+            "sectionId": "sgz-v05-s02",
+            "layer": "body",
+            "quote": "琳女又爲陳留王皇后"
+          },
+          "summary": "卞琳彼时已卒，其妻刘氏被封广阳乡君。"
+        }
+      ]
     },
     {
       "id": "sgz-v4-liangzhou",
@@ -49496,7 +50547,40 @@
         "layer": "body",
         "quote": "尊皇后曰皇太后"
       },
-      "summary": "曹芳即位尊明帝皇后为皇太后。本纪原文为「尊皇后曰皇太后」。"
+      "summary": "曹芳即位尊明帝皇后为皇太后。本纪原文为「尊皇后曰皇太后」。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "齐王即位时"
+          },
+          "participants": [
+            {
+              "name": "明元郭皇后",
+              "personId": "p-0157",
+              "role": "受尊",
+              "presence": "unspecified"
+            },
+            {
+              "name": "曹芳",
+              "personId": "p-0140",
+              "role": "在位",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0022",
+            "sectionId": "sgz-v05-s06",
+            "layer": "body",
+            "quote": "尊后為皇太后，稱永寧宮"
+          },
+          "summary": "本传记称永宁宫，又记其父母受封。"
+        }
+      ]
     },
     {
       "id": "sgz-v4-eclipse-244",
@@ -50610,7 +51694,37 @@
         "layer": "body",
         "quote": "皇太后崩"
       },
-      "summary": "明元郭太后去世。本纪原文为「皇太后崩」。"
+      "summary": "明元郭太后去世。本纪原文为「皇太后崩」。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 263,
+            "endYear": 263,
+            "polityId": "wei",
+            "era": "景元",
+            "eraYear": 4,
+            "original": "景元四年"
+          },
+          "participants": [
+            {
+              "name": "明元郭皇后",
+              "personId": "p-0157",
+              "role": "去世",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0022",
+            "sectionId": "sgz-v05-s06",
+            "layer": "body",
+            "quote": "景元四年十二日崩"
+          },
+          "summary": "固定转录作“十二日”，月次待校。卷四本纪记十二月，分别保留。"
+        }
+      ]
     },
     {
       "id": "sgz-v4-deng-summon",
@@ -50906,6 +52020,2616 @@
         "quote": "葬晉文王"
       },
       "summary": "晋文王司马昭下葬。本纪原文为「葬晉文王」。"
+    },
+    {
+      "id": "sgz-v5-wei-consort-grades",
+      "category": "礼制",
+      "title": "曹操建魏国后定王后以下五等",
+      "placeId": null,
+      "sourceOrder": 5001526,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "太祖建国后"
+      },
+      "participants": [
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "定制",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0002",
+        "sectionId": "sgz-v05-s01",
+        "layer": "body",
+        "quote": "太祖建國，始命王后，其下五等"
+      },
+      "summary": "陈寿列夫人、昭仪、倢伃、容华、美人五等，作为叙述后续增损的起点。"
+    },
+    {
+      "id": "sgz-v5-pi-consort-grades",
+      "category": "礼制",
+      "title": "曹丕增设贵嫔等五等内官",
+      "placeId": null,
+      "sourceOrder": 5001527,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "文帝时"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "定制",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0002",
+        "sectionId": "sgz-v05-s01",
+        "layer": "body",
+        "quote": "文帝增貴嬪、淑媛、脩容、順成、良人"
+      },
+      "summary": "本段按帝世叙内官名号的设置，未载具体颁行日期。"
+    },
+    {
+      "id": "sgz-v5-rui-consort-grades",
+      "category": "礼制",
+      "title": "曹叡增淑妃等内官并除顺成官",
+      "placeId": null,
+      "sourceOrder": 5001528,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "明帝时"
+      },
+      "participants": [
+        {
+          "name": "曹叡",
+          "personId": "p-0124",
+          "role": "定制",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0002",
+        "sectionId": "sgz-v05-s01",
+        "layer": "body",
+        "quote": "明帝增淑妃、昭華、脩儀；除順成官"
+      },
+      "summary": "曹叡增设三号，废除顺成官。"
+    },
+    {
+      "id": "sgz-v5-restore-furen",
+      "category": "礼制",
+      "title": "魏复设夫人之位",
+      "placeId": null,
+      "sourceOrder": 5001529,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "range",
+        "startYear": 227,
+        "endYear": 233,
+        "original": "太和中"
+      },
+      "participants": [
+        {
+          "name": "曹叡",
+          "personId": "p-0124",
+          "role": "在位",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0002",
+        "sectionId": "sgz-v05-s01",
+        "layer": "body",
+        "quote": "太和中始復命夫人，登其位於淑妃之上"
+      },
+      "summary": "序文将复设夫人系于太和年间，并说明其班次。"
+    },
+    {
+      "id": "sgz-v5-bian-successor",
+      "category": "人物生平",
+      "title": "丁夫人废后卞氏成为曹操继室",
+      "placeId": null,
+      "sourceOrder": 5001730,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "建安初"
+      },
+      "participants": [
+        {
+          "name": "武宣卞皇后",
+          "personId": "sgz-b05-01",
+          "role": "继室",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "夫",
+          "presence": "unspecified"
+        },
+        {
+          "name": "丁夫人",
+          "personId": null,
+          "role": "前妻",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0004",
+        "sectionId": "sgz-v05-s02",
+        "layer": "body",
+        "quote": "建安初，丁夫人廢，遂以后爲繼室"
+      },
+      "summary": "曹操又令卞氏抚养失母的诸子。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "子脩死后"
+          },
+          "participants": [
+            {
+              "name": "丁夫人",
+              "personId": null,
+              "role": "前妻",
+              "presence": "unspecified"
+            },
+            {
+              "name": "曹操",
+              "personId": "person-6",
+              "role": "夫",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0004",
+            "sectionId": "sgz-v05-s02",
+            "layer": "annotation",
+            "quote": "遂與絕，欲其家嫁之，其家不敢",
+            "annotationId": "sgz-v05-p0004-n02",
+            "citedWork": "《魏略》"
+          },
+          "summary": "《魏略》叙丁氏因养子身亡怨曹操，曹操探望未能挽回，两人遂绝。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v5-bian-birth",
+      "category": "人物生平",
+      "title": "《魏书》记卞氏生于齐郡白亭",
+      "placeId": null,
+      "sourceOrder": 5001732,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 160,
+        "endYear": 160,
+        "polityId": "han",
+        "era": "延熹",
+        "eraYear": 3,
+        "original": "延熹三年十二月己巳",
+        "month": "十二月",
+        "day": "己巳"
+      },
+      "participants": [
+        {
+          "name": "武宣卞皇后",
+          "personId": "sgz-b05-01",
+          "role": "出生",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "齐郡白亭",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0004",
+        "sectionId": "sgz-v05-s02",
+        "layer": "annotation",
+        "quote": "后以漢延熹三年十二月己巳生齊郡白亭",
+        "annotationId": "sgz-v05-p0004-n01",
+        "citedWork": "《魏书》"
+      },
+      "summary": "裴注所引《魏书》明记出生地，附述黄气与占卜。古亭位置待考。"
+    },
+    {
+      "id": "sgz-v5-ding-burial",
+      "category": "人物生平",
+      "title": "卞氏请葬丁夫人于许城南",
+      "placeId": null,
+      "sourceOrder": 5001734,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "丁夫人去世后"
+      },
+      "participants": [
+        {
+          "name": "武宣卞皇后",
+          "personId": "sgz-b05-01",
+          "role": "请葬",
+          "presence": "unspecified"
+        },
+        {
+          "name": "丁夫人",
+          "personId": null,
+          "role": "被葬",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "许城南",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0004",
+        "sectionId": "sgz-v05-s02",
+        "layer": "annotation",
+        "quote": "乃葬許城南",
+        "annotationId": "sgz-v05-p0004-n02",
+        "citedWork": "《魏略》"
+      },
+      "summary": "《魏略》叙卞氏仍以礼遇丁夫人，丁氏死后向曹操请葬。墓址待考。"
+    },
+    {
+      "id": "sgz-v5-bian-earrings",
+      "category": "人物活动",
+      "title": "《魏书》记卞氏自选中等耳饰",
+      "placeId": null,
+      "sourceOrder": 5001735,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "未系年"
+      },
+      "participants": [
+        {
+          "name": "武宣卞皇后",
+          "personId": "sgz-b05-01",
+          "role": "选饰",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "命选",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0004",
+        "sectionId": "sgz-v05-s02",
+        "layer": "annotation",
+        "quote": "后取其中者",
+        "annotationId": "sgz-v05-p0004-n02",
+        "citedWork": "《魏书》"
+      },
+      "summary": "《魏书》借选珰问答叙卞氏的俭约。"
+    },
+    {
+      "id": "sgz-v5-bian-zhi-law",
+      "category": "人物活动",
+      "title": "《魏书》记卞后答复曹植犯法之议",
+      "placeId": null,
+      "sourceOrder": 5001840,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "文帝时"
+      },
+      "participants": [
+        {
+          "name": "武宣卞皇后",
+          "personId": "sgz-b05-01",
+          "role": "答复",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹植",
+          "personId": "sgz-b19-02",
+          "role": "被奏",
+          "presence": "unspecified"
+        },
+        {
+          "name": "卞兰",
+          "personId": null,
+          "role": "传议",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0005",
+        "sectionId": "sgz-v05-s02",
+        "layer": "annotation",
+        "quote": "不可以我故壞國法",
+        "annotationId": "sgz-v05-p0005-n01",
+        "citedWork": "《魏书》"
+      },
+      "summary": "《魏书》称卞后未为曹植求情。裴松之据周宣占梦的答语质疑此说。",
+      "variantAccount": true,
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "文帝时"
+          },
+          "participants": [
+            {
+              "name": "武宣卞皇后",
+              "personId": "sgz-b05-01",
+              "role": "被论及",
+              "presence": "unspecified"
+            },
+            {
+              "name": "周宣",
+              "personId": "sgz-b29-04",
+              "role": "占梦",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0005",
+            "sectionId": "sgz-v05-s02",
+            "layer": "annotation",
+            "quote": "則太后用意，不得如此書所言也",
+            "annotationId": "sgz-v05-p0005-n01",
+            "citedWork": "裴松之按语"
+          },
+          "summary": "裴氏引周宣释梦提出反证，释梦之辞不能直接证明卞后曾采取何种行动。",
+          "variantAccount": true
+        }
+      ]
+    },
+    {
+      "id": "sgz-v5-chen-qun-bian",
+      "category": "礼制",
+      "title": "陈群谏止曹丕追封卞后父母",
+      "placeId": null,
+      "sourceOrder": 5001942,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "range",
+        "startYear": 220,
+        "endYear": 226,
+        "original": "黄初中"
+      },
+      "participants": [
+        {
+          "name": "陈群",
+          "personId": "p-0125",
+          "role": "奏议",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "采纳",
+          "presence": "unspecified"
+        },
+        {
+          "name": "武宣卞皇后",
+          "personId": "sgz-b05-01",
+          "role": "被论及",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0006",
+        "sectionId": "sgz-v05-s02",
+        "layer": "body",
+        "quote": "帝曰：「此議是也，其勿施行。"
+      },
+      "summary": "曹丕采纳陈群所奏，命将诏书藏于台阁。"
+    },
+    {
+      "id": "sgz-v5-bian-ancestors",
+      "category": "礼制",
+      "title": "曹叡追谥卞广、卞远并褒封卞后先人",
+      "placeId": null,
+      "sourceOrder": 5001943,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 230,
+        "endYear": 230,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 4,
+        "original": "太和四年春"
+      },
+      "participants": [
+        {
+          "name": "曹叡",
+          "personId": "p-0124",
+          "role": "颁命",
+          "presence": "unspecified"
+        },
+        {
+          "name": "武宣卞皇后",
+          "personId": "sgz-b05-01",
+          "role": "后族所出",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0006",
+        "sectionId": "sgz-v05-s02",
+        "layer": "body",
+        "quote": "明帝乃追謚太后祖父廣曰開陽恭侯"
+      },
+      "summary": "开阳、阳都见于封号，未据以定位行礼处。"
+    },
+    {
+      "id": "sgz-v5-bian-bing-kaiyang",
+      "category": "任官",
+      "title": "卞秉进封开阳侯",
+      "placeId": null,
+      "sourceOrder": 5002045,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 226,
+        "endYear": 226,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 7,
+        "original": "黄初七年"
+      },
+      "participants": [
+        {
+          "name": "卞秉",
+          "personId": null,
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0007",
+        "sectionId": "sgz-v05-s02",
+        "layer": "body",
+        "quote": "黃初七年進封開陽侯"
+      },
+      "summary": "卞秉先以功封都乡侯，本传又记其为昭烈将军。"
+    },
+    {
+      "id": "sgz-v5-bing-sima",
+      "category": "任官",
+      "title": "卞秉在建安时为别部司马",
+      "placeId": null,
+      "sourceOrder": 5002048,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "建安时"
+      },
+      "participants": [
+        {
+          "name": "卞秉",
+          "personId": null,
+          "role": "任官",
+          "presence": "unspecified"
+        },
+        {
+          "name": "武宣卞皇后",
+          "personId": "sgz-b05-01",
+          "role": "为弟言",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0007",
+        "sectionId": "sgz-v05-s02",
+        "layer": "annotation",
+        "quote": "當建安時得爲別部司馬",
+        "annotationId": "sgz-v05-p0007-n01",
+        "citedWork": "《魏略》"
+      },
+      "summary": "《魏略》称曹操拒绝为妻弟增给钱帛，终其世未再迁秉官。"
+    },
+    {
+      "id": "sgz-v5-lan-fu",
+      "category": "人物活动",
+      "title": "卞兰献赋，曹丕答书赐牛",
+      "placeId": null,
+      "sourceOrder": 5002049,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "曹丕为太子时"
+      },
+      "participants": [
+        {
+          "name": "卞兰",
+          "personId": null,
+          "role": "献赋",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "答书",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0007",
+        "sectionId": "sgz-v05-s02",
+        "layer": "annotation",
+        "quote": "今賜牛一頭",
+        "annotationId": "sgz-v05-p0007-n02",
+        "citedWork": "《魏略》"
+      },
+      "summary": "《魏略》录太子答辞，所举吾丘寿王、何武为前代用典。"
+    },
+    {
+      "id": "sgz-v5-lan-remonstrance",
+      "category": "人物活动",
+      "title": "卞兰屡谏曹叡营建宫室",
+      "placeId": null,
+      "sourceOrder": 5002050,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "明帝时"
+      },
+      "participants": [
+        {
+          "name": "卞兰",
+          "personId": null,
+          "role": "进谏",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹叡",
+          "personId": "p-0124",
+          "role": "受谏",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0007",
+        "sectionId": "sgz-v05-s02",
+        "layer": "annotation",
+        "quote": "常因侍從，數切諫",
+        "annotationId": "sgz-v05-p0007-n03",
+        "citedWork": "《魏略》"
+      },
+      "summary": "《魏略》称卞兰忧外患而谏，曹叡虽未从，仍许其诚意。"
+    },
+    {
+      "id": "sgz-v5-lan-dies",
+      "category": "人物生平",
+      "title": "《魏略》记卞兰拒饮巫水后病卒",
+      "placeId": null,
+      "sourceOrder": 5002051,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "明帝时"
+      },
+      "participants": [
+        {
+          "name": "卞兰",
+          "personId": null,
+          "role": "去世",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹叡",
+          "personId": "p-0124",
+          "role": "赐水",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0007",
+        "sectionId": "sgz-v05-s02",
+        "layer": "annotation",
+        "quote": "後渴稍甚，以至於亡",
+        "annotationId": "sgz-v05-p0007-n03",
+        "citedWork": "《魏略》"
+      },
+      "summary": "引书将病卒与当时所传面折自杀之说区分开来。"
+    },
+    {
+      "id": "sgz-v5-zhen-grain",
+      "category": "人物活动",
+      "title": "甄氏劝家人赈济亲邻",
+      "placeId": null,
+      "sourceOrder": 5002152,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "十余岁时"
+      },
+      "participants": [
+        {
+          "name": "文昭甄皇后",
+          "personId": "sgz-b05-02",
+          "role": "建议",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0008",
+        "sectionId": "sgz-v05-s03",
+        "layer": "body",
+        "quote": "不如以穀振給親族鄰里"
+      },
+      "summary": "本传叙家人在饥荒中从其言散谷。无极为籍贯，赈济地点未明。"
+    },
+    {
+      "id": "sgz-v5-zhen-birth",
+      "category": "人物生平",
+      "title": "《魏书》记甄氏出生",
+      "placeId": null,
+      "sourceOrder": 5002153,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 182,
+        "endYear": 182,
+        "polityId": "han",
+        "era": "光和",
+        "eraYear": 5,
+        "original": "光和五年十二月丁酉",
+        "month": "十二月",
+        "day": "丁酉"
+      },
+      "participants": [
+        {
+          "name": "文昭甄皇后",
+          "personId": "sgz-b05-02",
+          "role": "出生",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0008",
+        "sectionId": "sgz-v05-s03",
+        "layer": "annotation",
+        "quote": "后以漢光和五年十二月丁酉生",
+        "annotationId": "sgz-v05-p0008-n01",
+        "citedWork": "《魏书》"
+      },
+      "summary": "引书载原历生日，另述相者之言和幼时读书事。"
+    },
+    {
+      "id": "sgz-v5-zhen-sister-in-law",
+      "category": "人物活动",
+      "title": "甄氏助守寡的嫂嫂抚养兄子",
+      "placeId": null,
+      "sourceOrder": 5002154,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "甄氏十四岁丧兄后"
+      },
+      "participants": [
+        {
+          "name": "文昭甄皇后",
+          "personId": "sgz-b05-02",
+          "role": "抚养",
+          "presence": "unspecified"
+        },
+        {
+          "name": "甄俨",
+          "personId": null,
+          "role": "亡兄",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0008",
+        "sectionId": "sgz-v05-s03",
+        "layer": "annotation",
+        "quote": "拊養儼子，慈愛甚篤",
+        "annotationId": "sgz-v05-p0008-n02",
+        "citedWork": "《魏略》"
+      },
+      "summary": "《魏略》记甄氏劝母善待嫂嫂，随后二人同住。"
+    },
+    {
+      "id": "sgz-v5-zhen-yuan-xi",
+      "category": "人物生平",
+      "title": "袁绍为袁熙娶甄氏",
+      "placeId": null,
+      "sourceOrder": 5002255,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "建安中、邺破前"
+      },
+      "participants": [
+        {
+          "name": "文昭甄皇后",
+          "personId": "sgz-b05-02",
+          "role": "成婚",
+          "presence": "unspecified"
+        },
+        {
+          "name": "袁熙",
+          "personId": "p-0077",
+          "role": "成婚",
+          "presence": "unspecified"
+        },
+        {
+          "name": "袁绍",
+          "personId": "p-0030",
+          "role": "主婚",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0009",
+        "sectionId": "sgz-v05-s03",
+        "layer": "body",
+        "quote": "袁紹為中子熙納之"
+      },
+      "summary": "袁熙出任幽州后，甄氏留下侍奉婆母。"
+    },
+    {
+      "id": "sgz-v5-zhen-ren",
+      "category": "人物活动",
+      "title": "甄氏为任氏求情",
+      "placeId": null,
+      "sourceOrder": 5002258,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "未系年"
+      },
+      "participants": [
+        {
+          "name": "文昭甄皇后",
+          "personId": "sgz-b05-02",
+          "role": "请求",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "遣任氏",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0009",
+        "sectionId": "sgz-v05-s03",
+        "layer": "annotation",
+        "quote": "原重留意！」帝不聽，遂出之",
+        "annotationId": "sgz-v05-p0009-n01",
+        "citedWork": "《魏书》"
+      },
+      "summary": "引书叙曹丕欲遣任氏，甄氏流泪劝留。"
+    },
+    {
+      "id": "sgz-v5-bian-mengjin",
+      "category": "人物活动",
+      "title": "卞氏随军留孟津，病愈后致书甄氏",
+      "placeId": null,
+      "sourceOrder": 5002259,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 211,
+        "endYear": 211,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 16,
+        "original": "建安十六年七月",
+        "month": "七月"
+      },
+      "participants": [
+        {
+          "name": "武宣卞皇后",
+          "personId": "sgz-b05-01",
+          "role": "随行",
+          "presence": "attested"
+        },
+        {
+          "name": "文昭甄皇后",
+          "personId": "sgz-b05-02",
+          "role": "收书",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "孟津",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0009",
+        "sectionId": "sgz-v05-s03",
+        "layer": "annotation",
+        "quote": "武宣皇后從，留孟津",
+        "annotationId": "sgz-v05-p0009-n01",
+        "citedWork": "《魏书》"
+      },
+      "summary": "引书记曹丕居守邺，甄氏因卞氏病而忧，后得其手书。"
+    },
+    {
+      "id": "sgz-v5-zhen-greets-bian",
+      "category": "人物活动",
+      "title": "大军还邺后甄氏朝见卞氏",
+      "placeId": "ye",
+      "sourceOrder": 5002260,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 212,
+        "endYear": 212,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 17,
+        "original": "建安十七年正月",
+        "month": "正月"
+      },
+      "participants": [
+        {
+          "name": "文昭甄皇后",
+          "personId": "sgz-b05-02",
+          "role": "朝见",
+          "presence": "attested"
+        },
+        {
+          "name": "武宣卞皇后",
+          "personId": "sgz-b05-01",
+          "role": "受朝",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "邺",
+          "role": "现场",
+          "placeId": "ye",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0009",
+        "sectionId": "sgz-v05-s03",
+        "layer": "annotation",
+        "quote": "大軍還鄴，后朝武宣皇后",
+        "annotationId": "sgz-v05-p0009-n01",
+        "citedWork": "《魏书》"
+      },
+      "summary": "引书续述孟津患病之后婆媳重逢。"
+    },
+    {
+      "id": "sgz-v5-zhen-stays-ye",
+      "category": "人物活动",
+      "title": "曹操东征时甄氏因病留邺",
+      "placeId": "ye",
+      "sourceOrder": 5002261,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 216,
+        "endYear": 216,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 21,
+        "original": "建安二十一年"
+      },
+      "participants": [
+        {
+          "name": "文昭甄皇后",
+          "personId": "sgz-b05-02",
+          "role": "留居",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "邺",
+          "role": "现场",
+          "placeId": "ye",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0009",
+        "sectionId": "sgz-v05-s03",
+        "layer": "annotation",
+        "quote": "時后以病留鄴",
+        "annotationId": "sgz-v05-p0009-n01",
+        "citedWork": "《魏书》"
+      },
+      "summary": "卞氏与曹丕、甄氏的两个子女随行，次年九月大军返回。"
+    },
+    {
+      "id": "sgz-v5-zhen-yi-honours",
+      "category": "封爵",
+      "title": "魏追封甄逸并由甄像袭爵",
+      "placeId": null,
+      "sourceOrder": 5002568,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 227,
+        "endYear": 227,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 1,
+        "original": "太和元年三月",
+        "month": "三月"
+      },
+      "participants": [
+        {
+          "name": "甄逸",
+          "personId": null,
+          "role": "受追封",
+          "presence": "unspecified"
+        },
+        {
+          "name": "甄像",
+          "personId": null,
+          "role": "袭爵",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "中山魏昌安城乡",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0012",
+        "sectionId": "sgz-v05-s03",
+        "layer": "body",
+        "quote": "以中山魏昌之安城鄉戶千，追封逸"
+      },
+      "summary": "安城乡为封邑，非受封或居住现场。"
+    },
+    {
+      "id": "sgz-v5-zhen-zhang-mourning",
+      "category": "礼制",
+      "title": "曹叡为外祖母张氏服缌临丧",
+      "placeId": null,
+      "sourceOrder": 5002570,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 227,
+        "endYear": 227,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 1,
+        "original": "太和元年四月",
+        "month": "四月"
+      },
+      "participants": [
+        {
+          "name": "曹叡",
+          "personId": "p-0124",
+          "role": "临丧",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0012",
+        "sectionId": "sgz-v05-s03",
+        "layer": "body",
+        "quote": "后母薨，帝制緦服臨喪"
+      },
+      "summary": "本传承四月叙事，记百官陪位，未记丧所。"
+    },
+    {
+      "id": "sgz-v5-zhen-yan-mu",
+      "category": "封爵",
+      "title": "魏追谥甄俨为安城乡穆侯",
+      "placeId": null,
+      "sourceOrder": 5002572,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 234,
+        "endYear": 234,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 2,
+        "original": "青龙二年春"
+      },
+      "participants": [
+        {
+          "name": "甄俨",
+          "personId": null,
+          "role": "受追谥",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0012",
+        "sectionId": "sgz-v05-s03",
+        "layer": "body",
+        "quote": "追諡后兄儼曰安城鄉穆侯"
+      },
+      "summary": "封号承前文所载甄氏封邑。"
+    },
+    {
+      "id": "sgz-v5-xiang-east",
+      "category": "任官",
+      "title": "甄像以伏波将军监诸将东征",
+      "placeId": null,
+      "sourceOrder": 5002573,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 234,
+        "endYear": 234,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 2,
+        "original": "青龙二年夏"
+      },
+      "participants": [
+        {
+          "name": "甄像",
+          "personId": null,
+          "role": "监军",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "扬州",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0012",
+        "sectionId": "sgz-v05-s03",
+        "layer": "body",
+        "quote": "以像為伏波將軍，持節監諸將東征"
+      },
+      "summary": "因吴军入扬州而遣将，甄像回师后复任射声校尉，行军终点待考。"
+    },
+    {
+      "id": "sgz-v5-xiang-dies",
+      "category": "人物生平",
+      "title": "甄像去世，甄畅嗣爵",
+      "placeId": null,
+      "sourceOrder": 5002574,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 235,
+        "endYear": 235,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 3,
+        "original": "青龙三年"
+      },
+      "participants": [
+        {
+          "name": "甄像",
+          "personId": null,
+          "role": "去世",
+          "presence": "unspecified"
+        },
+        {
+          "name": "甄畅",
+          "personId": null,
+          "role": "嗣爵",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0012",
+        "sectionId": "sgz-v05-s03",
+        "layer": "body",
+        "quote": "三年薨，追贈衛將軍，改封魏昌縣"
+      },
+      "summary": "甄像谥贞侯，子畅嗣；下文又记甄畅三弟封侯。"
+    },
+    {
+      "id": "sgz-v5-zhen-weichang",
+      "category": "封爵",
+      "title": "魏改甄逸、甄俨本封为魏昌侯",
+      "placeId": null,
+      "sourceOrder": 5002575,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 236,
+        "endYear": 236,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 4,
+        "original": "青龙四年"
+      },
+      "participants": [
+        {
+          "name": "甄逸",
+          "personId": null,
+          "role": "改封",
+          "presence": "unspecified"
+        },
+        {
+          "name": "甄俨",
+          "personId": null,
+          "role": "改封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0012",
+        "sectionId": "sgz-v05-s03",
+        "layer": "body",
+        "quote": "改逸、儼本封皆曰魏昌侯"
+      },
+      "summary": "谥号沿旧，刘氏和张氏另受东乡君、安喜君封号。"
+    },
+    {
+      "id": "sgz-v5-chang-residence",
+      "category": "营建",
+      "title": "曹叡为甄畅起第并亲临其宅",
+      "placeId": null,
+      "sourceOrder": 5002777,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "景初末"
+      },
+      "participants": [
+        {
+          "name": "甄畅",
+          "personId": null,
+          "role": "受赐",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹叡",
+          "personId": "p-0124",
+          "role": "亲临",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0014",
+        "sectionId": "sgz-v05-s03",
+        "layer": "body",
+        "quote": "又特為起大第，車駕親自臨之"
+      },
+      "summary": "又于后园为甄像母起观庙，命里名渭阳里。此里具体所在待考。"
+    },
+    {
+      "id": "sgz-v5-chang-dies",
+      "category": "人物生平",
+      "title": "甄畅去世，甄绍嗣爵",
+      "placeId": null,
+      "sourceOrder": 5002778,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 251,
+        "endYear": 251,
+        "polityId": "wei",
+        "era": "嘉平",
+        "eraYear": 3,
+        "original": "嘉平三年正月",
+        "month": "正月"
+      },
+      "participants": [
+        {
+          "name": "甄畅",
+          "personId": null,
+          "role": "去世",
+          "presence": "unspecified"
+        },
+        {
+          "name": "甄绍",
+          "personId": null,
+          "role": "嗣爵",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0014",
+        "sectionId": "sgz-v05-s03",
+        "layer": "body",
+        "quote": "暢薨，追贈車騎將軍"
+      },
+      "summary": "甄畅谥恭侯。"
+    },
+    {
+      "id": "sgz-v5-shu-zhen-huang",
+      "category": "礼制",
+      "title": "曹叡为曹淑立庙并使甄黄与之合葬",
+      "placeId": null,
+      "sourceOrder": 5002779,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 232,
+        "endYear": 232,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 6,
+        "original": "太和六年"
+      },
+      "participants": [
+        {
+          "name": "曹叡",
+          "personId": "p-0124",
+          "role": "追封",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹淑",
+          "personId": null,
+          "role": "受追封",
+          "presence": "unspecified"
+        },
+        {
+          "name": "甄黄",
+          "personId": null,
+          "role": "合葬",
+          "presence": "unspecified"
+        },
+        {
+          "name": "甄德",
+          "personId": null,
+          "role": "继嗣",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0014",
+        "sectionId": "sgz-v05-s03",
+        "layer": "body",
+        "quote": "取后亡從孫黃與合葬"
+      },
+      "summary": "曹淑追封谥平原懿公主，郭氏之德奉命承甄姓并袭爵。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "追论太和六年事"
+          },
+          "participants": [
+            {
+              "name": "甄德",
+              "personId": null,
+              "role": "被论及",
+              "presence": "unspecified"
+            },
+            {
+              "name": "陈群",
+              "personId": "p-0125",
+              "role": "曾进言",
+              "presence": "unspecified"
+            },
+            {
+              "name": "杨阜",
+              "personId": "sgz-b25-02",
+              "role": "曾进言",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 5,
+            "paragraphId": "sgz-v05-p0014",
+            "sectionId": "sgz-v05-s03",
+            "layer": "annotation",
+            "quote": "德自異族，援繼非類",
+            "annotationId": "sgz-v05-p0014-n01",
+            "citedWork": "孙盛评论"
+          },
+          "summary": "孙盛从封爵与继嗣礼制批评此举，并评陈群、杨阜谏辞。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v5-zhen-de-marriage",
+      "category": "人物生平",
+      "title": "司马师、司马昭先后以女妻甄德",
+      "placeId": null,
+      "sourceOrder": 5002782,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "司马师辅政起"
+      },
+      "participants": [
+        {
+          "name": "甄德",
+          "personId": null,
+          "role": "成婚",
+          "presence": "unspecified"
+        },
+        {
+          "name": "司马师",
+          "personId": "p-0156",
+          "role": "嫁女",
+          "presence": "unspecified"
+        },
+        {
+          "name": "司马昭",
+          "personId": "p-0163",
+          "role": "嫁女",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0014",
+        "sectionId": "sgz-v05-s03",
+        "layer": "annotation",
+        "quote": "妻早亡，文王復以女繼室",
+        "annotationId": "sgz-v05-p0014-n01",
+        "citedWork": "《晋诸公赞》"
+      },
+      "summary": "引书解释两次婚姻与郭后家族的关系，第二任妻为京兆长公主。"
+    },
+    {
+      "id": "sgz-v5-guo-jian-de-dukes",
+      "category": "封爵",
+      "title": "郭建、甄德受封县公",
+      "placeId": null,
+      "sourceOrder": 5002783,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "咸熙初"
+      },
+      "participants": [
+        {
+          "name": "郭建",
+          "personId": null,
+          "role": "受封",
+          "presence": "unspecified"
+        },
+        {
+          "name": "甄德",
+          "personId": null,
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0014",
+        "sectionId": "sgz-v05-s03",
+        "layer": "annotation",
+        "quote": "封郭建為臨渭縣公，德廣安縣公",
+        "annotationId": "sgz-v05-p0014-n01",
+        "citedWork": "《晋诸公赞》"
+      },
+      "summary": "引书记二人各食邑千八百户，临渭、广安为封号。"
+    },
+    {
+      "id": "sgz-v5-zhen-tejin",
+      "category": "任官",
+      "title": "晋加郭建、甄德、甄温特进",
+      "placeId": null,
+      "sourceOrder": 5002784,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 265,
+        "endYear": 265,
+        "polityId": "jin",
+        "era": "泰始",
+        "eraYear": 1,
+        "original": "泰始元年"
+      },
+      "participants": [
+        {
+          "name": "郭建",
+          "personId": null,
+          "role": "受命",
+          "presence": "unspecified"
+        },
+        {
+          "name": "甄德",
+          "personId": null,
+          "role": "受命",
+          "presence": "unspecified"
+        },
+        {
+          "name": "甄温",
+          "personId": null,
+          "role": "受命",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0014",
+        "sectionId": "sgz-v05-s03",
+        "layer": "annotation",
+        "quote": "加建、德、溫三人位特進",
+        "annotationId": "sgz-v05-p0014-n01",
+        "citedWork": "《晋诸公赞》"
+      },
+      "summary": "引书将此事系于晋受禅之年。"
+    },
+    {
+      "id": "sgz-v5-zhen-de-remonstrance",
+      "category": "人物活动",
+      "title": "甄德、王济谏齐王攸之藩",
+      "placeId": null,
+      "sourceOrder": 5002785,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "range",
+        "startYear": 280,
+        "endYear": 289,
+        "original": "太康中"
+      },
+      "participants": [
+        {
+          "name": "甄德",
+          "personId": null,
+          "role": "谏请",
+          "presence": "unspecified"
+        },
+        {
+          "name": "王济",
+          "personId": null,
+          "role": "谏请",
+          "presence": "unspecified"
+        },
+        {
+          "name": "司马攸",
+          "personId": null,
+          "role": "被论及",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0014",
+        "sectionId": "sgz-v05-s03",
+        "layer": "annotation",
+        "quote": "德與左衛將軍王濟共諫請",
+        "annotationId": "sgz-v05-p0014-n01",
+        "citedWork": "《晋诸公赞》"
+      },
+      "summary": "据引书，晋武帝因此不悦，后来令甄德出任大鸿胪。"
+    },
+    {
+      "id": "sgz-v5-guo-enters-east",
+      "category": "人物生平",
+      "title": "郭女王在曹操为魏公时入东宫",
+      "placeId": null,
+      "sourceOrder": 5002886,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "太祖为魏公时"
+      },
+      "participants": [
+        {
+          "name": "文德郭皇后",
+          "personId": "sgz-b05-03",
+          "role": "入东宫",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0015",
+        "sectionId": "sgz-v05-s04",
+        "layer": "body",
+        "quote": "太祖為魏公時，得入東宮"
+      },
+      "summary": "广宗为籍贯，铜鞮侯家为早年依属，未据侯号定位。"
+    },
+    {
+      "id": "sgz-v5-guo-guipin",
+      "category": "人物生平",
+      "title": "曹丕践阼后郭氏进为贵嫔",
+      "placeId": null,
+      "sourceOrder": 5002888,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 1,
+        "original": "黄初元年"
+      },
+      "participants": [
+        {
+          "name": "文德郭皇后",
+          "personId": "sgz-b05-03",
+          "role": "进位",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "在位",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0015",
+        "sectionId": "sgz-v05-s04",
+        "layer": "body",
+        "quote": "太子即王位，后為夫人，及踐阼，為貴嬪"
+      },
+      "summary": "郭氏先为魏王夫人，后为贵嫔。"
+    },
+    {
+      "id": "sgz-v5-guo-birth",
+      "category": "人物生平",
+      "title": "《魏书》记郭女王出生",
+      "placeId": null,
+      "sourceOrder": 5002890,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 184,
+        "endYear": 184,
+        "polityId": "han",
+        "era": "中平",
+        "eraYear": 1,
+        "original": "中平元年三月乙卯",
+        "month": "三月",
+        "day": "乙卯"
+      },
+      "participants": [
+        {
+          "name": "文德郭皇后",
+          "personId": "sgz-b05-03",
+          "role": "出生",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0015",
+        "sectionId": "sgz-v05-s04",
+        "layer": "annotation",
+        "quote": "后以漢中平元年三月乙卯生",
+        "annotationId": "sgz-v05-p0015-n01",
+        "citedWork": "《魏书》"
+      },
+      "summary": "南郡与高唐系父兄任所，生日记载未给出出生地。"
+    },
+    {
+      "id": "sgz-v5-guo-kin-marriage",
+      "category": "人物活动",
+      "title": "郭后约束外亲婚娶",
+      "placeId": null,
+      "sourceOrder": 5002992,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "未系年"
+      },
+      "participants": [
+        {
+          "name": "文德郭皇后",
+          "personId": "sgz-b05-03",
+          "role": "告诫",
+          "presence": "unspecified"
+        },
+        {
+          "name": "刘斐",
+          "personId": null,
+          "role": "外亲",
+          "presence": "unspecified"
+        },
+        {
+          "name": "孟武",
+          "personId": null,
+          "role": "被告诫",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0016",
+        "sectionId": "sgz-v05-s04",
+        "layer": "body",
+        "quote": "不得因勢，強與他方人婚也"
+      },
+      "summary": "郭后听闻刘斐与他国为婚，又制止孟武还乡求妾。"
+    },
+    {
+      "id": "sgz-v5-guo-warns-kin",
+      "category": "人物活动",
+      "title": "《魏书》载郭后对郭表、孟武的常训",
+      "placeId": null,
+      "sourceOrder": 5002993,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "未系年"
+      },
+      "participants": [
+        {
+          "name": "文德郭皇后",
+          "personId": "sgz-b05-03",
+          "role": "告诫",
+          "presence": "unspecified"
+        },
+        {
+          "name": "郭表",
+          "personId": null,
+          "role": "受诫",
+          "presence": "unspecified"
+        },
+        {
+          "name": "孟武",
+          "personId": null,
+          "role": "受诫",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0016",
+        "sectionId": "sgz-v05-s04",
+        "layer": "annotation",
+        "quote": "皆由驕奢，可不慎乎",
+        "annotationId": "sgz-v05-p0016-n01",
+        "citedWork": "《魏书》"
+      },
+      "summary": "此为日常戒骄之言，补述约束外亲的背景，未明言发生于孟武求妾当日。"
+    },
+    {
+      "id": "sgz-v5-guo-fish-weir",
+      "category": "人物活动",
+      "title": "郭后阻郭表遏水取鱼",
+      "placeId": null,
+      "sourceOrder": 5003094,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 225,
+        "endYear": 225,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 6,
+        "original": "黄初六年"
+      },
+      "participants": [
+        {
+          "name": "文德郭皇后",
+          "personId": "sgz-b05-03",
+          "role": "告诫",
+          "presence": "unspecified"
+        },
+        {
+          "name": "郭表",
+          "personId": null,
+          "role": "宿卫",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "谯宫",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0017",
+        "sectionId": "sgz-v05-s04",
+        "layer": "body",
+        "quote": "水噹通運漕，又少材木"
+      },
+      "summary": "郭后以运漕与官有竹木为虑，水道名称未记。"
+    },
+    {
+      "id": "sgz-v5-guo-biao",
+      "category": "任官",
+      "title": "郭表受封并迁中垒将军",
+      "placeId": null,
+      "sourceOrder": 5003196,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 230,
+        "endYear": 230,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 4,
+        "original": "太和四年"
+      },
+      "participants": [
+        {
+          "name": "郭表",
+          "personId": null,
+          "role": "受封",
+          "presence": "unspecified"
+        },
+        {
+          "name": "郭详",
+          "personId": null,
+          "role": "任骑都尉",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0018",
+        "sectionId": "sgz-v05-s04",
+        "layer": "body",
+        "quote": "增邑並前五百戶，遷中壘將軍"
+      },
+      "summary": "郭表先封安阳亭侯，再进乡侯，其子详亦受官。"
+    },
+    {
+      "id": "sgz-v5-guo-thin-burial",
+      "category": "礼制",
+      "title": "郭太后制止孟武厚葬其母",
+      "placeId": null,
+      "sourceOrder": 5003197,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "孟武母卒时"
+      },
+      "participants": [
+        {
+          "name": "文德郭皇后",
+          "personId": "sgz-b05-03",
+          "role": "告诫",
+          "presence": "unspecified"
+        },
+        {
+          "name": "孟武",
+          "personId": null,
+          "role": "治丧",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0018",
+        "sectionId": "sgz-v05-s04",
+        "layer": "body",
+        "quote": "首陽陵可以為法"
+      },
+      "summary": "太后举首阳陵为薄葬先例，未记孟武母墓所在地。"
+    },
+    {
+      "id": "sgz-v5-mao-guipin",
+      "category": "人物生平",
+      "title": "曹叡即位后以毛氏为贵嫔",
+      "placeId": null,
+      "sourceOrder": 5003302,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 226,
+        "endYear": 226,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 7,
+        "original": "黄初七年"
+      },
+      "participants": [
+        {
+          "name": "明悼毛皇后",
+          "personId": "sgz-b05-04",
+          "role": "进位",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹叡",
+          "personId": "p-0124",
+          "role": "在位",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0019",
+        "sectionId": "sgz-v05-s05",
+        "layer": "body",
+        "quote": "以為貴嬪。太和元年，立為皇后"
+      },
+      "summary": "毛氏于黄初中入东宫，在明帝即位后先拜贵嫔。"
+    },
+    {
+      "id": "sgz-v5-yu-ye",
+      "category": "人物生平",
+      "title": "虞氏被退还邺宫",
+      "placeId": "ye",
+      "sourceOrder": 5003403,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "明帝即位后"
+      },
+      "participants": [
+        {
+          "name": "虞氏",
+          "personId": null,
+          "role": "被退还",
+          "presence": "attested"
+        },
+        {
+          "name": "武宣卞皇后",
+          "personId": "sgz-b05-01",
+          "role": "慰勉",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "邺",
+          "role": "到达",
+          "placeId": "ye",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0020",
+        "sectionId": "sgz-v05-s05",
+        "layer": "body",
+        "quote": "虞氏遂絀還鄴宮"
+      },
+      "summary": "虞氏原为平原王妃，曹叡即位后未立为后。河内为其籍贯。"
+    },
+    {
+      "id": "sgz-v5-mao-jia-dies",
+      "category": "人物生平",
+      "title": "毛嘉去世并获改封安国侯",
+      "placeId": null,
+      "sourceOrder": 5003404,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 235,
+        "endYear": 235,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 3,
+        "original": "青龙三年"
+      },
+      "participants": [
+        {
+          "name": "毛嘉",
+          "personId": null,
+          "role": "去世",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0020",
+        "sectionId": "sgz-v05-s05",
+        "layer": "body",
+        "quote": "嘉薨，追贈光祿大夫，改封安國侯"
+      },
+      "summary": "毛嘉谥节侯，前封博平乡侯。"
+    },
+    {
+      "id": "sgz-v5-mao-xia",
+      "category": "封爵",
+      "title": "魏追封毛后母夏氏为野王君",
+      "placeId": null,
+      "sourceOrder": 5003405,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 236,
+        "endYear": 236,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 4,
+        "original": "青龙四年"
+      },
+      "participants": [
+        {
+          "name": "明悼毛皇后",
+          "personId": "sgz-b05-04",
+          "role": "后族所出",
+          "presence": "unspecified"
+        },
+        {
+          "name": "夏氏（毛嘉妻）",
+          "personId": null,
+          "role": "受追封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0020",
+        "sectionId": "sgz-v05-s05",
+        "layer": "body",
+        "quote": "追封后母夏為野王君"
+      },
+      "summary": "野王为封号，未记仪式地点。"
+    },
+    {
+      "id": "sgz-v5-guo-enters-palace",
+      "category": "人物生平",
+      "title": "西平郭氏因郡中叛乱没入宫",
+      "placeId": null,
+      "sourceOrder": 5003608,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "range",
+        "startYear": 220,
+        "endYear": 226,
+        "original": "黄初中"
+      },
+      "participants": [
+        {
+          "name": "明元郭皇后",
+          "personId": "p-0157",
+          "role": "入宫",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "西平郡",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0022",
+        "sectionId": "sgz-v05-s06",
+        "layer": "body",
+        "quote": "黃初中，本郡反叛，遂沒入宮"
+      },
+      "summary": "西平为本郡，原文未指明入宫路线。"
+    },
+    {
+      "id": "sgz-v5-guo-zhi-marquis",
+      "category": "封爵",
+      "title": "《魏略》记郭芝曾以他功封侯",
+      "placeId": null,
+      "sourceOrder": 5003614,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "本传所记封侯前"
+      },
+      "participants": [
+        {
+          "name": "郭芝",
+          "personId": null,
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0022",
+        "sectionId": "sgz-v05-s06",
+        "layer": "annotation",
+        "quote": "先時自以他功封侯",
+        "annotationId": "sgz-v05-p0022-n01",
+        "citedWork": "《魏略》"
+      },
+      "summary": "所立之功、封号及所在均未详。"
+    },
+    {
+      "id": "sgz-v5-guo-jian-dies",
+      "category": "人物生平",
+      "title": "郭建病卒，郭嘏嗣爵",
+      "placeId": null,
+      "sourceOrder": 5003615,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "range",
+        "startYear": 265,
+        "endYear": 274,
+        "original": "泰始中"
+      },
+      "participants": [
+        {
+          "name": "郭建",
+          "personId": null,
+          "role": "去世",
+          "presence": "unspecified"
+        },
+        {
+          "name": "郭嘏",
+          "personId": null,
+          "role": "嗣爵",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0022",
+        "sectionId": "sgz-v05-s06",
+        "layer": "annotation",
+        "quote": "泰始中疾薨。子嘏嗣，為給事中",
+        "annotationId": "sgz-v05-p0022-n02",
+        "citedWork": "《晋诸公赞》"
+      },
+      "summary": "引书补记郭建入晋后的卒年范围与子嗣。"
+    },
+    {
+      "id": "sgz-v5-bian-kin-meal",
+      "category": "人物活动",
+      "title": "卞太后在卞秉宅设常膳款待外亲",
+      "placeId": null,
+      "sourceOrder": 5001916,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "文帝为卞秉起第后"
+      },
+      "participants": [
+        {
+          "name": "武宣卞皇后",
+          "personId": "sgz-b05-01",
+          "role": "设膳",
+          "presence": "unspecified"
+        },
+        {
+          "name": "卞秉",
+          "personId": null,
+          "role": "宅主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0005",
+        "sectionId": "sgz-v05-s02",
+        "layer": "annotation",
+        "quote": "太后幸第請諸家外親，設下廚，無異膳",
+        "annotationId": "sgz-v05-p0005-n01",
+        "citedWork": "《魏书》"
+      },
+      "summary": "引书以膳食举例叙其约束外亲，宅第地点未载。"
+    },
+    {
+      "id": "sgz-v5-lan-succession",
+      "category": "封爵",
+      "title": "卞兰继卞秉爵，后由卞晖承袭",
+      "placeId": null,
+      "sourceOrder": 5002117,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "卞秉卒后"
+      },
+      "participants": [
+        {
+          "name": "卞兰",
+          "personId": null,
+          "role": "承袭",
+          "presence": "unspecified"
+        },
+        {
+          "name": "卞晖",
+          "personId": null,
+          "role": "后嗣",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0007",
+        "sectionId": "sgz-v05-s02",
+        "layer": "body",
+        "quote": "蘭薨，子暉嗣"
+      },
+      "summary": "本传还记卞琳另受分封，避免混同两支后人。"
+    },
+    {
+      "id": "sgz-v5-zhen-xiang-huben",
+      "category": "任官",
+      "title": "曹叡任甄像为虎贲中郎将",
+      "placeId": null,
+      "sourceOrder": 5002618,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 227,
+        "endYear": 227,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 1,
+        "original": "太和元年"
+      },
+      "participants": [
+        {
+          "name": "甄像",
+          "personId": null,
+          "role": "任官",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹叡",
+          "personId": "p-0124",
+          "role": "任命",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0012",
+        "sectionId": "sgz-v05-s03",
+        "layer": "body",
+        "quote": "以像為虎賁中郎將"
+      },
+      "summary": "本传于叙用舅氏条下记其官职。"
+    },
+    {
+      "id": "sgz-v5-zhen-yi-memorials",
+      "category": "人物活动",
+      "title": "甄毅多次上疏陈述时政",
+      "placeId": null,
+      "sourceOrder": 5002819,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "青龙中受封后"
+      },
+      "participants": [
+        {
+          "name": "甄毅",
+          "personId": null,
+          "role": "上疏",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0014",
+        "sectionId": "sgz-v05-s03",
+        "layer": "body",
+        "quote": "毅數上疏陳時政，官至越騎校尉"
+      },
+      "summary": "甄毅为文昭后从兄之子，疏奏内容未录。"
+    },
+    {
+      "id": "sgz-v5-biao-adoption",
+      "category": "任官",
+      "title": "郭表继郭永后并拜奉车都尉",
+      "placeId": null,
+      "sourceOrder": 5003020,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "未系年"
+      },
+      "participants": [
+        {
+          "name": "郭表",
+          "personId": null,
+          "role": "继嗣",
+          "presence": "unspecified"
+        },
+        {
+          "name": "文德郭皇后",
+          "personId": "sgz-b05-03",
+          "role": "择嗣",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0016",
+        "sectionId": "sgz-v05-s04",
+        "layer": "body",
+        "quote": "以從兄表繼永後，拜奉車都尉"
+      },
+      "summary": "郭后早丧兄弟，以从兄承嗣。"
+    },
+    {
+      "id": "sgz-v5-guo-yong-posthumous",
+      "category": "封爵",
+      "title": "曹叡追谥郭永并褒封董氏",
+      "placeId": null,
+      "sourceOrder": 5003221,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 230,
+        "endYear": 230,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 4,
+        "original": "太和四年"
+      },
+      "participants": [
+        {
+          "name": "郭永",
+          "personId": null,
+          "role": "受追谥",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹叡",
+          "personId": "p-0124",
+          "role": "颁命",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0018",
+        "sectionId": "sgz-v05-s04",
+        "layer": "body",
+        "quote": "太后父永為安陽鄉敬侯，母董為都鄉君"
+      },
+      "summary": "注意此处为文德郭后父母，明元郭后的父亲名满。"
+    },
+    {
+      "id": "sgz-v5-guo-biao-guanjin",
+      "category": "封爵",
+      "title": "郭表进爵观津侯",
+      "placeId": null,
+      "sourceOrder": 5003222,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 235,
+        "endYear": 235,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 3,
+        "original": "青龙三年"
+      },
+      "participants": [
+        {
+          "name": "郭表",
+          "personId": null,
+          "role": "进爵",
+          "presence": "unspecified"
+        },
+        {
+          "name": "郭详",
+          "personId": null,
+          "role": "迁官",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0018",
+        "sectionId": "sgz-v05-s04",
+        "layer": "body",
+        "quote": "帝進表爵為觀津侯"
+      },
+      "summary": "郭后葬后本传接记进爵、增邑与郭详迁驸马都尉。"
+    },
+    {
+      "id": "sgz-v5-guo-clan-honours",
+      "category": "封爵",
+      "title": "魏改郭永、董氏封号并追封郭后三兄弟",
+      "placeId": null,
+      "sourceOrder": 5003223,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 236,
+        "endYear": 236,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 4,
+        "original": "青龙四年"
+      },
+      "participants": [
+        {
+          "name": "郭永",
+          "personId": null,
+          "role": "改封",
+          "presence": "unspecified"
+        },
+        {
+          "name": "文德郭皇后",
+          "personId": "sgz-b05-03",
+          "role": "后族所出",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0018",
+        "sectionId": "sgz-v05-s04",
+        "layer": "body",
+        "quote": "追改封永為觀津敬侯，世婦董為堂陽君"
+      },
+      "summary": "郭浮、郭都、郭成各受封谥，使者奉策祭祀。"
+    },
+    {
+      "id": "sgz-v5-mao-jia-honours",
+      "category": "任官",
+      "title": "毛嘉迁光禄大夫，曹叡令朝臣至其家宴饮",
+      "placeId": null,
+      "sourceOrder": 5003424,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "毛氏立后以后"
+      },
+      "participants": [
+        {
+          "name": "毛嘉",
+          "personId": null,
+          "role": "受命",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹叡",
+          "personId": "p-0124",
+          "role": "下令",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0020",
+        "sectionId": "sgz-v05-s05",
+        "layer": "body",
+        "quote": "明帝令朝臣會其家飲宴"
+      },
+      "summary": "毛嘉原为车工，后封博平乡侯、迁官；宴饮处未记城邑。"
+    },
+    {
+      "id": "sgz-v5-mao-zeng-offices",
+      "category": "任官",
+      "title": "毛曾迁散骑常侍",
+      "placeId": null,
+      "sourceOrder": 5003525,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "毛后死后"
+      },
+      "participants": [
+        {
+          "name": "毛曾",
+          "personId": null,
+          "role": "迁官",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0021",
+        "sectionId": "sgz-v05-s05",
+        "layer": "body",
+        "quote": "遷曾散騎常侍，後徙為羽林虎賁中郎將、原武典農"
+      },
+      "summary": "本传接叙其后历官，原武为典农职名所系。"
+    },
+    {
+      "id": "sgz-v5-guo-man-honours",
+      "category": "封爵",
+      "title": "郭满获追封，郭建继爵",
+      "placeId": null,
+      "sourceOrder": 5003626,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "齐王即位后"
+      },
+      "participants": [
+        {
+          "name": "郭满",
+          "personId": null,
+          "role": "受追封",
+          "presence": "unspecified"
+        },
+        {
+          "name": "郭建",
+          "personId": null,
+          "role": "继爵",
+          "presence": "unspecified"
+        },
+        {
+          "name": "明元郭皇后",
+          "personId": "p-0157",
+          "role": "后族所出",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 5,
+        "paragraphId": "sgz-v05-p0022",
+        "sectionId": "sgz-v05-s06",
+        "layer": "body",
+        "quote": "以立子建紹其爵"
+      },
+      "summary": "父满追封谥西都定侯，母杜氏受封郃阳君，为封号。"
     }
   ],
   "existingEvidence": {
@@ -56892,6 +60616,37 @@
           "quote": "鎮東將軍毌丘儉、楊州刺史文欽反。戊寅一作「戌」，大將軍司馬景王征之。癸未"
         },
         "summary": "毌丘俭、文钦起兵。"
+      },
+      {
+        "time": {
+          "precision": "sequence",
+          "startYear": null,
+          "endYear": null,
+          "original": "毌丘俭作乱时"
+        },
+        "participants": [
+          {
+            "name": "毌丘俭",
+            "personId": "p-0158",
+            "role": "起兵",
+            "presence": "unspecified"
+          },
+          {
+            "name": "明元郭皇后",
+            "personId": "p-0157",
+            "role": "被假托",
+            "presence": "unspecified"
+          }
+        ],
+        "locations": [],
+        "citation": {
+          "volume": 5,
+          "paragraphId": "sgz-v05-p0022",
+          "sectionId": "sgz-v05-s06",
+          "layer": "body",
+          "quote": "毌丘儉、鍾會等作亂，咸假其命而以為辭焉"
+        },
+        "summary": "本传明言假命，未将郭太后列为起兵一方。"
       }
     ],
     "zhuge-dan-rises": [
@@ -57445,6 +61200,37 @@
           "quote": "鍾會反於蜀，為衆所討"
         },
         "summary": "本纪记钟会起事失败。本纪原文为「鍾會反於蜀，為衆所討」。"
+      },
+      {
+        "time": {
+          "precision": "sequence",
+          "startYear": null,
+          "endYear": null,
+          "original": "钟会作乱时"
+        },
+        "participants": [
+          {
+            "name": "钟会",
+            "personId": "p-0170",
+            "role": "起事",
+            "presence": "unspecified"
+          },
+          {
+            "name": "明元郭皇后",
+            "personId": "p-0157",
+            "role": "被假托",
+            "presence": "unspecified"
+          }
+        ],
+        "locations": [],
+        "citation": {
+          "volume": 5,
+          "paragraphId": "sgz-v05-p0022",
+          "sectionId": "sgz-v05-s06",
+          "layer": "body",
+          "quote": "毌丘儉、鍾會等作亂，咸假其命而以為辭焉"
+        },
+        "summary": "本传并举钟会与毌丘俭，分别关联两事。"
       }
     ],
     "sima-zhao-dies": [

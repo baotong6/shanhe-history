@@ -9,10 +9,14 @@ export async function readSgz(file) {
 export const paragraphHref = (volume,id) => `./sgz.html?volume=${volume}#${encodeURIComponent(id)}`;
 export const biographyHref = profile => `./sgz.html?volume=${profile.volume}&bio=${encodeURIComponent(profile.id)}`;
 
+export function annotationLabel(citation) {
+  return citation.citedWork.startsWith('裴松之') ? citation.citedWork : `裴松之注引${citation.citedWork}`;
+}
+
 export function corpusReference(citation, volumes) {
   const volume = volumes.get(citation.volume);
   return {
-    label:`《三国志》卷${citation.volume} · ${volume.title}${citation.layer === "annotation" ? ` · 裴松之注引${citation.citedWork}` : ""}`,
+    label:`《三国志》卷${citation.volume} · ${volume.title}${citation.layer === "annotation" ? ` · ${annotationLabel(citation)}` : ""}`,
     locator:`${citation.annotationId ?? citation.paragraphId} · ${citation.quote}`,
     url:paragraphHref(citation.volume,citation.annotationId ?? citation.paragraphId),
     editionUrl:volume.source.url,
@@ -106,6 +110,12 @@ export function addSgz(catalog, manifest, profiles, facts, editorial, reviews, r
   const readings = [...catalog.events,...newEvents].sort(orderByTime);
   const eventsByPerson = new Map();
   for (const event of readings) {
+    for (const evidence of event.originalEvidence ?? []) {
+      if (evidence.variantAccount) {
+        event.accounts.push({description:evidence.summary, references:[evidence.reference]});
+        event.reviewStatus = '史料存异';
+      }
+    }
     catalog.eventIndex.set(event.id,event);
     for (const id of event.personIds) {
       if (!eventsByPerson.has(id)) eventsByPerson.set(id,[]);

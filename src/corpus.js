@@ -1,5 +1,5 @@
 import {loadCatalog,dateText} from './utils/catalog.js';
-import {biographyHref,readSgz,geographyRole} from './utils/sgz.js';
+import {biographyHref,readSgz,geographyRole,annotationLabel} from './utils/sgz.js';
 import {eventHref,personHref} from './utils/links.js';
 import {byId,element} from './utils/dom.js';
 
@@ -47,7 +47,7 @@ function originalParagraph(paragraph, evidence, reviews) {
       const entry = element('div','paragraph-event');
       entry.append(link(event.title,eventHref(event.id)),element('p','',item.summary));
       if (item.citation.layer === 'annotation') {
-        entry.append(link(`裴松之注引${item.citation.citedWork}`,`#${item.citation.annotationId}`));
+        entry.append(link(annotationLabel(item.citation),`#${item.citation.annotationId}`));
       }
       const date = dateText(item.time);
       entry.append(element('div','profile-muted',item.time.original && !['day','month'].includes(item.time.precision)

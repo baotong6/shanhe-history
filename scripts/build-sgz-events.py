@@ -72,7 +72,9 @@ def main():
         if not line.strip() or line.startswith('#'):
             continue
         try:
-            ref,key,category,title,date,person_roles,location_roles,quote,summary = line.split('|')
+            ref,key,category,title,date,person_roles,location_roles,quote,summary,*flags = line.split('|')
+            if flags and flags != ['史料存异']:
+                raise ValueError('Unknown evidence flag')
             address, sep, cited_work = ref.partition("@")
             parts = list(map(int,address.split(".")))
             if len(parts) not in (2,3) or any(n < 1 for n in parts):
@@ -108,6 +110,8 @@ def main():
             if note:
                 witness.update(annotationId=note['id'], citedWork=cited_work.strip())
             core = {'time':time,'participants':participants,'locations':locations,'citation':witness,'summary':summary}
+            if flags:
+                core['variantAccount'] = True
             if key.startswith('='):
                 prior = key[1:]
                 if prior not in legacy_events and prior not in extracted:

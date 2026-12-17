@@ -1,46 +1,6 @@
 {
   "biographies": [
     {
-      "id": "sgz-b05-01",
-      "personId": "sgz-b05-01",
-      "name": "武宣卞皇后",
-      "volume": 5,
-      "sectionId": "sgz-v05-s02",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b05-02",
-      "personId": "sgz-b05-02",
-      "name": "文昭甄皇后",
-      "volume": 5,
-      "sectionId": "sgz-v05-s03",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b05-03",
-      "personId": "sgz-b05-03",
-      "name": "文德郭皇后",
-      "volume": 5,
-      "sectionId": "sgz-v05-s04",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b05-04",
-      "personId": "sgz-b05-04",
-      "name": "明悼毛皇后",
-      "volume": 5,
-      "sectionId": "sgz-v05-s05",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b05-05",
-      "personId": "p-0157",
-      "name": "明元郭皇后",
-      "volume": 5,
-      "sectionId": "sgz-v05-s06",
-      "status": "已有部分段落事件"
-    },
-    {
       "id": "sgz-b06-01",
       "personId": "p-0032",
       "name": "董卓",
@@ -10491,6 +10451,355 @@
       "id": "sgz-v4-zhao-burial",
       "title": "晋文王司马昭下葬",
       "locations": []
+    },
+    {
+      "id": "sgz-v5-wei-consort-grades",
+      "title": "曹操建魏国后定王后以下五等",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-pi-consort-grades",
+      "title": "曹丕增设贵嫔等五等内官",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-rui-consort-grades",
+      "title": "曹叡增淑妃等内官并除顺成官",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-restore-furen",
+      "title": "魏复设夫人之位",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-bian-successor",
+      "title": "丁夫人废后卞氏成为曹操继室",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-bian-birth",
+      "title": "《魏书》记卞氏生于齐郡白亭",
+      "locations": [
+        {
+          "name": "齐郡白亭",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v5-ding-burial",
+      "title": "卞氏请葬丁夫人于许城南",
+      "locations": [
+        {
+          "name": "许城南",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v5-bian-earrings",
+      "title": "《魏书》记卞氏自选中等耳饰",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-bian-zhi-law",
+      "title": "《魏书》记卞后答复曹植犯法之议",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-chen-qun-bian",
+      "title": "陈群谏止曹丕追封卞后父母",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-bian-ancestors",
+      "title": "曹叡追谥卞广、卞远并褒封卞后先人",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-bian-bing-kaiyang",
+      "title": "卞秉进封开阳侯",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-bing-sima",
+      "title": "卞秉在建安时为别部司马",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-lan-fu",
+      "title": "卞兰献赋，曹丕答书赐牛",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-lan-remonstrance",
+      "title": "卞兰屡谏曹叡营建宫室",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-lan-dies",
+      "title": "《魏略》记卞兰拒饮巫水后病卒",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-zhen-grain",
+      "title": "甄氏劝家人赈济亲邻",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-zhen-birth",
+      "title": "《魏书》记甄氏出生",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-zhen-sister-in-law",
+      "title": "甄氏助守寡的嫂嫂抚养兄子",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-zhen-yuan-xi",
+      "title": "袁绍为袁熙娶甄氏",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-zhen-ren",
+      "title": "甄氏为任氏求情",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-bian-mengjin",
+      "title": "卞氏随军留孟津，病愈后致书甄氏",
+      "locations": [
+        {
+          "name": "孟津",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v5-zhen-yi-honours",
+      "title": "魏追封甄逸并由甄像袭爵",
+      "locations": [
+        {
+          "name": "中山魏昌安城乡",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v5-zhen-zhang-mourning",
+      "title": "曹叡为外祖母张氏服缌临丧",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-zhen-yan-mu",
+      "title": "魏追谥甄俨为安城乡穆侯",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-xiang-east",
+      "title": "甄像以伏波将军监诸将东征",
+      "locations": [
+        {
+          "name": "扬州",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v5-xiang-dies",
+      "title": "甄像去世，甄畅嗣爵",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-zhen-weichang",
+      "title": "魏改甄逸、甄俨本封为魏昌侯",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-chang-residence",
+      "title": "曹叡为甄畅起第并亲临其宅",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-chang-dies",
+      "title": "甄畅去世，甄绍嗣爵",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-shu-zhen-huang",
+      "title": "曹叡为曹淑立庙并使甄黄与之合葬",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-zhen-de-marriage",
+      "title": "司马师、司马昭先后以女妻甄德",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-guo-jian-de-dukes",
+      "title": "郭建、甄德受封县公",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-zhen-tejin",
+      "title": "晋加郭建、甄德、甄温特进",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-zhen-de-remonstrance",
+      "title": "甄德、王济谏齐王攸之藩",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-guo-enters-east",
+      "title": "郭女王在曹操为魏公时入东宫",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-guo-guipin",
+      "title": "曹丕践阼后郭氏进为贵嫔",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-guo-birth",
+      "title": "《魏书》记郭女王出生",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-guo-kin-marriage",
+      "title": "郭后约束外亲婚娶",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-guo-warns-kin",
+      "title": "《魏书》载郭后对郭表、孟武的常训",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-guo-fish-weir",
+      "title": "郭后阻郭表遏水取鱼",
+      "locations": [
+        {
+          "name": "谯宫",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v5-guo-biao",
+      "title": "郭表受封并迁中垒将军",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-guo-thin-burial",
+      "title": "郭太后制止孟武厚葬其母",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-mao-guipin",
+      "title": "曹叡即位后以毛氏为贵嫔",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-mao-jia-dies",
+      "title": "毛嘉去世并获改封安国侯",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-mao-xia",
+      "title": "魏追封毛后母夏氏为野王君",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-guo-enters-palace",
+      "title": "西平郭氏因郡中叛乱没入宫",
+      "locations": [
+        {
+          "name": "西平郡",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v5-guo-zhi-marquis",
+      "title": "《魏略》记郭芝曾以他功封侯",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-guo-jian-dies",
+      "title": "郭建病卒，郭嘏嗣爵",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-bian-kin-meal",
+      "title": "卞太后在卞秉宅设常膳款待外亲",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-lan-succession",
+      "title": "卞兰继卞秉爵，后由卞晖承袭",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-zhen-xiang-huben",
+      "title": "曹叡任甄像为虎贲中郎将",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-zhen-yi-memorials",
+      "title": "甄毅多次上疏陈述时政",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-biao-adoption",
+      "title": "郭表继郭永后并拜奉车都尉",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-guo-yong-posthumous",
+      "title": "曹叡追谥郭永并褒封董氏",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-guo-biao-guanjin",
+      "title": "郭表进爵观津侯",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-guo-clan-honours",
+      "title": "魏改郭永、董氏封号并追封郭后三兄弟",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-mao-jia-honours",
+      "title": "毛嘉迁光禄大夫，曹叡令朝臣至其家宴饮",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-mao-zeng-offices",
+      "title": "毛曾迁散骑常侍",
+      "locations": []
+    },
+    {
+      "id": "sgz-v5-guo-man-honours",
+      "title": "郭满获追封，郭建继爵",
+      "locations": []
     }
   ],
   "unresolvedActors": [
@@ -11389,7 +11698,9 @@
     {
       "name": "毛嘉",
       "events": [
-        "sgz-mao-jia-marquis-227"
+        "sgz-mao-jia-marquis-227",
+        "sgz-v5-mao-jia-dies",
+        "sgz-v5-mao-jia-honours"
       ]
     },
     {
@@ -11409,6 +11720,16 @@
       "name": "波调",
       "events": [
         "sgz-yuezhi-bodiao-229"
+      ]
+    },
+    {
+      "name": "甄像",
+      "events": [
+        "sgz-zhen-chaoyang-burial-230",
+        "sgz-v5-zhen-yi-honours",
+        "sgz-v5-xiang-east",
+        "sgz-v5-xiang-dies",
+        "sgz-v5-zhen-xiang-huben"
       ]
     },
     {
@@ -11484,6 +11805,12 @@
       "name": "许晏",
       "events": [
         "sgz-gongsun-yuan-wu-envoys-233"
+      ]
+    },
+    {
+      "name": "李夫人",
+      "events": [
+        "sgz-guo-dowager-dies-235"
       ]
     },
     {
@@ -11697,6 +12024,15 @@
       ]
     },
     {
+      "name": "甄俨",
+      "events": [
+        "sgz-v4-zhen-empress",
+        "sgz-v5-zhen-sister-in-law",
+        "sgz-v5-zhen-yan-mu",
+        "sgz-v5-zhen-weichang"
+      ]
+    },
+    {
       "name": "孔晏乂",
       "events": [
         "sgz-v4-kong-remonstrance"
@@ -11707,6 +12043,12 @@
       "events": [
         "sgz-v4-zhen-burial",
         "sgz-v4-huai-zhen"
+      ]
+    },
+    {
+      "name": "卞隆",
+      "events": [
+        "sgz-v4-bian-empress"
       ]
     },
     {
@@ -11781,6 +12123,12 @@
       "name": "诸葛绪",
       "events": [
         "sgz-v4-shu-orders"
+      ]
+    },
+    {
+      "name": "卞琳",
+      "events": [
+        "sgz-v4-huan-bian"
       ]
     },
     {
@@ -11929,6 +12277,188 @@
       ]
     },
     {
+      "name": "丁夫人",
+      "events": [
+        "sgz-v5-bian-successor",
+        "sgz-v5-ding-burial"
+      ]
+    },
+    {
+      "name": "卞兰",
+      "events": [
+        "sgz-v5-bian-zhi-law",
+        "sgz-v5-lan-fu",
+        "sgz-v5-lan-remonstrance",
+        "sgz-v5-lan-dies",
+        "sgz-v5-lan-succession"
+      ]
+    },
+    {
+      "name": "卞秉",
+      "events": [
+        "sgz-v5-bian-bing-kaiyang",
+        "sgz-v5-bing-sima",
+        "sgz-v5-bian-kin-meal"
+      ]
+    },
+    {
+      "name": "甄逸",
+      "events": [
+        "sgz-v5-zhen-yi-honours",
+        "sgz-v5-zhen-weichang"
+      ]
+    },
+    {
+      "name": "甄畅",
+      "events": [
+        "sgz-v5-xiang-dies",
+        "sgz-v5-chang-residence",
+        "sgz-v5-chang-dies"
+      ]
+    },
+    {
+      "name": "甄绍",
+      "events": [
+        "sgz-v5-chang-dies"
+      ]
+    },
+    {
+      "name": "曹淑",
+      "events": [
+        "sgz-v5-shu-zhen-huang"
+      ]
+    },
+    {
+      "name": "甄黄",
+      "events": [
+        "sgz-v5-shu-zhen-huang"
+      ]
+    },
+    {
+      "name": "甄德",
+      "events": [
+        "sgz-v5-shu-zhen-huang",
+        "sgz-v5-zhen-de-marriage",
+        "sgz-v5-guo-jian-de-dukes",
+        "sgz-v5-zhen-tejin",
+        "sgz-v5-zhen-de-remonstrance"
+      ]
+    },
+    {
+      "name": "郭建",
+      "events": [
+        "sgz-v5-guo-jian-de-dukes",
+        "sgz-v5-zhen-tejin",
+        "sgz-v5-guo-jian-dies",
+        "sgz-v5-guo-man-honours"
+      ]
+    },
+    {
+      "name": "甄温",
+      "events": [
+        "sgz-v5-zhen-tejin"
+      ]
+    },
+    {
+      "name": "王济",
+      "events": [
+        "sgz-v5-zhen-de-remonstrance"
+      ]
+    },
+    {
+      "name": "司马攸",
+      "events": [
+        "sgz-v5-zhen-de-remonstrance"
+      ]
+    },
+    {
+      "name": "刘斐",
+      "events": [
+        "sgz-v5-guo-kin-marriage"
+      ]
+    },
+    {
+      "name": "孟武",
+      "events": [
+        "sgz-v5-guo-kin-marriage",
+        "sgz-v5-guo-warns-kin",
+        "sgz-v5-guo-thin-burial"
+      ]
+    },
+    {
+      "name": "郭表",
+      "events": [
+        "sgz-v5-guo-warns-kin",
+        "sgz-v5-guo-fish-weir",
+        "sgz-v5-guo-biao",
+        "sgz-v5-biao-adoption",
+        "sgz-v5-guo-biao-guanjin"
+      ]
+    },
+    {
+      "name": "郭详",
+      "events": [
+        "sgz-v5-guo-biao",
+        "sgz-v5-guo-biao-guanjin"
+      ]
+    },
+    {
+      "name": "虞氏",
+      "events": [
+        "sgz-v5-yu-ye"
+      ]
+    },
+    {
+      "name": "夏氏（毛嘉妻）",
+      "events": [
+        "sgz-v5-mao-xia"
+      ]
+    },
+    {
+      "name": "郭芝",
+      "events": [
+        "sgz-v5-guo-zhi-marquis",
+        "cao-fang-deposed"
+      ]
+    },
+    {
+      "name": "郭嘏",
+      "events": [
+        "sgz-v5-guo-jian-dies"
+      ]
+    },
+    {
+      "name": "卞晖",
+      "events": [
+        "sgz-v5-lan-succession"
+      ]
+    },
+    {
+      "name": "甄毅",
+      "events": [
+        "sgz-v5-zhen-yi-memorials"
+      ]
+    },
+    {
+      "name": "郭永",
+      "events": [
+        "sgz-v5-guo-yong-posthumous",
+        "sgz-v5-guo-clan-honours"
+      ]
+    },
+    {
+      "name": "毛曾",
+      "events": [
+        "sgz-v5-mao-zeng-offices"
+      ]
+    },
+    {
+      "name": "郭满",
+      "events": [
+        "sgz-v5-guo-man-honours"
+      ]
+    },
+    {
       "name": "张音",
       "events": [
         "cao-pi-abdication"
@@ -12040,12 +12570,6 @@
       "name": "孙伦",
       "events": [
         "wu-invades-fan"
-      ]
-    },
-    {
-      "name": "郭芝",
-      "events": [
-        "cao-fang-deposed"
       ]
     },
     {

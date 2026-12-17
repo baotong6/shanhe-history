@@ -73,3 +73,16 @@ test('supports partial presence years and bibliographic relations', () => {
   assert.equal(adoption.toPersonId,'sgz-b35-02');
   assert.ok(adoption.references[0].url.includes('sgz-v35-p0039'));
 });
+
+test('卷五同一史事分别保留正文、裴注引书和裴氏按语的引用', () => {
+  const event = catalog.eventIndex.get('sgz-zhen-empress-dies-221');
+  assert.equal(event.reviewStatus,'史料存异');
+  assert.equal(event.accounts.length,3);
+  const [body,wei,pei] = event.accounts.map(account => account.references[0]);
+  assert.ok(body.url.endsWith('#sgz-v05-p0010'));
+  assert.ok(wei.url.endsWith('#sgz-v05-p0010-n01'));
+  assert.equal(pei.url,wei.url);
+  assert.match(wei.label,/裴松之注引《魏书》/);
+  assert.match(pei.label,/ · 裴松之按语$/);
+  assert.notEqual(wei.locator,pei.locator);
+});
