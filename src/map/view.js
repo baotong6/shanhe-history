@@ -1,4 +1,5 @@
-import {sharedGeometry, battleSeries, battleName, battleForPlace, battleGroups, battlePhase, battleBackground} from './battle.js';
+import {sharedGeometry, battleSeries, battleName, battleForPlace, battleGroups, battlePhase, battleBackground, battleRoster} from './battle.js';
+import {personHref} from '../utils/links.js';
 import {byId, element} from '../utils/dom.js';
 import {isLiterary} from '../utils/catalog.js';
 import {clusterPoints, collapseSceneGroups} from './clustering.js';
@@ -18,7 +19,7 @@ const FEATURES = [
   {name:'南 海', lat:19.2, lon:115.1, min:3, max:8, water:true},
 ];
 
-export function mountMap({modern, historicalPlaces = [], scenePlaces = [], onPlace, onCluster, onEmpty, boundaryProvider, chapterLabel=event=>`第${event.chapter??'—'}章`}) {
+export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces = [], onPlace, onCluster, onEmpty, boundaryProvider, chapterLabel=event=>`第${event.chapter??'—'}章`}) {
   const L = globalThis.L;
   const sceneIndex = new Map(scenePlaces.map(place=>[place.id,place]));
   const map = L.map('map', {
@@ -121,6 +122,21 @@ export function mountMap({modern, historicalPlaces = [], scenePlaces = [], onPla
   }
   // Shared by initial entry, the chapter list, and previous/next navigation.
   // Keep this outside the panel-binding block (ES modules are strict mode).
+  function renderBattlePeople() {
+    const roster=battleRoster(series,battleEvent,people);
+    const links=(list)=>list.map(person=>{
+      const a=element('a','battle-person',person.name);
+      a.href=personHref(person.id);
+      return a;
+    });
+    byId('battle-people').hidden=!roster.current.length&&!roster.others.length;
+    byId('battle-current-people').replaceChildren(...links(roster.current));
+    byId('battle-current-people').hidden=!roster.current.length;
+    const other=byId('battle-other-people');
+    other.hidden=!roster.others.length;
+    byId('battle-other-links').replaceChildren(...links(roster.others));
+  }
+
   function showBattleStage(i) {
     if (!series[i]) return;
     battleEvent = series[i];
@@ -131,6 +147,7 @@ export function mountMap({modern, historicalPlaces = [], scenePlaces = [], onPla
     byId('battle-prev').disabled = i === 0;
     byId('battle-next').disabled = i === series.length-1;
     byId('battle-summary').textContent = battleEvent.summary ?? '';
+    renderBattlePeople();
     for (const button of byId('battle-list').querySelectorAll('button')) {
       button.setAttribute('aria-current', String(Number(button.dataset.index) === i));
     }
@@ -466,6 +483,7 @@ export function mountMap({modern, historicalPlaces = [], scenePlaces = [], onPla
       map.invalidateSize({pan:false,animate:false});
       byId('battle-details').open=false;
       byId('battle-scenes').open=false;
+      byId('battle-other-people').open=false;
       clampBattlePanel();
       showBattleStage(Math.max(0,series.findIndex(e=>e.id===event.id)));
       drawMarkers();drawLabels();

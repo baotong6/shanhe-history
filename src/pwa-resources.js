@@ -1,6 +1,6 @@
 // Explicitly allowlist only the public resources used by the app. Do not
 // precache directories, local research imports, or third-party map tiles.
-export const CACHE_VERSION = 'v44';
+export const CACHE_VERSION = 'v45';
 export const SHELL = [
   'index.html','person.html','sgz.html','offline.html','manifest.webmanifest',
   'assets/map/changshe-battle.svg','assets/map/wuhe-battle.svg','assets/map/luoyang-battle.svg','assets/map/shanzhou-battle.svg','assets/map/huai-battle.svg','assets/map/nanyang-battle.svg','assets/map/liangshan-0.svg','assets/map/liangshan-1.svg','assets/map/liangshan-2.svg','assets/map/liangshan-3.svg','assets/mark.svg','assets/icons.svg','assets/map/relief.webp','assets/map/world.webp',
@@ -10,7 +10,7 @@ export const SHELL = [
   'assets/vendor/leaflet/images/layers-2x.png','assets/vendor/leaflet/images/layers.png',
   'assets/vendor/leaflet/images/marker-icon-2x.png','assets/vendor/leaflet/images/marker-icon.png','assets/vendor/leaflet/images/marker-shadow.png',
   'src/styles.css','src/pwa.js','src/pwa-resources.js','src/main.js','src/person.js','src/corpus.js',
-  'src/components/floating-panel.js','src/components/comparison.js','src/components/detail.js','src/components/references.js',
+  'src/components/floating-panel.js','src/components/battle-directory.js','src/components/comparison.js','src/components/detail.js','src/components/references.js',
   'src/map/battlefields.js','src/map/battle.js','src/map/clustering.js','src/map/view.js','src/search/index.js','src/search/view.js',
   'src/timeline/model.js','src/timeline/view.js','src/timeline/stages.js',
   'src/utils/novel.js','data/novels/shaosong/project.json','src/utils/activities.js','src/utils/administrative.js','src/utils/catalog.js','src/utils/local-places.js',
@@ -44,7 +44,7 @@ export function publicCacheKey(requestUrl, scopeUrl) {
 // need no extra version bump or build step.
 export const UPDATE_RESOURCES = [
   'index.html','person.html','sgz.html','manifest.webmanifest','src/main.js',
-  'data/novels/shaosong/project.json','src/utils/novel.js','src/styles.css','src/person.js','src/corpus.js','src/map/view.js','src/map/battle.js','src/map/battlefields.js','src/components/floating-panel.js','src/timeline/view.js','src/timeline/stages.js','data/sgz/events.json',
+  'data/novels/shaosong/project.json','src/utils/novel.js','src/styles.css','src/person.js','src/corpus.js','src/map/view.js','src/map/battle.js','src/map/battlefields.js','src/components/floating-panel.js','src/components/battle-directory.js','src/timeline/view.js','src/timeline/stages.js','data/sgz/events.json',
   'data/sgz/coverage.json','data/sgz/audit/reading-progress.json','data/gazetteer/review.json','data/places/three-kingdoms.json',
 ];
 

@@ -631,3 +631,16 @@ body {
   .timeline-header h2 {font-size:11px;}
   .timeline-toggle {padding-inline:6px;font-size:11px;}
 }
+
+/* Battlefield directory; one list row per shared map. */
+.battlefield-row {grid-template-columns:24px minmax(0,1fr) 12px;align-items:center;padding-block:13px;}
+.battlefield-row strong {font-size:14px;color:#f0d7a2;}
+.battlefield-row-icon {width:15px;height:15px;margin-left:2px;border:1px solid #d6b77c;border-radius:2px;background:repeating-linear-gradient(45deg,transparent 0 2px,#d6b77c74 2px 3px);}
+#battle-people {border-top:1px solid #53634e;border-bottom:1px solid #53634e;margin:8px 0;padding:7px 0;}
+#battle-people h4 {font-size:12px;color:#f0d7a2;margin:0 0 5px;}
+.battle-person-links {display:flex;flex-wrap:wrap;gap:4px;}
+.battle-person {display:inline-flex;align-items:center;min-height:26px;padding:3px 7px;border:1px solid #536e59;border-radius:4px;color:#dce7cf;background:#233a30;font-size:12px;text-decoration:none;}
+.battle-person:hover,.battle-person:focus-visible {border-color:#e2c482;color:#ffe0a0;}
+#battle-other-people {margin-top:5px;font-size:11px;color:#becbb6;}
+#battle-other-people summary {cursor:pointer;padding:4px 0;}
+@media(max-width:760px){.battle-person {min-height:34px;padding-inline:8px;}}

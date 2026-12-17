@@ -1,4 +1,5 @@
-import {battleForPlace} from './map/battle.js';
+import {battleForPlace, battleKey} from './map/battle.js';
+import {renderBattleDirectory} from './components/battle-directory.js';
 import {renderDetail} from './components/detail.js';
 import {mountFloatingPanel} from './components/floating-panel.js';
 import {novelChapter} from './utils/novel.js';
@@ -95,6 +96,7 @@ async function start() {
 
   const map = mountMap({
     modern:catalog.modern,
+    people:catalog.people,
     historicalPlaces:home ? [] : catalog.gazetteer.reviewed,
     scenePlaces:novel?catalog.places:[],
     chapterLabel:novel?event=>novelChapter(event,catalog):undefined,
@@ -111,14 +113,20 @@ async function start() {
     },
   });
 
+  function openBattle(event) {
+    if(!shown.some(e=>e.id===event.id))return;
+    const saved=selection, wasOpen=!explore.hidden, scroll=detailBody.scrollTop;
+    const list=byId('event-list'), listScroll=list.scrollTop;
+    select(null);setExplore(false);
+    map.showBattle(event,shown,()=>{
+      setExplore(wasOpen);selection=saved;refreshDetail();markSelected();refreshMap();
+      detailBody.scrollTop=scroll;list.scrollTop=listScroll;
+    });
+  }
+
   function refreshDetail() {
     const before = detailBody.scrollTop;
-    renderDetail(selection, catalog, shown, event => chooseEvent(event, true), choosePlace, event => {
-      if(!shown.some(e=>e.id===event.id)) return;
-      const saved=selection, wasOpen=!explore.hidden, scroll=detailBody.scrollTop;
-      select(null); setExplore(false);
-      map.showBattle(event, shown, ()=>{setExplore(wasOpen);selection=saved;refreshDetail();markSelected();refreshMap();detailBody.scrollTop=scroll;});
-    });
+    renderDetail(selection, catalog, shown, event => chooseEvent(event, true), choosePlace, openBattle);
     detailBody.scrollTop = before;
     floatingDetail.clamp();
   }
@@ -138,6 +146,7 @@ async function start() {
   function markSelected() {
     for (const row of byId('event-list').children) {
       if (row.dataset.eventId) row.setAttribute('aria-current', String(selection?.kind === 'event' && row.dataset.eventId === selection.data.id));
+      if (row.dataset.battleKey) row.setAttribute('aria-current',String(selection?.kind==='event'&&battleKey(selection.data)===row.dataset.battleKey));
       if (row.dataset.placeId) row.setAttribute('aria-current', String(selection?.kind==='ancient'&&row.dataset.placeId===selection.data.id));
     }
   }
@@ -233,6 +242,16 @@ async function start() {
       matchedPlaces=filterPlaces();
       renderPlaceList();renderFilters();markSelected();refreshDetail();refreshMap();return;
     }
+    if(battleOnly.checked){
+      byId('event-list-label').textContent='局部战场';
+      const count=renderBattleDirectory(byId('event-list'),shown,{
+        chapterLabel:novel?event=>novelChapter(event,catalog):event=>yearText(event.time.startYear),
+        openBattle
+      });
+      byId('event-count').textContent=`${count} 个战场`;
+      renderFilters();markSelected();refreshDetail();refreshMap();return;
+    }
+    byId('event-list-label').textContent=novel?'剧情事件':'历史记录';
     const list = byId('event-list');
     list.replaceChildren();
     const mapped = new Set(shown.filter(event => event.place.anchor).map(event => event.placeId)).size;

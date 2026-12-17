@@ -2,10 +2,13 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {mountMap} from '../src/map/view.js';
-import {battleSeries} from '../src/map/battle.js';
+import {battleSeries,battleRoster} from '../src/map/battle.js';
+import {createCatalog} from '../src/utils/catalog.js';
+import {novelInput} from '../src/utils/novel.js';
 
 const project=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
-const events=project.events.map(e=>({...e,place:project.places.find(p=>p.id===e.placeId)}));
+const catalog=createCatalog(novelInput(project));
+const events=catalog.events;
 
 // Minimal DOM/Leaflet recording doubles. Execute the actual mountMap entry
 // point and navigation handlers, without a network or browser dependency.
@@ -54,7 +57,7 @@ function setup(width) {
 for(const width of [1366,390])test(`shared battle renders immediately at viewport width ${width}`,()=>{
   const env=setup(width);
   try{
-    const reader=mountMap({modern:[]});
+    const reader=mountMap({modern:[],people:catalog.people});
     for(const placeId of ['shaosong-xiacai','shaosong-liangshan','shaosong-cai-ruyang','shaosong-jin-hq','shaosong-wuyang','shaosong-mang-north-ferry','shaosong-shanzhou']){
       const first=events.find(e=>e.placeId===placeId&&e.schematic);
       const scenes=battleSeries(events,first);
@@ -71,8 +74,15 @@ for(const width of [1366,390])test(`shared battle renders immediately at viewpor
         assert.deepEqual(env.actions.slice(-2),['resize','fit']);
         assert.equal(env.byId('battle-scenes').open,false);
         assert.equal(env.byId('battle-details').open,false);
+        assert.equal(env.byId('battle-other-people').open,false);
+        const assertRoster=event=>{
+          const roster=battleRoster(scenes,event,catalog.people);
+          assert.deepEqual(env.byId('battle-current-people').children.map(link=>link.href),roster.current.map(person=>'./person.html?id='+encodeURIComponent(person.id)));
+          assert.deepEqual(env.byId('battle-other-links').children.map(link=>link.textContent),roster.others.map(person=>person.name));
+        };
+        assertRoster(selected);
         assert.equal(env.byId('battle-list').querySelectorAll('button')[index].attrs['aria-current'],'true');
-        env.byId('battle-next').onclick();assert.equal(env.byId('battle-progress').textContent,`${index+2} / ${scenes.length}`);
+        env.byId('battle-next').onclick();assert.equal(env.byId('battle-progress').textContent,`${index+2} / ${scenes.length}`);assertRoster(scenes[index+1]);
         env.byId('battle-prev').onclick();assert.equal(env.byId('battle-progress').textContent,`${index+1} / ${scenes.length}`);
         env.byId('battle-select').value=String(scenes.length-1);env.byId('battle-select').onchange();
         assert.equal(env.byId('battle-next').disabled,true);

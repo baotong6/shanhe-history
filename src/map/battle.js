@@ -21,6 +21,57 @@ export function battleSeries(events, event) {
   const key=battleKey(event);
   return key ? events.filter(e=>battleKey(e)===key).sort((a,b)=>(a.chapter??0)-(b.chapter??0)||a.id.localeCompare(b.id)) : [];
 }
+// One entry per shared battlefield, respecting the currently visible events.
+export function battleDirectory(events) {
+  const groups=new Map();
+  for(const event of events) {
+    const key=battleKey(event);
+    if(!key||!event.place?.anchor)continue;
+    if(!groups.has(key))groups.set(key,[]);
+    groups.get(key).push(event);
+  }
+  return [...groups].map(([key,scenes])=>{
+    scenes.sort((a,b)=>(a.chapter??0)-(b.chapter??0)||a.id.localeCompare(b.id));
+    return {key,name:battleName(scenes[0]),events:scenes};
+  }).sort((a,b)=>(a.events[0].chapter??0)-(b.events[0].chapter??0)||a.events[0].id.localeCompare(b.events[0].id));
+}
+
+// Explicit person links plus already named units in the schematic. Match
+// unique canonical names only; longest matches win when names overlap.
+export function battleParticipants(event,people=[]) {
+  const result=new Map();
+  for(const person of event.people??(event.participations??[]).map(edge=>edge.person)){
+    if(person?.id)result.set(person.id,person);
+  }
+  const names=new Map();
+  for(const person of people) {
+    if(!person.name||person.name.length<2)continue;
+    if(names.has(person.name))names.set(person.name,null);
+    else names.set(person.name,person);
+  }
+  const candidates=[...names].filter(([,person])=>person).sort((a,b)=>b[0].length-a[0].length);
+  for(const unit of event.schematic?.units??[]) {
+    let label=unit.label??'';
+    for(const [name,person] of candidates){
+      if(label.includes(name)){
+        result.set(person.id,person);
+        label=label.replaceAll(name,' '.repeat(name.length));
+      }
+    }
+  }
+  return [...result.values()];
+}
+
+export function battleRoster(events,current,people=[]) {
+  const currentPeople=battleParticipants(current,people);
+  const remaining=new Map();
+  const currentIds=new Set(currentPeople.map(person=>person.id));
+  for(const event of events)for(const person of battleParticipants(event,people)){
+    if(!currentIds.has(person.id))remaining.set(person.id,person);
+  }
+  return {current:currentPeople,others:[...remaining.values()]};
+}
+
 export function battleName(event) {return battlefields[battleKey(event)]?.name ?? (battleKey(event)==='nanyang'?'南阳—白河战场':battleKey(event)==='huai'?'下蔡—八公山战场':battleKey(event)==='shaosong-liangshan'?'梁山泊—缩头滩战场':event.schematic.title);}
 export function battleForPlace(events,id) {
   return events.find(e=>e.schematic&&e.placeId===id)

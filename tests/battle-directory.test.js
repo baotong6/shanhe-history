@@ -1,0 +1,46 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {createCatalog} from '../src/utils/catalog.js';
+import {novelInput,novelChapter} from '../src/utils/novel.js';
+import {battleDirectory,battleKey,battleRoster,battleParticipants} from '../src/map/battle.js';
+import {renderBattleDirectory} from '../src/components/battle-directory.js';
+const p=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
+const c=createCatalog(novelInput(p));
+test('战场目录每个共享战场只列出一次，保持筛选和章回顺序',()=>{
+  const directory=battleDirectory(c.events);
+  assert.equal(directory.length,8);
+  assert.equal(directory.reduce((n,g)=>n+g.events.length,0),120);
+  assert.deepEqual(directory.map(g=>g.key),['huai','shaosong-liangshan','shaosong-cai-ruyang','shanzhou','nanyang','changshe','wuhe','luoyang']);
+  assert.deepEqual(battleDirectory(c.events.filter(e=>e.chapter<=80)).map(g=>g.key),['huai','shaosong-liangshan']);
+  assert.deepEqual(battleDirectory([]),[]);
+});
+test('战场目录点击直接传入该战场首个可见事件',()=>{
+  class Node {
+    constructor(){this.children=[];this.dataset={};}
+    append(...items){this.children.push(...items);}
+    replaceChildren(...items){this.children=items;}
+    setAttribute(){}
+  }
+  const old=globalThis.document;globalThis.document={createElement:()=>new Node(),createElementNS:()=>new Node()};
+  try{
+    const list=new Node();let selected;
+    const count=renderBattleDirectory(list,c.events,{chapterLabel:e=>novelChapter(e,c),openBattle:e=>selected=e});
+    assert.equal(count,8);assert.equal(list.children.length,8);
+    const shan=list.children.find(n=>n.dataset.battleKey==='shanzhou');
+    assert.match(shan.children[1].children[1].textContent,/第2卷 · 第11—76章 · 10 个事件/);
+    shan.onclick();assert.equal(battleKey(selected),'shanzhou');assert.equal(selected.chapter,97);
+  }finally{globalThis.document=old;}
+});
+test('参战人物包括人物关联及军阵明确姓名，切章后更新且不重复',()=>{
+  const shan=battleDirectory(c.events).find(g=>g.key==='shanzhou').events;
+  const first=battleRoster(shan,shan[0],c.people);
+  const names=[...first.current,...first.others].map(p=>p.name);
+  for(const name of ['李彦仙','邵云','邵兴','邵隆','翟兴','翟进','完颜活女'])assert.ok(names.includes(name),name);
+  assert.equal(new Set(names).size,names.length);
+  const last=battleRoster(shan,shan.at(-1),c.people);
+  assert.ok(last.current.some(p=>p.name==='韩世忠'));assert.notDeepEqual(first.current,last.current);
+  assert.equal(last.current.length+last.others.length,names.length);
+  // Overlapping names cannot add a spurious short-name match.
+  assert.deepEqual(battleParticipants({schematic:{units:[{label:'欧阳张三军'}]}},[{id:'1',name:'欧阳张三'},{id:'2',name:'张三'}]).map(p=>p.id),['1']);
+});
