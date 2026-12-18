@@ -1,4 +1,4 @@
-import {battlesForPlace,battleSeries,battleName} from '../map/battle.js';
+import {battlesForPlace,battleSeries,battleName,battleOptions} from '../map/battle.js';
 import {byId, element, icon} from '../utils/dom.js';
 import {dateText, isLiterary} from '../utils/catalog.js';
 import {personHref} from '../utils/links.js';
@@ -216,6 +216,19 @@ function renderEvent(content, event, related, choose, catalog, showBattle) {
       element('span','battle-entry-hint','阅读剧情演变'));
     open.onclick=()=>showBattle?.(event);
     if(d.note&&!novel) block.append(element('p','profile-muted',d.note)); if(showBattle && event.place.anchor) block.append(open);content.append(block);
+  } else if(showBattle) {
+    const maps=battleOptions(event);
+    if(maps.length){
+      const block=section('战事地图');
+      block.classList.add('battle-entry');
+      for(const scene of maps){
+        const open=element('button','filter battle-entry-button',`进入${battleName(scene)}`);
+        open.type='button';
+        open.onclick=()=>showBattle(scene);
+        block.append(open);
+      }
+      content.append(block);
+    }
   }
   const personLinks = element('div','detail-people');
   for (const {person,roles} of event.participations) {

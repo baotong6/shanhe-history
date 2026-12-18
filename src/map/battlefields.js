@@ -1,4 +1,7 @@
-// Shared frames for the four late Second Volume battlefields.
+import {northernBattlefields, northernScenes} from '../../data/novels/shaosong/northern-expedition.js';
+
+// Shared frames for Shaosong battlefields.
+export const battleCampaign = key => battlefields[key]?.campaign ?? (key?.startsWith('xia-') ? '灭夏战争' : null);
 export const battlefields = {
   "yudu-flight": {
   "name": "耶律余睹逃亡 · 横山折返",
@@ -4159,3 +4162,6 @@ export const regionalWarSteps = {
     2062
   ]
 };
+
+Object.assign(battlefields, northernBattlefields);
+Object.assign(warScenes, northernScenes);

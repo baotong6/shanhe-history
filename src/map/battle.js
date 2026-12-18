@@ -49,6 +49,12 @@ function variants(event) {
   const v=Object.keys(warScenes).map(key=>warVariant(event,key)).filter(Boolean);
   return v.length?v:((battleKey(event)==='xia-war'||regionalWarSteps[battleKey(event)])?[]:[event]);
 }
+export function battleOptions(event) {
+  return variants(event).filter(variant=>battleKey(variant));
+}
+export function hasBattle(event) {
+  return Boolean(event.schematic || battleOptions(event).length);
+}
 export function battleSeries(events, event) {
   const key=battleKey(event);
   return key ? events.map(e=>warVariant(e,key)??((key==='xia-war'||regionalWarSteps[key])?null:e)).filter(Boolean).filter(e=>battleKey(e)===key).sort((a,b)=>(a.chapter??0)-(b.chapter??0)||a.id.localeCompare(b.id)) : [];
@@ -58,7 +64,7 @@ export function battleDirectory(events) {
   const groups=new Map();
   for(const event of events.flatMap(variants)) {
     const key=battleKey(event);
-    if(!key||!event.place?.anchor)continue;
+    if(!key||(!event.place?.anchor&&!battlefields[key]?.campaign))continue;
     if(!groups.has(key))groups.set(key,[]);
     groups.get(key).push(event);
   }
@@ -153,7 +159,7 @@ function nanyangUnits(event) {
 }
 export function sharedGeometry(event) {
   const frame=battlefields[battleKey(event)];
-  if(frame?.geographic) return {war:frame.war,tracks:frame.tracks,geographic:true,bounds:frame.bounds,nodes:frame.geoNodes,geoRoutes:frame.geoRoutes,units:[],routes:[]};
+  if(frame?.geographic) return {war:frame.war,legend:frame.legend,tracks:frame.tracks,geographic:true,bounds:frame.bounds,nodes:frame.geoNodes,geoRoutes:frame.geoRoutes,units:[],routes:[]};
   if(frame) return schematicGeometry({...event,place:{anchor:frame.anchor},schematic:{
     ...event.schematic,widthKm:frame.widthKm,origin:frame.origin,nodes:frame.nodes
   }});

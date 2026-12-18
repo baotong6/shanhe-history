@@ -1,4 +1,4 @@
-import {battleForPlace, battleKey} from './map/battle.js';
+import {battleForPlace, battleKey, hasBattle} from './map/battle.js';
 import {renderBattleDirectory} from './components/battle-directory.js';
 import {renderDetail} from './components/detail.js';
 import {mountFloatingPanel} from './components/floating-panel.js';
@@ -65,7 +65,7 @@ async function start() {
   const personFilter = byId('person-filter');
   const region = byId('region');
   const battleOnly=byId("battle-only");
-  byId("battle-filter-label").hidden=!catalog.events.some(e=>e.schematic);
+  byId("battle-filter-label").hidden=!catalog.events.some(hasBattle);
   battleOnly.onchange=applyFilters;
   const facets = [category, polity, personFilter, region];
   const types = byId('source-filters');
@@ -269,7 +269,7 @@ async function start() {
     syncListDisclosure();
     syncPersonOptions();
     shown = catalog.events.filter(event => matchesTime(event, time) &&
-      (!battleOnly.checked || event.schematic) &&
+      (!battleOnly.checked || hasBattle(event)) &&
       (!chapterLimit.value || event.chapter <= Number(chapterLimit.value)) &&
       (!sourceType || event.kind === sourceType) && (!category.value || event.category === category.value) &&
       (!polity.value || event.polityIds.includes(polity.value)) &&
@@ -300,7 +300,7 @@ async function start() {
       row.type = 'button';
       row.dataset.eventId = event.id;
       const copy = element('span');
-      if(event.schematic) copy.append(element('small','battle-tag','▧ 局部战场'));
+      if(hasBattle(event)) copy.append(element('small','battle-tag','▧ 局部战场'));
       copy.append(element('strong','',event.title), element('small','',`${event.place.ancientName} · ${novel?novelChapter(event,catalog):event.sourceType}`));
       const year = element('time','',`${!novel&&event.time.precision === 'approximate' ? '≈' : ''}${yearText(event.time.startYear)}`);
       if (event.time.inferredWindow && event.time.startYear !== event.time.endYear) {

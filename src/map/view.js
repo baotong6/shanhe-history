@@ -1,3 +1,4 @@
+import {battleCampaign} from './battlefields.js';
 import {sharedGeometry, battleSeries, battleName, battleForPlace, battleGroups, battlePhase, battleBackground, battleRoster, battleFitPadding, battleDirectory, battleKey} from './battle.js';
 import {personHref} from '../utils/links.js';
 import {byId, element} from '../utils/dom.js';
@@ -101,7 +102,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
     if(g.war && g.geographic){
       const key=battleKey(battleEvent), no=Number(battleEvent.id.split('-').at(-1));
       if(legendKey!==key){clearMissionLegend();legendKey=key;}
-      if(!missionLegend){missionLegend=L.control({position:'bottomright'});missionLegend.onAdd=()=>{const el=element('div','','');el.style.cssText=`background:${'#203329'};padding:8px;color:#f3e8cd;font-size:12px`;for(const [n,c] of ([['宋','#FF5555'],['西夏','#FFD447'],['西辽','#53B9FF'],['金','#D39AFF'],['蒙兀','#FF983D']])){const line=element('div','',n);line.style.color=c;el.append(line);}return el;};missionLegend.addTo(map);}
+      if(!missionLegend){missionLegend=L.control({position:'bottomright'});missionLegend.onAdd=()=>{const el=element('div','','');el.style.cssText=`background:${'#203329'};padding:8px;color:#f3e8cd;font-size:12px`;for(const [n,c] of (g.legend??[['宋','#FF5555'],['西夏','#FFD447'],['西辽','#53B9FF'],['金','#D39AFF'],['蒙兀','#FF983D']])){const line=element('div','',n);line.style.color=c;el.append(line);}return el;};missionLegend.addTo(map);}
       const occupied=[]; const bounds=L.latLngBounds(g.bounds);
       function label(point,name,color,person=false){
         const p=map.latLngToLayerPoint(point), w=Math.max(42,name.length*13+12),h=22;
@@ -351,7 +352,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
     byId('battle-select').value = String(i);
     byId('battle-prev').disabled = i === 0;
     byId('battle-next').disabled = i === series.length-1;
-    byId('battle-summary').textContent = (battleEvent.summary ?? '') + (battleEvent.schematic?.battlefield?.startsWith('xia-') ? ' ｜ 小说战事概略重建；人物为最近一次记载位置，路线及局部阵位为示意。' : battleEvent.schematic?.battlefield==='yudu-flight' ? ' ｜ 红：西行；蓝：折返投宋；金虚线：未实行借道；紫虚线：离队方向。位置及路线为概略重建。' : sharedGeometry(battleEvent)?.geographic ? ' ｜ 红：去程；蓝：河西返程；蓝虚线：赴兴庆府；紫虚线：传讯；金虚线：辎重计划。路线为概略重建。' : '');
+    byId('battle-summary').textContent = (battleEvent.summary ?? '') + (battleCampaign(battleKey(battleEvent))==='北伐灭金' ? ' ｜ 依据小说叙述示意，路线与位置均为概略。' : battleEvent.schematic?.battlefield?.startsWith('xia-') ? ' ｜ 小说战事概略重建；人物为最近一次记载位置，路线及局部阵位为示意。' : battleEvent.schematic?.battlefield==='yudu-flight' ? ' ｜ 红：西行；蓝：折返投宋；金虚线：未实行借道；紫虚线：离队方向。位置及路线为概略重建。' : sharedGeometry(battleEvent)?.geographic ? ' ｜ 红：去程；蓝：河西返程；蓝虚线：赴兴庆府；紫虚线：传讯；金虚线：辎重计划。路线为概略重建。' : '');
     renderBattlePeople();
     for (const button of byId('battle-list').querySelectorAll('button')) {
       button.setAttribute('aria-current', String(Number(button.dataset.index) === i));
@@ -711,9 +712,26 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
       onReturn=callback;
       series=battleSeries(events,event); if(!series.length)series=[event];
       let switcher=byId('war-map-switch');
-      if(!switcher){switcher=document.createElement('select');switcher.id='war-map-switch';switcher.setAttribute('aria-label','灭夏战争专题地图');byId('battle-stage').before(switcher);}
-      const war=event.schematic?.battlefield?.startsWith('xia-');switcher.hidden=!war;
-      if(war){const choices=battleDirectory(events).filter(b=>b.key.startsWith('xia-'));switcher.replaceChildren(...choices.map(b=>new Option(b.name,b.key)));switcher.value=battleKey(event);switcher.onchange=()=>{const choice=choices.find(b=>b.key===switcher.value);if(choice){const next=choice.events.find(e=>e.id===battleEvent.id)??choice.events.reduce((a,b)=>Math.abs(b.chapter-battleEvent.chapter)<Math.abs(a.chapter-battleEvent.chapter)?b:a);this.showBattle(next,events,callback);}};}
+      if(!switcher){
+        switcher=document.createElement('select');
+        switcher.id='war-map-switch';
+        byId('battle-stage').before(switcher);
+      }
+      const campaign=battleCampaign(battleKey(event));
+      const choices=campaign ? battleDirectory(events).filter(b=>battleCampaign(b.key)===campaign) : [];
+      switcher.hidden=choices.length<2;
+      if(choices.length){
+        switcher.setAttribute('aria-label',campaign+'专题地图');
+        switcher.replaceChildren(...choices.map(b=>new Option(b.name,b.key)));
+        switcher.value=battleKey(event);
+        switcher.onchange=()=>{
+          const choice=choices.find(b=>b.key===switcher.value);
+          if(!choice)return;
+          const next=choice.events.find(e=>e.id===battleEvent.id) ??
+            choice.events.reduce((a,b)=>Math.abs(b.chapter-battleEvent.chapter)<Math.abs(a.chapter-battleEvent.chapter)?b:a);
+          this.showBattle(next,events,callback);
+        };
+      }
       const groups=battleGroups(series);
       const list=byId('battle-list');list.replaceChildren();
       byId('battle-select').replaceChildren(...groups.map(group=>{const opt=document.createElement('optgroup');opt.label=group.name;for(const {event,index} of group.items)opt.append(new Option(`${chapterLabel(event)} · ${event.title}`,String(index)));return opt;}));

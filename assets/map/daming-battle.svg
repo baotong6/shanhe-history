@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 190" role="img" aria-label="大名府与元城相对位置示意">
+  <defs>
+    <pattern id="paper" width="13" height="13" patternUnits="userSpaceOnUse">
+      <path d="M1 3h2m5 7h3m-7 2h2" stroke="#876d46" opacity=".13" stroke-width=".5"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="338" height="188" rx="4" fill="#eddfb6" stroke="#967a46" stroke-width="2"/>
+  <rect x="3" y="3" width="334" height="184" fill="url(#paper)"/>
+  <g fill="none" stroke="#6698a2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 185Q53 146 55 124T50 84 70 42L88 6" stroke-width="11"/>
+    <path d="M154 185Q164 161 170 142T169 102 161 67 178 23L182 4" stroke-width="14"/>
+    <path d="M255 186Q246 155 262 127T293 93 296 58 310 6" stroke-width="11"/>
+    <path d="M16 99Q42 102 70 95T103 64Q112 36 99 10" stroke-width="5"/>
+  </g>
+  <g fill="#c6a579" stroke="#745437" stroke-width="2.1">
+    <path d="M104 72H144V109H101V79Z"/>
+    <path d="M197 76H229V108H194V83Z"/>
+  </g>
+  <g fill="none" stroke="#f4e3bf" stroke-width="1">
+    <path d="M106 76H140V105H105ZM199 80H225V104H198Z"/>
+  </g>
+  <g font-family="system-ui,sans-serif" fill="#3c372a" font-size="8" text-anchor="middle" paint-order="stroke" stroke="#f2e7ca" stroke-width="2" stroke-linejoin="round">
+    <text x="123" y="95">元城</text>
+    <text x="213" y="95">大名城</text>
+    <text x="76" y="70">永济渠</text>
+    <text x="170" y="126">两城间河道</text>
+    <text x="288" y="69">故城镇</text>
+    <text x="82" y="178" font-size="7">小说空间示意 · 水道与城址未按比例</text>
+    <text x="322" y="26">北</text>
+  </g>
+  <path d="M322 18V7m-3 5 3-5 3 5" fill="none" stroke="#594d36" stroke-width="1.2"/>
+</svg>
