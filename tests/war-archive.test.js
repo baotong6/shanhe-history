@@ -61,13 +61,13 @@ test('all seven wars and all indexed campaigns have playable maps tied to existi
     assert.ok(map?.events.length,entry.id);
     assert.ok(map.events.every(event=>catalog.eventIndex.has(event.id)),entry.id);
   }
-  for(const id of ['taiyuan-siege','huolu-battle','hutuo-bridge','huangshui-camp','yuanjiang-siege']){
+  for(const id of ['tieling-huishui','hedong-city-night','taiyuan-siege','huolu-battle','hutuo-bridge','huangshui-camp','yuanjiang-siege']){
     const map=index.maps.get(id);
     assert.ok(map.events.every(event=>event.schematic.units.length),id);
     assert.ok(SHELL.includes(`assets/map/${id}.svg`));
   }
   assert.ok(index.maps.get('huai').events.some(event=>event.id==='shaosong-event-063'));
-  assert.ok(mapArchiveNavigation(index,'region-hedong-campaign',{warId:'northern-expedition',limit:396}).targets.length===0);
+  assert.deepEqual(mapArchiveNavigation(index,'region-hedong-campaign',{warId:'northern-expedition',limit:396}).targets.map(node=>node.mapKey),['tieling-huishui','hedong-city-night']);
 });
 
 
@@ -114,12 +114,39 @@ test('atlas groups strategic, regional and local maps under wars at the current 
   assert.equal(north.map.key,'northern-war');
   const hedong=north.campaigns.find(campaign=>campaign.id==='hedong-campaign');
   assert.equal(hedong.map.key,'region-hedong-campaign');
-  assert.deepEqual(hedong.fields.map(field=>field.key),['taiyuan-siege']);
-  assert.ok(hedong.fields[0].events.every(event=>event.chapter<=398));
+  assert.deepEqual(hedong.fields.map(field=>field.key),['tieling-huishui','hedong-city-night','taiyuan-siege']);
+  assert.ok(hedong.fields.every(field=>field.events.every(event=>event.chapter<=398)));
   assert.ok(!north.campaigns.some(campaign=>campaign.id==='huolu-campaign'));
   const navigation=mapArchiveNavigation(index,hedong.map.key,{
     warId:north.id,campaignId:hedong.id,withinMap:true,visibleIds:new Set(visible.map(event=>event.id)),
   });
-  assert.equal(navigation.targets[0].mapKey,'taiyuan-siege');
+  assert.deepEqual(navigation.targets.map(node=>node.mapKey),['tieling-huishui','hedong-city-night','taiyuan-siege']);
   assert.deepEqual(navigation.mapTrail,[[north.name,north.map.key]]);
+});
+
+
+test('Hedong city map uses the west gates, east-side office and existing chapter references',()=>{
+  const map=index.maps.get('hedong-city-night');
+  const scenes=battleSeries(catalog.stories,map.events[0]);
+  assert.deepEqual(scenes.map(event=>event.id),[2388,2389,2390,2391].map(id=>`shaosong-event-${id}`));
+  assert.equal(scenes[1].schematic.routes.length,2);
+  assert.ok(scenes[1].schematic.routes.every(route=>route[0][0]<route.at(-1)[0]));
+  assert.match(scenes.at(-1).schematic.note,/第五十四章.*随军笔记/);
+  assert.ok(scenes.every(event=>battleBackground(event)==='hedong-city-night.svg'));
+});
+
+
+test('Tieling keeps both map frames in one series and leaves the disputed flank route open',()=>{
+  const map=index.maps.get('tieling-huishui');
+  const scenes=battleSeries(catalog.stories,map.events[0]);
+  assert.deepEqual(battleGroups(scenes).map(group=>group.name),[
+    '铁岭关反复争夺','铁岭关南北相持','浍水两岸布阵','西冷山口阻援','汾水南岸交战','关北再攻与金军撤出',
+  ]);
+  assert.deepEqual([...new Set(scenes.map(event=>event.chapter))],[373,374,375,376,377]);
+  const disputed=scenes.find(event=>event.id==='shaosong-event-2364');
+  assert.match(disputed.schematic.note,/南面的丘陵.*北侧来袭/);
+  assert.deepEqual(disputed.schematic.routes,[]);
+  assert.equal(battleBackground(disputed),'fen-south-flank.svg');
+  assert.equal(battleBackground(scenes.at(-1)),'tieling-huishui.svg');
+  assert.ok(SHELL.includes('assets/map/fen-south-flank.svg'));
 });

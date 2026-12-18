@@ -67,7 +67,7 @@ export const archiveRoutes = {
     ['冰河与破城', [['2441','daming'],['2445','daming'],['2486','v5-yuancheng',song]]],
   ],
   'hedong-campaign': [
-    ['蒲津与汾水', [['2345','v5-hezhong-pujin-east',song],['2395','v5-quwo',song],['2451','linfen']]],
+    ['蒲津、河东城与汾水', [['2345','v5-hezhong-pujin-east',song],['2358','v5-xileng'],['2389','v5-hedong-city'],['2395','v5-quwo',song],['2451','linfen']]],
     ['围攻太原', [['2463','taiyuan',song],['2484','taiyuan'],['2485','taiyuan']]],
   ],
   'huolu-campaign': [
