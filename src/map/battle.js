@@ -170,9 +170,22 @@ function nanyangUnits(event) {
   if(n>=718&&n<=725){add(132,151,'白河浮桥','song','bridge');add(145,151,'白河浮桥','song','bridge');add(158,151,'白河浮桥','song','bridge');}
   return units;
 }
+// Keep the most recent sourced status for each place. A later sighting
+// nearby does not imply a change of control at any other point.
+export function positionSnapshot(positions, eventNo, previousNo=0) {
+  const snapshot=new Map();
+  for(const entry of positions??[]){
+    if(entry.event>eventNo)continue;
+    const last=snapshot.get(entry.id);
+    if(!last||last.event<=entry.event)snapshot.set(entry.id,entry);
+  }
+  return [...snapshot.values()].map(entry=>({...entry,current:entry.event>previousNo}));
+}
+
 export function sharedGeometry(event) {
   const frame=sceneFrame(event);
-  if(frame?.geographic) return {war:frame.war,legend:frame.legend,overview:frame.overview,tracks:frame.tracks,geographic:true,bounds:frame.bounds,nodes:frame.geoNodes,geoRoutes:frame.geoRoutes,units:[],routes:[]};
+  if(frame?.geographic) return {war:frame.war,legend:frame.legend,overview:frame.overview,tracks:frame.tracks,geographic:true,bounds:frame.bounds,nodes:frame.geoNodes,geoRoutes:frame.geoRoutes,
+    positions:frame.positions,focus:frame.focusByEvent?.get(Number(event.id.split('-').at(-1))),units:[],routes:[]};
   if(frame) return schematicGeometry({...event,place:{anchor:frame.anchor},schematic:{
     ...event.schematic,widthKm:frame.widthKm,origin:frame.origin,nodes:frame.nodes
   }});

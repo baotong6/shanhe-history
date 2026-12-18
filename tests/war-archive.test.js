@@ -6,7 +6,7 @@ import {wars, campaigns} from '../data/novels/shaosong/wars.js';
 import {createCatalog} from '../src/utils/catalog.js';
 import {novelInput} from '../src/utils/novel.js';
 import {archiveHref, archiveIndex, mapArchiveNavigation, warMapHref} from '../src/utils/wars.js';
-import {battleBackground, battleGroups, battleSeries, sharedGeometry} from '../src/map/battle.js';
+import {battleBackground, battleGroups, battleSeries, positionSnapshot, sharedGeometry} from '../src/map/battle.js';
 import {SHELL} from '../src/pwa-resources.js';
 
 const project=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
@@ -166,4 +166,31 @@ test('Pujin unfolds one sourced combat event into three ordered east-bank scenes
   assert.ok(scenes.every(event=>battleBackground(event)==='pujin-east-bank.svg'));
   const earlier=battleSeries(catalog.stories.filter(event=>event.chapter<372),map.events[0]);
   assert.deepEqual(earlier.map(event=>event.id),['shaosong-event-2342','shaosong-event-2343']);
+});
+
+test('every strategic and regional map has sourced positions within its initial bounds',()=>{
+  for(const entry of [...wars,...campaigns]){
+    const map=index.maps.get(entry.mapId);
+    const geometry=sharedGeometry(map.events[0]);
+    assert.ok(geometry.positions?.length,entry.id);
+    for(const position of geometry.positions){
+      assert.ok(catalog.eventIndex.has('shaosong-event-'+String(position.event).padStart(3,'0')),entry.id);
+      assert.ok(catalog.gazetteer.places.has(position.id),position.id);
+      assert.ok(position.point.every((coordinate,axis)=>
+        coordinate>=geometry.bounds[0][axis]&&coordinate<=geometry.bounds[1][axis]),position.id);
+    }
+    assert.ok(map.events.some(event=>sharedGeometry(event).focus),entry.id);
+  }
+});
+
+test('strategic positions reveal a transfer of control in narrative order',()=>{
+  const geometry=sharedGeometry(index.maps.get('northern-war').events[0]);
+  const taiyuan=(now,previous)=>positionSnapshot(geometry.positions,now,previous)
+    .find(position=>position.id==='shaosong-taiyuan');
+  assert.equal(taiyuan(2483,2326).side,'jin');
+  assert.equal(taiyuan(2483,2326).current,false);
+  assert.equal(taiyuan(2484,2483).state,'争夺');
+  assert.equal(taiyuan(2485,2484).side,'song');
+  assert.equal(taiyuan(2485,2484).state,'据守');
+  assert.equal(taiyuan(2485,2484).current,true);
 });

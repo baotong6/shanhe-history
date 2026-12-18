@@ -98,21 +98,43 @@ const regionalAnchors = {
   'v6-huolu':[38.08,114.05,'获鹿一带'],
   'v6-huangshui':[43.5,119.1,'潢水流域（营址未详）'],
   'v6-juhua':[40.48,120.81,'菊花岛'],
+  'v6-posu':[40.11,124.4,'鸭绿江下游一带'],
+  'v6-huanglongfu':[44.4,125.18,'黄龙府一带'],
+  'v6-hutuo-bridge':[38.1,114.56,'滹沱河浮桥区域'],
+  'v5-tieling':[35.36,111.22,'铁岭关通道（约）'],
+  'v5-huishui-jin-camp':[35.56,111.45,'浍水营区（约）'],
+  'v5-xileng':[35.43,111.77,'西冷山口方向（约）'],
+  'v5-quwo':[35.63,111.47,'曲沃一带'],
+  'v5-daming-south-crossing':[36.21,115.18,'大名南面渡河区'],
+  'v5-yuancheng-north':[36.35,115.16,'元城北侧围垒区'],
+  'v5-daming-west-front':[36.28,115.07,'大名府西线'],
+  'v5-daming-east-front':[36.29,115.28,'大名府东线'],
 };
 const trackSide = label=>label===jin?'jin':label===qi?'qi':'song';
 const color = {song:'#FF5555',jin:'#D39AFF',qi:'#66DDC5'};
+
+export function resolveArchivePlace(place, places) {
+  if(!place)return null;
+  const id=place.startsWith('shaosong-')?place:'shaosong-'+place;
+  const fixed=regionalAnchors[id.slice(9)];
+  const source=places.get(id);
+  if(!source)return null;
+  if(fixed)return {id,point:fixed.slice(0,2),label:fixed[2]};
+  if(source.anchor)return {id,point:[source.anchor.lat,source.anchor.lon],label:source.ancientName};
+  const parent=places.get(source.parentPlaceId);
+  if(parent?.anchor)return {id,point:[parent.anchor.lat,parent.anchor.lon],label:source.ancientName+'一带'};
+  return null;
+}
 
 export function compileArchiveMap(key,name,phases,places) {
   const geoNodes=new Map(), tracks=new Map(), scenes={};
   for(const [phase,stops] of phases){
     for(const [event,place,label] of stops){
-      const id='shaosong-'+place;
-      scenes[Number(event)]={battlefield:key,phase,archiveMap:true};
-      const source=places.get(id);
-      const fixed=regionalAnchors[place];
-      const point=fixed?.slice(0,2)??(source?.anchor?[source.anchor.lat,source.anchor.lon]:null);
-      if(!point)continue;
-      geoNodes.set(id,{point,label:fixed?.[2]??source.ancientName});
+      const node=resolveArchivePlace(place,places);
+      scenes[Number(event)]={battlefield:key,phase,archiveMap:true,focus:node};
+      if(!node)continue;
+      const {id,point}=node;
+      geoNodes.set(id,node);
       if(!label)continue;
       if(!tracks.has(label))tracks.set(label,{label,side:trackSide(label),color:color[trackSide(label)],stops:[]});
       tracks.get(label).stops.push({event:Number(event),point});

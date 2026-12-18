@@ -1,6 +1,7 @@
+import {situationPalette} from '../../data/novels/shaosong/archive-situations.js';
 import {archiveLink} from '../components/war-links.js';
 import {battleCampaign} from './battlefields.js';
-import {sharedGeometry, battleSeries, battleName, battleForPlace, battleGroups, battlePhase, battleBackground, battleRoster, battleFitPadding, battleDirectory, battleKey} from './battle.js';
+import {sharedGeometry, positionSnapshot, battleSeries, battleName, battleForPlace, battleGroups, battlePhase, battleBackground, battleRoster, battleFitPadding, battleDirectory, battleKey} from './battle.js';
 import {personHref} from '../utils/links.js';
 import {byId, element} from '../utils/dom.js';
 import {isLiterary} from '../utils/catalog.js';
@@ -172,7 +173,21 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
     if(g.war && g.geographic){
       const key=battleKey(battleEvent), no=Number(battleEvent.id.split('-').at(-1));
       if(legendKey!==key){clearMissionLegend();legendKey=key;}
-      if(!missionLegend&&g.legend?.length!==0){missionLegend=L.control({position:'bottomright'});missionLegend.onAdd=()=>{const el=element('div','','');el.style.cssText=`background:${'#203329'};padding:8px;color:#f3e8cd;font-size:12px`;for(const [n,c] of (g.legend??[['宋','#FF5555'],['西夏','#FFD447'],['西辽','#53B9FF'],['金','#D39AFF'],['蒙兀','#FF983D']])){const line=element('div','',n);line.style.color=c;el.append(line);}return el;};missionLegend.addTo(map);}
+      if(!missionLegend&&g.legend?.length!==0){
+        missionLegend=L.control({position:'bottomright'});
+        missionLegend.onAdd=()=>{
+          const el=element('div','battle-situation-legend');
+          const sides=g.legend??Object.values(situationPalette).slice(0,5);
+          for(const [name,color] of sides){
+            const item=element('span','battle-situation-side',name);
+            item.style.setProperty('--situation-side',color);
+            el.append(item);
+          }
+          if(g.positions?.length)el.append(element('small','','淡色：活动或据守　虚线：争夺'));
+          return el;
+        };
+        missionLegend.addTo(map);
+      }
       const occupied=[]; const bounds=L.latLngBounds(g.bounds);
       function label(point,name,color,person=false){
         const p=map.latLngToLayerPoint(point), w=Math.max(42,name.length*13+12),h=22;
@@ -186,28 +201,25 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
         L.polyline([point,map.layerPointToLatLng(L.point(p.x+x+(x<0?w:0),p.y+y+10))],{...opts,color,weight:1,opacity:.65}).addTo(battle);
         L.marker(point,{pane:'battle-points',interactive:false,icon:L.divIcon({className:'battle-point-icon',html:el,iconSize:[w,h],iconAnchor:[-x,-y]})}).addTo(battle);
       }
-      // Use the same tapered, curved ribbon arrows as the diplomatic routes.
-      const regional=key!=='xia-war';
-      const strategic=true;
-      const palette={song:'#FF5555',xia:'#FFD447',liao:'#53B9FF',jin:'#D39AFF',mongol:'#FF983D'};
-      const trackColor=t=>palette[t.side]??t.color;
-      if(!regional){
-        // Broad campaign influence zones, not surveyed borders or exclusive control.
-        const zones=[
-          ['song','大宋',[[33.95,94.3],[33.95,114.7],[35.8,114.7],[36.9,110.2],[36.4,107],[35.9,103],[35.5,98],[35.4,94.3]],[34.8,108.5]],
-          ['xia','西夏',[[35.9,103],[36.4,107],[36.9,110.2],[39.5,108.8],[40.2,105],[39.8,100],[40.4,94.3],[37.6,94.3],[37.2,99]],[38.3,103.7]],
-          ['liao','西辽',[[37.6,94.3],[40.4,94.3],[41.3,98.5],[39.9,99.5],[38.7,97]],[39.6,95.7]],
-          ['mongol','蒙兀',[[40.2,99.5],[41.3,98.5],[41.3,110.5],[40.1,109],[39.8,105]],[40.8,104.2]],
-          ['jin','金',[[36.9,110.2],[35.8,114.7],[41.3,114.7],[41.3,110.5],[40.1,109],[39.5,108.8]],[39.5,113.1]]
-        ];
-        for(const [side,name,points,center] of zones){
-          const faded=side==='xia'&&no>=2000;
-          L.polygon(points,{...opts,color:palette[side],weight:1.5,dashArray:'7 6',opacity:faded?.35:.8,fillColor:palette[side],fillOpacity:faded?.035:.14}).addTo(battle);
-          const el=element('span','',faded?'西夏故地':name);el.style.cssText=`white-space:nowrap;font-size:19px;font-weight:800;letter-spacing:3px;color:${palette[side]};text-shadow:0 1px 3px #14251c,1px 0 #14251c,-1px 0 #14251c;opacity:${faded?.55:.9}`;
-          L.marker(center,{pane:'battle-overlay',interactive:false,icon:L.divIcon({className:'battle-point-icon',html:el,iconSize:[80,26],iconAnchor:[40,13]})}).addTo(battle);
-        }
+      // Preserve the established arrow style while making occupation
+      // independent from troop movement.
+      const regional=!(g.overview||key==='xia-war');
+      const trackColor=track=>situationPalette[track.side]?.[1]??track.color;
+      const previousScene=series[series.indexOf(battleEvent)-1];
+      const previous=previousScene?Number(previousScene.id.split('-').at(-1)):0;
+      const statuses=positionSnapshot(g.positions,no,previous);
+      for(const entry of statuses){
+        if(!bounds.contains(entry.point))continue;
+        const disputed=entry.state==='争夺';
+        const color=situationPalette[disputed?'contested':entry.side]?.[1]??'#f3e8cd';
+        const radius=regional?Math.max(800,map.distance(g.bounds[0],g.bounds[1])*.036):45000;
+        const strength=entry.current?1:.6;
+        L.circle(entry.point,{...opts,radius,color,stroke:disputed,dashArray:disputed?'4 5':undefined,
+          weight:1.6,opacity:opacity*strength,fillColor:color,
+          fillOpacity:opacity*strength*(entry.state==='据守'?.22:.14)}).addTo(battle);
+        if(!disputed&&!regional)L.circle(entry.point,{...opts,radius:radius*.64,stroke:false,
+          fillColor:color,fillOpacity:opacity*strength*.12}).addTo(battle);
       }
-      const previous=strategic?Number(series[Math.max(0,series.findIndex(e=>e.id===battleEvent.id)-1)]?.id.split('-').at(-1)??0):0;
       function ribbon(a0,b0,color,past){
         const a=map.latLngToLayerPoint(a0),b=map.latLngToLayerPoint(b0),dx=b.x-a.x,dy=b.y-a.y,len=Math.hypot(dx,dy);
         if(len<5)return;
@@ -218,28 +230,28 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
         L.polygon([...left,geo(t,width*1.35),geo(1),geo(t,-width*1.35),...right.reverse()],{...opts,color:'#17251d',weight:regional?1.2:1.8,fillColor:color,fillOpacity:regional?opacity*(past?.65:.95):(past?.65:1),opacity:regional?opacity*.95:1}).addTo(battle);
       }
       const active=g.tracks.map(track=>({track,stops:track.stops.filter(s=>s.event<=no)})).filter(x=>x.stops.length);
-      if(g.overview){
-        for(const {track,stops} of active){
-          // Show the vicinity of recorded stops, without inferring borders
-          // or painting territory between separated operations.
-          const seen=new Set();
-          for(const {point} of stops){
-            const key=point.join(',');
-            if(seen.has(key))continue;
-            seen.add(key);
-            L.circle(point,{...opts,radius:18000,color:trackColor(track),weight:1,dashArray:'4 5',
-              opacity:opacity*.42,fillOpacity:opacity*.08}).addTo(battle);
-          }
+      if(byId('battle-routes').checked)for(const {track,stops} of active){
+        for(let i=1;i<stops.length;i++){
+          if(stops[i].event<=previous&&i<stops.length-1)continue;
+          if(regional&&!bounds.contains(stops[i].point)&&!bounds.contains(stops[i-1].point))continue;
+          ribbon(stops[i-1].point,stops[i].point,trackColor(track),stops[i].event<=previous);
         }
       }
-      if(byId('battle-routes').checked)for(const {track,stops} of active){
-        if(strategic){for(let i=1;i<stops.length;i++){if(stops[i].event<=previous&&i<stops.length-1)continue;if(regional&&!bounds.contains(stops[i].point)&&!bounds.contains(stops[i-1].point))continue;ribbon(stops[i-1].point,stops[i].point,trackColor(track),stops[i].event<=previous);}}
-        else if(stops.length>1)L.polyline(stops.map(s=>s.point),{...opts,color:track.color,weight:3,dashArray:'7 4'}).addTo(battle);
+      if(g.focus&&bounds.contains(g.focus.point)){
+        const title=battleEvent.title;
+        L.circleMarker(g.focus.point,{...opts,color:'#fff5da',radius:13,weight:2,fillOpacity:.05}).addTo(battle);
+        label(g.focus.point,'本节 · '+(title.length>18?title.slice(0,17)+'…':title),'#fff5da',true);
+      }
+      for(const entry of statuses){
+        if(!bounds.contains(entry.point))continue;
+        const color=situationPalette[entry.state==='争夺'?'contested':entry.side]?.[1]??'#f3e8cd';
+        const name=entry.description??`${entry.label} · ${entry.state==='争夺'?'争夺':(situationPalette[entry.side]?.[0]??'')+(entry.state==='活动'&&!entry.current?'曾活动':entry.state)}`;
+        label(entry.point,name,color);
       }
       const primary=new Set(['沙州（敦煌）','济桑（凉州以东）','兴庆府','镇戎军','灵州','洪州','龙州','盐州','延安府','蒲津西岸宋营','西京·大同','东胜州','兀剌海城','金河泊','阴山','克夷门']);
       const regionalMinor=new Set(['兴庆府城东皇宫','灵州黄河西岸决战区','灵州东北长城据点','盐州后方铁门关','保安军金汤城','贺兰山南行送别山口','宋军后套营地']);
-      for(const node of g.nodes)if(regional?!regionalMinor.has(node.label):primary.has(node.label))label(node.point,node.label,'#f3e8cd');
-      for(const {track,stops} of active){const current=stops.at(-1);if(bounds.contains(current.point)&&(!strategic||track.label!=='察哥'||no<1985))label(current.point,track.label,trackColor(track),true);}
+      for(const node of g.nodes)if(!statuses.some(entry=>entry.label===node.label)&&(key!=='xia-war'||primary.has(node.label))&&!regionalMinor.has(node.label))label(node.point,node.label,'#f3e8cd');
+      for(const {track,stops} of active){const current=stops.at(-1);if(bounds.contains(current.point)&&(track.label!=='察哥'||no<1985))label(current.point,track.label,trackColor(track),true);}
       return;
     }
     if(g.geographic){

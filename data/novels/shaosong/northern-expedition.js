@@ -24,7 +24,7 @@ export const northernBattlefields = {
     geographic: true,
     overview: true,
     legend: [['宋', song]],
-    bounds: [[34.2, 109.65], [41.05, 121.4]],
+    bounds: [[34.2, 109.65], [43.95, 125.8]],
     places: ['shaosong-v5-zilugao', 'shaosong-daming', 'shaosong-pujin-west',
       'shaosong-linfen', 'shaosong-taiyuan', 'shaosong-v6-huolu', 'shaosong-zhending',
       'shaosong-yanjing', 'shaosong-v6-juhua'],

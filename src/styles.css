@@ -698,3 +698,27 @@ body {
 .war-map-children > .war-map-group:last-child, .war-map-entry:last-child { border-bottom: 0; }
 .war-map-entry { padding-block: 8px; }
 .war-map-entry strong { font-size: 13px; }
+
+.battle-situation-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 8px;
+  max-width: min(250px, 45vw);
+  padding: 5px 8px;
+  background: #203329;
+  color: #f3e8cd;
+  border-radius: 4px;
+  font-size: 11px;
+}
+.battle-situation-side { color: var(--situation-side); white-space: nowrap; }
+.battle-situation-side::before {
+  content: '';
+  display: inline-block;
+  width: .65em;
+  height: .65em;
+  margin-right: .25em;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: .7;
+}
+.battle-situation-legend small { flex: 1 0 100%; }

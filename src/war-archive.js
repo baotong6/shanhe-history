@@ -123,7 +123,7 @@ function archives(index, catalog, war, campaign) {
     root.append(about);
     const map=section('战略总图');
     appendMap(map,index,war.mapId,war,null,war.name+'战略总图');
-    if(war.mapId!=='xia-war')map.append(element('p','archive-line','浅色区显示已录行动地点附近的活动范围，未划定势力控制边界。'));
+    map.append(element('p','archive-line','色块表示小说中各方据点附近的概略范围。虚线表示争夺，活动范围和行军箭头各有单独标注。'));
     root.append(map);
     const directory=section('区域战役');
     for(const entry of war.campaigns){

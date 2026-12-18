@@ -1,6 +1,7 @@
+import {archiveSituations, situationPalette} from '../../data/novels/shaosong/archive-situations.js';
 import {archiveBattlefields, archiveBattleScenes} from '../../data/novels/shaosong/archive-battlefields.js';
 import {wars, campaigns} from '../../data/novels/shaosong/wars.js';
-import {archiveRoutes, compileArchiveMap} from '../../data/novels/shaosong/archive-maps.js';
+import {archiveRoutes, compileArchiveMap, resolveArchivePlace} from '../../data/novels/shaosong/archive-maps.js';
 import {northernBattlefields, northernScenes} from '../../data/novels/shaosong/northern-expedition.js';
 
 // Shared frames for Shaosong battlefields.
@@ -4186,4 +4187,30 @@ export function registerArchiveMaps(project) {
     battlefields[entry.mapId]=map.frame;
     warScenes[entry.mapId]=map.scenes;
   }
+  const events=new Map(project.events.map(event=>[Number(event.id.split('-').at(-1)),event]));
+  const campaignMapIds=new Map(campaigns.map(campaign=>[campaign.id,campaign.mapId]));
+  for(const [id,rows] of Object.entries(archiveSituations)){
+    const mapId=campaignMapIds.get(id)??id;
+    const frame=battlefields[mapId];
+    if(!frame)continue;
+    const positions=rows.flatMap(([event,place,side,state,label])=>{
+      const location=resolveArchivePlace(place,places);
+      return location?[{...location,event,side,state,description:label}]:[];
+    });
+    frame.positions=positions;
+    // Keep nearby context and newly added positions within the initial view.
+    frame.bounds=frame.bounds.map((corner,index)=>corner.map((value,axis)=>{
+      const edge=index ? Math.max : Math.min;
+      return edge(value,...positions.map(({point})=>point[axis]+(index ? .04 : -.04)));
+    }));
+    const sides=new Set([...positions.map(position=>position.side),...frame.tracks.map(track=>track.side)]);
+    frame.legend=[...sides].map(side=>situationPalette[side]).filter(Boolean);
+    frame.focusByEvent=new Map(Object.entries(warScenes[mapId]).flatMap(([number,scene])=>{
+      const eventNo=Number(number);
+      const event=events.get(eventNo);
+      const focus=scene.focus??(event&&resolveArchivePlace(event.placeId,places));
+      return focus?[[eventNo,focus]]:[];
+    }));
+  }
+
 }
