@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 190" role="img" aria-label="大名府与元城相对位置示意">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 190" role="img" aria-label="大名城位于元城东侧，两城隔河，故城镇位于更东侧">
   <defs>
     <pattern id="paper" width="13" height="13" patternUnits="userSpaceOnUse">
       <path d="M1 3h2m5 7h3m-7 2h2" stroke="#876d46" opacity=".13" stroke-width=".5"/>
@@ -12,6 +12,11 @@
     <path d="M255 186Q246 155 262 127T293 93 296 58 310 6" stroke-width="11"/>
     <path d="M16 99Q42 102 70 95T103 64Q112 36 99 10" stroke-width="5"/>
   </g>
+  <g fill="none" stroke="#9e8451" stroke-width="1" stroke-dasharray="4 3">
+    <path d="M92 60Q115 48 148 61"/>
+    <path d="M69 114Q84 127 103 129"/>
+    <path d="M234 50Q254 61 254 80"/>
+  </g>
   <g fill="#c6a579" stroke="#745437" stroke-width="2.1">
     <path d="M104 72H144V109H101V79Z"/>
     <path d="M197 76H229V108H194V83Z"/>
@@ -19,13 +24,21 @@
   <g fill="none" stroke="#f4e3bf" stroke-width="1">
     <path d="M106 76H140V105H105ZM199 80H225V104H198Z"/>
   </g>
+  <path d="M117 72v-4h8v4" fill="none" stroke="#745437" stroke-width="1.5"/>
   <g font-family="system-ui,sans-serif" fill="#3c372a" font-size="8" text-anchor="middle" paint-order="stroke" stroke="#f2e7ca" stroke-width="2" stroke-linejoin="round">
-    <text x="123" y="95">元城</text>
+    <text x="121" y="95">元城</text>
+    <text x="121" y="65">北门</text>
+    <text x="121" y="29">馆陶方向</text>
+    <text x="28" y="105">李固镇方向</text>
+    <text x="78" y="145">西线</text>
+    <text x="247" y="43">东线</text>
     <text x="213" y="95">大名城</text>
-    <text x="76" y="70">永济渠</text>
+    <text x="77" y="75">永济渠</text>
+    <text x="163" y="159">城南渡河区</text>
+    <text x="294" y="115">黄河东道北岔</text>
     <text x="170" y="126">两城间河道</text>
     <text x="288" y="69">故城镇</text>
-    <text x="82" y="178" font-size="7">小说空间示意 · 水道与城址未按比例</text>
+    <text x="82" y="178" font-size="7">小说方位示意 · 旧河道、营垒和城址未核</text>
     <text x="322" y="26">北</text>
   </g>
   <path d="M322 18V7m-3 5 3-5 3 5" fill="none" stroke="#594d36" stroke-width="1.2"/>

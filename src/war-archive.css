@@ -58,3 +58,12 @@ body.war-archive {
 }
 .war-archive .archive-crumbs { margin-bottom: 12px; }
 .war-archive .archive-row .archive-links + .archive-line { margin-top: 3px; }
+.battle-archive-crumbs button, .battle-archive-links button {
+  padding: 3px 4px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}

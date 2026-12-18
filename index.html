@@ -35,7 +35,6 @@
     </div>
     <nav class="top-actions" aria-label="主导航">
       <button id="toggle-explore" class="nav-button current" type="button" aria-label="探索地图" aria-controls="explore"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#compass"></use></svg><span>探索地图</span></button>
-      <a id="war-archive-nav" hidden class="nav-button" href="./wars.html">战争档案</a>
       <a id="stage-source-nav" hidden class="nav-button corpus-nav" href="./sgz.html">《三国志》</a>
       <button id="open-about" class="nav-button" type="button" aria-label="地图与史料"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#book"></use></svg><span>地图与史料</span></button>
     </nav>
@@ -50,7 +49,7 @@
           <button id="mode-places" class="filter" type="button" aria-pressed="false">历史地名</button>
         </div>
         <div id="event-controls">
-        <label id="battle-filter-label" hidden><input type="checkbox" id="battle-only"> 显示局部战场</label>
+        <label id="battle-filter-label" hidden><input type="checkbox" id="battle-only"> <span id="battle-filter-copy">显示局部战场</span></label>
         <div class="filters" id="source-filters" aria-label="史料筛选"></div>
         <label class="category-label" for="category">事件类型<select id="category"><option value="">全部类型</option></select></label>
         <details class="extra-filters" id="extra-filters">
@@ -165,6 +164,7 @@
     <div class="eyebrow">千古舆图 · ChronoAtlas</div>
     <h2 id="about-title">地图与史料</h2>
     <p id="catalog-about">数据库收录公元 184—280 年的三国史事。现代底图可放大至街道和乡镇级。</p>
+    <p id="war-archive-nav" hidden><a href="./wars.html">阅读战争档案</a></p>
     <p id="about-geography">地图上的古地名关联现代区域。一处古地名可以对应多个候选地点，详情会列出定位精度和争议。文学演义按作品内容收录，并在条目中单独标明。</p>
     <p id="about-attribution">地形与河流来自 Natural Earth，街道底图来自 OpenStreetMap。页面使用现代地理底图，历史疆域尚未收录。</p>
     <details class="about-sources"><summary>地图授权</summary><a href="./docs/data_sources.md">数据来源与授权</a></details>

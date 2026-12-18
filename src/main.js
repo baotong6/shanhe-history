@@ -1,6 +1,6 @@
 import {archiveHref, archiveIndex, mapArchiveNavigation} from './utils/wars.js';
 import {battleForPlace, battleKey, hasBattle} from './map/battle.js';
-import {renderBattleDirectory} from './components/battle-directory.js';
+import {renderBattleDirectory, renderWarMapDirectory} from './components/battle-directory.js';
 import {renderDetail} from './components/detail.js';
 import {mountFloatingPanel} from './components/floating-panel.js';
 import {novelChapter} from './utils/novel.js';
@@ -90,10 +90,15 @@ async function start() {
   const activeStage = catalog.world ? null : historyStages.find(stage => stage.available);
   const chapterLimit = byId('chapter-limit');
   const archive=novel?archiveIndex(catalog):null;
+  const expandedWarMaps=new Set();
+  let activeWarMapContext=null;
   const embeddedWarMap=novel&&params.get('embed')==='war-map';
   document.body.classList.toggle('war-map-embed',embeddedWarMap);
   const warNav=byId('war-archive-nav');
-  if(novel)warNav.hidden=false;
+  if(novel){
+    warNav.hidden=false;
+    byId('battle-filter-copy').textContent='显示战役地图';
+  }
   if (catalog.world) {
     byId('explore-title').textContent = '绍宋纪事';
     byId('mode-events').textContent='事件';
@@ -132,7 +137,7 @@ async function start() {
     }
     function syncArchiveProgress(){
       catalog.chapterLimit=Number(chapterLimit.value);
-      warNav.href=archiveHref(null,null,catalog.chapterLimit);
+      warNav.querySelector('a').href=archiveHref(null,null,catalog.chapterLimit);
     }
     syncArchiveProgress();
     chapterLimit.onchange = () => { syncArchiveProgress(); selection = null; applyFilters(); };
@@ -152,7 +157,10 @@ async function start() {
     scenePlaces:novel?catalog.places:[],
     chapterLabel:novel?event=>novelChapter(event,catalog):undefined,
     archiveNavigation:archive?key=>mapArchiveNavigation(archive,key,{
-      warId:params.get('war'),campaignId:params.get('campaign'),limit:catalog.chapterLimit,embed:embeddedWarMap,
+      warId:activeWarMapContext?.warId??params.get('war'),
+      campaignId:activeWarMapContext?.campaignId??params.get('campaign'),
+      limit:catalog.chapterLimit,embed:embeddedWarMap,withinMap:activeWarMapContext!==null,
+      visibleIds:activeWarMapContext?new Set(shown.map(event=>event.id)):undefined,
     }):undefined,
     onPlace(place, events) {
       if (sceneGroups.has(place.id) || battleForPlace(shown,place.id)) select('ancient',place);
@@ -167,12 +175,14 @@ async function start() {
     },
   });
 
-  function openBattle(event) {
+  function openBattle(event,context=null) {
     if(!shown.some(e=>e.id===event.id))return;
+    activeWarMapContext=context;
     const saved=selection, wasOpen=!explore.hidden, scroll=detailBody.scrollTop;
     const list=byId('event-list'), listScroll=list.scrollTop;
     select(null);setExplore(false);
     map.showBattle(event,shown,()=>{
+      activeWarMapContext=null;
       setExplore(wasOpen);selection=saved;refreshDetail();markSelected();refreshMap();
       detailBody.scrollTop=scroll;list.scrollTop=listScroll;
     });
@@ -288,7 +298,7 @@ async function start() {
     syncListDisclosure();
     syncPersonOptions();
     shown = catalog.events.filter(event => matchesTime(event, time) &&
-      (!battleOnly.checked || hasBattle(event)) &&
+      (!battleOnly.checked || hasBattle(event,{includeArchiveMaps:novel})) &&
       (!chapterLimit.value || event.chapter <= Number(chapterLimit.value)) &&
       (!sourceType || event.kind === sourceType) && (!category.value || event.category === category.value) &&
       (!polity.value || event.polityIds.includes(polity.value)) &&
@@ -299,12 +309,13 @@ async function start() {
       renderPlaceList();renderFilters();markSelected();refreshDetail();refreshMap();return;
     }
     if(battleOnly.checked){
-      byId('event-list-label').textContent='局部战场';
-      const count=renderBattleDirectory(byId('event-list'),shown,{
-        chapterLabel:novel?event=>novelChapter(event,catalog):event=>yearText(event.time.startYear),
-        openBattle
+      byId('event-list-label').textContent=novel?'战役地图':'局部战场';
+      const count=novel?renderWarMapDirectory(byId('event-list'),shown,{
+        archive,expanded:expandedWarMaps,openBattle,
+      }):renderBattleDirectory(byId('event-list'),shown,{
+        chapterLabel:event=>yearText(event.time.startYear),openBattle,
       });
-      byId('event-count').textContent=`${count} 个战场`;
+      byId('event-count').textContent=novel?`${count} 个战争专题`:`${count} 个战场`;
       renderFilters();markSelected();refreshDetail();refreshMap();return;
     }
     byId('event-list-label').textContent=novel?'剧情事件':'历史记录';

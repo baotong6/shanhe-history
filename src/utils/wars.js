@@ -95,27 +95,34 @@ export function dateRange(events) {
   return `${first.time.startYear}年`;
 }
 
-export function mapArchiveNavigation(index,key,{warId,campaignId,limit,embed}={}) {
+export function mapArchiveNavigation(index,key,{warId,campaignId,limit,embed,withinMap=false,visibleIds}={}) {
   const {war,campaign}=index.mapContext(key,warId,campaignId);
   if(!war)return null;
   const href=(entry)=>archiveHref(war.id,entry?.id,limit);
   const options={war:war.id,limit};
-  const isAvailable=map=>map?.events.some(event=>!limit||event.chapter<=limit);
+  const canRead=event=>(!limit||event.chapter<=limit)&&(!visibleIds||visibleIds.has(event.id));
+  const isAvailable=map=>map?.events.some(canRead);
   const breadcrumbs=[['战争档案',archiveHref(null,null,limit)],[war.name,href()]];
   if(campaign)breadcrumbs.push([campaign.name,href(campaign)]);
+  const mapTrail=[];
+  if(withinMap&&war.mapId!==key&&isAvailable(index.maps.get(war.mapId)))mapTrail.push([war.name,war.mapId]);
+  if(withinMap&&campaign&&campaign.mapId!==key&&isAvailable(index.maps.get(campaign.mapId)))
+    mapTrail.push([campaign.name,campaign.mapId]);
   const targets=[];
   if(war.mapId===key){
     for(const entry of war.campaigns){
-      if(!entry.events.some(event=>!limit||event.chapter<=limit))continue;
+      if(!entry.events.some(canRead))continue;
       const map=index.maps.get(entry.mapId);
+      const target=isAvailable(map)?map:entry.battlefields.find(isAvailable);
+      if(withinMap&&!target)continue;
       const anchor=index.place(entry.focusPlace)?.anchor;
-      targets.push({label:entry.name, href:href(entry), point:anchor?[anchor.lat,anchor.lon]:mapPoint(map),
+      targets.push({label:entry.name, href:href(entry), mapKey:target?.key, point:anchor?[anchor.lat,anchor.lon]:mapPoint(map),
         bounds: map?.events.length ? sharedGeometry(map.events[0])?.bounds : null});
     }
   }else if(campaign?.mapId===key){
     for(const field of campaign.battlefields.filter(isAvailable)){
-      targets.push({label:field.name,href:warMapHref(field.key,{...options,campaign:campaign.id}),point:mapPoint(field)});
+      targets.push({label:field.name,mapKey:field.key,href:warMapHref(field.key,{...options,campaign:campaign.id}),point:mapPoint(field)});
     }
   }
-  return {breadcrumbs,targets,embed};
+  return {breadcrumbs,mapTrail,targets,embed,withinMap};
 }

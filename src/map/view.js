@@ -55,7 +55,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
   let missionLegend = null;
   function clearMissionLegend(){if(missionLegend){missionLegend.remove();missionLegend=null;}}
   let battleEvent = null, series = [], previousView = null, onReturn = null;
-  let archiveNav=null, battleTimer=null;
+  let archiveNav=null, battleTimer=null, openArchiveMap=null;
   const playButton=byId('battle-play');
   function stopBattlePlayback(){
     clearInterval(battleTimer);
@@ -64,7 +64,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
   }
   const closeButton=byId("battle-close");
   function restoreBattle(){const callback=onReturn;clearBattle();callback?.();}
-  function clearBattle() { stopBattlePlayback(); archiveNav=null; cancelAnimationFrame(missionAnimation); missionPrevious=null; flightPrevious=null; clearMissionLegend(); onReturn=null; battle.clearLayers(); battleEvent = null; series = []; if(battlePanel) battlePanel.hidden = true; if(previousView){const v=previousView;previousView=null;map.setView(v.center,v.zoom,{animate:false});drawMarkers();drawLabels();} }
+  function clearBattle() { stopBattlePlayback(); archiveNav=null; openArchiveMap=null; cancelAnimationFrame(missionAnimation); missionPrevious=null; flightPrevious=null; clearMissionLegend(); onReturn=null; battle.clearLayers(); battleEvent = null; series = []; if(battlePanel) battlePanel.hidden = true; if(previousView){const v=previousView;previousView=null;map.setView(v.center,v.zoom,{animate:false});drawMarkers();drawLabels();} }
   function battleColor(side){if(battleEvent?.schematic?.battlefield?.startsWith('xia-'))return ({song:'#dc5656',xia:'#a98635',liao:'#5285cc',jin:'#9b79ce',mongol:'#369575'})[side]??'#a98635';return ({song:'#285e89',jin:'#a23f30',qi:'#895069',neutral:'#a36b28'})[side]??'#a36b28';}
   function battleSymbol(kind){
     const ns='http://www.w3.org/2000/svg', svg=document.createElementNS(ns,'svg');
@@ -99,6 +99,14 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
   // Mission progress follows the selected narrative event, not the chapter alone.
   const missionStops={1792:0,1793:0,1794:1,1795:2,1796:3,1797:4,1798:5,1799:9,1800:9,1801:10,1802:10,1803:11,1804:12,1805:13,1806:14,1808:14,1809:14,1810:15,1814:15,1815:15,1816:15,1838:15};
   let missionPrevious=null, missionAnimation=0, flightPrevious=null, legendKey=null;
+  function archiveTarget(label,target) {
+    if(!archiveNav.withinMap)return archiveLink(label,target.href,archiveNav.embed);
+    const button=element('button','',label);
+    button.type='button';
+    button.onclick=()=>openArchiveMap?.(target.mapKey);
+    return button;
+  }
+
   function drawArchiveTargets(geometry){
     if(!archiveNav?.targets.length)return;
     const frame=L.latLngBounds(geometry.bounds);
@@ -114,7 +122,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
         L.rectangle(target.bounds,{pane:'battle-overlay',interactive:false,color:'#f3d288',
           weight:1.2,dashArray:'5 5',fillOpacity:.045}).addTo(battle);
       }
-      const link=archiveLink(outside?`${index+1}↗`:String(index+1),target.href,archiveNav.embed);
+      const link=archiveTarget(outside?`${index+1}↗`:String(index+1),target);
       link.className='archive-map-marker';
       link.title=target.label+(outside?'（图外）':'');
       link.setAttribute('aria-label',target.label);
@@ -134,13 +142,19 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
     if(!archiveNav)return;
     const breadcrumbs=element('nav','battle-archive-crumbs');
     breadcrumbs.setAttribute('aria-label','战事地图路径');
-    for(const [name,href] of archiveNav.breadcrumbs)breadcrumbs.append(archiveLink(name,href,archiveNav.embed),element('span','','›'));
+    if(archiveNav.withinMap){
+      for(const [name,mapKey] of archiveNav.mapTrail)
+        breadcrumbs.append(archiveTarget(name,{mapKey}),element('span','','›'));
+    }else{
+      for(const [name,href] of archiveNav.breadcrumbs)
+        breadcrumbs.append(archiveLink(name,href,archiveNav.embed),element('span','','›'));
+    }
     breadcrumbs.append(element('span','',battleName(series[0])));
     block.append(breadcrumbs);
     if(archiveNav.targets.length){
       const links=element('div','battle-archive-links');
       for(const [index,target] of archiveNav.targets.entries())
-        links.append(archiveLink(`${index+1}. ${target.label}`,target.href,archiveNav.embed));
+        links.append(archiveTarget(`${index+1}. ${target.label}`,target));
       block.append(links);
     }
     closeButton.hidden=archiveNav.embed;
@@ -814,6 +828,12 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
           this.showBattle(next,events,callback);
         };
       }
+      openArchiveMap=key=>{
+        const target=battleDirectory(events,{includeArchiveMaps:true}).find(map=>map.key===key);
+        if(!target)return;
+        const next=target.events.find(scene=>scene.id===battleEvent.id)??target.events[0];
+        this.showBattle(next,events,callback);
+      };
       renderArchiveNavigation(battleKey(event));
       if(playButton)playButton.hidden=!archiveNav||series.length<2;
       const groups=battleGroups(series);

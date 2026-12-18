@@ -50,3 +50,18 @@ test('northern expedition routes and local stages have valid event and map refer
     assert.ok(SHELL.includes(path));
   }
 });
+
+test('Daming combines the fleet transfer, northern relief and both frozen fronts before the breach',()=>{
+  const entry=battleDirectory(catalog.stories).find(map=>map.key==='northern-daming');
+  const scenes=battleSeries(catalog.stories,entry.events[0]);
+  assert.deepEqual(battleGroups(scenes).map(group=>group.name),[
+    '双城对峙与水军换道','北垒拒援与合围','封冻后的东西两线','除夕破城',
+  ]);
+  assert.equal(scenes.length,29);
+  assert.ok(scenes.every(scene=>scene.schematic.note));
+  const find=id=>scenes.findIndex(event=>event.id===`shaosong-event-${id}`);
+  assert.ok(find(2410)<find(2418)&&find(2418)<find(2422));
+  assert.equal(scenes[find(2441)].schematic.phase,scenes[find(2444)].schematic.phase);
+  assert.ok(scenes.slice(0,find(2483)).every(event=>event.schematic.units.every(unit=>!unit.label.includes('北门破口'))));
+  assert.ok(find(2483)<find(2486));
+});

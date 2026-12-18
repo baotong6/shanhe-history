@@ -1,3 +1,4 @@
+import {warMapTree} from '../src/components/battle-directory.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -103,4 +104,22 @@ test('Taiyuan tracks siege works and reveals the breaches in narrative order',()
   assert.ok(southwest.schematic.units.every(unit=>unit.label!=='东北破口'));
   assert.ok(northeast.schematic.units.some(unit=>unit.label==='东北破口'));
   assert.match(northeast.schematic.note,/一刻钟后/);
+});
+
+
+test('atlas groups strategic, regional and local maps under wars at the current reading progress',()=>{
+  const visible=catalog.stories.filter(event=>event.chapter<=398);
+  const {wars}=warMapTree(index,visible);
+  const north=wars.find(war=>war.id==='northern-expedition');
+  assert.equal(north.map.key,'northern-war');
+  const hedong=north.campaigns.find(campaign=>campaign.id==='hedong-campaign');
+  assert.equal(hedong.map.key,'region-hedong-campaign');
+  assert.deepEqual(hedong.fields.map(field=>field.key),['taiyuan-siege']);
+  assert.ok(hedong.fields[0].events.every(event=>event.chapter<=398));
+  assert.ok(!north.campaigns.some(campaign=>campaign.id==='huolu-campaign'));
+  const navigation=mapArchiveNavigation(index,hedong.map.key,{
+    warId:north.id,campaignId:hedong.id,withinMap:true,visibleIds:new Set(visible.map(event=>event.id)),
+  });
+  assert.equal(navigation.targets[0].mapKey,'taiyuan-siege');
+  assert.deepEqual(navigation.mapTrail,[[north.name,north.map.key]]);
 });

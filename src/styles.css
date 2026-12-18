@@ -670,3 +670,31 @@ body {
 #event-list { min-height:0; }
 #battle-resize { color:var(--muted); }
 #battle-resize:hover { color:var(--green); background:var(--raised); }
+
+.war-map-group { border-bottom: 1px solid var(--border); }
+.war-map-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 4px;
+  cursor: pointer;
+  list-style: none;
+}
+.war-map-heading::-webkit-details-marker { display: none; }
+.war-map-heading::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  flex: 0 0 7px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(-45deg);
+}
+.war-map-group[open] > .war-map-heading::before { transform: translateY(-2px) rotate(45deg); }
+.war-map-heading strong { color: #f0d7a2; }
+.war-map-heading small { margin-inline-start: auto; color: var(--muted); white-space: nowrap; }
+.war-map-children { margin-inline-start: 10px; padding-inline-start: 7px; border-inline-start: 1px solid var(--border); }
+.war-map-children > .war-map-group:last-child, .war-map-entry:last-child { border-bottom: 0; }
+.war-map-entry { padding-block: 8px; }
+.war-map-entry strong { font-size: 13px; }
