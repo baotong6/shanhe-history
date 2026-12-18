@@ -87,3 +87,20 @@ test('Huolu keeps one ordered battle timeline when the pursuit switches map fram
   const beforePursuit=battleSeries(catalog.stories.filter(event=>event.chapter<416),map.events[0]);
   assert.ok(beforePursuit.every(event=>battleBackground(event)==='huolu-battle.svg'));
 });
+
+test('Taiyuan tracks siege works and reveals the breaches in narrative order',()=>{
+  const map=index.maps.get('taiyuan-siege');
+  const series=battleSeries(catalog.stories,map.events[0]);
+  assert.deepEqual(battleGroups(series).map(group=>group.name),[
+    '东南立寨与接战','三面围城','城西汾水工事','除夕三面作业','西南破口','东北破口',
+  ]);
+  assert.deepEqual([...new Set(series.map(event=>event.chapter))],[397,398,399,400]);
+  for(const event of series)assert.equal(battleBackground(event),'taiyuan-siege.svg');
+  const before=series.filter(event=>event.id<'shaosong-event-2484');
+  assert.ok(before.every(event=>event.schematic.units.every(unit=>!unit.label.includes('破口'))));
+  const [southwest,northeast]=series.slice(-2);
+  assert.ok(southwest.schematic.units.some(unit=>unit.label==='西南破口'));
+  assert.ok(southwest.schematic.units.every(unit=>unit.label!=='东北破口'));
+  assert.ok(northeast.schematic.units.some(unit=>unit.label==='东北破口'));
+  assert.match(northeast.schematic.note,/一刻钟后/);
+});

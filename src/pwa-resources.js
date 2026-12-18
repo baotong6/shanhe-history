@@ -1,6 +1,6 @@
 // Explicitly allowlist only the public resources used by the app. Do not
 // precache directories, local research imports, or third-party map tiles.
-export const CACHE_VERSION = 'v70';
+export const CACHE_VERSION = 'v71';
 export const SHELL = [
   'index.html','wars.html','person.html','sgz.html','offline.html','manifest.webmanifest',
   'assets/map/daming-battle.svg','assets/map/taiyuan-siege.svg','assets/map/huolu-battle.svg',
