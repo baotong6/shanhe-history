@@ -253,7 +253,15 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
     const background=battleBackground(battleEvent);
     if(background) L.imageOverlay(new URL(`../../assets/map/${background}`,import.meta.url).href,g.bounds,{pane:'battle-overlay',opacity:opacity*.95,interactive:false}).addTo(battle);
     if(g.river && battleName(battleEvent)!=='下蔡—八公山战场') L.polyline(g.river,{...opts,color:'#367f9f',weight:15}).addTo(battle);
-    for(const [i,route] of (byId('battle-routes').checked?g.routes:[]).entries()) { const color=battleColor(g.routeSides[i]); L.polyline(route,{...opts,color,weight:4,dashArray:'8 5'}).addTo(battle); if(route.length>1){const end=route.at(-1),start=route.at(-2);const angle=Math.atan2(-(end[0]-start[0]),(end[1]-start[1])*Math.cos(end[0]*Math.PI/180))*180/Math.PI;const arrow=element('span','battle-arrow','➤');arrow.style.color=color;arrow.style.transform=`rotate(${angle}deg)`;L.marker(end,{...opts,keyboard:false,icon:L.divIcon({className:'battle-arrow-icon',html:arrow,iconSize:[20,20],iconAnchor:[10,10]})}).addTo(battle);}}
+    const localXia=background?.startsWith('xia-');
+    if(localXia&&byId('battle-routes').checked) for(const [i,route] of g.routes.entries()) for(let j=1;j<route.length;j++){
+      const a=map.latLngToLayerPoint(route[j-1]),b=map.latLngToLayerPoint(route[j]),dx=b.x-a.x,dy=b.y-a.y,len=Math.hypot(dx,dy);if(len<5)continue;
+      const nx=-dy/len,ny=dx/len,bend=Math.min(18,len*.12),width=Math.min(6,len*.14),t=1-Math.min(13,len*.32)/len;
+      const geo=(u,w=0)=>map.layerPointToLatLng(L.point(a.x+dx*u+nx*(4*bend*u*(1-u)+w),a.y+dy*u+ny*(4*bend*u*(1-u)+w)));
+      const left=[],right=[];for(let q=0;q<=16;q++){const u=t*q/16,w=width*(1-.65*q/16);left.push(geo(u,w));right.push(geo(u,-w));}
+      const color=battleColor(g.routeSides[i]);L.polygon([...left,geo(t,width*1.35),geo(1),geo(t,-width*1.35),...right.reverse()],{...opts,color,weight:.7,fillColor:color,fillOpacity:opacity*.45}).addTo(battle);
+    }
+    for(const [i,route] of (!localXia&&byId('battle-routes').checked?g.routes:[]).entries()) { const color=battleColor(g.routeSides[i]); L.polyline(route,{...opts,color,weight:4,dashArray:'8 5'}).addTo(battle); if(route.length>1){const end=route.at(-1),start=route.at(-2);const angle=Math.atan2(-(end[0]-start[0]),(end[1]-start[1])*Math.cos(end[0]*Math.PI/180))*180/Math.PI;const arrow=element('span','battle-arrow','➤');arrow.style.color=color;arrow.style.transform=`rotate(${angle}deg)`;L.marker(end,{...opts,keyboard:false,icon:L.divIcon({className:'battle-arrow-icon',html:arrow,iconSize:[20,20],iconAnchor:[10,10]})}).addTo(battle);}}
     for(const unit of g.units) {
       const marker=element('div','battle-unit');
       if(unit.context) marker.classList.add('battle-context');
