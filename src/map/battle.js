@@ -45,11 +45,11 @@ function warVariant(event,key) {
 }
 function variants(event) {
   const v=Object.keys(warScenes).map(key=>warVariant(event,key)).filter(Boolean);
-  return v.length?v:[event];
+  return v.length?v:(battleKey(event)==='xia-war'?[]:[event]);
 }
 export function battleSeries(events, event) {
   const key=battleKey(event);
-  return key ? events.map(e=>warVariant(e,key)??e).filter(e=>battleKey(e)===key).sort((a,b)=>(a.chapter??0)-(b.chapter??0)||a.id.localeCompare(b.id)) : [];
+  return key ? events.map(e=>warVariant(e,key)??(key==='xia-war'?null:e)).filter(Boolean).filter(e=>battleKey(e)===key).sort((a,b)=>(a.chapter??0)-(b.chapter??0)||a.id.localeCompare(b.id)) : [];
 }
 // One entry per shared battlefield, respecting the currently visible events.
 export function battleDirectory(events) {

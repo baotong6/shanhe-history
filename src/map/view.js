@@ -115,8 +115,26 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
         L.polyline([point,map.layerPointToLatLng(L.point(p.x+x+(x<0?w:0),p.y+y+10))],{...opts,color,weight:1,opacity:.65}).addTo(battle);
         L.marker(point,{pane:'battle-points',interactive:false,icon:L.divIcon({className:'battle-point-icon',html:el,iconSize:[w,h],iconAnchor:[-x,-y]})}).addTo(battle);
       }
-      for(const node of g.nodes)label(node.point,node.label,'#594a36');
-      for(const track of g.tracks){const stops=track.stops.filter(s=>s.event<=no);if(!stops.length)continue;const current=stops.at(-1);const points=stops.map(s=>s.point);if(byId('battle-routes').checked&&points.length>1)L.polyline(points,{...opts,color:track.color,weight:3,dashArray:'7 4'}).addTo(battle);if(bounds.contains(current.point))label(current.point,track.label,track.color,true);}
+      // Use the same tapered, curved ribbon arrows as the diplomatic routes.
+      const strategic=key==='xia-war';
+      const previous=strategic?Number(series[Math.max(0,series.findIndex(e=>e.id===battleEvent.id)-1)]?.id.split('-').at(-1)??0):0;
+      function ribbon(a0,b0,color,past){
+        const a=map.latLngToLayerPoint(a0),b=map.latLngToLayerPoint(b0),dx=b.x-a.x,dy=b.y-a.y,len=Math.hypot(dx,dy);
+        if(len<5)return;
+        const nx=-dy/len,ny=dx/len,bend=Math.min(18,len*.12),width=Math.min(6,len*.14),head=Math.min(13,len*.32),t=1-head/len;
+        const geo=(u,w=0)=>map.layerPointToLatLng(L.point(a.x+dx*u+nx*(4*bend*u*(1-u)+w),a.y+dy*u+ny*(4*bend*u*(1-u)+w)));
+        const left=[],right=[];
+        for(let j=0;j<=16;j++){const u=t*j/16,w=width*(1-.65*j/16);left.push(geo(u,w));right.push(geo(u,-w));}
+        L.polygon([...left,geo(t,width*1.35),geo(1),geo(t,-width*1.35),...right.reverse()],{...opts,color,weight:.7,fillColor:color,fillOpacity:opacity*(past?.07:.45),opacity:opacity*(past?.19:.9)}).addTo(battle);
+      }
+      const active=g.tracks.map(track=>({track,stops:track.stops.filter(s=>s.event<=no)})).filter(x=>x.stops.length);
+      if(byId('battle-routes').checked)for(const {track,stops} of active){
+        if(strategic){for(let i=1;i<stops.length;i++)ribbon(stops[i-1].point,stops[i].point,track.color,stops[i].event<=previous);}
+        else if(stops.length>1)L.polyline(stops.map(s=>s.point),{...opts,color:track.color,weight:3,dashArray:'7 4'}).addTo(battle);
+      }
+      const primary=new Set(['沙州（敦煌）','济桑（凉州以东）','兴庆府','镇戎军','灵州','洪州','龙州','盐州','延安府','蒲津西岸宋营','西京·大同','东胜州','兀剌海城','金河泊','阴山','克夷门']);
+      for(const node of g.nodes)if(!strategic||primary.has(node.label))label(node.point,node.label,'#594a36');
+      for(const {track,stops} of active){const current=stops.at(-1);if(bounds.contains(current.point)&&(!strategic||track.label!=='察哥'||no<1985))label(current.point,track.label,track.color,true);}
       return;
     }
     if(g.geographic){
@@ -658,7 +676,9 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
       byId('battle-details').open=false;
       byId('battle-scenes').open=false;
       byId('battle-other-people').open=false;
-      showBattleStage(Math.max(0,series.findIndex(e=>e.id===event.id)));
+      const exact=series.findIndex(e=>e.id===event.id);
+      const nearest=battleKey(event)==='xia-war'?series.reduce((best,e,i)=>Number(e.id.split('-').at(-1))<=Number(event.id.split('-').at(-1))?i:best,0):0;
+      showBattleStage(exact>=0?exact:nearest);
       clampBattlePanel();
       drawMarkers();drawLabels();
       fitBattle();
