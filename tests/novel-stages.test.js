@@ -18,10 +18,21 @@ test('绍宋独立目录与引用完整',()=>{
  assert.ok(isShaosong(new URLSearchParams('event=shaosong-event-001')));
  assert.ok(!isShaosong(new URLSearchParams('event=peach-oath')));
 });
-test('绍宋所有已录事件均有有效地理锚点及说明',()=>{
+test('绍宋已录事件有地理说明，待考地点留空锚点',()=>{
  const p=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
  const places=new Map(p.places.map(x=>[x.id,x]));
- for(const e of p.events){const x=places.get(e.placeId);assert.ok(x?.anchor,e.title);assert.ok(Number.isFinite(x.anchor.lat)&&Math.abs(x.anchor.lat)<=90);assert.ok(Number.isFinite(x.anchor.lon)&&Math.abs(x.anchor.lon)<=180);assert.ok(x.geographyStatus);assert.notEqual(e.geography.precision,'unknown');}
+ for(const event of p.events){
+  const place=places.get(event.placeId);
+  assert.ok(place?.geographyStatus,event.title);
+  if(event.geography.precision==='unknown'){
+   assert.equal(place.anchor,null,event.title);
+   assert.ok(event.geography.note&&place.evidence.length,event.title);
+   continue;
+  }
+  assert.ok(place.anchor,event.title);
+  assert.ok(Number.isFinite(place.anchor.lat)&&Math.abs(place.anchor.lat)<=90);
+  assert.ok(Number.isFinite(place.anchor.lon)&&Math.abs(place.anchor.lon)<=180);
+ }
 });
 
 test('绍宋第二卷保持全局章回编号、独立卷次和出处',()=>{
