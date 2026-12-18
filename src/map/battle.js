@@ -1,4 +1,4 @@
-import {battlefields, warScenes} from './battlefields.js';
+import {battlefields, warScenes, regionalWarSteps} from './battlefields.js';
 
 // Schematic coordinates are illustrative, not surveyed historical geography.
 export function schematicGeometry(event) {
@@ -40,16 +40,18 @@ export function battleKey(event) {
   return ['shaosong-xiacai','shaosong-bagong'].includes(event.placeId) ? 'huai' : event.placeId;
 }
 function warVariant(event,key) {
-  const scene=warScenes[key]?.[Number(event.id.split('-').at(-1))];
+  const no=Number(event.id.split('-').at(-1));
+  if(regionalWarSteps[key]&&!regionalWarSteps[key].includes(no))return null;
+  const scene=warScenes[key]?.[no];
   return scene&&event.id.startsWith('shaosong-event-')?{...event,schematic:scene}:null;
 }
 function variants(event) {
   const v=Object.keys(warScenes).map(key=>warVariant(event,key)).filter(Boolean);
-  return v.length?v:(battleKey(event)==='xia-war'?[]:[event]);
+  return v.length?v:((battleKey(event)==='xia-war'||regionalWarSteps[battleKey(event)])?[]:[event]);
 }
 export function battleSeries(events, event) {
   const key=battleKey(event);
-  return key ? events.map(e=>warVariant(e,key)??(key==='xia-war'?null:e)).filter(Boolean).filter(e=>battleKey(e)===key).sort((a,b)=>(a.chapter??0)-(b.chapter??0)||a.id.localeCompare(b.id)) : [];
+  return key ? events.map(e=>warVariant(e,key)??((key==='xia-war'||regionalWarSteps[key])?null:e)).filter(Boolean).filter(e=>battleKey(e)===key).sort((a,b)=>(a.chapter??0)-(b.chapter??0)||a.id.localeCompare(b.id)) : [];
 }
 // One entry per shared battlefield, respecting the currently visible events.
 export function battleDirectory(events) {
