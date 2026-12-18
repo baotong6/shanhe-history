@@ -210,3 +210,18 @@ test('Queshu Valley links from Hedong and reveals the north gate with chapter 69
   assert.ok(scenes.every(scene=>battleBackground(scene)==='queshu-valley.svg'));
   assert.ok(SHELL.includes('assets/map/queshu-valley.svg'));
 });
+
+
+test('Taiping encounter plays five sourced steps before the Huolu decision',()=>{
+  const map=index.maps.get('taiping-rain-skirmish');
+  const scenes=battleSeries(catalog.stories,map.events[0]);
+  assert.equal(map.nodeCount,5);
+  assert.ok(scenes.every(scene=>scene.id==='shaosong-event-2498'&&battleBackground(scene)==='huolu-battle.svg'));
+  assert.match(scenes[1].schematic.note,/牛皋.*接回伤员/);
+  assert.match(scenes[2].schematic.note,/兀术转向/);
+  assert.match(scenes.at(-1).title,/暴雨中双方后撤/);
+  const links=limit=>mapArchiveNavigation(index,'region-huolu-campaign',{warId:'northern-expedition',limit})
+    .targets.map(target=>target.mapKey);
+  assert.ok(!links(407).includes(map.key));
+  assert.equal(links(408)[0],map.key);
+});
