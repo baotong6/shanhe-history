@@ -1,3 +1,5 @@
+import {archiveIndex} from '../utils/wars.js';
+import {recordWarLinks} from './war-links.js';
 import {battlesForPlace,battleSeries,battleName,battleOptions} from '../map/battle.js';
 import {byId, element, icon} from '../utils/dom.js';
 import {dateText, isLiterary} from '../utils/catalog.js';
@@ -203,6 +205,14 @@ function renderEvent(content, event, related, choose, catalog, showBattle) {
   content.append(meta, element('p','detail-summary',event.summary));
   if (!novel && event.time.original && !['day','month'].includes(event.time.precision)) {
     content.append(element('p','',event.time.original));
+  }
+  if(novel){
+    const matches=archiveIndex(catalog).forEvent(event.id);
+    if(matches.length){
+      const archive=section('所属战争与战役');
+      archive.append(recordWarLinks(matches,catalog.chapterLimit));
+      content.append(archive);
+    }
   }
   if (event.detail !== event.summary) content.append(element('p','',event.detail));
   if (!novel && isLiterary(event)) content.append(element('p','','本条属于小说叙述，年代为阅读索引。'));

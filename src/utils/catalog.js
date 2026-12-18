@@ -110,8 +110,8 @@ export function createCatalog({events, places, modern, people, periods, polities
   };
 }
 
-export async function loadCatalog() {
-  if (isShaosong(new URLSearchParams(globalThis.location?.search ?? ''))) {
+export async function loadCatalog({forceWorld}={}) {
+  if (forceWorld==='shaosong'||isShaosong(new URLSearchParams(globalThis.location?.search ?? ''))) {
     const response = await fetch(new URL('../../data/novels/shaosong/project.json', import.meta.url));
     if (!response.ok) throw Error('绍宋数据加载失败');
     const project = await response.json();

@@ -24,7 +24,7 @@ test('northern expedition directory and switcher only use scenes within reading 
   }
   assert.equal(battleGroups(local.events).at(-1).name,'北垒拒援与合围');
   const shared=catalog.eventIndex.get('shaosong-event-2404');
-  assert.deepEqual(battleOptions(shared).map(event=>event.schematic.battlefield),['northern-war','northern-daming']);
+  assert.deepEqual(battleOptions(shared).map(event=>event.schematic.battlefield),['northern-war','northern-daming','region-daming-campaign']);
 });
 
 test('northern expedition routes and local stages have valid event and map references',()=>{

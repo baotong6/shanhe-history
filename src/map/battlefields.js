@@ -1,3 +1,6 @@
+import {archiveBattlefields, archiveBattleScenes} from '../../data/novels/shaosong/archive-battlefields.js';
+import {wars, campaigns} from '../../data/novels/shaosong/wars.js';
+import {archiveRoutes, compileArchiveMap} from '../../data/novels/shaosong/archive-maps.js';
 import {northernBattlefields, northernScenes} from '../../data/novels/shaosong/northern-expedition.js';
 
 // Shared frames for Shaosong battlefields.
@@ -4165,3 +4168,22 @@ export const regionalWarSteps = {
 
 Object.assign(battlefields, northernBattlefields);
 Object.assign(warScenes, northernScenes);
+
+export function registerArchiveMaps(project) {
+  const places=new Map(project.places.map(place=>[place.id,place]));
+  for(const [key,field] of Object.entries(archiveBattlefields)){
+    const fallback=field.fallbackAnchor;
+    const anchor=places.get(field.places[0])?.anchor??(fallback&&{lat:fallback[0],lon:fallback[1]});
+    if(!anchor)continue;
+    battlefields[key]={...field,anchor};
+    warScenes[key]=archiveBattleScenes[key];
+  }
+  for(const entry of [...wars,...campaigns]){
+    const route=archiveRoutes[entry.mapId]??archiveRoutes[entry.id];
+    if(!route)continue;
+    const map=compileArchiveMap(entry.mapId,entry.name+(entry.campaigns?' · 战略总图':' · 区域战役图'),route,places);
+    if(!map)continue;
+    battlefields[entry.mapId]=map.frame;
+    warScenes[entry.mapId]=map.scenes;
+  }
+}

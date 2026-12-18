@@ -1,15 +1,16 @@
 // Explicitly allowlist only the public resources used by the app. Do not
 // precache directories, local research imports, or third-party map tiles.
-export const CACHE_VERSION = 'v67';
+export const CACHE_VERSION = 'v69';
 export const SHELL = [
-  'index.html','person.html','sgz.html','offline.html','manifest.webmanifest',
-  'assets/map/daming-battle.svg','assets/map/xia-pujin.svg','assets/map/xia-river.svg','assets/map/xia-capital.svg','assets/map/xia-lingzhou.svg','assets/map/xia-wulahai.svg','assets/map/xingguo-battle.svg','assets/map/zichuan-battle.svg','assets/map/yaoshan-battle.svg','assets/map/fangzhou-battle.svg','assets/map/diaoyin-battle.svg','assets/map/xiaowusao-battle.svg','assets/map/dongping-battle.svg','assets/map/jiangning-battle.svg','assets/map/changshe-battle.svg','assets/map/wuhe-battle.svg','assets/map/luoyang-battle.svg','assets/map/shanzhou-battle.svg','assets/map/huai-battle.svg','assets/map/nanyang-battle.svg','assets/map/liangshan-0.svg','assets/map/liangshan-1.svg','assets/map/liangshan-2.svg','assets/map/liangshan-3.svg','assets/mark.svg','assets/icons.svg','assets/map/relief.webp','assets/map/world.webp',
+  'index.html','wars.html','person.html','sgz.html','offline.html','manifest.webmanifest',
+  'assets/map/daming-battle.svg','assets/map/taiyuan-siege.svg','assets/map/huolu-battle.svg',
+  'assets/map/hutuo-bridge.svg','assets/map/huangshui-camp.svg','assets/map/yuanjiang-siege.svg','assets/map/xia-pujin.svg','assets/map/xia-river.svg','assets/map/xia-capital.svg','assets/map/xia-lingzhou.svg','assets/map/xia-wulahai.svg','assets/map/xingguo-battle.svg','assets/map/zichuan-battle.svg','assets/map/yaoshan-battle.svg','assets/map/fangzhou-battle.svg','assets/map/diaoyin-battle.svg','assets/map/xiaowusao-battle.svg','assets/map/dongping-battle.svg','assets/map/jiangning-battle.svg','assets/map/changshe-battle.svg','assets/map/wuhe-battle.svg','assets/map/luoyang-battle.svg','assets/map/shanzhou-battle.svg','assets/map/huai-battle.svg','assets/map/nanyang-battle.svg','assets/map/liangshan-0.svg','assets/map/liangshan-1.svg','assets/map/liangshan-2.svg','assets/map/liangshan-3.svg','assets/mark.svg','assets/icons.svg','assets/map/relief.webp','assets/map/world.webp',
   'assets/app-icons/icon-192.png','assets/app-icons/icon-512.png',
   'assets/app-icons/maskable-512.png','assets/app-icons/apple-touch-180.png',
   'assets/vendor/leaflet/leaflet.css','assets/vendor/leaflet/leaflet.js',
   'assets/vendor/leaflet/images/layers-2x.png','assets/vendor/leaflet/images/layers.png',
   'assets/vendor/leaflet/images/marker-icon-2x.png','assets/vendor/leaflet/images/marker-icon.png','assets/vendor/leaflet/images/marker-shadow.png',
-  'src/styles.css','src/pwa.js','src/pwa-resources.js','src/main.js','src/person.js','src/corpus.js',
+  'src/war-archive.css','src/war-archive.js','src/components/war-links.js','src/utils/wars.js','data/novels/shaosong/wars.js','data/novels/shaosong/archive-maps.js','data/novels/shaosong/archive-battlefields.js','src/styles.css','src/pwa.js','src/pwa-resources.js','src/main.js','src/person.js','src/corpus.js',
   'src/components/floating-panel.js','src/components/battle-directory.js','src/components/comparison.js','src/components/detail.js','src/components/references.js',
   'src/map/battlefields.js','src/map/battle.js','src/map/clustering.js','src/map/view.js','src/search/index.js','src/search/view.js',
   'src/timeline/model.js','src/timeline/view.js','src/timeline/stages.js',
@@ -43,7 +44,7 @@ export function publicCacheKey(requestUrl, scopeUrl) {
 // didn't change. In particular, volume additions and corrected geography
 // need no extra version bump or build step.
 export const UPDATE_RESOURCES = [
-  'index.html','person.html','sgz.html','manifest.webmanifest','src/main.js',
+  'index.html','wars.html','person.html','sgz.html','manifest.webmanifest','src/main.js',
   'data/novels/shaosong/project.json','data/novels/shaosong/northern-expedition.js','src/utils/novel.js','src/styles.css','src/person.js','src/corpus.js','src/map/view.js','src/map/battle.js','src/map/battlefields.js','src/components/floating-panel.js','src/components/battle-directory.js','src/timeline/view.js','src/timeline/stages.js','data/sgz/events.json',
   'data/sgz/coverage.json','data/sgz/audit/reading-progress.json','data/gazetteer/review.json','data/places/three-kingdoms.json',
 ];

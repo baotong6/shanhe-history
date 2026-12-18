@@ -1,7 +1,10 @@
+import {registerArchiveMaps} from '../map/battlefields.js';
+
 export function isShaosong(params) {
   return params.get('world') === 'shaosong' || ['event','person','place','id'].some(k=>params.get(k)?.startsWith('shaosong-'));
 }
 export function novelInput(p) {
+  registerArchiveMaps(p);
   // A single chronological domain, independent of literary volumes.
   const startYear = Math.min(...p.events.map(event => event.time.startYear));
   const endYear = Math.max(...p.events.map(event => event.time.endYear));

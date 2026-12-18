@@ -22,6 +22,7 @@ export const northernBattlefields = {
     campaign: '北伐灭金',
     war: true,
     geographic: true,
+    overview: true,
     legend: [['宋', song]],
     bounds: [[34.2, 109.65], [41.05, 121.4]],
     places: ['shaosong-v5-zilugao', 'shaosong-daming', 'shaosong-pujin-west',

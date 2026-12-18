@@ -1,0 +1,70 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {wars, campaigns} from '../data/novels/shaosong/wars.js';
+import {createCatalog} from '../src/utils/catalog.js';
+import {novelInput} from '../src/utils/novel.js';
+import {archiveHref, archiveIndex, mapArchiveNavigation, warMapHref} from '../src/utils/wars.js';
+import {battleGroups} from '../src/map/battle.js';
+import {SHELL} from '../src/pwa-resources.js';
+
+const project=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
+const catalog=createCatalog(novelInput(project));
+catalog.gazetteer={places:new Map(project.places.map(place=>[place.id,place]))};
+const index=archiveIndex(catalog);
+const options={warId:'western-xia-war'};
+
+test('archive categories resolve to existing events, people and maps',()=>{
+  assert.equal(wars.filter(war=>!war.parallel).length,6);
+  assert.equal(wars.filter(war=>war.parallel).length,1);
+  assert.equal(index.wars.size,wars.length);
+  assert.equal(index.campaigns.size,campaigns.length);
+  for(const war of wars){
+    const row=index.wars.get(war.id);
+    assert.ok(row.start.time.startYear<=row.end.time.endYear);
+    assert.ok(war.commanderIds.every(id=>catalog.personIndex.has(id)));
+    assert.ok(war.campaigns.every(id=>index.campaigns.has(id)));
+    for(const id of [...war.bounds,...war.eventIds])
+      assert.ok(catalog.eventIndex.has('shaosong-event-'+id));
+  }
+  for(const c of campaigns){
+    assert.ok(index.campaigns.get(c.id).events.length);
+    assert.ok([c.mapId,...c.battlefieldIds].filter(Boolean).every(key=>index.maps.has(key)));
+    if(c.focusPlace)assert.ok(index.place(c.focusPlace)?.anchor,c.focusPlace);
+  }
+  assert.equal(index.campaigns.get('shanzhou-defense').warIds.length,2);
+  assert.ok(index.forPerson('shaosong-person-04').some(({war})=>war.id==='western-xia-war'));
+  assert.ok(index.forEvent('shaosong-event-2000').some(({war,matches})=>war.id==='western-xia-war'&&matches.some(c=>c.id==='xingling')));
+});
+
+test('Xia overview, campaigns and all five original local maps retain their reading paths',()=>{
+  const war=index.wars.get('western-xia-war');
+  assert.equal(war.campaigns.length,4);
+  assert.equal(new Set(war.campaigns.flatMap(c=>c.battlefieldIds)).size,5);
+  assert.deepEqual(battleGroups(index.maps.get(war.mapId).events).map(g=>g.name),[
+    '东西牵制','西辽东征与折返','倚河北进与破城','横山瓦解与灵州决战','河套争夺','会盟与战后秩序',
+  ]);
+  assert.equal(mapArchiveNavigation(index,'xia-war',options).targets.length,4);
+  assert.ok(mapArchiveNavigation(index,'xia-war',{...options,limit:307}).targets.every(target=>!target.href.includes('xingling')));
+  const regional=mapArchiveNavigation(index,'xia-xingling',options);
+  assert.ok(regional.targets.some(target=>target.href===warMapHref('xia-lingzhou',{war:'western-xia-war',campaign:'xingling'})));
+  const local=mapArchiveNavigation(index,'xia-lingzhou',{...options,limit:321});
+  assert.equal(local.breadcrumbs.at(-1)[1],archiveHref('western-xia-war','xingling',321));
+  assert.ok(SHELL.includes('wars.html'));
+  assert.ok(SHELL.includes('data/novels/shaosong/wars.js'));
+});
+
+test('all seven wars and all indexed campaigns have playable maps tied to existing records',()=>{
+  for(const entry of [...index.wars.values(),...index.campaigns.values()]){
+    const map=index.maps.get(entry.mapId);
+    assert.ok(map?.events.length,entry.id);
+    assert.ok(map.events.every(event=>catalog.eventIndex.has(event.id)),entry.id);
+  }
+  for(const id of ['taiyuan-siege','huolu-battle','hutuo-bridge','huangshui-camp','yuanjiang-siege']){
+    const map=index.maps.get(id);
+    assert.ok(map.events.every(event=>event.schematic.units.length),id);
+    assert.ok(SHELL.includes(`assets/map/${id}.svg`));
+  }
+  assert.ok(index.maps.get('huai').events.some(event=>event.id==='shaosong-event-063'));
+  assert.ok(mapArchiveNavigation(index,'region-hedong-campaign',{warId:'northern-expedition',limit:396}).targets.length===0);
+});

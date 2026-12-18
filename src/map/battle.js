@@ -47,24 +47,28 @@ function warVariant(event,key) {
 }
 function variants(event) {
   const v=Object.keys(warScenes).map(key=>warVariant(event,key)).filter(Boolean);
-  return v.length?v:((battleKey(event)==='xia-war'||regionalWarSteps[battleKey(event)])?[]:[event]);
+  const key=battleKey(event);
+  if(!v.length)return key==='xia-war'||regionalWarSteps[key]?[]:[event];
+  if(key&&v.every(scene=>scene.schematic.archiveMap)&&!v.some(scene=>battleKey(scene)===key))
+    return [...v,event];
+  return v;
 }
 export function battleOptions(event) {
   return variants(event).filter(variant=>battleKey(variant));
 }
-export function hasBattle(event) {
-  return Boolean(event.schematic || battleOptions(event).length);
+export function hasBattle(event,{includeArchiveMaps=false}={}) {
+  return Boolean(event.schematic || battleOptions(event).some(variant=>includeArchiveMaps||!battlefields[battleKey(variant)]?.archiveMap));
 }
 export function battleSeries(events, event) {
   const key=battleKey(event);
   return key ? events.map(e=>warVariant(e,key)??((key==='xia-war'||regionalWarSteps[key])?null:e)).filter(Boolean).filter(e=>battleKey(e)===key).sort((a,b)=>(a.chapter??0)-(b.chapter??0)||a.id.localeCompare(b.id)) : [];
 }
 // One entry per shared battlefield, respecting the currently visible events.
-export function battleDirectory(events) {
+export function battleDirectory(events,{includeArchiveMaps=false}={}) {
   const groups=new Map();
   for(const event of events.flatMap(variants)) {
     const key=battleKey(event);
-    if(!key||(!event.place?.anchor&&!battlefields[key]?.campaign))continue;
+    if(!key||(!includeArchiveMaps&&battlefields[key]?.archiveMap)||(!event.place?.anchor&&!battlefields[key]?.campaign&&!battlefields[key]?.archiveMap))continue;
     if(!groups.has(key))groups.set(key,[]);
     groups.get(key).push(event);
   }
@@ -119,6 +123,7 @@ export function battlesForPlace(events,id) {
     const key=battleKey(event);
     if(!key)continue;
     const frame=battlefields[key];
+    if(frame?.archiveMap)continue;
     const direct=event.placeId===id;
     const related=frame?.places.includes(id)
       || (key==='nanyang'&&id==='shaosong-nanyang')
@@ -159,7 +164,7 @@ function nanyangUnits(event) {
 }
 export function sharedGeometry(event) {
   const frame=battlefields[battleKey(event)];
-  if(frame?.geographic) return {war:frame.war,legend:frame.legend,tracks:frame.tracks,geographic:true,bounds:frame.bounds,nodes:frame.geoNodes,geoRoutes:frame.geoRoutes,units:[],routes:[]};
+  if(frame?.geographic) return {war:frame.war,legend:frame.legend,overview:frame.overview,tracks:frame.tracks,geographic:true,bounds:frame.bounds,nodes:frame.geoNodes,geoRoutes:frame.geoRoutes,units:[],routes:[]};
   if(frame) return schematicGeometry({...event,place:{anchor:frame.anchor},schematic:{
     ...event.schematic,widthKm:frame.widthKm,origin:frame.origin,nodes:frame.nodes
   }});

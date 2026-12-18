@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111d1b">
+  <meta name="description" content="《绍宋》战争档案与战役地图。">
+  <title>战争档案 · 绍宋舆图</title>
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./src/styles.css">
+  <link rel="stylesheet" href="./src/war-archive.css">
+  <script type="module" src="./src/pwa.js"></script>
+  <script type="module" src="./src/war-archive.js"></script>
+</head>
+<body class="war-archive">
+  <header class="topbar">
+    <a class="brand" href="./?world=shaosong">
+      <img src="./assets/mark.svg" width="36" height="36" alt="">
+      <span><strong>绍宋舆图</strong><small>千古舆图</small></span>
+    </a>
+    <nav class="archive-top-links" aria-label="主导航">
+      <a href="./?world=shaosong">返回绍宋地图</a>
+    </nav>
+  </header>
+  <main id="war-archive" class="archive-content" aria-busy="true">
+    <p role="status">正在载入战争档案…</p>
+  </main>
+</body>
+</html>

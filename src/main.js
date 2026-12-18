@@ -1,3 +1,4 @@
+import {archiveHref, archiveIndex, mapArchiveNavigation} from './utils/wars.js';
 import {battleForPlace, battleKey, hasBattle} from './map/battle.js';
 import {renderBattleDirectory} from './components/battle-directory.js';
 import {renderDetail} from './components/detail.js';
@@ -88,6 +89,11 @@ async function start() {
     linkedPlace ? {kind:'ancient', data:linkedPlace} : null;
   const activeStage = catalog.world ? null : historyStages.find(stage => stage.available);
   const chapterLimit = byId('chapter-limit');
+  const archive=novel?archiveIndex(catalog):null;
+  const embeddedWarMap=novel&&params.get('embed')==='war-map';
+  document.body.classList.toggle('war-map-embed',embeddedWarMap);
+  const warNav=byId('war-archive-nav');
+  if(novel)warNav.hidden=false;
   if (catalog.world) {
     byId('explore-title').textContent = '绍宋纪事';
     byId('mode-events').textContent='事件';
@@ -119,7 +125,17 @@ async function start() {
       about.showModal();
       byId('chapter-index-title').scrollIntoView({block:'start'});
     };
-    chapterLimit.onchange = () => { catalog.chapterLimit = Number(chapterLimit.value); selection = null; applyFilters(); };
+    const through=Number(params.get('through'));
+    if(Number.isInteger(through)&&through>0){
+      const available=catalog.chapters.filter(chapter=>chapter.number<=through).at(-1)?.number;
+      if(available)chapterLimit.value=String(available);
+    }
+    function syncArchiveProgress(){
+      catalog.chapterLimit=Number(chapterLimit.value);
+      warNav.href=archiveHref(null,null,catalog.chapterLimit);
+    }
+    syncArchiveProgress();
+    chapterLimit.onchange = () => { syncArchiveProgress(); selection = null; applyFilters(); };
   }
   const corpusNav = byId('stage-source-nav');
   corpusNav.hidden = home || !activeStage?.source;
@@ -135,6 +151,9 @@ async function start() {
     historicalPlaces:home ? [] : catalog.gazetteer.reviewed,
     scenePlaces:novel?catalog.places:[],
     chapterLabel:novel?event=>novelChapter(event,catalog):undefined,
+    archiveNavigation:archive?key=>mapArchiveNavigation(archive,key,{
+      warId:params.get('war'),campaignId:params.get('campaign'),limit:catalog.chapterLimit,embed:embeddedWarMap,
+    }):undefined,
     onPlace(place, events) {
       if (sceneGroups.has(place.id) || battleForPlace(shown,place.id)) select('ancient',place);
       else if (events.length === 1) chooseEvent(events[0]);
@@ -300,7 +319,7 @@ async function start() {
       row.type = 'button';
       row.dataset.eventId = event.id;
       const copy = element('span');
-      if(hasBattle(event)) copy.append(element('small','battle-tag','▧ 局部战场'));
+      if(hasBattle(event,{includeArchiveMaps:true})) copy.append(element('small','battle-tag','▧ 局部战场'));
       copy.append(element('strong','',event.title), element('small','',`${event.place.ancientName} · ${novel?novelChapter(event,catalog):event.sourceType}`));
       const year = element('time','',`${!novel&&event.time.precision === 'approximate' ? '≈' : ''}${yearText(event.time.startYear)}`);
       if (event.time.inferredWindow && event.time.startYear !== event.time.endYear) {
@@ -524,6 +543,18 @@ async function start() {
   if (linked) map.focusPlace(linked.place);
   if (linkedPlace) map.focusPlace(linkedPlace);
   if (linkedPerson) map.fitPlaces(shown.filter(event => catalog.world === 'shaosong' || !isLiterary(event)).map(event => event.place));
+  if(archive&&params.has('battle')){
+    const mapEntry=archive.maps.get(params.get('battle'));
+    const visibleIds=new Set(shown.map(event=>event.id));
+    const scenes=mapEntry?.events.filter(event=>visibleIds.has(event.id))??[];
+    const scene=scenes.find(event=>event.id===params.get('event'))??scenes[0];
+    if(scene)openBattle(scene);
+    else{
+      const message=byId('app-error');
+      message.textContent='当前阅读进度没有可用的战事地图节点。';
+      message.hidden=false;
+    }
+  }
 }
 
 start().catch(error => {

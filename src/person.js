@@ -1,3 +1,5 @@
+import {archiveIndex} from './utils/wars.js';
+import {recordWarLinks} from './components/war-links.js';
 import {referenceList} from './components/references.js';
 import {mountMap} from './map/view.js';
 import {getActivities, getTrajectory, getNovelTrajectory} from './utils/activities.js';
@@ -53,6 +55,13 @@ async function start() {
 
   document.title = `${person.name} · 人物档案 · 千古舆图 · ChronoAtlas`;
   const novel = catalog.world === 'shaosong';
+  if(novel){
+    const matches=archiveIndex(catalog).forPerson(person.id);
+    if(matches.length){
+      byId('person-war-links').append(recordWarLinks(matches));
+      byId('person-wars').hidden=false;
+    }
+  }
   const profile = catalog.sgz.profilesByPerson.get(person.id);
   document.body.classList.toggle('novel-world',novel);
   byId('person-name').textContent = person.name;
