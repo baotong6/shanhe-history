@@ -2615,6 +2615,27 @@
       "volumeChapter": 70,
       "title": "第七十章 进军",
       "sourceId": "shaosong-ch-397"
+    },
+    {
+      "number": 398,
+      "volume": 5,
+      "volumeChapter": 71,
+      "title": "第七十一章 兵临城下",
+      "sourceId": "shaosong-ch-398"
+    },
+    {
+      "number": 399,
+      "volume": 5,
+      "volumeChapter": 72,
+      "title": "第七十二章 倾诉",
+      "sourceId": "shaosong-ch-399"
+    },
+    {
+      "number": 400,
+      "volume": 5,
+      "volumeChapter": 73,
+      "title": "第七十三章 天惊",
+      "sourceId": "shaosong-ch-400"
     }
   ],
   "events": [
@@ -105421,6 +105442,706 @@
         "shaosong-song",
         "shaosong-jin"
       ]
+    },
+    {
+      "id": "shaosong-event-2465",
+      "title": "完颜折合所督金骑掠阵后退入太原关城",
+      "summary": "金骑一度逼近御驾，日军援兵先接战，宋军骑兵随后集结追击。金骑经羊马墙和关城之间的夹道撤回，追兵被关城弩火挡止。",
+      "detail": "金骑一度逼近御驾，日军援兵先接战，宋军骑兵随后集结追击。金骑经羊马墙和关城之间的夹道撤回，追兵被关城弩火挡止。",
+      "chapter": 398,
+      "time": {
+        "startYear": 1135,
+        "endYear": 1135,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎九年腊月廿三"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-v5-taiyuan-southeast",
+      "geography": {
+        "precision": "unknown",
+        "note": "原文叙金骑自东关出，袭东南营地，借南关掩护冲向汾水畔御驾；旧关城及接战点待核。"
+      },
+      "category": "战斗",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-398",
+          "locator": "第五卷·第七十一章 兵临城下"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-2466",
+      "title": "赵玖绕城察看后召年轻军官议攻太原",
+      "summary": "赵玖安抚日本武士后绕城察看，回营由王彦主持议事。诸将谈及东、南、北关城的防御与城西临汾水的条件，赵玖定下随兵力到齐逐步布置攻城阵地。",
+      "detail": "赵玖安抚日本武士后绕城察看，回营由王彦主持议事。诸将谈及东、南、北关城的防御与城西临汾水的条件，赵玖定下随兵力到齐逐步布置攻城阵地。",
+      "chapter": 398,
+      "time": {
+        "startYear": 1135,
+        "endYear": 1135,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎九年腊月廿三傍晚"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-v5-taiyuan-south-camp",
+      "geography": {
+        "precision": "unknown",
+        "note": "正文记城南中军营前设夯土将台、军士分列，具体营址未详。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-398",
+          "locator": "第五卷·第七十一章 兵临城下"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-2467",
+      "title": "王彦在太原城北布置砲车工场",
+      "summary": "马扩和后续军民抵达，王彦在城北立工场和砲车阵地；仁保忠督部众在城外逐步破除防护工事。",
+      "detail": "马扩和后续军民抵达，王彦在城北立工场和砲车阵地；仁保忠督部众在城外逐步破除防护工事。",
+      "chapter": 398,
+      "time": {
+        "startYear": 1135,
+        "endYear": 1135,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎九年腊月廿四"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-v5-taiyuan-north-yard",
+      "geography": {
+        "precision": "unknown",
+        "note": "正文分载城北砲车工场、中军帐，均为城北围军活动区，工场和军帐的相对位置未详。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-398",
+          "locator": "第五卷·第七十一章 兵临城下"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-2468",
+      "title": "后续宋军抵太原，三面开设施工作业",
+      "summary": "太原城下战兵、辅兵增至十万以上，赵玖令三面同时筹置砲阵。城内有人请出袭，完颜折合拒绝，打算等待宋军攻城器械接近完工。",
+      "detail": "太原城下战兵、辅兵增至十万以上，赵玖令三面同时筹置砲阵。城内有人请出袭，完颜折合拒绝，打算等待宋军攻城器械接近完工。",
+      "chapter": 398,
+      "time": {
+        "startYear": 1135,
+        "endYear": 1135,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎九年腊月廿五"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-taiyuan",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-398",
+          "locator": "第五卷·第七十一章 兵临城下"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-2469",
+      "title": "徐沟、团柏两寨被攻破",
+      "summary": "两寨告破后，南来兵员与民夫得以陆续赶到太原城下，永利监仍为后方补给大营。",
+      "detail": "两寨告破后，南来兵员与民夫得以陆续赶到太原城下，永利监仍为后方补给大营。",
+      "chapter": 398,
+      "time": {
+        "startYear": 1135,
+        "endYear": 1135,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎九年腊月廿六"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-v5-taiyuan-rear-stockades",
+      "geography": {
+        "precision": "unknown",
+        "note": "正文并记两寨于同日被攻下，未载各寨接战位置；徐沟镇与徐沟寨的具体关系待核。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-398",
+          "locator": "第五卷·第七十一章 兵临城下"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-2470",
+      "title": "宋军在太原城西开挖河道",
+      "summary": "随城外围营扩展，宋军开始在城西汾水旁挖河道，为化冻后从西面攻城作准备。",
+      "detail": "随城外围营扩展，宋军开始在城西汾水旁挖河道，为化冻后从西面攻城作准备。",
+      "chapter": 398,
+      "time": {
+        "startYear": 1135,
+        "endYear": 1135,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎九年腊月廿六"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-v5-taiyuan-west-water",
+      "geography": {
+        "precision": "unknown",
+        "note": "正文写城西汾水旁挖河筑堤，旧河道及工事范围未详。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-398",
+          "locator": "第五卷·第七十一章 兵临城下"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-2471",
+      "title": "吴玠部自太原城西抵达",
+      "summary": "约两万打吴字旗号的部众从西面到太原城下。守将完颜折合在城中见到宋军添援；当日下午开始下雪。",
+      "detail": "约两万打吴字旗号的部众从西面到太原城下。守将完颜折合在城中见到宋军添援；当日下午开始下雪。",
+      "chapter": 398,
+      "time": {
+        "startYear": 1135,
+        "endYear": 1135,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎九年腊月廿九"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-v5-taiyuan-north-yard",
+      "geography": {
+        "precision": "unknown",
+        "note": "正文分载城北砲车工场、中军帐，均为城北围军活动区，工场和军帐的相对位置未详。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-398",
+          "locator": "第五卷·第七十一章 兵临城下"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-2472",
+      "title": "吴玠渡河受降离石，分军牵制岚州与石盆寨",
+      "summary": "据吴玠在太原的禀报，他从吴堡寨渡河、受降石州治所离石后，令关师古督两支所部分趋娄烦与石盆寨，自己率两万人轻装赴太原。",
+      "detail": "据吴玠在太原的禀报，他从吴堡寨渡河、受降石州治所离石后，令关师古督两支所部分趋娄烦与石盆寨，自己率两万人轻装赴太原。",
+      "chapter": 399,
+      "time": {
+        "startYear": 1135,
+        "endYear": 1135,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎九年腊月廿九前"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-shizhou-jin",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-399",
+          "locator": "第五卷·第七十二章 倾诉"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-2473",
+      "title": "吴玠在中军帐向赵玖报告后军分派",
+      "summary": "吴玠转述郭浩主力经保德进朔州、拟牵制大同南路，耶律余睹和忽儿札胡思拟由阴山、云内牵制大同北路，吴璘留河外总揽转运。",
+      "detail": "吴玠转述郭浩主力经保德进朔州、拟牵制大同南路，耶律余睹和忽儿札胡思拟由阴山、云内牵制大同北路，吴璘留河外总揽转运。",
+      "chapter": 399,
+      "time": {
+        "startYear": 1135,
+        "endYear": 1135,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎九年腊月廿九"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-v5-taiyuan-north-yard",
+      "geography": {
+        "precision": "unknown",
+        "note": "正文分载城北砲车工场、中军帐，均为城北围军活动区，工场和军帐的相对位置未详。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-399",
+          "locator": "第五卷·第七十二章 倾诉"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-liao",
+        "shaosong-mongol",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-2474",
+      "title": "赵玖与吴玠谈军需消耗与岁末破城之约",
+      "summary": "赵玖说军需消耗超出预算，若能速取太原仍可在春日会战。他透露拟让吴玠统筹河东，并告以已与岳飞约定次日同试破城，命吴玠为成与未成各作准备。",
+      "detail": "赵玖说军需消耗超出预算，若能速取太原仍可在春日会战。他透露拟让吴玠统筹河东，并告以已与岳飞约定次日同试破城，命吴玠为成与未成各作准备。",
+      "chapter": 399,
+      "time": {
+        "startYear": 1135,
+        "endYear": 1135,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎九年腊月廿九"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-v5-taiyuan-north-yard",
+      "geography": {
+        "precision": "unknown",
+        "note": "正文分载城北砲车工场、中军帐，均为城北围军活动区，工场和军帐的相对位置未详。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-399",
+          "locator": "第五卷·第七十二章 倾诉"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-2475",
+      "title": "平清盛筹措药材冬衣探视受伤武士",
+      "summary": "平清盛抵押御赐宝石筹款，经刘晏与仁保忠同意购置药材、冬衣和食物，前往探视源为义等伤员。",
+      "detail": "平清盛抵押御赐宝石筹款，经刘晏与仁保忠同意购置药材、冬衣和食物，前往探视源为义等伤员。",
+      "chapter": 400,
+      "time": {
+        "startYear": 1135,
+        "endYear": 1135,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎九年腊月廿九傍晚"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-v5-taiyuan-wounded-camp",
+      "geography": {
+        "precision": "unknown",
+        "note": "正文只载平清盛由后勤营携补给前去探望伤员，未明所在营区。"
+      },
+      "category": "人物活动",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-400",
+          "locator": "第五卷·第七十三章 天惊"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-2476",
+      "title": "寒潮加重围城消耗，胡寅实行定额配给",
+      "summary": "元城外围营地因河面封冻主要依赖储粮，寒风使燃料和粮食消耗骤增。胡寅按作战人员优先实行配给。",
+      "detail": "元城外围营地因河面封冻主要依赖储粮，寒风使燃料和粮食消耗骤增。胡寅按作战人员优先实行配给。",
+      "chapter": 400,
+      "time": {
+        "startYear": 1135,
+        "endYear": 1135,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎九年腊月下旬"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-v5-yuancheng-west-camp",
+      "geography": {
+        "precision": "unknown",
+        "note": "胡寅沿渠见岳飞后入军营，帅营具体位置未详。"
+      },
+      "category": "经济",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-400",
+          "locator": "第五卷·第七十三章 天惊"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-2477",
+      "title": "宋军守住金军第二次大举进攻",
+      "summary": "寒潮之中，金军再攻大名府宋垒，宋军坚守。河东同一天开始在太原城西进行河道工程。",
+      "detail": "寒潮之中，金军再攻大名府宋垒，宋军坚守。河东同一天开始在太原城西进行河道工程。",
+      "chapter": 400,
+      "time": {
+        "startYear": 1135,
+        "endYear": 1135,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎九年腊月廿六"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-v5-daming-west-front",
+      "geography": {
+        "precision": "unknown",
+        "note": "小说西线靠黄河北道西岔河堤。甲、乙营区位置仅可按相对方位记录。"
+      },
+      "category": "战斗",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-400",
+          "locator": "第五卷·第七十三章 天惊"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-2478",
+      "title": "金军在元城南侧尝试截断两条河道",
+      "summary": "宋军斥候报告金军在南面集中民夫，试图截断宋军营垒两侧河流。岳飞判断此举也可能为来春阻滞宋军推进，并向胡寅说明。",
+      "detail": "宋军斥候报告金军在南面集中民夫，试图截断宋军营垒两侧河流。岳飞判断此举也可能为来春阻滞宋军推进，并向胡寅说明。",
+      "chapter": 400,
+      "time": {
+        "startYear": 1135,
+        "endYear": 1135,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎九年腊月廿八至廿九"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-v5-daming-south-cuts",
+      "geography": {
+        "precision": "unknown",
+        "note": "正文写金军在南面尝试连通两岔、截断水路，具体工地未详。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-400",
+          "locator": "第五卷·第七十三章 天惊"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-2479",
+      "title": "岳飞与胡寅议除夕攻元城",
+      "summary": "胡寅因补给线受威胁建议进一步限粮。岳飞提出先放开配给，次日进攻元城，说明此前围城旨在牵制金军、并与赵玖约定同日破城。",
+      "detail": "胡寅因补给线受威胁建议进一步限粮。岳飞提出先放开配给，次日进攻元城，说明此前围城旨在牵制金军、并与赵玖约定同日破城。",
+      "chapter": 400,
+      "time": {
+        "startYear": 1135,
+        "endYear": 1135,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎九年腊月廿九深夜"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-v5-yuancheng-west-camp",
+      "geography": {
+        "precision": "unknown",
+        "note": "胡寅沿渠见岳飞后入军营，帅营具体位置未详。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-400",
+          "locator": "第五卷·第七十三章 天惊"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-2480",
+      "title": "元城城外宋军宣布大举攻城，暂撤粮食定额",
+      "summary": "岳飞、胡寅与张荣议定当天攻元城，胡寅命暂停定额、赏军肉干和酒酿，使军民在攻城前补充食物。",
+      "detail": "岳飞、胡寅与张荣议定当天攻元城，胡寅命暂停定额、赏军肉干和酒酿，使军民在攻城前补充食物。",
+      "chapter": 400,
+      "time": {
+        "startYear": 1135,
+        "endYear": 1135,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎九年腊月三十早间"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-v5-yuancheng-west-camp",
+      "geography": {
+        "precision": "unknown",
+        "note": "胡寅沿渠见岳飞后入军营，帅营具体位置未详。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-400",
+          "locator": "第五卷·第七十三章 天惊"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song"
+      ]
+    },
+    {
+      "id": "shaosong-event-2481",
+      "title": "宋军多面攻元城，金军从河道方向加强攻击",
+      "summary": "宋军以砲火掩护攻城车从多面逼城，高景山在北墙指挥守兵，砲击毁掉北面两座攻城塔。河西金军加强攻势，但未能解围。",
+      "detail": "宋军以砲火掩护攻城车从多面逼城，高景山在北墙指挥守兵，砲击毁掉北面两座攻城塔。河西金军加强攻势，但未能解围。",
+      "chapter": 400,
+      "time": {
+        "startYear": 1135,
+        "endYear": 1135,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎九年腊月三十午后"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-v5-yuancheng",
+      "geography": {
+        "precision": "regional",
+        "note": "区域定位"
+      },
+      "category": "战斗",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-400",
+          "locator": "第五卷·第七十三章 天惊"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-2482",
+      "title": "赵玖在城南集诸将，令各部归阵候命",
+      "summary": "赵玖在太原城南将台设岁末宴，宋兵在其两侧列阵，三面同时继续对城外工事作业。杨沂中回营后，邵成章宣布结束宴饮，韩世忠、李彦仙各归攻城方向。",
+      "detail": "赵玖在太原城南将台设岁末宴，宋兵在其两侧列阵，三面同时继续对城外工事作业。杨沂中回营后，邵成章宣布结束宴饮，韩世忠、李彦仙各归攻城方向。",
+      "chapter": 400,
+      "time": {
+        "startYear": 1135,
+        "endYear": 1135,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎九年腊月三十午后"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-v5-taiyuan-south-camp",
+      "geography": {
+        "precision": "unknown",
+        "note": "正文记城南中军营前设夯土将台、军士分列，具体营址未详。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-400",
+          "locator": "第五卷·第七十三章 天惊"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-2483",
+      "title": "元城北门楼及邻近城墙炸塌",
+      "summary": "元城北面城墙及门楼在爆炸中坍塌，城内外一时混乱。兀术、拔离速在河西土山目睹后，援军未能阻止宋军后续入城。",
+      "detail": "元城北面城墙及门楼在爆炸中坍塌，城内外一时混乱。兀术、拔离速在河西土山目睹后，援军未能阻止宋军后续入城。",
+      "chapter": 400,
+      "time": {
+        "startYear": 1135,
+        "endYear": 1135,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎九年腊月三十午后"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-v5-yuancheng-north-breach",
+      "geography": {
+        "precision": "unknown",
+        "note": "正文写以北门楼为中心的一段城墙坍塌，旧城门与缺口位置待核。"
+      },
+      "category": "战斗",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-400",
+          "locator": "第五卷·第七十三章 天惊"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-2484",
+      "title": "太原西南墙开缺，赵玖出阵，宋军入城",
+      "summary": "太原城西南侧发生爆炸，宋军随龙纛由缺口入城，重步兵沿西侧街道推进。赵玖随后走到缺口，确认城破并入城。",
+      "detail": "太原城西南侧发生爆炸，宋军随龙纛由缺口入城，重步兵沿西侧街道推进。赵玖随后走到缺口，确认城破并入城。",
+      "chapter": 400,
+      "time": {
+        "startYear": 1135,
+        "endYear": 1135,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎九年腊月三十午后"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-v5-taiyuan-sw-breach",
+      "geography": {
+        "precision": "unknown",
+        "note": "正文写城西南墙形成缺口，宋军入城后沿西侧街道推进，具体墙段未详。"
+      },
+      "category": "战斗",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-400",
+          "locator": "第五卷·第七十三章 天惊"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-2485",
+      "title": "太原东北角再开缺口，韩世忠部突入",
+      "summary": "首处缺口出现约一刻钟后，东、北关城之间的东北角再次爆炸，韩世忠部自缺口入城。完颜折合退至城内丁字街附近，未能组织内城继续抵抗。",
+      "detail": "首处缺口出现约一刻钟后，东、北关城之间的东北角再次爆炸，韩世忠部自缺口入城。完颜折合退至城内丁字街附近，未能组织内城继续抵抗。",
+      "chapter": 400,
+      "time": {
+        "startYear": 1135,
+        "endYear": 1135,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎九年腊月三十午后"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-v5-taiyuan-ne-breach",
+      "geography": {
+        "precision": "unknown",
+        "note": "正文写太原城东、北关城之间的东北角再次开缺，韩世忠部由此入城，具体墙段未详。"
+      },
+      "category": "战斗",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-400",
+          "locator": "第五卷·第七十三章 天惊"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
+    },
+    {
+      "id": "shaosong-event-2486",
+      "title": "岳飞整队后下令从元城缺口进城",
+      "summary": "元城北墙炸塌后，岳飞先制止营中混乱，再令部众进城。正文比较两线进军时刻，称此令比赵玖在太原出阵约晚半个时辰。",
+      "detail": "元城北墙炸塌后，岳飞先制止营中混乱，再令部众进城。正文比较两线进军时刻，称此令比赵玖在太原出阵约晚半个时辰。",
+      "chapter": 400,
+      "time": {
+        "startYear": 1135,
+        "endYear": 1135,
+        "precision": "year",
+        "kind": "event",
+        "original": "建炎九年腊月三十午后"
+      },
+      "periodId": "shaosong-v3-1129",
+      "placeId": "shaosong-v5-yuancheng-north-breach",
+      "geography": {
+        "precision": "unknown",
+        "note": "正文写以北门楼为中心的一段城墙坍塌，旧城门与缺口位置待核。"
+      },
+      "category": "军事",
+      "reviewStatus": "小说文本整理",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-400",
+          "locator": "第五卷·第七十三章 天惊"
+        }
+      ],
+      "polityIds": [
+        "shaosong-song",
+        "shaosong-jin"
+      ]
     }
   ],
   "people": [
@@ -111599,6 +112320,18 @@
         {
           "sourceId": "shaosong-ch-396",
           "locator": "第五卷·第六十九章 梦呓"
+        }
+      ]
+    },
+    {
+      "id": "shaosong-person-471",
+      "name": "关师古",
+      "aliases": [],
+      "bio": "御营后军统制官。吴玠取离石后，令他督分别趋娄烦与石盆寨的两支部队。",
+      "citations": [
+        {
+          "sourceId": "shaosong-ch-399",
+          "locator": "第五卷·第七十二章 倾诉"
         }
       ]
     }
@@ -124066,6 +124799,166 @@
       "geographyStatus": "地点待考",
       "parentPlaceId": "shaosong-taiyuan",
       "sceneName": "东关至东南立寨点"
+    },
+    {
+      "id": "shaosong-v5-taiyuan-south-camp",
+      "ancientName": "太原城南·宋军营前将台",
+      "aliases": [],
+      "anchor": null,
+      "precision": "unknown",
+      "candidates": [],
+      "evidence": [
+        {
+          "sourceId": "shaosong-ch-398",
+          "locator": "第五卷·第七十一章 兵临城下",
+          "note": "正文记城南中军营前设夯土将台、军士分列，具体营址未详。"
+        }
+      ],
+      "geographyStatus": "地点待考",
+      "parentPlaceId": "shaosong-taiyuan",
+      "sceneName": "城南·宋军营前将台"
+    },
+    {
+      "id": "shaosong-v5-taiyuan-north-yard",
+      "ancientName": "太原城北·宋军营与砲车工场",
+      "aliases": [],
+      "anchor": null,
+      "precision": "unknown",
+      "candidates": [],
+      "evidence": [
+        {
+          "sourceId": "shaosong-ch-398",
+          "locator": "第五卷·第七十一章 兵临城下",
+          "note": "正文分载城北砲车工场、中军帐，均为城北围军活动区，工场和军帐的相对位置未详。"
+        }
+      ],
+      "geographyStatus": "地点待考",
+      "parentPlaceId": "shaosong-taiyuan",
+      "sceneName": "城北·宋军营与砲车工场"
+    },
+    {
+      "id": "shaosong-v5-taiyuan-rear-stockades",
+      "ancientName": "太原以南·徐沟、团柏两寨",
+      "aliases": [],
+      "anchor": null,
+      "precision": "unknown",
+      "candidates": [],
+      "evidence": [
+        {
+          "sourceId": "shaosong-ch-398",
+          "locator": "第五卷·第七十一章 兵临城下",
+          "note": "正文并记两寨于同日被攻下，未载各寨接战位置；徐沟镇与徐沟寨的具体关系待核。"
+        }
+      ],
+      "geographyStatus": "地点待考"
+    },
+    {
+      "id": "shaosong-v5-taiyuan-west-water",
+      "ancientName": "太原城西·汾水工程段",
+      "aliases": [],
+      "anchor": null,
+      "precision": "unknown",
+      "candidates": [],
+      "evidence": [
+        {
+          "sourceId": "shaosong-ch-398",
+          "locator": "第五卷·第七十一章 兵临城下",
+          "note": "正文写城西汾水旁挖河筑堤，旧河道及工事范围未详。"
+        }
+      ],
+      "geographyStatus": "地点待考",
+      "parentPlaceId": "shaosong-taiyuan",
+      "sceneName": "城西·汾水工程段"
+    },
+    {
+      "id": "shaosong-v5-taiyuan-wounded-camp",
+      "ancientName": "太原围军营·日本武士伤员驻处",
+      "aliases": [],
+      "anchor": null,
+      "precision": "unknown",
+      "candidates": [],
+      "evidence": [
+        {
+          "sourceId": "shaosong-ch-400",
+          "locator": "第五卷·第七十三章 天惊",
+          "note": "正文只载平清盛由后勤营携补给前去探望伤员，未明所在营区。"
+        }
+      ],
+      "geographyStatus": "地点待考",
+      "parentPlaceId": "shaosong-taiyuan",
+      "sceneName": "宋军伤员驻处"
+    },
+    {
+      "id": "shaosong-v5-daming-south-cuts",
+      "ancientName": "元城以南·两河拟截流处",
+      "aliases": [],
+      "anchor": null,
+      "precision": "unknown",
+      "candidates": [],
+      "evidence": [
+        {
+          "sourceId": "shaosong-ch-400",
+          "locator": "第五卷·第七十三章 天惊",
+          "note": "正文写金军在南面尝试连通两岔、截断水路，具体工地未详。"
+        }
+      ],
+      "geographyStatus": "地点待考",
+      "parentPlaceId": "shaosong-daming",
+      "sceneName": "元城以南·两河拟截流处"
+    },
+    {
+      "id": "shaosong-v5-yuancheng-north-breach",
+      "ancientName": "元城·北门楼破口",
+      "aliases": [],
+      "anchor": null,
+      "precision": "unknown",
+      "candidates": [],
+      "evidence": [
+        {
+          "sourceId": "shaosong-ch-400",
+          "locator": "第五卷·第七十三章 天惊",
+          "note": "正文写以北门楼为中心的一段城墙坍塌，旧城门与缺口位置待核。"
+        }
+      ],
+      "geographyStatus": "地点待考",
+      "parentPlaceId": "shaosong-daming",
+      "sceneName": "元城·北门楼破口"
+    },
+    {
+      "id": "shaosong-v5-taiyuan-sw-breach",
+      "ancientName": "太原城·西南破口",
+      "aliases": [],
+      "anchor": null,
+      "precision": "unknown",
+      "candidates": [],
+      "evidence": [
+        {
+          "sourceId": "shaosong-ch-400",
+          "locator": "第五卷·第七十三章 天惊",
+          "note": "正文写城西南墙形成缺口，宋军入城后沿西侧街道推进，具体墙段未详。"
+        }
+      ],
+      "geographyStatus": "地点待考",
+      "parentPlaceId": "shaosong-taiyuan",
+      "sceneName": "西南破口"
+    },
+    {
+      "id": "shaosong-v5-taiyuan-ne-breach",
+      "ancientName": "太原城·东北破口",
+      "aliases": [],
+      "anchor": null,
+      "precision": "unknown",
+      "candidates": [],
+      "evidence": [
+        {
+          "sourceId": "shaosong-ch-400",
+          "locator": "第五卷·第七十三章 天惊",
+          "note": "正文写太原城东、北关城之间的东北角再次开缺，韩世忠部由此入城，具体墙段未详。"
+        }
+      ],
+      "geographyStatus": "地点待考",
+      "parentPlaceId": "shaosong-taiyuan",
+      "sceneName": "东北破口"
     }
   ],
   "parallels": [],
@@ -183674,13 +184567,566 @@
       "subjectId": "shaosong-event-2464",
       "presence": "unspecified",
       "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2465--shaosong-person-298",
+      "personId": "shaosong-person-298",
+      "subjectId": "shaosong-event-2465",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2465--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-2465",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2465--shaosong-person-470",
+      "personId": "shaosong-person-470",
+      "subjectId": "shaosong-event-2465",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2466--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-2466",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2466--shaosong-person-10",
+      "personId": "shaosong-person-10",
+      "subjectId": "shaosong-event-2466",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2466--shaosong-person-402",
+      "personId": "shaosong-person-402",
+      "subjectId": "shaosong-event-2466",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2466--shaosong-person-08",
+      "personId": "shaosong-person-08",
+      "subjectId": "shaosong-event-2466",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2466--shaosong-person-428",
+      "personId": "shaosong-person-428",
+      "subjectId": "shaosong-event-2466",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2467--shaosong-person-10",
+      "personId": "shaosong-person-10",
+      "subjectId": "shaosong-event-2467",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2467--shaosong-person-57",
+      "personId": "shaosong-person-57",
+      "subjectId": "shaosong-event-2467",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2467--shaosong-person-402",
+      "personId": "shaosong-person-402",
+      "subjectId": "shaosong-event-2467",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2468--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-2468",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2468--shaosong-person-298",
+      "personId": "shaosong-person-298",
+      "subjectId": "shaosong-event-2468",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2470--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-2470",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2470--shaosong-person-08",
+      "personId": "shaosong-person-08",
+      "subjectId": "shaosong-event-2470",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2471--shaosong-person-159",
+      "personId": "shaosong-person-159",
+      "subjectId": "shaosong-event-2471",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2471--shaosong-person-298",
+      "personId": "shaosong-person-298",
+      "subjectId": "shaosong-event-2471",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2472--shaosong-person-159",
+      "personId": "shaosong-person-159",
+      "subjectId": "shaosong-event-2472",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2472--shaosong-person-471",
+      "personId": "shaosong-person-471",
+      "subjectId": "shaosong-event-2472",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2472--shaosong-person-289",
+      "personId": "shaosong-person-289",
+      "subjectId": "shaosong-event-2472",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2473--shaosong-person-159",
+      "personId": "shaosong-person-159",
+      "subjectId": "shaosong-event-2473",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2473--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-2473",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2473--shaosong-person-278",
+      "personId": "shaosong-person-278",
+      "subjectId": "shaosong-event-2473",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2473--shaosong-person-134",
+      "personId": "shaosong-person-134",
+      "subjectId": "shaosong-event-2473",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2473--shaosong-person-395",
+      "personId": "shaosong-person-395",
+      "subjectId": "shaosong-event-2473",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2473--shaosong-person-236",
+      "personId": "shaosong-person-236",
+      "subjectId": "shaosong-event-2473",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2474--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-2474",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2474--shaosong-person-159",
+      "personId": "shaosong-person-159",
+      "subjectId": "shaosong-event-2474",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2474--shaosong-person-04",
+      "personId": "shaosong-person-04",
+      "subjectId": "shaosong-event-2474",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2475--shaosong-person-428",
+      "personId": "shaosong-person-428",
+      "subjectId": "shaosong-event-2475",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2475--shaosong-person-470",
+      "personId": "shaosong-person-470",
+      "subjectId": "shaosong-event-2475",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2475--shaosong-person-01",
+      "personId": "shaosong-person-01",
+      "subjectId": "shaosong-event-2475",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2475--shaosong-person-402",
+      "personId": "shaosong-person-402",
+      "subjectId": "shaosong-event-2475",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2476--shaosong-person-29",
+      "personId": "shaosong-person-29",
+      "subjectId": "shaosong-event-2476",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2476--shaosong-person-04",
+      "personId": "shaosong-person-04",
+      "subjectId": "shaosong-event-2476",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2477--shaosong-person-04",
+      "personId": "shaosong-person-04",
+      "subjectId": "shaosong-event-2477",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2477--shaosong-person-384",
+      "personId": "shaosong-person-384",
+      "subjectId": "shaosong-event-2477",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2477--shaosong-person-396",
+      "personId": "shaosong-person-396",
+      "subjectId": "shaosong-event-2477",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2478--shaosong-person-04",
+      "personId": "shaosong-person-04",
+      "subjectId": "shaosong-event-2478",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2478--shaosong-person-29",
+      "personId": "shaosong-person-29",
+      "subjectId": "shaosong-event-2478",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2478--shaosong-person-384",
+      "personId": "shaosong-person-384",
+      "subjectId": "shaosong-event-2478",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2478--shaosong-person-396",
+      "personId": "shaosong-person-396",
+      "subjectId": "shaosong-event-2478",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2479--shaosong-person-04",
+      "personId": "shaosong-person-04",
+      "subjectId": "shaosong-event-2479",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2479--shaosong-person-29",
+      "personId": "shaosong-person-29",
+      "subjectId": "shaosong-event-2479",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2479--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-2479",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2480--shaosong-person-04",
+      "personId": "shaosong-person-04",
+      "subjectId": "shaosong-event-2480",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2480--shaosong-person-29",
+      "personId": "shaosong-person-29",
+      "subjectId": "shaosong-event-2480",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2480--shaosong-person-60",
+      "personId": "shaosong-person-60",
+      "subjectId": "shaosong-event-2480",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2481--shaosong-person-04",
+      "personId": "shaosong-person-04",
+      "subjectId": "shaosong-event-2481",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2481--shaosong-person-60",
+      "personId": "shaosong-person-60",
+      "subjectId": "shaosong-event-2481",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2481--shaosong-person-211",
+      "personId": "shaosong-person-211",
+      "subjectId": "shaosong-event-2481",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2481--shaosong-person-384",
+      "personId": "shaosong-person-384",
+      "subjectId": "shaosong-event-2481",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2481--shaosong-person-396",
+      "personId": "shaosong-person-396",
+      "subjectId": "shaosong-event-2481",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2481--shaosong-person-459",
+      "personId": "shaosong-person-459",
+      "subjectId": "shaosong-event-2481",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2481--shaosong-person-462",
+      "personId": "shaosong-person-462",
+      "subjectId": "shaosong-event-2481",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2482--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-2482",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2482--shaosong-person-08",
+      "personId": "shaosong-person-08",
+      "subjectId": "shaosong-event-2482",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2482--shaosong-person-101",
+      "personId": "shaosong-person-101",
+      "subjectId": "shaosong-event-2482",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2482--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-2482",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2482--shaosong-person-99",
+      "personId": "shaosong-person-99",
+      "subjectId": "shaosong-event-2482",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2482--shaosong-person-159",
+      "personId": "shaosong-person-159",
+      "subjectId": "shaosong-event-2482",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2482--shaosong-person-10",
+      "personId": "shaosong-person-10",
+      "subjectId": "shaosong-event-2482",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2482--shaosong-person-57",
+      "personId": "shaosong-person-57",
+      "subjectId": "shaosong-event-2482",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2483--shaosong-person-04",
+      "personId": "shaosong-person-04",
+      "subjectId": "shaosong-event-2483",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2483--shaosong-person-211",
+      "personId": "shaosong-person-211",
+      "subjectId": "shaosong-event-2483",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2483--shaosong-person-384",
+      "personId": "shaosong-person-384",
+      "subjectId": "shaosong-event-2483",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2483--shaosong-person-396",
+      "personId": "shaosong-person-396",
+      "subjectId": "shaosong-event-2483",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2484--shaosong-person-13",
+      "personId": "shaosong-person-13",
+      "subjectId": "shaosong-event-2484",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2484--shaosong-person-159",
+      "personId": "shaosong-person-159",
+      "subjectId": "shaosong-event-2484",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2484--shaosong-person-10",
+      "personId": "shaosong-person-10",
+      "subjectId": "shaosong-event-2484",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2484--shaosong-person-08",
+      "personId": "shaosong-person-08",
+      "subjectId": "shaosong-event-2484",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2484--shaosong-person-01",
+      "personId": "shaosong-person-01",
+      "subjectId": "shaosong-event-2484",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2484--shaosong-person-428",
+      "personId": "shaosong-person-428",
+      "subjectId": "shaosong-event-2484",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2484--shaosong-person-470",
+      "personId": "shaosong-person-470",
+      "subjectId": "shaosong-event-2484",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2484--shaosong-person-434",
+      "personId": "shaosong-person-434",
+      "subjectId": "shaosong-event-2484",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2484--shaosong-person-298",
+      "personId": "shaosong-person-298",
+      "subjectId": "shaosong-event-2484",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2485--shaosong-person-18",
+      "personId": "shaosong-person-18",
+      "subjectId": "shaosong-event-2485",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2485--shaosong-person-298",
+      "personId": "shaosong-person-298",
+      "subjectId": "shaosong-event-2485",
+      "presence": "unspecified",
+      "context": "literary"
+    },
+    {
+      "id": "shaosong-event-2486--shaosong-person-04",
+      "personId": "shaosong-person-04",
+      "subjectId": "shaosong-event-2486",
+      "presence": "unspecified",
+      "context": "literary"
     }
   ],
   "coverage": {
     "volume": 5,
-    "throughChapter": 397,
-    "throughVolumeChapter": 70,
-    "note": "第一卷全86章及第二卷前55章（全局87—141）；保持主地点—子地点双层索引、独立区域示意坐标。南阳首轮砲战胜利后转相持；东京军情、宗泽病况传闻、拟议军令及杜岩出使未执行部分分别记录。重名人物沿用此前消歧规则。 第二卷56—60章（全局142—146）：南阳接援、东营之战、八字军渡河及东京十统制交涉。 第二卷61—65章（全局147—151）：鄢陵会师、杜岩告密、南阳疑兵与赵玖东行、鄢陵接管及夜议。 第二卷66—70章（全局152—156）：长社分兵诱敌、清潩水渡河、龙纛并旗及北段浅滩追击。 第二卷71—75章（全局157—161）：还都东京、宗泽病逝、郑州追击及五河迟滞。 第二卷76—80章（全局162—166）：洛阳合围、黄河撤军、河阴论功整编与三十六将聚义全篇、御营统制直达奏报制度及河阴宴终（第二卷完）。 第三卷1—5章（全局167—171）：战后各军部署、东京朝议与南北死讯、李纲去位与吕颐浩外任、金使折返、刘豫称齐帝、合不勒反金及罪己诏议论。 第三卷6—10章（全局172—176）：吕好问跪谏暂缓罪己诏、岳飞江宁平叛、巴蜀财赋茶马、胡寅万俟卨关西巡察、直罗县狱与吴玠请曲端对质。 第三卷11—15章（全局177—181）：曲端直罗受审、胡寅请留关西、万俟卨与曲端返京、文德殿论齐军战马军额财赋、延福宫御宴及高丽使者来访。 第三卷16—20章（全局182—186）：御营定额、高丽使节、兴元军乱、少林与八陵、流民救助与战时取士、齐军进兵及阳谷交涉。 第三卷21—25章（全局187—191）：吾山北新桥守营、杜彦败亡与李成再攻、阳谷和平阴来援、齐军分兵及阳谷合围、垂拱殿岳飞弹劾。 第三卷26—30章（全局192—196）：阳谷告破、平阴合围与东平大捷、孔彦舟败亡、刘麟被俘、张荣入京建节及御营水军改编。 第三卷31—35章（全局197—201）：关西王燮事、太学生店论、建炎三年恩科殿试及放榜。 第三卷36—40章（全局202—206）：文武弥合、陈规入枢、东京军管、潘吴立贵妃、黄河巡防与小吴埽船情。 第三卷41—45章（全局207—211）：东京通渠、水军出京、小吴埽火攻及水轮子轮战、军饷国债与太学问政。 第三卷46—50章（全局212—216）：前线指挥调整、军械与武学制度、孔氏守节名册、公阁议设、东京民情调查及岳台中秋大祭。 第三卷51—55章（全局217—221）：岳台财政与新青苗法、吕好问请辞封王、西夏便条及陕北秋季战事。 第三卷56—60章（全局222—226）：秦桧献策、余睹投宋、文德殿议策、胡闳休西行及宋辽约兵。 第三卷61—65章（全局227—231）：坊州桥山守寨、金军受挫、长安藏报与军议。 第三卷66—70章（全局232—236）：长安决策、吴玠拜帅、荆姚进军与尧山相持。 第三卷71—75章（全局237—241）：龙门奔援、尧山三翼交锋。 第三卷76—78章（全局242—244，卷终）：尧山决战、韩常被俘、战后赏罚及尧山祭祀。 第四卷1—2章（全局245—246）：临渭交涉、关西度田整军及东归。 第四卷3—5章（全局247—249）：还都东京、高丽外交、宰执人事、郑亿年归宋与万俟卨劝谏、宜佑出生。 第四卷6—8章（全局250—252）：洞庭招安、高益恭北归、秦洪密议、冬日国债及吕府天理论学。 第四卷9—11章（全局253—255）：元日政事、原学论战、张浚南下督师及华容十日约期。 第四卷12—15章（全局256—259）：洞庭湖平叛、钟相杨幺结局、五岳观辨经、气压实验与原学立为官学。 第四卷16—18章（全局260—262）：南岭平叛军令、密札分权、折估钱议政、张府设宴、含芳园扑买、桑林整军及军校构想。 第四卷19—22章（全局263—266）：清算积弊舆论、郑氏兄弟与济南密线、蔡河羊头与东京梦华录、金使议和及文德殿匿名表决。 第四卷23—26章（全局267—270）：朝廷团结与武学、燕京炒栗、金军人事与改革争议、兀术秦桧谋议及合剌继位提议。 第四卷27—29章（全局271—273）：燕京政变、合剌继位与改制军报、岳台阅骑、文武礼序与马政、西夏战略讨论。 第四卷30—33章（全局274—277）：清风楼朝议、金使归还被掳女子、石亭议和条件、秘阁与太学请愿、修图及张赵夜议、虔州军中谈归乡。 第四卷34—36章（全局278—280）：兴国红土岭决战、固石洞平叛、岳飞北归题记、两宫过河及景福宫宴。 第四卷37—40章（全局281—284）：杏林议政、白马津绍宋宣言与二圣安置、胙城议战、京东收复及淄川相遇。 第四卷41—44章（全局285—288）：淄川骑步决战、李成败亡、章丘进军与伪齐覆灭、岳飞归京陛见。 第四卷45—48章（全局289—292）：东线指挥权、御营制度调整、岳台祭祀筹备、公阁构想、东京民情调查及中秋祭祀开场。 第四卷49—52章（全局293—296）：岳台祭祀、仁王问答、公阁设立、财政议论、限息新律及少林青苗贷试办。 第四卷53—57章（全局297—301）：吕好问请辞封王、财政方案通过、西夏便条、陕北秋季战事、秦桧献策及耶律余睹横山折返。 第四卷58—60章（全局302—304）：余睹来降消息传递、文德殿议策、胡闳休分路西行、高昌宋辽约兵及赵玖西征。 第四卷61—63章（全局305—307）：金夏应对、长陵军议、泾渭宴使、横山与泾原攻势及大宁军议。 第四卷64—66章（全局308—310）：黄帝陵军议、蒲津疑兵与外交、中条山伏击、岳飞吴山折返及葫芦河北进、夏州内应。 第四卷67—69章（全局311—313）：金军北调、阴山情报、峡口渡河、唐渠与倚河进军、静州诱敌及兴庆府东南阻击。 第四卷70—72章（全局314—316）：白牛纛覆灭、兴庆府破城、横山诸军发兵与后套争夺。 第四卷73—74章（全局317—318）：横山防线崩溃、合达反正与赐姓、灵州会师及后套五方战局。 第四卷75—76章（全局319—320）：吴玠全局方略、横山降服、灵州渡河决战。 第四卷77—78章（全局321—322）：灵州归宋、宥州议政、宋军北上后套及金辽蒙兀离间。 第四卷79—80章（全局323—324）：后套会师、金军东撤、金河泊停军与盟约前交涉。 第四卷81—83章（全局325—327，卷终）：金河泊会盟及三王加冕、宋辽撤军与贺兰山送别、关西整合和迁都之议、还都东京、西夏遗属与折氏结局。 第五卷1—5章（全局328—332）：东京初雪、冬日三案、河阴整军、马扩北伐方略及赵玖东巡至青州。 第五卷6—10章（全局333—337）：青州秘密交权、登莱巡视与海贸、岁末财政讨论、水浒舆论、桑基鱼塘及北伐五策公议。 第五卷11—20章（全局338—347）：扩军定额、海贸使节及建财、金廷秋狩与整饬、赵玖病中试探及秘密立储。 第五卷21—30章（全局348—357）：岁末财政与太学问政、上元献玺与热气球、海贸公司与宗室改革、河中府轮战和岳台演武、胡寅案与勾龙如渊案、南巡抵扬州。 第五卷31—40章（全局358—367）：太平州调查、西湖问政、东南检地和地方公阁、江西平叛、凤凰山行宫雨毁、回京祭祀及北伐筹备。彭蠡泽、虔州南部平叛只录战事范围与出兵方向，具体战场待核。 第五卷41—50章（全局368—377）：金廷备战与讹里朵之死、子路埽下旨与两路北伐、东线渡河、蒲津阻击、铁岭关与轵关陉相持、汾水伏垒及邙山捷报。局部战场候选为第42—43章聊城城外、第44—45章蒲津渡东岸、第46—48章铁岭关—浍水及西冷山口、第48—50章荣河上游汾水南岸；汾水绕行侧翼南北叙述有异，诸战场未制图。 第五卷51—60章（全局378—387）：邙山发檄、渡河与安邑开城、河东城夜战、铁岭关军议、临汾进军、大名府攻势。第52章抵安邑原文作八月廿二，与十月渡河行程不合，暂列十月下旬。局部战场候选：第53—54章河东城西门及府衙夜战、第55章绛州州城外渡汾水、第58—60章大名城与元城两岸（故城镇转船、马陵渡、两城间河道及南线渡桥），孙生镇遭遇仅有军报可供查考；均暂缓制图。 第五卷61—70章（全局388—397）：大名府北垒拒援与围元城、冰河总攻及王伯龙部覆败、阳凉北关与太原急进。局部战场候选为第61—64章元城北垒、永济渠与馆陶来援；第65—68章元城冰河西线总攻和东线反击；第69—70章雀鼠谷两关至灵石、平遥入城、太原东关至东南立寨点。前两组可与第58—60章合并按阶段整理。丙字号角楼方位有异，雀鼠谷和太原的具体营址待考，均未制图。下一章为第五卷第71章（全局398）。"
+    "throughChapter": 400,
+    "throughVolumeChapter": 73,
+    "note": "第一卷全86章及第二卷前55章（全局87—141）；保持主地点—子地点双层索引、独立区域示意坐标。南阳首轮砲战胜利后转相持；东京军情、宗泽病况传闻、拟议军令及杜岩出使未执行部分分别记录。重名人物沿用此前消歧规则。 第二卷56—60章（全局142—146）：南阳接援、东营之战、八字军渡河及东京十统制交涉。 第二卷61—65章（全局147—151）：鄢陵会师、杜岩告密、南阳疑兵与赵玖东行、鄢陵接管及夜议。 第二卷66—70章（全局152—156）：长社分兵诱敌、清潩水渡河、龙纛并旗及北段浅滩追击。 第二卷71—75章（全局157—161）：还都东京、宗泽病逝、郑州追击及五河迟滞。 第二卷76—80章（全局162—166）：洛阳合围、黄河撤军、河阴论功整编与三十六将聚义全篇、御营统制直达奏报制度及河阴宴终（第二卷完）。 第三卷1—5章（全局167—171）：战后各军部署、东京朝议与南北死讯、李纲去位与吕颐浩外任、金使折返、刘豫称齐帝、合不勒反金及罪己诏议论。 第三卷6—10章（全局172—176）：吕好问跪谏暂缓罪己诏、岳飞江宁平叛、巴蜀财赋茶马、胡寅万俟卨关西巡察、直罗县狱与吴玠请曲端对质。 第三卷11—15章（全局177—181）：曲端直罗受审、胡寅请留关西、万俟卨与曲端返京、文德殿论齐军战马军额财赋、延福宫御宴及高丽使者来访。 第三卷16—20章（全局182—186）：御营定额、高丽使节、兴元军乱、少林与八陵、流民救助与战时取士、齐军进兵及阳谷交涉。 第三卷21—25章（全局187—191）：吾山北新桥守营、杜彦败亡与李成再攻、阳谷和平阴来援、齐军分兵及阳谷合围、垂拱殿岳飞弹劾。 第三卷26—30章（全局192—196）：阳谷告破、平阴合围与东平大捷、孔彦舟败亡、刘麟被俘、张荣入京建节及御营水军改编。 第三卷31—35章（全局197—201）：关西王燮事、太学生店论、建炎三年恩科殿试及放榜。 第三卷36—40章（全局202—206）：文武弥合、陈规入枢、东京军管、潘吴立贵妃、黄河巡防与小吴埽船情。 第三卷41—45章（全局207—211）：东京通渠、水军出京、小吴埽火攻及水轮子轮战、军饷国债与太学问政。 第三卷46—50章（全局212—216）：前线指挥调整、军械与武学制度、孔氏守节名册、公阁议设、东京民情调查及岳台中秋大祭。 第三卷51—55章（全局217—221）：岳台财政与新青苗法、吕好问请辞封王、西夏便条及陕北秋季战事。 第三卷56—60章（全局222—226）：秦桧献策、余睹投宋、文德殿议策、胡闳休西行及宋辽约兵。 第三卷61—65章（全局227—231）：坊州桥山守寨、金军受挫、长安藏报与军议。 第三卷66—70章（全局232—236）：长安决策、吴玠拜帅、荆姚进军与尧山相持。 第三卷71—75章（全局237—241）：龙门奔援、尧山三翼交锋。 第三卷76—78章（全局242—244，卷终）：尧山决战、韩常被俘、战后赏罚及尧山祭祀。 第四卷1—2章（全局245—246）：临渭交涉、关西度田整军及东归。 第四卷3—5章（全局247—249）：还都东京、高丽外交、宰执人事、郑亿年归宋与万俟卨劝谏、宜佑出生。 第四卷6—8章（全局250—252）：洞庭招安、高益恭北归、秦洪密议、冬日国债及吕府天理论学。 第四卷9—11章（全局253—255）：元日政事、原学论战、张浚南下督师及华容十日约期。 第四卷12—15章（全局256—259）：洞庭湖平叛、钟相杨幺结局、五岳观辨经、气压实验与原学立为官学。 第四卷16—18章（全局260—262）：南岭平叛军令、密札分权、折估钱议政、张府设宴、含芳园扑买、桑林整军及军校构想。 第四卷19—22章（全局263—266）：清算积弊舆论、郑氏兄弟与济南密线、蔡河羊头与东京梦华录、金使议和及文德殿匿名表决。 第四卷23—26章（全局267—270）：朝廷团结与武学、燕京炒栗、金军人事与改革争议、兀术秦桧谋议及合剌继位提议。 第四卷27—29章（全局271—273）：燕京政变、合剌继位与改制军报、岳台阅骑、文武礼序与马政、西夏战略讨论。 第四卷30—33章（全局274—277）：清风楼朝议、金使归还被掳女子、石亭议和条件、秘阁与太学请愿、修图及张赵夜议、虔州军中谈归乡。 第四卷34—36章（全局278—280）：兴国红土岭决战、固石洞平叛、岳飞北归题记、两宫过河及景福宫宴。 第四卷37—40章（全局281—284）：杏林议政、白马津绍宋宣言与二圣安置、胙城议战、京东收复及淄川相遇。 第四卷41—44章（全局285—288）：淄川骑步决战、李成败亡、章丘进军与伪齐覆灭、岳飞归京陛见。 第四卷45—48章（全局289—292）：东线指挥权、御营制度调整、岳台祭祀筹备、公阁构想、东京民情调查及中秋祭祀开场。 第四卷49—52章（全局293—296）：岳台祭祀、仁王问答、公阁设立、财政议论、限息新律及少林青苗贷试办。 第四卷53—57章（全局297—301）：吕好问请辞封王、财政方案通过、西夏便条、陕北秋季战事、秦桧献策及耶律余睹横山折返。 第四卷58—60章（全局302—304）：余睹来降消息传递、文德殿议策、胡闳休分路西行、高昌宋辽约兵及赵玖西征。 第四卷61—63章（全局305—307）：金夏应对、长陵军议、泾渭宴使、横山与泾原攻势及大宁军议。 第四卷64—66章（全局308—310）：黄帝陵军议、蒲津疑兵与外交、中条山伏击、岳飞吴山折返及葫芦河北进、夏州内应。 第四卷67—69章（全局311—313）：金军北调、阴山情报、峡口渡河、唐渠与倚河进军、静州诱敌及兴庆府东南阻击。 第四卷70—72章（全局314—316）：白牛纛覆灭、兴庆府破城、横山诸军发兵与后套争夺。 第四卷73—74章（全局317—318）：横山防线崩溃、合达反正与赐姓、灵州会师及后套五方战局。 第四卷75—76章（全局319—320）：吴玠全局方略、横山降服、灵州渡河决战。 第四卷77—78章（全局321—322）：灵州归宋、宥州议政、宋军北上后套及金辽蒙兀离间。 第四卷79—80章（全局323—324）：后套会师、金军东撤、金河泊停军与盟约前交涉。 第四卷81—83章（全局325—327，卷终）：金河泊会盟及三王加冕、宋辽撤军与贺兰山送别、关西整合和迁都之议、还都东京、西夏遗属与折氏结局。 第五卷1—5章（全局328—332）：东京初雪、冬日三案、河阴整军、马扩北伐方略及赵玖东巡至青州。 第五卷6—10章（全局333—337）：青州秘密交权、登莱巡视与海贸、岁末财政讨论、水浒舆论、桑基鱼塘及北伐五策公议。 第五卷11—20章（全局338—347）：扩军定额、海贸使节及建财、金廷秋狩与整饬、赵玖病中试探及秘密立储。 第五卷21—30章（全局348—357）：岁末财政与太学问政、上元献玺与热气球、海贸公司与宗室改革、河中府轮战和岳台演武、胡寅案与勾龙如渊案、南巡抵扬州。 第五卷31—40章（全局358—367）：太平州调查、西湖问政、东南检地和地方公阁、江西平叛、凤凰山行宫雨毁、回京祭祀及北伐筹备。彭蠡泽、虔州南部平叛只录战事范围与出兵方向，具体战场待核。 第五卷41—50章（全局368—377）：金廷备战与讹里朵之死、子路埽下旨与两路北伐、东线渡河、蒲津阻击、铁岭关与轵关陉相持、汾水伏垒及邙山捷报。局部战场候选为第42—43章聊城城外、第44—45章蒲津渡东岸、第46—48章铁岭关—浍水及西冷山口、第48—50章荣河上游汾水南岸；汾水绕行侧翼南北叙述有异，诸战场未制图。 第五卷51—60章（全局378—387）：邙山发檄、渡河与安邑开城、河东城夜战、铁岭关军议、临汾进军、大名府攻势。第52章抵安邑原文作八月廿二，与十月渡河行程不合，暂列十月下旬。局部战场候选：第53—54章河东城西门及府衙夜战、第55章绛州州城外渡汾水、第58—60章大名城与元城两岸（故城镇转船、马陵渡、两城间河道及南线渡桥），孙生镇遭遇仅有军报可供查考；均暂缓制图。 第五卷61—70章（全局388—397）：大名府北垒拒援与围元城、冰河总攻及王伯龙部覆败、阳凉北关与太原急进。局部战场候选为第61—64章元城北垒、永济渠与馆陶来援；第65—68章元城冰河西线总攻和东线反击；第69—70章雀鼠谷两关至灵石、平遥入城、太原东关至东南立寨点。前两组可与第58—60章合并按阶段整理。丙字号角楼方位有异，雀鼠谷和太原的具体营址待考，均未制图。 第五卷71—73章（全局398—400，卷终）：太原围城工事、吴玠自石州驰援、元城冬围与除夕两线破城。底本第73章《天惊》后即为卷末总结，卷末说明不计入剧情章回。局部战场候选：第70—73章太原三面关城、城西汾水及西南和东北破口；第73章元城北门破城，可接第58—68章的大名府战事。旧城门、工场与缺口点位待核，未制战场图。下一章为第六卷第1章《陈述》（全局401）。"
   },
   "polities": [
     {
