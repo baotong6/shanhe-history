@@ -101,7 +101,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
     if(g.war && g.geographic){
       const key=battleKey(battleEvent), no=Number(battleEvent.id.split('-').at(-1));
       if(legendKey!==key){clearMissionLegend();legendKey=key;}
-      if(!missionLegend){missionLegend=L.control({position:'bottomright'});missionLegend.onAdd=()=>{const el=element('div','','');el.style.cssText=`background:${key==='xia-war'?'#fffaf0ed':'#203329'};padding:8px;color:#382d20;font-size:12px`;for(const [n,c] of (key==='xia-war'?[['宋','#dc5656'],['西夏','#a98635'],['西辽','#5285cc'],['金','#9b79ce'],['蒙兀','#369575']]:[['宋','#FF5555'],['西夏','#FFD447'],['西辽','#53B9FF'],['金','#D39AFF'],['蒙兀','#FF983D']])){const line=element('div','',n);line.style.color=c;el.append(line);}return el;};missionLegend.addTo(map);}
+      if(!missionLegend){missionLegend=L.control({position:'bottomright'});missionLegend.onAdd=()=>{const el=element('div','','');el.style.cssText=`background:${'#203329'};padding:8px;color:#f3e8cd;font-size:12px`;for(const [n,c] of ([['宋','#FF5555'],['西夏','#FFD447'],['西辽','#53B9FF'],['金','#D39AFF'],['蒙兀','#FF983D']])){const line=element('div','',n);line.style.color=c;el.append(line);}return el;};missionLegend.addTo(map);}
       const occupied=[]; const bounds=L.latLngBounds(g.bounds);
       function label(point,name,color,person=false){
         const p=map.latLngToLayerPoint(point), w=Math.max(42,name.length*13+12),h=22;
@@ -111,7 +111,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
         L.circleMarker(point,{...opts,radius:person?5:3,color,fillOpacity:1,weight:2}).addTo(battle);
         if(!byId('battle-names').checked||!pos)return;
         const [x,y]=pos;occupied.push({x:p.x+x,y:p.y+y,w,h});
-        const el=element('span','',name);el.style.cssText=`display:block;width:max-content;white-space:nowrap;background:${key==='xia-war'?'#fffaf0':'#203329'};color:${color};border:1px solid ${color};border-radius:4px;padding:2px 4px;font-size:12px;font-weight:700`;
+        const el=element('span','',name);el.style.cssText=`display:block;width:max-content;white-space:nowrap;background:${'#203329'};color:${color};border:1px solid ${color};border-radius:4px;padding:2px 4px;font-size:12px;font-weight:700`;
         L.polyline([point,map.layerPointToLatLng(L.point(p.x+x+(x<0?w:0),p.y+y+10))],{...opts,color,weight:1,opacity:.65}).addTo(battle);
         L.marker(point,{pane:'battle-points',interactive:false,icon:L.divIcon({className:'battle-point-icon',html:el,iconSize:[w,h],iconAnchor:[-x,-y]})}).addTo(battle);
       }
@@ -119,25 +119,41 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
       const regional=key!=='xia-war';
       const strategic=true;
       const palette={song:'#FF5555',xia:'#FFD447',liao:'#53B9FF',jin:'#D39AFF',mongol:'#FF983D'};
-      const trackColor=t=>regional?(palette[t.side]??t.color):t.color;
+      const trackColor=t=>palette[t.side]??t.color;
+      if(!regional){
+        // Broad campaign influence zones, not surveyed borders or exclusive control.
+        const zones=[
+          ['song','大宋',[[33.95,94.3],[33.95,114.7],[35.8,114.7],[36.9,110.2],[36.4,107],[35.9,103],[35.5,98],[35.4,94.3]],[34.8,108.5]],
+          ['xia','西夏',[[35.9,103],[36.4,107],[36.9,110.2],[39.5,108.8],[40.2,105],[39.8,100],[40.4,94.3],[37.6,94.3],[37.2,99]],[38.3,103.7]],
+          ['liao','西辽',[[37.6,94.3],[40.4,94.3],[41.3,98.5],[39.9,99.5],[38.7,97]],[39.6,95.7]],
+          ['mongol','蒙兀',[[40.2,99.5],[41.3,98.5],[41.3,110.5],[40.1,109],[39.8,105]],[40.8,104.2]],
+          ['jin','金',[[36.9,110.2],[35.8,114.7],[41.3,114.7],[41.3,110.5],[40.1,109],[39.5,108.8]],[39.5,113.1]]
+        ];
+        for(const [side,name,points,center] of zones){
+          const faded=side==='xia'&&no>=2000;
+          L.polygon(points,{...opts,color:palette[side],weight:1.5,dashArray:'7 6',opacity:faded?.35:.8,fillColor:palette[side],fillOpacity:faded?.035:.14}).addTo(battle);
+          const el=element('span','',faded?'西夏故地':name);el.style.cssText=`white-space:nowrap;font-size:19px;font-weight:800;letter-spacing:3px;color:${palette[side]};text-shadow:0 1px 3px #14251c,1px 0 #14251c,-1px 0 #14251c;opacity:${faded?.55:.9}`;
+          L.marker(center,{pane:'battle-overlay',interactive:false,icon:L.divIcon({className:'battle-point-icon',html:el,iconSize:[80,26],iconAnchor:[40,13]})}).addTo(battle);
+        }
+      }
       const previous=strategic?Number(series[Math.max(0,series.findIndex(e=>e.id===battleEvent.id)-1)]?.id.split('-').at(-1)??0):0;
       function ribbon(a0,b0,color,past){
         const a=map.latLngToLayerPoint(a0),b=map.latLngToLayerPoint(b0),dx=b.x-a.x,dy=b.y-a.y,len=Math.hypot(dx,dy);
         if(len<5)return;
-        const nx=-dy/len,ny=dx/len,bend=Math.min(18,len*.12),width=Math.min(regional?8:6,len*.14),head=Math.min(regional?17:13,len*.32),t=1-head/len;
+        const nx=-dy/len,ny=dx/len,bend=Math.min(18,len*.12),width=Math.min(regional?8:10,len*.14),head=Math.min(regional?17:20,len*.32),t=1-head/len;
         const geo=(u,w=0)=>map.layerPointToLatLng(L.point(a.x+dx*u+nx*(4*bend*u*(1-u)+w),a.y+dy*u+ny*(4*bend*u*(1-u)+w)));
         const left=[],right=[];
         for(let j=0;j<=16;j++){const u=t*j/16,w=width*(1-.65*j/16);left.push(geo(u,w));right.push(geo(u,-w));}
-        L.polygon([...left,geo(t,width*1.35),geo(1),geo(t,-width*1.35),...right.reverse()],{...opts,color:regional?'#17251d':color,weight:regional?1.2:.7,fillColor:color,fillOpacity:opacity*(regional?(past?.65:.95):(past?.07:.45)),opacity:opacity*(regional?.95:(past?.19:.9))}).addTo(battle);
+        L.polygon([...left,geo(t,width*1.35),geo(1),geo(t,-width*1.35),...right.reverse()],{...opts,color:'#17251d',weight:regional?1.2:1.8,fillColor:color,fillOpacity:regional?opacity*(past?.65:.95):(past?.65:1),opacity:regional?opacity*.95:1}).addTo(battle);
       }
       const active=g.tracks.map(track=>({track,stops:track.stops.filter(s=>s.event<=no)})).filter(x=>x.stops.length);
       if(byId('battle-routes').checked)for(const {track,stops} of active){
-        if(strategic){for(let i=1;i<stops.length;i++){if(regional&&(stops[i].event<=previous&&i<stops.length-1))continue;if(regional&&!bounds.contains(stops[i].point)&&!bounds.contains(stops[i-1].point))continue;ribbon(stops[i-1].point,stops[i].point,trackColor(track),stops[i].event<=previous);}}
+        if(strategic){for(let i=1;i<stops.length;i++){if(stops[i].event<=previous&&i<stops.length-1)continue;if(regional&&!bounds.contains(stops[i].point)&&!bounds.contains(stops[i-1].point))continue;ribbon(stops[i-1].point,stops[i].point,trackColor(track),stops[i].event<=previous);}}
         else if(stops.length>1)L.polyline(stops.map(s=>s.point),{...opts,color:track.color,weight:3,dashArray:'7 4'}).addTo(battle);
       }
       const primary=new Set(['沙州（敦煌）','济桑（凉州以东）','兴庆府','镇戎军','灵州','洪州','龙州','盐州','延安府','蒲津西岸宋营','西京·大同','东胜州','兀剌海城','金河泊','阴山','克夷门']);
       const regionalMinor=new Set(['兴庆府城东皇宫','灵州黄河西岸决战区','灵州东北长城据点','盐州后方铁门关','保安军金汤城','贺兰山南行送别山口','宋军后套营地']);
-      for(const node of g.nodes)if(regional?!regionalMinor.has(node.label):primary.has(node.label))label(node.point,node.label,regional?'#f3e8cd':'#594a36');
+      for(const node of g.nodes)if(regional?!regionalMinor.has(node.label):primary.has(node.label))label(node.point,node.label,'#f3e8cd');
       for(const {track,stops} of active){const current=stops.at(-1);if(bounds.contains(current.point)&&(!strategic||track.label!=='察哥'||no<1985))label(current.point,track.label,trackColor(track),true);}
       return;
     }
@@ -184,7 +200,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
       }
       if(!missionLegend){
         missionLegend=L.control({position:'bottomright'});
-        missionLegend.onAdd=()=>{const panel=element('div','','');panel.style.cssText='background:#fffaf0ed;padding:9px 12px;border:1px solid #b9a98b;border-radius:5px;color:#382d20;font-size:12px;line-height:1.6';panel.append(element('strong','',flight?'逃亡路线图例':'出使路线图例'));for(const route of g.geoRoutes){const line=element('div','','');const sw=element('span','','');sw.style.cssText=`display:inline-block;width:25px;margin-right:7px;vertical-align:middle;border-top:3px ${route.dash?'dashed':'solid'} ${route.color}`;line.append(sw,document.createTextNode(route.label));panel.append(line);}L.DomEvent.disableClickPropagation(panel);return panel;};missionLegend.addTo(map);
+        missionLegend.onAdd=()=>{const panel=element('div','','');panel.style.cssText='background:#fffaf0ed;padding:9px 12px;border:1px solid #b9a98b;border-radius:5px;color:#f3e8cd;font-size:12px;line-height:1.6';panel.append(element('strong','',flight?'逃亡路线图例':'出使路线图例'));for(const route of g.geoRoutes){const line=element('div','','');const sw=element('span','','');sw.style.cssText=`display:inline-block;width:25px;margin-right:7px;vertical-align:middle;border-top:3px ${route.dash?'dashed':'solid'} ${route.color}`;line.append(sw,document.createTextNode(route.label));panel.append(line);}L.DomEvent.disableClickPropagation(panel);return panel;};missionLegend.addTo(map);
       }
       const routePlaceLabels=[];
       for(const node of g.nodes){
@@ -263,9 +279,30 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
       const nx=-dy/len,ny=dx/len,bend=Math.min(18,len*.12),width=Math.min(6,len*.14),t=1-Math.min(13,len*.32)/len;
       const geo=(u,w=0)=>map.layerPointToLatLng(L.point(a.x+dx*u+nx*(4*bend*u*(1-u)+w),a.y+dy*u+ny*(4*bend*u*(1-u)+w)));
       const left=[],right=[];for(let q=0;q<=16;q++){const u=t*q/16,w=width*(1-.65*q/16);left.push(geo(u,w));right.push(geo(u,-w));}
-      const color=battleColor(g.routeSides[i]);L.polygon([...left,geo(t,width*1.35),geo(1),geo(t,-width*1.35),...right.reverse()],{...opts,color,weight:.7,fillColor:color,fillOpacity:opacity*.45}).addTo(battle);
+      const color=battleColor(g.routeSides[i]);L.polygon([...left,geo(t,width*1.35),geo(1),geo(t,-width*1.35),...right.reverse()],{...opts,color,weight:.7,fillColor:color,fillOpacity:opacity*.92}).addTo(battle);
     }
     for(const [i,route] of (!localXia&&byId('battle-routes').checked?g.routes:[]).entries()) { const color=battleColor(g.routeSides[i]); L.polyline(route,{...opts,color,weight:4,dashArray:'8 5'}).addTo(battle); if(route.length>1){const end=route.at(-1),start=route.at(-2);const angle=Math.atan2(-(end[0]-start[0]),(end[1]-start[1])*Math.cos(end[0]*Math.PI/180))*180/Math.PI;const arrow=element('span','battle-arrow','➤');arrow.style.color=color;arrow.style.transform=`rotate(${angle}deg)`;L.marker(end,{...opts,keyboard:false,icon:L.divIcon({className:'battle-arrow-icon',html:arrow,iconSize:[20,20],iconAnchor:[10,10]})}).addTo(battle);}}
+    if(localXia&&byId('battle-names').checked){
+      const occupied=g.units.map(u=>{const p=map.latLngToLayerPoint(u.point);return {x:p.x-42,y:p.y-20,w:84,h:65};});
+      for(const node of g.nodes){const p=map.latLngToLayerPoint(node.point);occupied.push({x:p.x-35,y:p.y-14,w:70,h:28});}
+      const addNote=(point,txt,color)=>{
+        const p=map.latLngToLayerPoint(point),w=Math.max(65,txt.length*13+16),h=25;
+        const candidates=[];for(const r of [30,55,80,105,130])for(const [x,y] of [[12,-r],[-w-12,-r],[12,r],[-w-12,r],[-w/2,-r],[-w/2,r]])candidates.push([x,y]);
+        const pos=candidates.find(([x,y])=>!occupied.some(b=>p.x+x<b.x+b.w&&p.x+x+w>b.x&&p.y+y<b.y+b.h&&p.y+y+h>b.y));if(!pos)return;
+        const [x,y]=pos;occupied.push({x:p.x+x,y:p.y+y,w,h});
+        const el=element('span','',txt);el.style.cssText=`display:block;width:max-content;white-space:nowrap;background:#263329;color:#fff7e6;border:2px solid ${color};border-radius:4px;padding:3px 6px;font-size:12px;font-weight:750;box-shadow:0 1px 3px #0005`;
+        L.polyline([point,map.layerPointToLatLng(L.point(p.x+x+w/2,p.y+y+h/2))],{...opts,color,weight:1.5,opacity:.95}).addTo(battle);
+        L.marker(point,{pane:'battle-points',interactive:false,zIndexOffset:300,icon:L.divIcon({className:'battle-point-icon',html:el,iconSize:[w,h],iconAnchor:[-x,-y]})}).addTo(battle);
+      };
+      const focal=g.units.filter(u=>!u.context), first=focal[0]??g.units[0];
+      if(first){L.circleMarker(first.point,{...opts,radius:24,color:battleColor(first.side),weight:2,dashArray:'4 4',fillOpacity:.08}).addTo(battle);addNote(first.point,battleEvent.title,battleColor(first.side));}
+      if(byId('battle-routes').checked)for(const [i,route] of g.routes.entries()){
+        if(route.length<2)continue;const side=g.routeSides[i],end=route.at(-1),start=route[0];
+        const unit=g.units.filter(u=>u.side===side).sort((a,b)=>map.distance(a.point,end)-map.distance(b.point,end))[0];
+        const action= /撤|退|溃/.test(battleEvent.title)?'路线变化': /渡/.test(battleEvent.title)?'渡河行动': /攻|袭|击|战/.test(battleEvent.title)?'战术行动':'行军方向';
+        addNote([(start[0]+end[0])/2,(start[1]+end[1])/2],`${unit?.label??'部队'} · ${action}`,battleColor(side));
+      }
+    }
     for(const unit of g.units) {
       const marker=element('div','battle-unit');
       if(unit.context) marker.classList.add('battle-context');
@@ -622,7 +659,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
   }
 
   map.on('moveend', updateView);
-  map.on('zoomend',()=>{if(battleEvent && sharedGeometry(battleEvent)?.geographic)drawBattle();});
+  map.on('zoomend',()=>{if(battleEvent && (sharedGeometry(battleEvent)?.geographic||battleBackground(battleEvent)?.startsWith('xia-')))drawBattle();});
   map.on('click', ({latlng, containerPoint}) => {
     const nearby = [...activeGroup.values()].map(group => {
       const {lat, lon} = group.place.anchor;
