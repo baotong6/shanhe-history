@@ -67,7 +67,7 @@ test('all seven wars and all indexed campaigns have playable maps tied to existi
     assert.ok(SHELL.includes(`assets/map/${id}.svg`));
   }
   assert.ok(index.maps.get('huai').events.some(event=>event.id==='shaosong-event-063'));
-  assert.deepEqual(mapArchiveNavigation(index,'region-hedong-campaign',{warId:'northern-expedition',limit:396}).targets.map(node=>node.mapKey),['pujin-east-bank','tieling-huishui','hedong-city-night']);
+  assert.deepEqual(mapArchiveNavigation(index,'region-hedong-campaign',{warId:'northern-expedition',limit:396}).targets.map(node=>node.mapKey),['pujin-east-bank','tieling-huishui','hedong-city-night','queshu-valley']);
 });
 
 
@@ -114,13 +114,13 @@ test('atlas groups strategic, regional and local maps under wars at the current 
   assert.equal(north.map.key,'northern-war');
   const hedong=north.campaigns.find(campaign=>campaign.id==='hedong-campaign');
   assert.equal(hedong.map.key,'region-hedong-campaign');
-  assert.deepEqual(hedong.fields.map(field=>field.key),['pujin-east-bank','tieling-huishui','hedong-city-night','taiyuan-siege']);
+  assert.deepEqual(hedong.fields.map(field=>field.key),['pujin-east-bank','tieling-huishui','hedong-city-night','queshu-valley','taiyuan-siege']);
   assert.ok(hedong.fields.every(field=>field.events.every(event=>event.chapter<=398)));
   assert.ok(!north.campaigns.some(campaign=>campaign.id==='huolu-campaign'));
   const navigation=mapArchiveNavigation(index,hedong.map.key,{
     warId:north.id,campaignId:hedong.id,withinMap:true,visibleIds:new Set(visible.map(event=>event.id)),
   });
-  assert.deepEqual(navigation.targets.map(node=>node.mapKey),['pujin-east-bank','tieling-huishui','hedong-city-night','taiyuan-siege']);
+  assert.deepEqual(navigation.targets.map(node=>node.mapKey),['pujin-east-bank','tieling-huishui','hedong-city-night','queshu-valley','taiyuan-siege']);
   assert.deepEqual(navigation.mapTrail,[[north.name,north.map.key]]);
 });
 
@@ -193,4 +193,20 @@ test('strategic positions reveal a transfer of control in narrative order',()=>{
   assert.equal(taiyuan(2485,2484).side,'song');
   assert.equal(taiyuan(2485,2484).state,'据守');
   assert.equal(taiyuan(2485,2484).current,true);
+});
+
+test('Queshu Valley links from Hedong and reveals the north gate with chapter 69',()=>{
+  const map=index.maps.get('queshu-valley');
+  const scenes=battleSeries(catalog.stories,map.events[0]);
+  assert.equal(map.nodeCount,6);
+  assert.deepEqual(battleGroups(scenes).map(group=>group.name),[
+    '金军留兵层层设防','沿汾水推进','破关后全军北进',
+  ]);
+  assert.deepEqual(scenes.slice(1,4).map(scene=>scene.title),[
+    '宋军从阳凉南关打开谷道','金军沿谷逐段退守，宋军取灵石城','牛皋部先登，阳凉北关失守',
+  ]);
+  const before=battleSeries(catalog.stories.filter(event=>event.chapter<396),map.events[0]);
+  assert.deepEqual(before.map(scene=>scene.id),['shaosong-event-2398']);
+  assert.ok(scenes.every(scene=>battleBackground(scene)==='queshu-valley.svg'));
+  assert.ok(SHELL.includes('assets/map/queshu-valley.svg'));
 });
