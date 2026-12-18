@@ -8,6 +8,10 @@ const j = (x,y,label,kind)=>unit(x,y,label,'jin',kind);
 const unknown = (x,y,label,kind)=>unit(x,y,label,'neutral',kind);
 const route = (side,...points)=>({side,points});
 export const archiveBattlefields = {
+  'pujin-east-bank': field('蒲津渡东岸之战','pujin-east-bank.svg',18,[
+    'pujin','pujin-west','v5-hezhong-pujin-east','v5-hedong-city','guanquelou',
+  ],[[67,87,'蒲津西岸'],[135,95,'黄河'],[174,98,'东岸滩头'],
+    [224,114,'城外平地'],[274,70,'鹳雀楼（城西）'],[300,86,'河东城']]),
   'tieling-huishui': field('铁岭关—浍水—西冷山口','tieling-huishui.svg',44,[
     'v5-tieling','v5-tieling-huishui','v5-huishui-jin-camp','v5-xileng','v5-ronghe',
     'v5-fen-south-camp','v5-fen-jixian','v5-quwo',
@@ -40,6 +44,17 @@ export const archiveBattlefields = {
 };
 
 const steps = {
+  'pujin-east-bank': [
+    [2342,'渡河前的两岸部署',[j(273,71,'温敦思忠登楼观望','person'),j(314,118,'四个猛安待命'),s(61,106,'蒲津西岸宋军')],[],
+      '第四十四章，十月初三。温敦思忠在河东城西鹳雀楼观望，仍以为是往年轮战，命四个猛安待宋军登岸时出击。'],
+    [2343,'宋军渡河',[s(64,97,'韩世忠在西岸发令','person'),s(115,106,'呼延通先渡','ship')],[
+      route('song',[74,107],[121,107],[165,104]),
+    ],'第四十四章。韩世忠在蒲津西岸收到赵玖私信，命呼延通先渡，解元、成闵接续，王胜督主力后发。图上只有相对渡河方向。'],
+    [2345,'东岸阻击与突破',[s(174,100,'呼延通部登滩列阵'),j(227,103,'金军步卒'),j(227,75,'金军骑兵','cavalry'),j(226,134,'金军骑兵','cavalry')],[],
+      '第四十五章。呼延通在东岸河滩列阵后前进，四个猛安从城后出战，步卒居中，骑兵从两翼迎击。'],
+    [2346,'战后分兵',[s(251,96,'王胜部围城'),s(258,48,'韩世忠部赴铁岭关','cavalry')],[],
+      '第四十五章。王胜留兵围河东城，韩世忠与解元、呼延通、成闵转赴铁岭关。铁岭关在图外，河东城仍在金军手中。'],
+  ],
   'tieling-huishui': [
     [2348,'铁岭关反复争夺',[s(122,144,'吕和尚部从南攻关'),s(103,94,'关北义军响应'),unknown(121,116,'铁岭关','wall')],
       [route('song',[122,144],[121,116])],
@@ -184,3 +199,27 @@ export const archiveBattleScenes=Object.fromEntries(Object.entries(steps).map(([
     ...(note?{note}:{}),...(frame?{frame}:{}),
   }])),
 ]));
+
+
+// Chapter 45 recounts several successive actions in one catalog event.
+// Keep the shared event ID and split only its tactical playback frames.
+const crossing=archiveBattleScenes['pujin-east-bank'][2345];
+crossing.parts=[
+  {title:'呼延通登岸，金军出城阻击'},
+  {
+    title:'解元与成闵接续登岸',
+    note:'第四十五章。金军分兵前往滩头；解元的摧偏军从舟船接应登岸，成闵领背嵬军第三批抵滩，韩世忠亲率亲卫加入交战。',
+    units:[s(155,99,'解元摧偏军','archers'),s(190,111,'成闵背嵬军','cavalry'),
+      s(183,79,'韩世忠亲卫','guard'),j(224,111,'东岸金骑','cavalry')],
+    routes:[[ [122,108],[163,106] ],[ [165,115],[186,113] ]],
+    routeSides:['song','song'],
+  },
+  {
+    title:'王胜督主力渡河，东岸阻击溃散',
+    note:'第四十五章。背嵬军在城下与河岸间牵住金骑，摧偏军从后推进，呼延通部维持阵地。王胜督御营左军顺次渡河；金军溃散，城内始终没有派兵来救。',
+    units:[s(117,106,'王胜督左军顺次渡河','ship'),s(177,96,'呼延通部'),
+      s(200,111,'摧偏军与背嵬军'),j(246,117,'金军阻击部溃散')],
+    routes:[[ [89,106],[124,105],[168,104] ]],
+    routeSides:['song'],
+  },
+];

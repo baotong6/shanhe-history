@@ -59,9 +59,16 @@ export function battleOptions(event) {
 export function hasBattle(event,{includeArchiveMaps=false}={}) {
   return Boolean(event.schematic || battleOptions(event).some(variant=>includeArchiveMaps||!battlefields[battleKey(variant)]?.archiveMap));
 }
+function playbackFrames(event) {
+  const parts=event.schematic?.parts;
+  if(!parts?.length)return [event];
+  const base={...event.schematic};
+  delete base.parts;
+  return parts.map(({title,...part})=>({...event,title:title??event.title,schematic:{...base,...part}}));
+}
 export function battleSeries(events, event) {
   const key=battleKey(event);
-  return key ? events.map(e=>warVariant(e,key)??((key==='xia-war'||regionalWarSteps[key])?null:e)).filter(Boolean).filter(e=>battleKey(e)===key).sort((a,b)=>(a.chapter??0)-(b.chapter??0)||a.id.localeCompare(b.id)) : [];
+  return key ? events.map(e=>warVariant(e,key)??((key==='xia-war'||regionalWarSteps[key])?null:e)).filter(Boolean).filter(e=>battleKey(e)===key).flatMap(playbackFrames).sort((a,b)=>(a.chapter??0)-(b.chapter??0)||a.id.localeCompare(b.id)) : [];
 }
 // One entry per shared battlefield, respecting the currently visible events.
 export function battleDirectory(events,{includeArchiveMaps=false}={}) {
@@ -74,7 +81,7 @@ export function battleDirectory(events,{includeArchiveMaps=false}={}) {
   }
   return [...groups].map(([key,scenes])=>{
     scenes.sort((a,b)=>(a.chapter??0)-(b.chapter??0)||a.id.localeCompare(b.id));
-    return {key,name:battleName(scenes[0]),events:scenes};
+    return {key,name:battleName(scenes[0]),events:scenes,nodeCount:scenes.reduce((count,event)=>count+(event.schematic.parts?.length||1),0)};
   }).sort((a,b)=>(a.events[0].chapter??0)-(b.events[0].chapter??0)||a.events[0].id.localeCompare(b.events[0].id));
 }
 

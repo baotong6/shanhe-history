@@ -86,7 +86,7 @@ export const campaigns = [
   {id:'hexi', name:'河西战役', summary:'西辽东征与折返牵动西夏西线，分阶段查看河西走廊。', mapId:'xia-hexi', focusPlace:'shazhou-dunhuang', battlefieldIds:[]},
   {id:'hetao', name:'河套争夺战', summary:'从河套据点争夺到兀剌海城会师、会盟。', mapId:'xia-hetao', focusPlace:'wulahai', battlefieldIds:['xia-wulahai']},
   {id:'daming-campaign', mapId:'region-daming-campaign', name:'大名府战役', summary:'大名、元城双城对峙，历经水军换道、北垒拒援、冰河总攻及除夕破城。', focusPlace:'daming', battlefieldIds:['northern-daming']},
-  {id:'hedong-campaign', mapId:'region-hedong-campaign', name:'河东战役', summary:'自蒲津渡河，攻下河东城后沿汾水北进，经雀鼠谷围攻太原。', eventIds:['2345','2451','2484','2485'], focusPlace:'taiyuan', battlefieldIds:['tieling-huishui','hedong-city-night','taiyuan-siege']},
+  {id:'hedong-campaign', mapId:'region-hedong-campaign', name:'河东战役', summary:'自蒲津渡河，攻下河东城后沿汾水北进，经雀鼠谷围攻太原。', eventIds:['2345','2451','2484','2485'], focusPlace:'taiyuan', battlefieldIds:['pujin-east-bank','tieling-huishui','hedong-city-night','taiyuan-siege']},
   {id:'huolu-campaign', mapId:'region-huolu-campaign', name:'获鹿战役', summary:'出井陉后隔太平河交战，决战之后推进至真定。', eventIds:['2497','2500','2508','2511','2513'], focusPlace:'zhending', battlefieldIds:['huolu-battle', 'hutuo-bridge']},
   {id:'yanjing-campaign', mapId:'region-yanjing-campaign', name:'燕京接管与塞外追击', summary:'燕京接管、金廷出塞和潢水余波，最后在菊花岛议约。', eventIds:['2532','2533','2537','2542'], focusPlace:'yanjing', battlefieldIds:['huangshui-camp']},
   {id:'jiangning-campaign', mapId:'region-jiangning-campaign', name:'江宁平叛', summary:'江宁外围渡江、接战与进军。', eventIds:['885','936'], battlefieldIds:['jiangning']},

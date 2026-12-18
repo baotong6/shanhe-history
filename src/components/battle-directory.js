@@ -78,7 +78,7 @@ export function renderWarMapDirectory(list,shown,{archive,expanded,openBattle}) 
     const marker=element('span','battlefield-row-icon');
     marker.setAttribute('aria-hidden','true');
     const copy=element('span');
-    copy.append(element('strong','',label),element('small','',`${map.events.length} 个节点`));
+    copy.append(element('strong','',label),element('small','',`${map.nodeCount} 个节点`));
     button.append(marker,copy,icon('chevron'));
     button.onclick=()=>openBattle(map.events[0],context);
     return button;
