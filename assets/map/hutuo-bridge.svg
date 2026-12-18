@@ -1,6 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 190" role="img" aria-label="浮桥与真定方向示意 · 具体渡点未详">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 190" role="img" aria-label="滹沱河浮桥追击示意：南岸为金军浮桥营，北岸为真定方向">
   <rect x="1" y="1" width="338" height="188" rx="4" fill="#eddfb6" stroke="#967a46" stroke-width="2"/>
-  <path d="M0 104Q70 81 126 95T236 99 340 66" fill="none" stroke="#719da6" stroke-width="12"/>
-  <path d="M153 82L166 107" fill="none" stroke="#765c3d" stroke-width="6"/>
-  <text x="12" y="181" fill="#51452e" font-family="system-ui,sans-serif" font-size="8">浮桥与真定方向示意 · 具体渡点未详</text>
+  <path d="M0 104Q70 81 126 95T236 99 340 66" fill="none" stroke="#719da6" stroke-width="15"/>
+  <path d="M155 84l4 24m7-21 4 24" fill="none" stroke="#765c3d" stroke-width="3" stroke-dasharray="3 2"/>
+  <path d="M139 119q22-12 45 3l-5 15h-38Z" fill="none" stroke="#987654" stroke-dasharray="4 3"/>
+  <g fill="#51452e" font-family="system-ui,sans-serif" font-size="8" paint-order="stroke" stroke="#eddfb6" stroke-width="2">
+    <text x="162" y="33">北岸 · 真定方向</text>
+    <text x="231" y="89">滹沱河</text>
+    <text x="173" y="87">浮桥区域</text>
+    <text x="171" y="139">南岸 · 金军浮桥营</text>
+    <text x="63" y="162">获鹿方向</text>
+    <text x="12" y="181">浮桥群简示 · 各桥、渡点及营址未核</text>
+  </g>
 </svg>

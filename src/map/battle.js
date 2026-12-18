@@ -137,7 +137,8 @@ export function battlesForPlace(events,id) {
 export function battleForPlace(events,id) {
   return battlesForPlace(events,id)[0];
 }
-export function battleBackground(event) {return battlefields[battleKey(event)]?.background;}
+const sceneFrame = event=>battlefields[event.schematic?.frame]??battlefields[battleKey(event)];
+export function battleBackground(event) {return sceneFrame(event)?.background;}
 // All Huai scenes use the same illustrative coordinate frame.
 // Persistent positions supplement the focal scene, not its troop counts.
 function nanyangUnits(event) {
@@ -163,7 +164,7 @@ function nanyangUnits(event) {
   return units;
 }
 export function sharedGeometry(event) {
-  const frame=battlefields[battleKey(event)];
+  const frame=sceneFrame(event);
   if(frame?.geographic) return {war:frame.war,legend:frame.legend,overview:frame.overview,tracks:frame.tracks,geographic:true,bounds:frame.bounds,nodes:frame.geoNodes,geoRoutes:frame.geoRoutes,units:[],routes:[]};
   if(frame) return schematicGeometry({...event,place:{anchor:frame.anchor},schematic:{
     ...event.schematic,widthKm:frame.widthKm,origin:frame.origin,nodes:frame.nodes

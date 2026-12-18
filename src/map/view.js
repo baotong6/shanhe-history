@@ -413,8 +413,9 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
     byId('battle-other-links').replaceChildren(...links(roster.others));
   }
 
-  function showBattleStage(i) {
+  function showBattleStage(i, refit=true) {
     if (!series[i]) return;
+    const frameChanged=battleEvent?.schematic?.frame!==series[i].schematic?.frame;
     battleEvent = series[i];
     byId('battle-title').textContent = battleName(battleEvent);
     byId('battle-stage').textContent = `${chapterLabel(battleEvent)} · ${battleEvent.title}`;
@@ -423,12 +424,13 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
     byId('battle-prev').disabled = i === 0;
     byId('battle-next').disabled = i === series.length-1;
     if(i===series.length-1)stopBattlePlayback();
-    byId('battle-summary').textContent = (battleEvent.summary ?? '') + ((battleEvent.schematic?.archiveMap||battleCampaign(battleKey(battleEvent))==='北伐灭金') ? ' ｜ 依据小说叙述示意，路线与位置均为概略。' : battleEvent.schematic?.battlefield?.startsWith('xia-') ? ' ｜ 小说战事概略重建；人物为最近一次记载位置，路线及局部阵位为示意。' : battleEvent.schematic?.battlefield==='yudu-flight' ? ' ｜ 红：西行；蓝：折返投宋；金虚线：未实行借道；紫虚线：离队方向。位置及路线为概略重建。' : sharedGeometry(battleEvent)?.geographic ? ' ｜ 红：去程；蓝：河西返程；蓝虚线：赴兴庆府；紫虚线：传讯；金虚线：辎重计划。路线为概略重建。' : '');
+    byId('battle-summary').textContent = (battleEvent.schematic?.note ?? battleEvent.summary ?? '') + ((battleEvent.schematic?.archiveMap||battleCampaign(battleKey(battleEvent))==='北伐灭金') ? ' ｜ 依据小说叙述示意，路线与位置均为概略。' : battleEvent.schematic?.battlefield?.startsWith('xia-') ? ' ｜ 小说战事概略重建；人物为最近一次记载位置，路线及局部阵位为示意。' : battleEvent.schematic?.battlefield==='yudu-flight' ? ' ｜ 红：西行；蓝：折返投宋；金虚线：未实行借道；紫虚线：离队方向。位置及路线为概略重建。' : sharedGeometry(battleEvent)?.geographic ? ' ｜ 红：去程；蓝：河西返程；蓝虚线：赴兴庆府；紫虚线：传讯；金虚线：辎重计划。路线为概略重建。' : '');
     renderBattlePeople();
     for (const button of byId('battle-list').querySelectorAll('button')) {
       button.setAttribute('aria-current', String(Number(button.dataset.index) === i));
     }
     drawBattle();
+    if(refit&&frameChanged)fitBattle();
   }
   function fitBattle() {
     if(!battleEvent)return;
@@ -827,7 +829,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
       byId('battle-other-people').open=false;
       const exact=series.findIndex(e=>e.id===event.id);
       const nearest=event.schematic?.battlefield?.startsWith('xia-')?series.reduce((best,e,i)=>Number(e.id.split('-').at(-1))<=Number(event.id.split('-').at(-1))?i:best,0):0;
-      showBattleStage(exact>=0?exact:nearest);
+      showBattleStage(exact>=0?exact:nearest,false);
       clampBattlePanel();
       drawMarkers();drawLabels();
       fitBattle();

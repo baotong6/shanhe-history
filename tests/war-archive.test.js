@@ -5,7 +5,7 @@ import {wars, campaigns} from '../data/novels/shaosong/wars.js';
 import {createCatalog} from '../src/utils/catalog.js';
 import {novelInput} from '../src/utils/novel.js';
 import {archiveHref, archiveIndex, mapArchiveNavigation, warMapHref} from '../src/utils/wars.js';
-import {battleGroups} from '../src/map/battle.js';
+import {battleBackground, battleGroups, battleSeries, sharedGeometry} from '../src/map/battle.js';
 import {SHELL} from '../src/pwa-resources.js';
 
 const project=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
@@ -67,4 +67,23 @@ test('all seven wars and all indexed campaigns have playable maps tied to existi
   }
   assert.ok(index.maps.get('huai').events.some(event=>event.id==='shaosong-event-063'));
   assert.ok(mapArchiveNavigation(index,'region-hedong-campaign',{warId:'northern-expedition',limit:396}).targets.length===0);
+});
+
+
+test('Huolu keeps one ordered battle timeline when the pursuit switches map frames',()=>{
+  const map=index.maps.get('huolu-battle');
+  const series=battleSeries(catalog.stories,map.events[0]);
+  assert.deepEqual(battleGroups(series).map(group=>group.name),[
+    '雨中相持','石桥与前坡','上游交战','高地决战','滹沱河浮桥追击',
+  ]);
+  const approach=series.find(event=>event.id==='shaosong-event-2509');
+  const pursuit=series.find(event=>event.id==='shaosong-event-2510');
+  assert.equal(series[series.indexOf(approach)+1],pursuit);
+  assert.equal(battleBackground(approach),'huolu-battle.svg');
+  assert.equal(battleBackground(pursuit),'hutuo-bridge.svg');
+  assert.notDeepEqual(sharedGeometry(approach).bounds,sharedGeometry(pursuit).bounds);
+  const oldLink=index.maps.get('hutuo-bridge');
+  assert.equal(battleBackground(oldLink.events[0]),battleBackground(pursuit));
+  const beforePursuit=battleSeries(catalog.stories.filter(event=>event.chapter<416),map.events[0]);
+  assert.ok(beforePursuit.every(event=>battleBackground(event)==='huolu-battle.svg'));
 });
