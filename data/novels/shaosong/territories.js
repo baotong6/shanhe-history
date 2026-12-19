@@ -26,6 +26,15 @@ const coast=edge(E,[122.5,37.1],[122.1,36.8],[121.5,36.6],[120.7,36.4],[120.3,36
 // Southern coast starts at D; the peninsula is part of the eastern cell.
 const dc=coast.slice(coast.indexOf(D));
 const edCoast=coast.slice(0,coast.indexOf(D)+1);
+// Postwar partition: the Qing core is a schematic Shangjing region,
+// excluding Huanglong (125.15,44.43). Northern frontier remains unassigned.
+const NE1=[128,42], NE2=[132,45], NE3=[126,46];
+const neSouth=edge(O,[125,39.8],[126,41],NE1);
+const neEast=edge(NE1,[130,42.5],NE2);
+const neNorth=edge(NE2,[134,47],[132,49],[128,51],[124,51],U);
+const neDivide=edge(U,[122,47],[124,46.8],NE3);
+const neCoreNorth=edge(NE3,[128,46],[130,45.8],NE2);
+const neCoreWest=edge(NE1,[127.1,43.2],[126.5,44.2],[126.1,45.1],NE3);
 const cells=[
  ['south',ring(ab,bc,cd,dc)],
  ['peninsula',ring(de,edCoast)],
@@ -46,13 +55,15 @@ const cells=[
  ['steppeWest',ring(qr,rk,ks,edge(S,[108,49],[103,51],[98,50],V,Q))],
  ['steppeNorth',ring(st,tu,edge(U,[116,50],[110,52],[108,49],S))],
  ['liaoWest',ring(edge(Q,V,W,X,[77,44],[73,41],[74,38],[79,36],[85,37],[91,38],P),pq)],
- ['northeast',ring(no,edge(O,[125,39.8],[126,41],[128,42],[130,42.5],[132,45],[134,47],[132,49],[128,51],[124,51],U),un)],
+ ['liaodong',ring(no,neSouth,neCoreWest,rev(neDivide),un)],
+ ['shangjing',ring(neEast,rev(neCoreNorth),rev(neCoreWest))],
+ ['northernFrontier',ring(neDivide,neCoreNorth,neNorth)],
 ];
 const labels={song:[112,29],jin:[121,44],qi:[117.4,36.7],xia:[103,38],mongol:[105,47],liao:[87,42]};
 export function shaosongTerritories(time){
  const date=(time?.end??1127)*12+(time?.endMonth??1), after=(y,m=1)=>date>=y*12+m;
  const qi=after(1129,5)&&!after(1131,7), late=after(1136,6);
- const owner={south:'song',peninsula:after(1131,7)?'song':qi?'qi':'jin',westFront:after(1129,1)?'song':'jin',centralFront:after(1129,1)?'song':'jin',eastFront:after(1131,7)?'song':qi?'qi':'jin',shandong:after(1131,7)?'song':qi?'qi':'jin',ordos:after(1132,4)?'song':'xia',shanxi:after(1136,2)?'song':'jin',hebei:after(1136,2)?'song':'jin',yan:after(1136,4)?'song':'jin',xiaCore:after(1132,7)?'song':'xia',corridor:after(1132,6)?'liao':'xia',northLoop:after(1132,6)?'liao':'xia',yinshan:after(1132,6)?'liao':'jin',steppeEast:'jin',steppeFarEast:'jin',steppeWest:'mongol',steppeNorth:'mongol',liaoWest:'liao',northeast:'jin'};
+ const owner={south:'song',peninsula:after(1131,7)?'song':qi?'qi':'jin',westFront:after(1129,1)?'song':'jin',centralFront:after(1129,1)?'song':'jin',eastFront:after(1131,7)?'song':qi?'qi':'jin',shandong:after(1131,7)?'song':qi?'qi':'jin',ordos:after(1132,4)?'song':'xia',shanxi:after(1136,2)?'song':'jin',hebei:after(1136,2)?'song':'jin',yan:after(1136,4)?'song':'jin',xiaCore:after(1132,7)?'song':'xia',corridor:after(1132,6)?'liao':'xia',northLoop:after(1132,6)?'liao':'xia',yinshan:after(1132,6)?'liao':'jin',steppeEast:late?'mongol':'jin',steppeFarEast:late?'mongol':'jin',steppeWest:'mongol',steppeNorth:'mongol',liaoWest:'liao',liaodong:late?'song':'jin',shangjing:'jin',northernFrontier:late?null:'jin'};
  // Group cells into one feature per polity; cancel internal edges before tracing rings.
  const features=[];
  for(const side of Object.keys(labels)){
@@ -64,7 +75,7 @@ export function shaosongTerritories(time){
   }
   const polygons=[];
   while(edges.size){const [key,[a,b]]=edges.entries().next().value;edges.delete(key);const path=[a,b];while(path.at(-1).join()!==a.join()){const next=[...edges].find(([,e])=>e[0].join()===path.at(-1).join());if(!next)break;edges.delete(next[0]);path.push(next[1][1]);}if(path.length>=4&&path[0].join()===path.at(-1).join())polygons.push([path]);}
-  if(polygons.length)features.push({type:'Feature',properties:{side,label:side==='jin'&&late?[129,47]:labels[side],name:side==='jin'&&late?'清（女真）':undefined},geometry:{type:'MultiPolygon',coordinates:polygons}});
+  if(polygons.length)features.push({type:'Feature',properties:{side,label:side==='jin'&&late?[127.8,45.3]:labels[side],name:side==='jin'&&late?'清（女真）':undefined},geometry:{type:'MultiPolygon',coordinates:polygons}});
  }
  return {type:'FeatureCollection',features};
 }
