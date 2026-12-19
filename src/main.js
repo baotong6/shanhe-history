@@ -1,3 +1,4 @@
+import {shaosongTerritories} from '../data/novels/shaosong/territories.js';
 import {loadWorld} from './atlas/world.js';
 import {createAtlasState, shareState} from './atlas/state.js';
 import {globalResults} from './atlas/search.js';
@@ -142,10 +143,11 @@ export async function startWorld(config,worlds) {
 
   const map = mountMap({
     modern:catalog.modern,
+    boundaryProvider:novel?shaosongTerritories:undefined,
     people:catalog.people,
     historicalPlaces:catalog.gazetteer.reviewed,
     prepareBattle:catalog.prepareBattle,
-    onMapState(change){Object.assign(state,change);if('battle' in change){state.panels.battle=Boolean(change.battle);document.body.classList.toggle('in-battle',state.panels.battle);if(change.battle)timeline?.stop();syncRoute();}},
+    onMapState(change){Object.assign(state,change);if('battle' in change){state.panels.battle=Boolean(change.battle);document.body.classList.toggle('in-battle',state.panels.battle);if(change.battle)timeline?.stop();map.setTerritoryVisible(state.mode==='overview'&&!change.battle);syncRoute();}},
     scenePlaces:novel?catalog.places:[],
     chapterLabel:novel?event=>novelChapter(event,catalog):undefined,
     archiveNavigation:config.wars?key=>mapArchiveNavigation(getArchive(),key,{
@@ -183,6 +185,7 @@ export async function startWorld(config,worlds) {
   const refreshDetail=createDetailController({state,catalog,detail,detailBody,floatingDetail,getShown:()=>shown,chooseEvent,choosePlace,openBattle});
 
   function refreshMap() {
+    map.setTerritoryVisible(state.mode==='overview'&&!state.battle);
     const activePlace = state.selection?.kind === 'event' ? state.selection.data.placeId : state.selection?.kind === 'ancient' ? state.selection.data.id : '';
     if(state.mode==='places') {
       timeline?.setRecords(shown);

@@ -1,6 +1,6 @@
 // Explicitly allowlist only the public resources used by the app. Do not
 // precache directories, local research imports, or third-party map tiles.
-export const CACHE_VERSION = 'v87';
+export const CACHE_VERSION = 'v88';
 export const SHELL = [
   'index.html','wars.html','person.html','sgz.html','offline.html','manifest.webmanifest',
   'assets/map/daming-battle.svg','assets/map/hedong-city-night.svg','assets/map/tieling-huishui.svg','assets/map/pujin-east-bank.svg','assets/map/fen-south-flank.svg','assets/map/taiyuan-siege.svg','assets/map/queshu-valley.svg','assets/map/huolu-battle.svg',
@@ -10,7 +10,7 @@ export const SHELL = [
   'assets/vendor/leaflet/leaflet.css','assets/vendor/leaflet/leaflet.js',
   'assets/vendor/leaflet/images/layers-2x.png','assets/vendor/leaflet/images/layers.png',
   'assets/vendor/leaflet/images/marker-icon-2x.png','assets/vendor/leaflet/images/marker-icon.png','assets/vendor/leaflet/images/marker-shadow.png',
-  'src/war-archive.css','src/war-archive.js','src/components/war-links.js','src/utils/wars.js','data/novels/shaosong/wars.js','data/novels/shaosong/archive-maps.js','data/novels/shaosong/archive-situations.js','data/novels/shaosong/archive-battlefields.js','src/styles.css','src/pwa.js','src/pwa-resources.js','src/main.js','src/person.js','src/corpus.js',
+  'src/war-archive.css','src/war-archive.js','src/components/war-links.js','src/utils/wars.js','data/novels/shaosong/wars.js','data/novels/shaosong/archive-maps.js','data/novels/shaosong/archive-situations.js','data/novels/shaosong/archive-battlefields.js','src/styles.css','src/pwa.js','src/pwa-resources.js','src/main.js','data/novels/shaosong/territories.js','src/person.js','src/corpus.js',
   'src/components/floating-panel.js','src/components/battle-directory.js','src/components/comparison.js','src/components/detail.js','src/components/references.js',
   'src/map/battlefields.js','src/map/battle.js','src/map/clustering.js','src/map/view.js','src/search/index.js','src/search/view.js',
   'src/timeline/model.js','src/timeline/view.js','src/timeline/stages.js',

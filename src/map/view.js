@@ -1,3 +1,4 @@
+import {situationPalette} from './palette.js';
 import {battleDirectory,battleBackground,sharedGeometry} from './battle.js';
 import {battlefields} from './registry.js';
 import {byId,element} from '../utils/dom.js';
@@ -59,7 +60,18 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
     return player.showBattle(event,events,callback);
   }
   const trajectories = L.layerGroup().addTo(map);
-  const boundaryLayer = L.geoJSON(null, {interactive:false, style:{color:'#aacc9d', weight:1.5, fillOpacity:.07}}).addTo(map);
+  map.createPane('territories').style.zIndex=350;
+  map.getPane('territories').style.pointerEvents='none';
+  const territoryLabels=L.layerGroup();
+  const boundaryLayer=L.geoJSON(null,{pane:'territories',interactive:false,style:f=>{
+    const side=f.properties.side,color=situationPalette[side]?.[1]??'#aacc9d';
+    return {color,weight:1.5,opacity:.8,fillOpacity:side==='mongol'?.17:.32,dashArray:side==='mongol'?'6 5':undefined};
+  }});
+  let territoryVisible=false;
+  function setTerritoryVisible(show){
+    territoryVisible=show;
+    for(const layer of [boundaryLayer,territoryLabels]){if(show&&boundaryProvider){if(!map.hasLayer(layer))layer.addTo(map);}else if(map.hasLayer(layer))map.removeLayer(layer);}
+  }
   let mode = 'auto';
   let visible = [];
   let battlePlaces=new Set();
@@ -371,11 +383,20 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
       selected = activePlaceId;
       updateView();
     },
+    setTerritoryVisible,
     setTime(time) {
       activeTime = time;
       boundaryLayer.clearLayers();
       const boundaries = boundaryProvider?.(time);
-      if (boundaries) boundaryLayer.addData(boundaries);
+      territoryLabels.clearLayers();
+      if(boundaries){boundaryLayer.addData(boundaries);
+        for(const f of boundaries.features){const {side,label,name}=f.properties;if(!label)continue;
+          const [title,color]=situationPalette[side];
+          const node=document.createElement('span');node.textContent=name??title;node.style.color=color;
+          node.style.cssText+=';font-size:18px;font-weight:700;white-space:nowrap;text-shadow:0 1px 4px #000,0 0 5px #000;pointer-events:none';
+          L.marker([label[1],label[0]],{interactive:false,keyboard:false,icon:L.divIcon({className:'territory-name',html:node,iconSize:[0,0]})}).addTo(territoryLabels);
+        }
+      }
     },
     focusPlace(place) {
       clearSelectionPoint();
