@@ -393,7 +393,17 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
       node.innerHTML='<svg xmlns="http://www.w3.org/2000/svg" width="34" height="46" viewBox="0 0 34 46"><path d="M5 44V3" stroke="#ffe2a0" stroke-width="2"/><path d="M6 5Q17 1 27 7L25 25Q15 20 6 24Z" fill="#d9aa48" stroke="#ffe2a0"/><path d="M11 12q13-9 10 2t-8 4" fill="none" stroke="#853d30" stroke-width="2"/><path d="M27 8l6 3M26 15l6 3M25 22l6 4" stroke="#e9c66e" stroke-width="2"/></svg>';
       L.marker([lat,lon],{zIndexOffset:1000,icon:L.divIcon({className:'imperial-standard',html:node,iconSize:[34,46],iconAnchor:[5,44]})})
         .bindTooltip(element('span','','赵玖 · '+event.place.ancientName),{permanent:true,direction:'right',offset:[14,-18],className:'history-label'})
-        .on('click',()=>onPlace(event.place,[event])).addTo(imperialLayer);
+        .bindPopup(()=>{
+          const content=document.createElement('div');
+          content.append(element('strong','','御驾行踪 · '+event.imperialMonth));
+          if(event.imperialCarried)content.append(element('p','','沿用最近已知驻地'));
+          for(const stop of event.imperialStops??[event]){
+            const button=element('button','','第'+stop.chapter+'章 · '+stop.place.ancientName+' · '+stop.title);
+            button.type='button';button.style.cssText='display:block;text-align:left;margin:6px 0;white-space:normal';
+            button.addEventListener('click',()=>onPlace(stop.place,[stop]));content.append(button);
+          }
+          return content;
+        }).addTo(imperialLayer);
     },
     setTime(time) {
       activeTime = time;
