@@ -1,0 +1,81 @@
+.war-map-group { border-bottom: 1px solid var(--border); }
+.war-map-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 4px;
+  cursor: pointer;
+  list-style: none;
+}
+.war-map-heading::-webkit-details-marker { display: none; }
+.war-map-heading::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  flex: 0 0 7px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(-45deg);
+}
+.war-map-group[open] > .war-map-heading::before { transform: translateY(-2px) rotate(45deg); }
+.war-map-heading strong { color: #f0d7a2; }
+.war-map-heading small { margin-inline-start: auto; color: var(--muted); white-space: nowrap; }
+.war-map-children { margin-inline-start: 10px; padding-inline-start: 7px; border-inline-start: 1px solid var(--border); }
+.war-map-children > .war-map-group:last-child, .war-map-entry:last-child { border-bottom: 0; }
+.war-map-entry { padding-block: 8px; }
+.war-map-entry strong { font-size: 13px; }
+
+.battle-situation-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 8px;
+  max-width: min(250px, 45vw);
+  padding: 5px 8px;
+  background: #203329;
+  color: #f3e8cd;
+  border-radius: 4px;
+  font-size: 11px;
+}
+.battle-situation-side { color: var(--situation-side); white-space: nowrap; }
+.battle-situation-side::before {
+  content: '';
+  display: inline-block;
+  width: .65em;
+  height: .65em;
+  margin-right: .25em;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: .7;
+}
+.battle-situation-legend small { flex: 1 0 100%; }
+
+.topic-label {display:block;margin:0 0 5px;color:var(--muted);font-size:12px}
+#atlas-topic,#topic-query {width:100%;font-size:14px;padding:8px 10px}
+#topic-query {margin-top:10px;border:1px solid var(--border);border-radius:5px;background:var(--bg)}
+#world-polities {gap:3px 12px;margin-top:12px}
+#world-polities button {padding:3px 0}
+#event-controls {margin-top:12px;color:var(--muted);font-size:13px}
+#event-controls summary {cursor:pointer}
+#event-controls .filters {margin-top:8px}
+#world-switch {max-width:100px}
+.list-more {margin:10px}
+.cluster.selected .cluster-body {outline:2px solid var(--gold)}
+@media(max-width:760px){
+  #world-switch {max-width:84px;font-size:12px}
+  #atlas-topic,#topic-query{min-height:40px}
+}
+.in-battle .timeline,.in-battle #reopen-explore {display:none}
+
+/* Shared reading hierarchy: keep the map dominant and avoid nested cards. */
+.explore-head { padding: 18px 16px 12px; }
+.explore-head h1 { font-size: clamp(23px, 2.2vw, 29px); margin-block: 5px 12px; }
+.profile-copy, .profile-geography, .corpus-sidebar, .corpus-text { border-radius: var(--radius-panel); }
+.profile-copy h2, .profile-geography h2 { font-size: 20px; }
+@media (max-width: 760px) {
+  .explore-head { padding: 12px 12px 8px; }
+  #atlas-topic, #topic-query, #toggle-event-list, .timeline-toggle { min-height: var(--touch-target); }
+  .profile-intro, .profile-copy > section { background: transparent; border: 0; border-bottom: 1px solid var(--border); border-radius: 0; }
+  .profile-copy > section { padding-block: 12px; }
+  .corpus-text { min-width: 0; overflow-wrap: anywhere; }
+}

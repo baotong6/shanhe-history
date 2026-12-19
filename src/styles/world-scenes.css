@@ -1,0 +1,41 @@
+/* National overview: keep the map and search, emphasize era navigation. */
+.atlas-home #open-about { display:none; }
+.atlas-home .history-stage { min-height:64px; }
+.atlas-home .history-stage strong { font-size:15px; }
+.atlas-home .history-stage small { font-size:11px; }
+.atlas-home .history-stage:enabled { border-color:#c3ab73; color:#f0dfb6; }
+.atlas-home .history-stages { grid-auto-columns:minmax(105px,1fr); }
+@media(max-width:760px){.atlas-home .history-stages {grid-auto-columns:105px;}}
+
+/* Reopen the existing sidebar without resetting its filters. */
+#reopen-explore { position: absolute; top: 52px; left: 16px; z-index: 1005; padding: 9px 13px; font-size: 14px; font-weight: 600; background: var(--panel); color: var(--green); border: 1px solid var(--border); }
+.map-stage:has(#battle-panel:not([hidden])) #reopen-explore { display: none; }
+
+#chapter-list.volume-index { display: block; }
+.chapter-volume { margin: 8px 0; border: 1px solid var(--border); border-radius: 6px; padding: 8px; }
+.chapter-volume summary { font-size: 15px; font-weight: 700; }
+.volume-chapters { display: grid; grid-template-columns: repeat(auto-fit,minmax(140px,1fr)); gap: 8px; list-style: none; padding: 8px 0 0; }
+.chapter-volume-pending { color: var(--muted); padding: 8px; }
+
+/* Literary scene hierarchy: real/map anchor first, subsidiary scenes indented. */
+.search-result.search-parent { font-weight: 700; border-bottom: 1px solid var(--border); }
+.search-result.search-child { position: relative; width: calc(100% - 17px); margin-left: 17px; padding-left: 13px; font-size: 13px; border-left: 1px solid #826e55; border-radius: 0 4px 4px 0; }
+.search-result.search-child .search-kind { color: var(--gold); background: transparent; padding: 2px 3px; min-width: 46px; }
+.search-result.search-child::before { content: ''; position: absolute; left: 0; top: 50%; width: 9px; border-top: 1px solid #826e55; }
+.place-row.place-parent { font-weight: 700; }
+.place-row.place-child { margin-left: 14px; width: calc(100% - 14px); border-left: 1px solid #826e55; padding-left: 12px; }
+.place-row.place-child .place-status { color: var(--gold); }
+.scene-place-list { display: grid; gap: 5px; }
+.scene-place-link { text-align: left; border-left: 2px solid #826e55; padding: 5px 9px; color: var(--gold); }
+.scene-place-link:hover { background: var(--raised); }
+/* Main places are prominent gold circles; smaller teal diamonds mark
+   subsidiary scenes. Keep the 26px click target even for a tiny symbol. */
+.marker.main-place-marker { --pin: var(--marker-literature); }
+.marker.main-place-marker .marker-body::after { width: 14px; height: 14px; border-radius: 50%; transform: none; background: var(--pin); }
+.marker.scene-marker { --pin: var(--marker-scene); }
+.marker.scene-marker .marker-body { border: 0; background: none; box-shadow: none; }
+.marker.scene-marker .marker-body::after { width: 8px; height: 8px; border: 1.5px solid #203b3d; border-radius: 1px; transform: rotate(45deg); background: var(--pin); box-shadow: 0 0 0 1px #e2ffff; }
+.marker.scene-marker:hover .marker-body,.marker.scene-marker.selected .marker-body,.marker.scene-marker:focus-visible .marker-body { border: 1px solid var(--pin); background: #73cfce30; box-shadow: 0 0 0 3px #73cfce20; }
+.marker.scene-marker.selected .marker-body::after { width: 10px; height: 10px; }
+.leaflet-tooltip.history-label.scene-label { font-size: 10px; color: #b6e4e3; border-color: #599b9c; background: #173231ec; }
+.leaflet-tooltip.history-label.scene-label::before { border-right-color: #599b9c; }

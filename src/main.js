@@ -5,7 +5,7 @@ import {searchCatalog} from './search/index.js';
 import {archiveHref, archiveIndex, mapArchiveNavigation} from './utils/wars.js';
 import {battleForPlace, battleKey, battleOptions, battleName} from './map/battle.js';
 import {renderWarMapDirectory} from './components/battle-directory.js';
-import {renderDetail} from './components/detail.js';
+import {createDetailController} from './components/detail-controller.js';
 import {mountFloatingPanel} from './components/floating-panel.js';
 import {novelChapter} from './utils/novel-format.js';
 import {mountMap} from './map/view.js';
@@ -17,8 +17,9 @@ import {mountTimeline} from './timeline/view.js';
 import {historyStages} from './timeline/stages.js';
 import {byId, element, icon} from './utils/dom.js';
 import {isLiterary} from './utils/date.js';
-import {importLocalPlaces, validPlaceAtTime, placeSubtitle} from './utils/local-places.js';
-import {groupPlaceRows, placeTitle} from './search/index.js';
+import {importLocalPlaces, validPlaceAtTime} from './utils/local-places.js';
+import {groupPlaceRows} from './search/index.js';
+import {renderPlaceList as renderPlaceRows} from './components/place-list.js';
 
 export async function startWorld(config,worlds) {
   const catalog=await loadWorld({config});
@@ -30,8 +31,6 @@ export async function startWorld(config,worlds) {
   const featured=new Set(config.overview??[]);
   let page=1;
   const pageSize=48;
-  let detailRequest=0;
-  const detailReady=new WeakSet();
   const mobile = matchMedia('(max-width: 760px)');
   const explore = byId('explore');
   const detail=byId('detail');
@@ -181,32 +180,7 @@ export async function startWorld(config,worlds) {
     });
   }
 
-  async function refreshDetail() {
-    const ticket=++detailRequest, selected=state.selection;
-    const kind=selected?.kind;
-    if(selected && ['ancient','person','event'].includes(kind) && !detailReady.has(selected.data)){
-      detail.hidden=false;
-      byId('detail-title').textContent=selected.data.title??selected.data.name??selected.data.ancientName;
-      byId('detail-location').textContent='';
-      detailBody.replaceChildren(element('p','profile-muted','正在读取…'));
-      try{
-        await catalog.hydrate(kind,selected.data);
-        if(kind==='event')await catalog.hydrate('ancient',selected.data.place);
-        detailReady.add(selected.data);
-      }catch{
-        if(ticket===detailRequest){
-          const retry=element('button','filter','读取失败，重新载入');
-          retry.onclick=refreshDetail;detailBody.replaceChildren(retry);
-        }
-        return;
-      }
-    }
-    if(ticket!==detailRequest)return;
-    const before=detailBody.scrollTop;
-    state.panels.detail=Boolean(selected);
-    renderDetail(selected,catalog,shown,event=>chooseEvent(event,true),choosePlace,openBattle);
-    detailBody.scrollTop=before;floatingDetail.clamp();
-  }
+  const refreshDetail=createDetailController({state,catalog,detail,detailBody,floatingDetail,getShown:()=>shown,chooseEvent,choosePlace,openBattle});
 
   function refreshMap() {
     const activePlace = state.selection?.kind === 'event' ? state.selection.data.placeId : state.selection?.kind === 'ancient' ? state.selection.data.id : '';
@@ -264,30 +238,9 @@ export async function startWorld(config,worlds) {
     if(sceneGroups.has(place.id)) map.fitPlaces([place,...sceneGroups.get(place.id)]);
     else map.focusPlace(place);
   }
-  function renderPlaceList() {
-    const list=byId('event-list');
-    list.replaceChildren();
-    const count=matchedPlaces.filter(place=>place.anchor).length;
-    byId('event-count').textContent=novel?`${matchedPlaces.length} 处`:`${matchedPlaces.length} 条 · ${count} 有候选点`;
-    if(!matchedPlaces.length)list.append(element('p','empty','当前筛选暂无地名。'));
-    const groups=groupPlaceRows(matchedPlaces,catalog.places.concat(catalog.gazetteer.indexedNames,catalog.importedPlaces));
-    const visibleGroups=groups.slice(0,placeLimit);
-    const rows=visibleGroups.flatMap(({parent,children})=>[parent,...children]);
-    for(const place of rows) {
-      const row=element('button',`event-row place-row${place.parentPlaceId?' place-child':''}${sceneGroups.has(place.id)?' place-parent':''}`);
-      row.type='button';row.dataset.placeId=place.id;
-      const copy=element('span'), name=element('strong','',place.sceneName??placeTitle(place));
-      if(!novel||place.parentPlaceId||sceneGroups.has(place.id))name.append(element('span','place-status',place.parentPlaceId?'子地点':sceneGroups.has(place.id)?`${sceneGroups.get(place.id).length} 处子地点`:place.anchor?'可投图':'待考'));
-      copy.append(name);
-      if(!novel&&!place.parentPlaceId&&!sceneGroups.has(place.id))copy.append(element('small','',mentionsIds.has(place.id)?'原文提及 · 待核':placeSubtitle(place)));
-      row.append(copy,icon('chevron'));row.onclick=()=>choosePlace(place);
-      list.append(row);
-    }
-    if(groups.length>placeLimit) {
-      const more=element('button','filter','显示更多地名');
-      more.type='button';more.onclick=()=>{placeLimit+=48;renderPlaceList();markSelected();};
-      list.append(more);
-    }
+  function renderPlaceList(){
+    renderPlaceRows({matchedPlaces,catalog,novel,sceneGroups,mentionsIds,placeLimit,choosePlace,
+      onMore:()=>{placeLimit+=48;renderPlaceList();markSelected();}});
   }
   function syncTopic(){
     const mode=state.mode;

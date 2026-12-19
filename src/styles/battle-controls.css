@@ -1,0 +1,39 @@
+/* Quiet, click-only geographical points in tactical view. */
+.battle-point-icon {background:transparent;border:0;display:grid;place-items:center;}
+.battle-point-dot {width:6px;height:6px;border:1px solid #fff9e8;border-radius:50%;background:#806b4e;opacity:.72;}
+.battle-point-icon:hover .battle-point-dot,.battle-point-icon:focus .battle-point-dot {opacity:1;outline:2px solid #a68b64;}
+.battle-child-point .battle-point-dot {width:7px;height:7px;border-radius:1px;transform:rotate(45deg);background:var(--marker-scene);border-color:#203b3d;opacity:.85;}
+.battle-child-point:hover .battle-point-dot,.battle-child-point:focus .battle-point-dot {outline-color:var(--marker-scene);}
+.battle-place-popup {font-size:12px;line-height:1.6;}
+
+/* Compact, movable shared battlefield navigator. */
+#battle-panel {width:min(210px,calc(100% - 24px));box-sizing:border-box;padding:8px 9px;max-height:calc(100% - 16px);overflow:auto;}
+#battle-panel[hidden] {display:none;}
+#battle-drag {display:flex;align-items:center;justify-content:space-between;gap:8px;cursor:grab;touch-action:none;user-select:none;}
+#battle-drag:active {cursor:grabbing;}
+#battle-title {margin:0;font-size:15px;min-width:0;overflow-wrap:anywhere;line-height:1.35;}
+#battle-drag span {font-size:20px;color:#a6b6a4;flex-shrink:0;}
+#battle-stage {font-size:12px;line-height:1.35;}
+#battle-panel .battle-nav {display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:4px;align-items:center;}
+#battle-panel .battle-nav .filter {padding:5px 4px;min-height:32px;white-space:nowrap;}
+#battle-progress {white-space:nowrap;font-variant-numeric:tabular-nums;font-size:11px;text-align:center;}
+.battle-actions {float:none;display:flex;justify-content:flex-end;margin-top:5px;}
+#battle-close {position:static;font-size:11px;padding:3px 6px;}
+#battle-details {margin-top:7px;}
+#battle-details>summary {cursor:pointer;min-height:26px;line-height:26px;}
+#battle-details[open] {clear:none;}
+#battle-details[open]>summary {margin-bottom:5px;}
+@media(max-width:760px){#battle-panel {width:min(162px,46vw);max-height:calc(100% - 16px);padding:7px 7px;}#battle-title {font-size:13px;}#battle-stage {font-size:11px;}#battle-panel .battle-nav .filter {min-height:36px;font-size:12px;padding-inline:3px;}#battle-details>summary {font-size:12px;}}
+
+/* Ancient military formations: compact silhouettes without NATO-style boxes. */
+.battle-unit.battle-formation {width:76px;height:38px;}
+.battle-formation svg {width:76px;height:38px;filter:drop-shadow(0 0 1px #fff5dc) drop-shadow(0 1px 1px #fff5dc);}
+.battle-formation .battle-unit-name {top:38px;left:38px;}
+
+@media (max-width: 760px) {
+  .battle-interactive.battle-context .battle-unit-name {display:none;}
+  .battle-interactive .battle-unit-name {font-size:11px;padding:1px 3px;}
+  .battle-unit.battle-mobile-formation,.battle-mobile-formation svg {width:56px;height:28px;}
+  .battle-mobile-formation .battle-unit-name {top:28px;left:28px;}
+}
+
