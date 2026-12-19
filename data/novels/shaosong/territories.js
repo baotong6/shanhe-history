@@ -2,7 +2,7 @@
 // Coordinates are longitude/latitude. Shared frontiers are reused in reverse.
 const coast=[[121,37],[122,36.8],[120,35],[120.5,32],[122,30],[120,27],[117,24],[114,22.3],[110,20],[108,21.5],[106,22]];
 const south=[[104,23],[102,25],[104,28],[101,30],[103,33],[105,34.5]];
-const fronts=[[[105,34.5],[108,35],[110,35],[112,35.5],[115,35.8],[118,36.5],[121,37]],[[105,35.5],[108,35.7],[110,35.2],[113,35.3],[116,36],[118,36.5],[121,37]],[[105,36],[108,36],[110,36],[113,35.8],[116,36.4],[119,37],[121,37]]];
+const fronts=[[[105,34.5],[108,35],[110,35],[112,35.5],[115,35.8],[118,36.5],[121,37]],[[105,35.5],[108,35.7],[110,35.2],[113,35.3],[116,36],[118,36.5],[121,37]],[[105,36],[107,36.1],[109,36.2],[110,36],[112,35.9],[114,36.2],[116,37.1],[117,37.5],[119,38],[121,37]]];
 const north=[[121,39],[124,40],[126,42],[130,43],[133,46],[131,49],[125,51],[120,49],[116,46],[113,43],[110,41],[108,39]];
 const xia=[[96,40],[99,42],[104,42],[108,41],[109,39],[110,38],[108,36.5],[105,36],[102,36],[99,38]];
 const mongol=[[94,46],[98,50],[106,52],[115,50],[120,47],[116,44],[110,43],[103,44],[98,43]];
@@ -27,12 +27,12 @@ function soften(ring){
   }
   return rounded;
 }
-function feature(side,ring,label, name){ring=soften(ring);return {type:'Feature',properties:{side,label,name},geometry:{type:'Polygon',coordinates:[[...ring,ring[0]]]}};}
+function feature(side,ring,label, name){return {type:'Feature',properties:{side,label,name},geometry:{type:'Polygon',coordinates:[[...ring,ring[0]]]}};}
 export function shaosongTerritories(time){
   const date=(time?.end??1127)*12+(time?.endMonth??1);
   const after=(y,m=1)=>date>=y*12+m;
-  const late=after(1136,6), xiaGone=after(1132,7), qiAlive=after(1130,7)&&!after(1131,10);
-  const front=late?finalFront:fronts[after(1131,10)?2:after(1129)?1:0];
+  const late=after(1136,6), xiaGone=after(1132,7), qiAlive=after(1129,5)&&!after(1131,7);
+  const front=late?finalFront:fronts[after(1131,7)?2:after(1129)?1:0];
   const songFront=late?front:[...front];
   const song=feature('song',[...songFront,...coast.slice(1),...south], [112,29]);
   const jin=late?feature('jin',qing,[129,47],'清（女真）'):feature('jin',[...front,...north], [121,44]);

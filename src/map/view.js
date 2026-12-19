@@ -63,6 +63,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
   map.createPane('territories').style.zIndex=350;
   map.getPane('territories').style.pointerEvents='none';
   const territoryLabels=L.layerGroup();
+  const imperialLayer=L.layerGroup();
   const boundaryLayer=L.geoJSON(null,{pane:'territories',interactive:false,style:f=>{
     const side=f.properties.side,color=situationPalette[side]?.[1]??'#aacc9d';
     return {color,weight:1.15,opacity:.55,fillOpacity:side==='mongol'?.15:.27,lineCap:'round',lineJoin:'round',smoothFactor:.35,dashArray:side==='mongol'?'5 5':undefined};
@@ -70,7 +71,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
   let territoryVisible=false;
   function setTerritoryVisible(show){
     territoryVisible=show;
-    for(const layer of [boundaryLayer,territoryLabels]){if(show&&boundaryProvider){if(!map.hasLayer(layer))layer.addTo(map);}else if(map.hasLayer(layer))map.removeLayer(layer);}
+    for(const layer of [boundaryLayer,territoryLabels,imperialLayer]){if(show&&boundaryProvider){if(!map.hasLayer(layer))layer.addTo(map);}else if(map.hasLayer(layer))map.removeLayer(layer);}
   }
   let mode = 'auto';
   let visible = [];
@@ -384,6 +385,16 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
       updateView();
     },
     setTerritoryVisible,
+    setImperialPosition(event){
+      imperialLayer.clearLayers();
+      if(!event?.place?.anchor)return;
+      const {lat,lon}=event.place.anchor;
+      const node=document.createElement('span');
+      node.innerHTML='<svg xmlns="http://www.w3.org/2000/svg" width="34" height="46" viewBox="0 0 34 46"><path d="M5 44V3" stroke="#ffe2a0" stroke-width="2"/><path d="M6 5Q17 1 27 7L25 25Q15 20 6 24Z" fill="#d9aa48" stroke="#ffe2a0"/><path d="M11 12q13-9 10 2t-8 4" fill="none" stroke="#853d30" stroke-width="2"/><path d="M27 8l6 3M26 15l6 3M25 22l6 4" stroke="#e9c66e" stroke-width="2"/></svg>';
+      L.marker([lat,lon],{zIndexOffset:1000,icon:L.divIcon({className:'imperial-standard',html:node,iconSize:[34,46],iconAnchor:[5,44]})})
+        .bindTooltip(element('span','','赵玖 · '+event.place.ancientName),{permanent:true,direction:'right',offset:[14,-18],className:'history-label'})
+        .on('click',()=>onPlace(event.place,[event])).addTo(imperialLayer);
+    },
     setTime(time) {
       activeTime = time;
       boundaryLayer.clearLayers();

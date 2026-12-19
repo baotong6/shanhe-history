@@ -1,3 +1,4 @@
+import {imperialEvent,overviewEvents} from '../data/novels/shaosong/overview.js';
 import {shaosongTerritories} from '../data/novels/shaosong/territories.js';
 import {loadWorld} from './atlas/world.js';
 import {createAtlasState, shareState} from './atlas/state.js';
@@ -186,20 +187,22 @@ export async function startWorld(config,worlds) {
 
   function refreshMap() {
     map.setTerritoryVisible(state.mode==='overview'&&!state.battle);
+    const imperialOverview=novel&&state.mode==='overview'&&!state.battle;
+    map.setImperialPosition(imperialOverview?imperialEvent(catalog.events,state.time, catalog.chapterLimit):null);
     const activePlace = state.selection?.kind === 'event' ? state.selection.data.placeId : state.selection?.kind === 'ancient' ? state.selection.data.id : '';
     if(state.mode==='places') {
       timeline?.setRecords(shown);
       map.setHistoricalPlaces(matchedPlaces,true);
       map.setEvents([],activePlace);
     } else {
-      map.setHistoricalPlaces(catalog.gazetteer.reviewed);
-      let mapEvents=shown;
+      map.setHistoricalPlaces(imperialOverview?[]:catalog.gazetteer.reviewed);
+      let mapEvents=imperialOverview?overviewEvents(shown,state.time):shown;
       if(state.selection?.kind==='person')mapEvents=shown.filter(e=>e.personIds.includes(state.selection.data.id));
       if(state.selection?.kind==='war'&&state.mode!=='overview'){
         const ids=new Set(state.selection.data.events.map(e=>e.id));
         mapEvents=shown.filter(e=>ids.has(e.id));
       }
-      timeline?.setRecords(mapEvents);
+      timeline?.setRecords(imperialOverview?shown:mapEvents);
       map.setEvents(mapEvents,activePlace);
     }
   }
