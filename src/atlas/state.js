@@ -11,6 +11,8 @@ export function shareState(state,through){
   for(const key of ['event','place','person','modern','chapter','battle','topic','through'])url.searchParams.delete(key);
   url.searchParams.set('world',state.world);
   if(state.mode!=='overview'||state.selection?.kind==='war')url.searchParams.set('topic',state.mode);
+  if(state.time?.mode==='year')url.searchParams.set('at',String(state.time.end)+(state.time.endMonth?'-'+state.time.endMonth:''));
+  else url.searchParams.delete('at');
   if(through)url.searchParams.set('through',through);
   if(state.chapter)url.searchParams.set('chapter',state.chapter);
   const kind={ancient:'place',person:'person',event:'event',modern:'modern',war:'war'}[state.selection?.kind];

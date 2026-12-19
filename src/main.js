@@ -453,7 +453,8 @@ export async function startWorld(config,worlds) {
     state.time = range;
     map.setTime(range);
     applyFilters();
-  },undefined,undefined,open=>{state.panels.timeline=open;});
+    syncRoute();
+  },undefined,undefined,open=>{state.panels.timeline=open;},{startAtBeginning:state.mode==='overview'&&!params.has('war')&&!params.has('modern'),at:params.get('at')});
   byId('history-toggle').hidden=true;
   topic.onchange=()=>{for(const facet of facets)facet.value='';sourceType=config.literary?'literary':'';setBrowseMode(topic.value);};
   topicQuery.oninput=()=>{page=1;applyFilters();};

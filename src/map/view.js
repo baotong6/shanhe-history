@@ -65,7 +65,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
   const territoryLabels=L.layerGroup();
   const boundaryLayer=L.geoJSON(null,{pane:'territories',interactive:false,style:f=>{
     const side=f.properties.side,color=situationPalette[side]?.[1]??'#aacc9d';
-    return {color,weight:1.5,opacity:.8,fillOpacity:side==='mongol'?.17:.32,dashArray:side==='mongol'?'6 5':undefined};
+    return {color,weight:1.15,opacity:.55,fillOpacity:side==='mongol'?.15:.27,lineCap:'round',lineJoin:'round',smoothFactor:.35,dashArray:side==='mongol'?'5 5':undefined};
   }});
   let territoryVisible=false;
   function setTerritoryVisible(show){

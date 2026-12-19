@@ -3,7 +3,7 @@ import {isLiterary, yearText} from '../utils/date.js';
 import {historyStages, novelStages, stageRange} from './stages.js';
 import {nearestHandle, nextPlaybackYear, monthIndex, fromMonthIndex, monthLabel, eventMonthBounds} from './model.js';
 
-export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOverview = () => {}, onExpand = () => {}) {
+export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOverview = () => {}, onExpand = () => {}, initial = {}) {
   const monthly = catalog.world === 'shaosong';
   const bounds = monthly ? catalog.events.map(event => event.time) : catalog.periods;
   const first = Math.min(...bounds.map(item => item.startYear));
@@ -234,6 +234,12 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOvervi
     }, 360);
   };
 
-  reset();
+  if(initial.at && /^-?\d+(?:-\d{1,2})?$/.test(initial.at)) {
+    const parts=initial.at.match(/^(-?\d+)(?:-(\d{1,2}))?$/);
+    const value=encode(Number(parts[1]),Math.max(1,Math.min(12,Number(parts[2])||1)));
+    mode.value='year';start.value=min;end.value=Math.max(min,Math.min(max,value));update();
+  } else if(initial.startAtBeginning) {
+    mode.value='year';start.value=min;end.value=min;update();
+  } else reset();
   return {reset, stop, showOverview, setCollapsed,setRecords};
 }

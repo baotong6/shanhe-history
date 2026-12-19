@@ -13,7 +13,21 @@ const loop=[[104,42],[108,42],[110,41],[109,39],[106,39],[104,40]];
 const qi=[[115.5,36.1],[118,36.5],[121,37],[122,37.5],[120,38],[117,37.8],[115.5,37]];
 const finalFront=[[105,36],[108,39],[110,41],[114,42],[118,42],[121,42],[124,44],[126,44],[127,42],[124,40],[121,39],[121,37]];
 const qing=[[126,44],[124,47],[126,50],[130,49],[133,47],[132,44],[129,43]];
-function feature(side,ring,label, name){return {type:'Feature',properties:{side,label,name},geometry:{type:'Polygon',coordinates:[[...ring,ring[0]]]}};}
+// Round each vertex gently, then densify edges. Keep displacement small
+// relative to the original schematic control points.
+function soften(ring){
+  const rounded=[];
+  for(let i=0;i<ring.length;i++){
+    const a=ring[(i+ring.length-1)%ring.length],b=ring[i],c=ring[(i+1)%ring.length];
+    const mix=(p,q,t)=>p.map((v,j)=>v+(q[j]-v)*t);
+    const entry=mix(b,a,.12),exit=mix(b,c,.12);
+    for(let k=0;k<=5;k++){
+      const t=k/5;rounded.push(mix(mix(entry,b,t),mix(b,exit,t),t));
+    }
+  }
+  return rounded;
+}
+function feature(side,ring,label, name){ring=soften(ring);return {type:'Feature',properties:{side,label,name},geometry:{type:'Polygon',coordinates:[[...ring,ring[0]]]}};}
 export function shaosongTerritories(time){
   const date=(time?.end??1127)*12+(time?.endMonth??1);
   const after=(y,m=1)=>date>=y*12+m;
