@@ -1,6 +1,6 @@
 // Explicitly allowlist only the public resources used by the app. Do not
 // precache directories, local research imports, or third-party map tiles.
-export const CACHE_VERSION = 'v81';
+export const CACHE_VERSION = 'v82';
 export const SHELL = [
   'index.html','wars.html','person.html','sgz.html','offline.html','manifest.webmanifest',
   'assets/map/daming-battle.svg','assets/map/hedong-city-night.svg','assets/map/tieling-huishui.svg','assets/map/pujin-east-bank.svg','assets/map/fen-south-flank.svg','assets/map/taiyuan-siege.svg','assets/map/queshu-valley.svg','assets/map/huolu-battle.svg',
@@ -30,13 +30,13 @@ export const PRECACHE = [
   'index.html','person.html','offline.html','manifest.webmanifest','data/catalog.json',
   'assets/mark.svg','assets/icons.svg','assets/map/world.webp','assets/map/relief.webp',
   'assets/vendor/leaflet/leaflet.css','assets/vendor/leaflet/leaflet.js',
-  'src/styles.css','src/war-archive.css','src/pwa.js','src/pwa-resources.js',
+  'src/styles.css','src/design-tokens.css','src/war-archive.css','src/pwa.js','src/pwa-resources.js',
   'src/atlas/entry.js','src/atlas/home.js','src/atlas/resources.js','src/atlas/route.js','src/atlas/search.js',
   'src/utils/dom.js','src/utils/links.js','src/utils/local-places.js','src/utils/date.js',
   'src/search/index.js','src/search/view.js','src/map/view.js','src/map/battle.js',
   'src/map/registry.js','src/map/palette.js','src/map/clustering.js','src/timeline/stages.js',
 ];
-const allowlist = new Set([...SHELL,...PRECACHE,'src/map/battle-view.js','src/atlas/state.js','src/atlas/world.js','src/utils/novel-format.js','data/atlas/search.json']);
+const allowlist = new Set([...SHELL,...PRECACHE,'src/components/event-row.js','src/components/sidebar-resize.js','src/atlas/query.js','src/map/battle-view.js','src/atlas/state.js','src/atlas/world.js','src/utils/novel-format.js','data/atlas/search.json']);
 const readerFile=/^data\/atlas\/[a-z0-9-]+\/(?:manifest|context|search-text|index-(?:battles|events|people|places)|(?:events|people|places|volume)-\d+|battle-[a-z0-9-]+)\.json$/;
 const volume = /^data\/sgz\/corpus\/(0[1-9]|[1-5][0-9]|6[0-5])\.json$/;
 

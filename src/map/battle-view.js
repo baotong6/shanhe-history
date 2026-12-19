@@ -1,4 +1,4 @@
-import {situationPalette} from './palette.js';
+import {situationPalette,deploymentColor} from './palette.js';
 import {battleCampaign} from './registry.js';
 import {sharedGeometry, positionSnapshot, battleSeries, battleName, battleGroups, battlePhase, battleBackground, battleRoster, battleFitPadding, battleDirectory, battleKey} from './battle.js';
 import {personHref} from '../utils/links.js';
@@ -24,7 +24,7 @@ export function mountBattlePlayer({map,L,people,archiveNavigation,chapterLabel,p
   function restoreBattle(){const callback=onReturn;clearBattle();callback?.();}
   let battleRequest=0;
   function clearBattle() { battleRequest++; if(battleEvent)onMapState({battle:null}); stopBattlePlayback(); archiveNav=null; openArchiveMap=null; cancelAnimationFrame(missionAnimation); missionPrevious=null; flightPrevious=null; clearMissionLegend(); onReturn=null; battle.clearLayers(); battleEvent = null; series = []; if(battlePanel) battlePanel.hidden = true; if(previousView){const v=previousView;previousView=null;map.setView(v.center,v.zoom,{animate:false});redraw();} }
-  function battleColor(side){if(battleEvent?.schematic?.battlefield?.startsWith('xia-'))return ({song:'#dc5656',xia:'#a98635',liao:'#5285cc',jin:'#9b79ce',mongol:'#369575'})[side]??'#a98635';return ({song:'#285e89',jin:'#a23f30',qi:'#895069',neutral:'#a36b28'})[side]??'#a36b28';}
+  const battleColor=side=>deploymentColor(side,battleEvent?.schematic?.battlefield);
   function battleSymbol(kind){
     const ns='http://www.w3.org/2000/svg', svg=document.createElementNS(ns,'svg');
     svg.setAttribute('viewBox','0 0 32 32');svg.setAttribute('aria-hidden','true');

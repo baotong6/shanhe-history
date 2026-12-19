@@ -1,0 +1,25 @@
+:root {
+  color-scheme: dark;
+  --bg: #111d1b;
+  --panel: #172421;
+  --raised: #1c2b27;
+  --border: #35453d;
+  --text: #e5e8da;
+  --muted: #a4b3a5;
+  --green: #b2d3a9;
+  --green-dark: #2b4337;
+  --gold: #ddae79;
+  --marker-history: #b5d9ad;
+  --marker-literature: #dfb482;
+  --marker-scene: #73cfce;
+  --marker-local: #88bce0;
+  --marker-place: #d8b97f;
+  --radius-control: 5px;
+  --radius-panel: 7px;
+  --surface-hover: #22362e;
+  --border-active: #526e56;
+  --focus-ring: #b2d3a9;
+  --touch-target: 44px;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Noto Serif SC", "SimSun", serif;
+  --sans: "DM Sans", "PingFang SC", "Noto Sans CJK SC", "Microsoft Yahei", system-ui, sans-serif;
+}

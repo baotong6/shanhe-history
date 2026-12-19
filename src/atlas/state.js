@@ -4,7 +4,7 @@ export function createAtlasState(config,params){
   const mode=topics.includes(requested)?requested:params.has('place')?'places':params.has('person')?'people':
     params.has('event')?'events':params.has('chapter')?'chapters':params.has('battle')||params.has('war')?'wars':'overview';
   return {world:config.id,mode,selection:null,time:null,battle:null,chapter:params.get('chapter'),
-    view:null,layers:{base:'auto',places:false},panels:{explore:false,detail:false,timeline:false,battle:false}};
+    view:null,layers:{base:'auto',places:false},panels:{explore:false,detail:false,timeline:false,battle:false,list:true,listByTopic:Object.fromEntries(topics.map(topic=>[topic,true]))}};
 }
 export function shareState(state,through){
   const url=new URL(location.href);

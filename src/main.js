@@ -3,21 +3,22 @@ import {createAtlasState, shareState} from './atlas/state.js';
 import {globalResults} from './atlas/search.js';
 import {searchCatalog} from './search/index.js';
 import {archiveHref, archiveIndex, mapArchiveNavigation} from './utils/wars.js';
-import {battleForPlace, battleKey, hasBattle, battleOptions, battleName} from './map/battle.js';
+import {battleForPlace, battleKey, battleOptions, battleName} from './map/battle.js';
 import {renderWarMapDirectory} from './components/battle-directory.js';
 import {renderDetail} from './components/detail.js';
 import {mountFloatingPanel} from './components/floating-panel.js';
 import {novelChapter} from './utils/novel-format.js';
 import {mountMap} from './map/view.js';
 import {mountSearch} from './search/view.js';
-import {matchesTime} from './timeline/model.js';
+import {queryEvents,queryPlaces} from './atlas/query.js';
+import {mountSidebarResize} from './components/sidebar-resize.js';
+import {eventRow} from './components/event-row.js';
 import {mountTimeline} from './timeline/view.js';
 import {historyStages} from './timeline/stages.js';
 import {byId, element, icon} from './utils/dom.js';
-import {isLiterary, yearText} from './utils/date.js';
-import {eventHref} from './utils/links.js';
-import {importLocalPlaces, validPlaceAtTime, placeSubtitle, placeLayer} from './utils/local-places.js';
-import {matchesPlaceQuery, groupPlaceRows, placeTitle} from './search/index.js';
+import {isLiterary} from './utils/date.js';
+import {importLocalPlaces, validPlaceAtTime, placeSubtitle} from './utils/local-places.js';
+import {groupPlaceRows, placeTitle} from './search/index.js';
 
 export async function startWorld(config,worlds) {
   const catalog=await loadWorld({config});
@@ -40,40 +41,18 @@ export async function startWorld(config,worlds) {
   const novel=catalog.world==='shaosong';
   document.body.classList.toggle('novel-world',novel);
   const listToggle=byId('toggle-event-list'), eventList=byId('event-list');
-  const listExpanded={overview:true,events:true,places:true,people:true,chapters:true,wars:true};
-  const listMode=()=>state.mode;
+  const listExpanded=state.panels.listByTopic;
   function syncListDisclosure() {
-    const expanded=listExpanded[listMode()];
+    const expanded=listExpanded[state.mode];
     state.panels.list=expanded;
     eventList.hidden=!expanded;
     listToggle.setAttribute('aria-expanded',String(expanded));
   }
   listToggle.onclick=()=>{
-    const key=listMode();
+    const key=state.mode;
     listExpanded[key]=!listExpanded[key];applyFilters();
   };
-  const sidebarGrip=byId('explore-resize');
-  let sidebarDrag=null;
-  function resizeExplore(width) {
-    const max=Math.max(220,Math.min(620,window.innerWidth-160));
-    const next=Math.max(220,Math.min(max,width));
-    explore.style.setProperty('--explore-width',`${next}px`);
-    sidebarGrip.setAttribute('aria-valuenow',String(Math.round(next)));
-  }
-  sidebarGrip.addEventListener('pointerdown',e=>{
-    if(!e.isPrimary||e.button!==0)return;
-    sidebarDrag={id:e.pointerId,x:e.clientX,w:explore.offsetWidth};
-    sidebarGrip.setPointerCapture(e.pointerId);e.preventDefault();
-  });
-  sidebarGrip.addEventListener('pointermove',e=>{
-    if(sidebarDrag?.id===e.pointerId)resizeExplore(sidebarDrag.w+e.clientX-sidebarDrag.x);
-  });
-  for(const type of ['pointerup','pointercancel','lostpointercapture'])sidebarGrip.addEventListener(type,()=>{sidebarDrag=null;});
-  sidebarGrip.addEventListener('keydown',e=>{
-    if(!['ArrowLeft','ArrowRight'].includes(e.key))return;
-    e.preventDefault();resizeExplore(explore.offsetWidth+(e.key==='ArrowRight'?16:-16));
-  });
-  window.addEventListener('resize',()=>{if(explore.style.getPropertyValue('--explore-width')&&!mobile.matches)resizeExplore(parseFloat(explore.style.getPropertyValue('--explore-width')));});
+  mountSidebarResize(explore,byId('explore-resize'),mobile);
 
   const about = byId('about');
   const category = byId('category');
@@ -310,15 +289,6 @@ export async function startWorld(config,worlds) {
       list.append(more);
     }
   }
-  function filterPlaces(){
-    return [...catalog.places,...catalog.gazetteer.indexedNames,...catalog.importedPlaces].filter(place=>{
-      const source=place.localPlace?'localPlace':mentionsIds.has(place.id)?'mentions':'public';
-      return validPlaceAtTime(place,state.time)&&matchesPlaceQuery(place,placeQuery.value,placeParents.get(place.parentPlaceId))&&
-        (!placeSource.value||placeSource.value===source)&&(!placeLevel.value||placeLevel.value===placeLayer(place))&&
-        (!placeStatus.value||(placeStatus.value==='mapped')===Boolean(place.anchor));
-    }).sort((a,b)=>a.ancientName.localeCompare(b.ancientName,'zh-CN')||
-      (a.localPlace?.startYear??0)-(b.localPlace?.startYear??0));
-  }
   function syncTopic(){
     const mode=state.mode;
     topic.value=mode;
@@ -360,14 +330,18 @@ export async function startWorld(config,worlds) {
   function applyFilters() {
     syncListDisclosure();
     syncPersonOptions();
-    shown = catalog.events.filter(event => matchesTime(event, state.time) &&
-      (state.mode!=='wars'||(config.wars?hasBattle(event,{includeArchiveMaps:true}):['战事','军事行动','军事部署'].includes(event.category))) &&
-      (!chapterLimit.value || event.chapter <= Number(chapterLimit.value)) &&
-      (!sourceType || event.kind === sourceType) && (!category.value || event.category === category.value) &&
-      (!polity.value || event.polityIds.includes(polity.value)) &&
-      (!personFilter.value || event.personIds.includes(personFilter.value)) &&
-      (!region.value || event.place.region === region.value));
+    shown=queryEvents(catalog.events,{time:state.time,mode:state.mode,warMaps:config.wars,
+      through:Number(chapterLimit.value),source:sourceType,category:category.value,polity:polity.value,
+      person:personFilter.value,region:region.value});
     inRange=shown;
+    renderTopic();
+    renderFilters();
+    markSelected();
+    refreshDetail();
+    refreshMap();
+  }
+
+  function renderTopic(){
     const query=topicQuery.value.trim().toLocaleLowerCase();
     const matches=text=>!query||String(text??'').toLocaleLowerCase().includes(query);
     if(state.mode==='chapters')shown=shown.filter(isLiterary);
@@ -392,7 +366,7 @@ export async function startWorld(config,worlds) {
         });
         more(rows.length);
       }
-      markSelected();refreshDetail();refreshMap();return;
+      return;
     }
     if(state.mode==='chapters'&&!chapter){
       const sourceIds=new Set(shown.flatMap(e=>e.sourceIds??[]));
@@ -405,11 +379,13 @@ export async function startWorld(config,worlds) {
         for(const c of rows.slice(0,page*pageSize))topicRow(c.title??c.reference.label,c.volume?'第'+c.volume+'卷':'',()=>showChapter(c));
         more(rows.length);
       }
-      refreshDetail();refreshMap();return;
+      return;
     }
     if(state.mode==='places'){
-      matchedPlaces=filterPlaces();
-      if(!eventList.hidden)renderPlaceList();renderFilters();markSelected();refreshDetail();refreshMap();return;
+      matchedPlaces=queryPlaces(catalog,{time:state.time,text:placeQuery.value,source:placeSource.value,
+        level:placeLevel.value,status:placeStatus.value},placeParents,mentionsIds);
+      if(!eventList.hidden)renderPlaceList();
+      return;
     }
     if(state.mode==='wars'&&config.wars){
       if(query)shown=shown.filter(e=>matches(e.title)||matches(e.place.ancientName)||battleOptions(e).some(b=>matches(battleName(b)))||getArchive()?.forEvent(e.id).some(r=>matches(r.war.name)||r.matches.some(c=>matches(c.name))));
@@ -418,7 +394,7 @@ export async function startWorld(config,worlds) {
       const count=renderWarMapDirectory(eventList,shown,{archive,expanded:expandedWarMaps,openBattle,
         selectWar:id=>{const war=archive.wars.get(id);select('war',war);if(mobile.matches)setExplore(false);}});
       byId('event-count').textContent=count+' 个专题';
-      renderFilters();markSelected();refreshDetail();refreshMap();return;
+      return;
     }
     byId('event-list-label').textContent=novel?'剧情事件':'历史记录';
     if(state.mode==='wars')byId('event-list-label').textContent='军事事件';
@@ -434,28 +410,9 @@ export async function startWorld(config,worlds) {
     }
     if (!shown.length) list.append(element('p','empty','当前筛选条件下暂无记录。'));
     for (const event of list.hidden?[]:shown.slice(0,page*pageSize)) {
-      const row = element('button', `event-row${isLiterary(event) ? ' is-literary' : ''}`);
-      row.type = 'button';
-      row.dataset.eventId = event.id;
-      const copy = element('span');
-      if(hasBattle(event,{includeArchiveMaps:true})) copy.append(element('small','battle-tag','▧ 局部战场'));
-      copy.append(element('strong','',event.title), element('small','',`${event.place.ancientName} · ${novel?novelChapter(event,catalog):event.sourceType}`));
-      const year = element('time','',`${!novel&&event.time.precision === 'approximate' ? '≈' : ''}${yearText(event.time.startYear)}`);
-      if (event.time.inferredWindow && event.time.startYear !== event.time.endYear) {
-        year.textContent = `${yearText(event.time.startYear)}—\n${yearText(event.time.endYear)}`;
-        year.style.whiteSpace = 'pre-line';
-        year.title = event.time.original;
-        if(!novel)copy.append(element('small','', '推定在此区间内发生'));
-      }
-      row.append(year, copy, icon('chevron'));
-      row.onclick = () => chooseEvent(event, true);
-      list.append(row);
+      list.append(eventRow(event,catalog,novel,event=>chooseEvent(event,true)));
     }
     if(!list.hidden)more(shown.length);
-    renderFilters();
-    markSelected();
-    refreshDetail();
-    refreshMap();
   }
 
   types.hidden=novel;

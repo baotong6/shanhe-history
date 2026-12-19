@@ -2,29 +2,30 @@ body.war-archive {
   overflow: auto;
   height: auto;
   min-height: 100dvh;
-  background: #f2ecdd;
-  color: #23332d;
+  background: var(--bg);
+  color: var(--text);
 }
 .war-archive .topbar { position: relative; }
 .archive-top-links a { color: #fff3d4; white-space: nowrap; }
 .archive-content { width: min(1120px, 100%); margin: 0 auto; padding: 28px clamp(16px, 4vw, 48px) 60px; }
 .archive-content h1 { margin: 10px 0 16px; font-size: clamp(1.75rem, 5vw, 2.8rem); }
+.archive-content h1, .archive-content h2, .archive-content h3 { font-family: var(--serif); }
 .archive-content h2 { margin: 0 0 12px; font-size: 1.35rem; }
 .archive-content h3 { margin: 0 0 8px; }
 .archive-content p { max-width: 76ch; line-height: 1.7; margin: 7px 0; }
-.archive-content a { color: #245c4a; text-underline-offset: .2em; }
+.archive-content a { color: var(--green); text-underline-offset: .2em; }
 .archive-content section + section { margin-top: 30px; }
 .archive-crumbs, .battle-archive-crumbs { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem; font-size: .88rem; }
 .archive-sequence { display: flex; flex-wrap: wrap; gap: .4rem .8rem; list-style: none; padding: 0; margin: 16px 0 26px; }
 .archive-sequence a { display: block; padding: 5px 0; }
-.archive-war-list { list-style: none; padding: 0; margin: 0; border-left: 2px solid #aa9562; }
+.archive-war-list { list-style: none; padding: 0; margin: 0; border-left: 2px solid var(--border); }
 .archive-war-list > li { padding: 0 0 24px 19px; position: relative; }
 .archive-war-list > li::before {
   content: ''; position: absolute; inset: .6rem auto auto -5px; width: 8px; height: 8px;
   border-radius: 50%; background: #8d7449;
 }
-.archive-row { padding: 14px 0; border-top: 1px solid #c9c0a8; }
-.archive-line { color: #506258; font-size: .92em; }
+.archive-row { padding: 14px 0; border-top: 1px solid var(--border); }
+.archive-line { color: var(--muted); font-size: .92em; }
 .archive-facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 8px 14px; align-items: baseline; }
 .archive-facts dt { font-weight: 650; }
 .archive-facts dd { margin: 0; }

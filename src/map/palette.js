@@ -4,3 +4,11 @@ export const situationPalette={
   rebel:['地方武装','#e7be75'],contested:['争夺','#f6df92'],
 };
 
+// Match the printed SVG legends on the local battlefield backdrops.
+const localSides={song:'#285e89',jin:'#a23f30',qi:'#895069',neutral:'#a36b28'};
+const xiaSides={song:'#dc5656',xia:'#a98635',liao:'#5285cc',jin:'#9b79ce',mongol:'#369575'};
+
+export function deploymentColor(side,battlefield){
+  if(battlefield?.startsWith('xia-'))return xiaSides[side]??xiaSides.xia;
+  return localSides[side]??localSides.neutral;
+}
