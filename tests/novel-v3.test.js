@@ -16,10 +16,10 @@ test('第三卷五章唯一编号、卷次、政治势力与地点关系',()=>{
  assert.equal(p.events.filter(e=>e.chapter<=166).length,877);
  assert.ok(new Set(p.participations.map(e=>e.id)).size===p.participations.length);
  for(const e of rows){
-  assert.ok(e.place.anchor&&e.period.id==='shaosong-v3-1129');
+  assert.ok(e.place.anchor&&e.period.id==='shaosong-chronology');
   assert.ok(e.references[0].label.includes('第三卷'));assert.ok(e.polities.every(Boolean));assert.ok(e.participations.every(x=>x.person&&x.context==='literary'));
   assert.equal(novelChapter(e,c),`第3卷 · 第${e.chapter-166}章`);
-  assert.ok(matchesTime(e,{mode:'range',start:1127,end:1129,periodId:'shaosong-v3-1129'}));
+  assert.ok(matchesTime(e,{mode:'range',start:1127,end:1129,periodId:'shaosong-chronology'}));
  }
  assert.deepEqual(get('刘豫在济南称帝建齐').polities.map(x=>x.label),['齐','金']);
  assert.equal(get('合不勒返回草原反金').polities[0].label,'蒙兀');

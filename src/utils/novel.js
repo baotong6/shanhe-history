@@ -12,7 +12,7 @@ export function novelInput(p) {
   return {events:[],places:p.places,modern:[],people:p.people,
     periods:[{id:periodId,label:'绍宋纪事',startYear,endYear}],
     polities:[{id:'shaosong-song',label:'宋'},{id:'shaosong-jin',label:'金'},...(p.polities??[])],
-    sources:{works:[{id:'shaosong',title:'绍宋',kind:'文学演义'}],documents:p.chapters.map(c=>({id:c.sourceId,workId:'shaosong',label:`第${c.volume??1}卷 · ${c.title}`,url:null}))},
+    sources:{works:[{id:'shaosong',title:'绍宋',kind:'文学演义'}],documents:p.chapters.map(c=>({id:c.sourceId,workId:'shaosong',label:`第${["一","二","三","四","五","六"][((c.volume??1)-1)]??(c.volume??1)}卷 · ${c.title}`,url:null}))},
     literature:{stories:p.events.map(event=>({...event,periodId})),chapters:p.chapters,parallels:[]},relationships:{participations:p.participations,relationships:[]}};
 }
 

@@ -14,7 +14,7 @@ test('第三卷第11—15章连续编号、地理与人物引用',()=>{
  assert.deepEqual([177,178,179,180,181].map(n=>rows.filter(e=>e.chapter===n).length),[7,9,12,8,6]);
  assert.equal(p.events.filter(e=>e.chapter<=176).length,971);
  for(const e of rows){
-  assert.ok(e.place.anchor); assert.equal(e.period.id,'shaosong-v3-1129');
+  assert.ok(e.place.anchor); assert.equal(e.period.id,'shaosong-chronology');
   assert.match(e.references[0].label,/第三卷/);
   assert.equal(novelChapter(e,c),`第3卷 · 第${e.chapter-166}章`);
   assert.ok(e.participations.every(x=>x.person&&x.context==='literary'));

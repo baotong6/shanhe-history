@@ -115198,7 +115198,8 @@
       "candidates": [],
       "evidence": [],
       "region": "中原与两河",
-      "geographyStatus": "今济南城区，府城区域参照。"
+      "geographyStatus": "今济南城区，府城区域参照。",
+      "groupName": "济南府"
     },
     {
       "id": "shaosong-zizhou",
@@ -115400,7 +115401,8 @@
       "candidates": [],
       "evidence": [],
       "region": "江淮与中原",
-      "geographyStatus": "今大名县旧城附近区域参照。"
+      "geographyStatus": "今大名县旧城附近区域参照。",
+      "groupName": "大名府"
     },
     {
       "id": "shaosong-dingtao",
@@ -116227,7 +116229,8 @@
       "candidates": [],
       "evidence": [],
       "region": "中原与两河",
-      "geographyStatus": "今山西运城盐湖区安邑镇一带区域定位；参考 https://tgaz.fudan.edu.cn/tgaz/placename/hvd_95269 。"
+      "geographyStatus": "今山西运城盐湖区安邑镇一带区域定位；参考 https://tgaz.fudan.edu.cn/tgaz/placename/hvd_95269 。",
+      "groupName": "解州·安邑县"
     },
     {
       "id": "shaosong-wenxi",
@@ -116441,7 +116444,8 @@
       "candidates": [],
       "evidence": [],
       "region": "关陇",
-      "geographyStatus": "小说明示今汉中核心地区，区域索引。"
+      "geographyStatus": "小说明示今汉中核心地区，区域索引。",
+      "groupName": "兴元府"
     },
     {
       "id": "shaosong-dashanguan",
@@ -116539,7 +116543,8 @@
       "candidates": [],
       "evidence": [],
       "region": "荆襄",
-      "geographyStatus": "洞庭湖广域索引，钟相势力具体驻地、受招安地点未详。"
+      "geographyStatus": "洞庭湖广域索引，钟相势力具体驻地、受招安地点未详。",
+      "groupName": "洞庭湖"
     },
     {
       "id": "shaosong-ruzhou",
@@ -116571,7 +116576,8 @@
       "candidates": [],
       "evidence": [],
       "region": "中原与两河",
-      "geographyStatus": "广域参照点，红巾军集结处及翟氏渡河地点未详，不表示确切军营。"
+      "geographyStatus": "广域参照点，红巾军集结处及翟氏渡河地点未详，不表示确切军营。",
+      "groupName": "河东"
     },
     {
       "id": "shaosong-nanyang-palace",
@@ -117387,7 +117393,8 @@
       "candidates": [],
       "evidence": [],
       "region": "中原与两河",
-      "geographyStatus": "今河南濮阳区域参照，濮阳与东面濮州分开。 小说空间示意。"
+      "geographyStatus": "今河南濮阳区域参照，濮阳与东面濮州分开。 小说空间示意。",
+      "groupName": "濮阳"
     },
     {
       "id": "shaosong-hekou-yanhe",
@@ -117419,7 +117426,8 @@
       "candidates": [],
       "evidence": [],
       "region": "河东",
-      "geographyStatus": "今太原城区及盆地区域参照。 小说空间示意。"
+      "geographyStatus": "今太原城区及盆地区域参照。 小说空间示意。",
+      "groupName": "太原府"
     },
     {
       "id": "shaosong-hezhong",
@@ -120110,7 +120118,8 @@
       "candidates": [],
       "evidence": [],
       "region": "关陇",
-      "geographyStatus": "小说地点区域参照。"
+      "geographyStatus": "小说地点区域参照。",
+      "groupName": "鄜州·雕阴山大营"
     },
     {
       "id": "shaosong-yanfu-front",
@@ -120509,7 +120518,8 @@
       "candidates": [],
       "evidence": [],
       "region": "京东",
-      "geographyStatus": "京东战场区域参照"
+      "geographyStatus": "京东战场区域参照",
+      "groupName": "聊城"
     },
     {
       "id": "shaosong-jingdezhen",
@@ -120795,15 +120805,15 @@
       "ancientName": "东京·大相国寺幽静院落",
       "aliases": [],
       "anchor": {
-        "lat": 34.796,
-        "lon": 114.352
+        "lat": 34.7962,
+        "lon": 114.3522
       },
       "precision": "regional",
       "candidates": [],
       "evidence": [],
       "region": "中原与两河",
-      "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-bian-xiangguo",
+      "geographyStatus": "区域参照；地图示意锚点，非实测坐标。",
+      "parentPlaceId": "shaosong-bian",
       "sceneName": "大相国寺幽静院落"
     },
     {
@@ -120819,7 +120829,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-bian-palace",
+      "parentPlaceId": "shaosong-bian",
       "sceneName": "集英殿"
     },
     {
@@ -120835,7 +120845,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-bian-palace",
+      "parentPlaceId": "shaosong-bian",
       "sceneName": "皇仪殿"
     },
     {
@@ -120851,7 +120861,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-bian-palace",
+      "parentPlaceId": "shaosong-bian",
       "sceneName": "西华门"
     },
     {
@@ -120867,7 +120877,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-bian-palace",
+      "parentPlaceId": "shaosong-bian",
       "sceneName": "东华门"
     },
     {
@@ -120883,7 +120893,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-bian-palace",
+      "parentPlaceId": "shaosong-bian",
       "sceneName": "宣德门"
     },
     {
@@ -120931,7 +120941,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-bian-palace",
+      "parentPlaceId": "shaosong-bian",
       "sceneName": "崇文院"
     },
     {
@@ -120947,7 +120957,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-bian-palace",
+      "parentPlaceId": "shaosong-bian",
       "sceneName": "金水门内储煤湖"
     },
     {
@@ -121039,7 +121049,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-huazhou-tiantai",
+      "parentPlaceId": "shaosong-huazhou",
       "sceneName": "天台山军营"
     },
     {
@@ -121055,7 +121065,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-huazhou-tiantai",
+      "parentPlaceId": "shaosong-huazhou",
       "sceneName": "天台山靶场"
     },
     {
@@ -121111,14 +121121,14 @@
       "ancientName": "州桥",
       "aliases": [],
       "anchor": {
-        "lat": 34.794,
+        "lat": 34.795,
         "lon": 114.35
       },
       "precision": "regional",
       "candidates": [],
       "evidence": [],
       "region": "中原与两河",
-      "geographyStatus": "区域参照",
+      "geographyStatus": "区域参照；地图示意锚点，非实测坐标。",
       "parentPlaceId": "shaosong-bian",
       "sceneName": "州桥"
     },
@@ -121167,7 +121177,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-puyang-xiaowusao",
+      "parentPlaceId": "shaosong-puyang",
       "sceneName": "小吴埽旧堤"
     },
     {
@@ -121183,7 +121193,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-puyang-xiaowusao",
+      "parentPlaceId": "shaosong-puyang",
       "sceneName": "小吴埽水寨"
     },
     {
@@ -121199,7 +121209,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-puyang-xiaowusao",
+      "parentPlaceId": "shaosong-puyang",
       "sceneName": "小吴埽东南登陆处"
     },
     {
@@ -121215,7 +121225,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-puyang-xiaowusao",
+      "parentPlaceId": "shaosong-puyang",
       "sceneName": "水寨东北援军道路"
     },
     {
@@ -121278,7 +121288,8 @@
       "candidates": [],
       "evidence": [],
       "region": "中原与两河",
-      "geographyStatus": "区域参照"
+      "geographyStatus": "区域参照",
+      "groupName": "曲阜"
     },
     {
       "id": "shaosong-qufu-temple",
@@ -121325,7 +121336,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-bian-palace",
+      "parentPlaceId": "shaosong-bian",
       "sceneName": "景福宫"
     },
     {
@@ -121373,7 +121384,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-bian-yuetai",
+      "parentPlaceId": "shaosong-bian",
       "sceneName": "岳台大营"
     },
     {
@@ -121389,7 +121400,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-bian-yuetai",
+      "parentPlaceId": "shaosong-bian",
       "sceneName": "岳台祭坛"
     },
     {
@@ -121405,7 +121416,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-bian-yuetai",
+      "parentPlaceId": "shaosong-bian",
       "sceneName": "岳台观礼区"
     },
     {
@@ -121421,7 +121432,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-bian-yuetai",
+      "parentPlaceId": "shaosong-bian",
       "sceneName": "岳台右侧僧众区"
     },
     {
@@ -121437,7 +121448,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-bian-yuetai",
+      "parentPlaceId": "shaosong-bian",
       "sceneName": "岳台西南旷野"
     },
     {
@@ -121453,7 +121464,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-yuetai-camp",
+      "parentPlaceId": "shaosong-bian",
       "sceneName": "岳台中军大堂"
     },
     {
@@ -121469,7 +121480,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-yuetai-camp",
+      "parentPlaceId": "shaosong-bian",
       "sceneName": "岳台营前空地"
     },
     {
@@ -121484,7 +121495,8 @@
       "candidates": [],
       "evidence": [],
       "region": "中原与两河",
-      "geographyStatus": "区域参照"
+      "geographyStatus": "区域参照",
+      "groupName": "坊州"
     },
     {
       "id": "shaosong-qingzhou-shaan",
@@ -121512,7 +121524,8 @@
       "candidates": [],
       "evidence": [],
       "region": "中原与两河",
-      "geographyStatus": "区域参照"
+      "geographyStatus": "区域参照",
+      "groupName": "保安军"
     },
     {
       "id": "shaosong-kaolao",
@@ -121542,7 +121555,8 @@
       "candidates": [],
       "evidence": [],
       "region": "中原与两河",
-      "geographyStatus": "区域参照"
+      "geographyStatus": "区域参照",
+      "groupName": "同州"
     },
     {
       "id": "shaosong-yanjing-shangshu",
@@ -121597,14 +121611,14 @@
       "ancientName": "临汾",
       "aliases": [],
       "anchor": {
-        "lat": 36.08,
-        "lon": 111.52
+        "lat": 36.081,
+        "lon": 111.521
       },
       "precision": "regional",
       "candidates": [],
       "evidence": [],
       "region": "中原与两河",
-      "geographyStatus": "区域参照"
+      "geographyStatus": "区域参照；地图示意锚点，非实测坐标。"
     },
     {
       "id": "shaosong-pingrong",
@@ -121772,7 +121786,8 @@
       "candidates": [],
       "evidence": [],
       "region": "中原与两河",
-      "geographyStatus": "区域参照"
+      "geographyStatus": "区域参照",
+      "groupName": "高昌"
     },
     {
       "id": "shaosong-gaochang-palace",
@@ -122000,7 +122015,8 @@
       "candidates": [],
       "evidence": [],
       "region": "中原与两河",
-      "geographyStatus": "区域参照"
+      "geographyStatus": "区域参照",
+      "groupName": "蒲城"
     },
     {
       "id": "shaosong-meiyuan",
@@ -122070,7 +122086,8 @@
       "candidates": [],
       "evidence": [],
       "region": "中原与两河",
-      "geographyStatus": "区域参照"
+      "geographyStatus": "区域参照",
+      "groupName": "荆姚镇"
     },
     {
       "id": "shaosong-jingyao-camp",
@@ -122130,7 +122147,8 @@
       "candidates": [],
       "evidence": [],
       "region": "中原与两河",
-      "geographyStatus": "区域参照"
+      "geographyStatus": "区域参照",
+      "groupName": "尧山"
     },
     {
       "id": "shaosong-yaoshan-camp",
@@ -122176,7 +122194,8 @@
       "candidates": [],
       "evidence": [],
       "region": "中原与两河",
-      "geographyStatus": "区域参照"
+      "geographyStatus": "区域参照",
+      "groupName": "金粟山"
     },
     {
       "id": "shaosong-jinlishan-camp",
@@ -122206,7 +122225,8 @@
       "candidates": [],
       "evidence": [],
       "region": "中原与两河",
-      "geographyStatus": "区域参照"
+      "geographyStatus": "区域参照",
+      "groupName": "龙门渡"
     },
     {
       "id": "shaosong-longmen-jin-camp",
@@ -122250,7 +122270,8 @@
       "candidates": [],
       "evidence": [],
       "region": "中原与两河",
-      "geographyStatus": "区域参照"
+      "geographyStatus": "区域参照",
+      "groupName": "蒲津渡"
     },
     {
       "id": "shaosong-siqian",
@@ -122650,7 +122671,8 @@
       "candidates": [],
       "evidence": [],
       "region": "荆襄与江南",
-      "geographyStatus": "区域参照"
+      "geographyStatus": "区域参照",
+      "groupName": "华容"
     },
     {
       "id": "shaosong-bian-ne-watergate",
@@ -122801,14 +122823,14 @@
       "ancientName": "东京·后宫旧御花园",
       "aliases": [],
       "anchor": {
-        "lat": 34.809,
-        "lon": 114.349
+        "lat": 34.8093,
+        "lon": 114.3492
       },
       "precision": "regional",
       "candidates": [],
       "evidence": [],
       "region": "中原与两河",
-      "geographyStatus": "区域参照",
+      "geographyStatus": "区域参照；地图示意锚点，非实测坐标。",
       "parentPlaceId": "shaosong-bian",
       "sceneName": "后宫旧御花园"
     },
@@ -122870,7 +122892,8 @@
       "candidates": [],
       "evidence": [],
       "region": "荆湖",
-      "geographyStatus": "区域参照"
+      "geographyStatus": "区域参照",
+      "groupName": "安乡"
     },
     {
       "id": "shaosong-anxiang-camp",
@@ -123022,7 +123045,8 @@
       "candidates": [],
       "evidence": [],
       "region": "荆湖",
-      "geographyStatus": "区域参照"
+      "geographyStatus": "区域参照",
+      "groupName": "沅江县城"
     },
     {
       "id": "shaosong-yuanjiang-reeds",
@@ -123451,7 +123475,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-yanjing-shangshu",
+      "parentPlaceId": "shaosong-yanjing",
       "sceneName": "尚书台前院"
     },
     {
@@ -123467,7 +123491,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-yanjing-shangshu",
+      "parentPlaceId": "shaosong-yanjing",
       "sceneName": "尚书台正堂"
     },
     {
@@ -123483,7 +123507,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-yanjing-shangshu",
+      "parentPlaceId": "shaosong-yanjing",
       "sceneName": "尚书台偏殿"
     },
     {
@@ -123499,7 +123523,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-yanjing-palace",
+      "parentPlaceId": "shaosong-yanjing",
       "sceneName": "国主行宫卧房"
     },
     {
@@ -123515,7 +123539,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-bian-yuetai",
+      "parentPlaceId": "shaosong-bian",
       "sceneName": "岳台将台"
     },
     {
@@ -123547,7 +123571,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-bian-chongwen",
+      "parentPlaceId": "shaosong-bian",
       "sceneName": "秘阁"
     },
     {
@@ -123563,7 +123587,7 @@
       "evidence": [],
       "region": "中原与两河",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-bian-chongwen",
+      "parentPlaceId": "shaosong-bian",
       "sceneName": "崇文院东廊"
     },
     {
@@ -123628,7 +123652,8 @@
       "candidates": [],
       "evidence": [],
       "region": "江南",
-      "geographyStatus": "区域参照"
+      "geographyStatus": "区域参照",
+      "groupName": "虔州"
     },
     {
       "id": "shaosong-qianzhou-mountain-road",
@@ -123659,8 +123684,8 @@
       "evidence": [],
       "region": "江西",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-qianzhou",
-      "sceneName": "兴国县"
+      "sceneName": "兴国县",
+      "groupName": "兴国县"
     },
     {
       "id": "shaosong-xingguo-yijin",
@@ -123814,7 +123839,8 @@
       "candidates": [],
       "evidence": [],
       "region": "江西",
-      "geographyStatus": "区域参照"
+      "geographyStatus": "区域参照",
+      "groupName": "江州"
     },
     {
       "id": "shaosong-jiangzhou-xunyang",
@@ -123877,7 +123903,7 @@
       "evidence": [],
       "region": "中原",
       "geographyStatus": "区域参照",
-      "parentPlaceId": "shaosong-bian-wuxue",
+      "parentPlaceId": "shaosong-bian",
       "sceneName": "武学杏林山亭"
     },
     {
@@ -123972,7 +123998,8 @@
       "candidates": [],
       "evidence": [],
       "region": "中原",
-      "geographyStatus": "区域参照"
+      "geographyStatus": "区域参照",
+      "groupName": "胙城"
     },
     {
       "id": "shaosong-zuocheng-yamen",
@@ -124002,7 +124029,8 @@
       "candidates": [],
       "evidence": [],
       "region": "京东",
-      "geographyStatus": "区域参照"
+      "geographyStatus": "区域参照",
+      "groupName": "临朐"
     },
     {
       "id": "shaosong-linqu-gate",
@@ -124025,14 +124053,15 @@
       "ancientName": "淄川",
       "aliases": [],
       "anchor": {
-        "lat": 36.64,
-        "lon": 117.97
+        "lat": 36.641,
+        "lon": 117.971
       },
       "precision": "regional",
       "candidates": [],
       "evidence": [],
       "region": "京东",
-      "geographyStatus": "区域参照"
+      "geographyStatus": "区域参照；地图示意锚点，非实测坐标。",
+      "groupName": "淄川"
     },
     {
       "id": "shaosong-zishui-cross",
@@ -124885,14 +124914,14 @@
       "ancientName": "兴庆府旧宫",
       "aliases": [],
       "anchor": {
-        "lat": 38.47,
-        "lon": 106.27
+        "lat": 38.4703,
+        "lon": 106.2703
       },
       "precision": "regional",
       "candidates": [],
       "evidence": [],
       "region": "西北",
-      "geographyStatus": "区域参照"
+      "geographyStatus": "区域参照；地图示意锚点，非实测坐标。"
     },
     {
       "id": "shaosong-dingzhou-xia",
@@ -125137,14 +125166,14 @@
       "ancientName": "盐州至灵州瀚海通道",
       "aliases": [],
       "anchor": {
-        "lat": 37.85,
-        "lon": 107.0
+        "lat": 37.851,
+        "lon": 107.001
       },
       "precision": "regional",
       "candidates": [],
       "evidence": [],
       "region": "西北",
-      "geographyStatus": "区域参照"
+      "geographyStatus": "区域参照；地图示意锚点，非实测坐标。"
     },
     {
       "id": "shaosong-lingzhou-ferry-east",
@@ -125819,14 +125848,14 @@
       "ancientName": "东京·李光府邸",
       "aliases": [],
       "anchor": {
-        "lat": 34.803,
-        "lon": 114.359
+        "lat": 34.8032,
+        "lon": 114.3593
       },
       "precision": "regional",
       "candidates": [],
       "evidence": [],
       "region": "中原与两河",
-      "geographyStatus": "区域参照",
+      "geographyStatus": "区域参照；地图示意锚点，非实测坐标。",
       "groupName": "东京"
     },
     {
@@ -127661,8 +127690,8 @@
         }
       ],
       "geographyStatus": "地点待考",
-      "parentPlaceId": "shaosong-hebei-region",
-      "sceneName": "井陉"
+      "sceneName": "井陉",
+      "groupName": "井陉"
     },
     {
       "id": "shaosong-v6-mianman",
@@ -127697,8 +127726,8 @@
         }
       ],
       "geographyStatus": "地点待考",
-      "parentPlaceId": "shaosong-zhending",
-      "sceneName": "获鹿县"
+      "sceneName": "获鹿县",
+      "groupName": "获鹿县"
     },
     {
       "id": "shaosong-v6-taiping",
@@ -127733,7 +127762,7 @@
         }
       ],
       "geographyStatus": "地点待考",
-      "parentPlaceId": "shaosong-v6-taiping",
+      "parentPlaceId": "shaosong-v6-huolu",
       "sceneName": "石桥与桥前小坡"
     },
     {
@@ -127751,7 +127780,7 @@
         }
       ],
       "geographyStatus": "地点待考",
-      "parentPlaceId": "shaosong-v6-taiping",
+      "parentPlaceId": "shaosong-v6-huolu",
       "sceneName": "上游战线"
     },
     {
@@ -127787,7 +127816,7 @@
         }
       ],
       "geographyStatus": "地点待考",
-      "parentPlaceId": "shaosong-v6-high-ground",
+      "parentPlaceId": "shaosong-v6-huolu",
       "sceneName": "主高地东侧"
     },
     {
@@ -127892,7 +127921,8 @@
           "note": "正文记宋方移行在至河间，具体营址待考。"
         }
       ],
-      "geographyStatus": "地点待考"
+      "geographyStatus": "地点待考",
+      "groupName": "河间府·行在"
     },
     {
       "id": "shaosong-v6-pyongyang",
@@ -128110,7 +128140,8 @@
           "note": "正文又称觉华岛，战后会谈地点另见大龙宫寺。"
         }
       ],
-      "geographyStatus": "地点待考"
+      "geographyStatus": "地点待考",
+      "groupName": "菊花岛"
     },
     {
       "id": "shaosong-v6-longgong",

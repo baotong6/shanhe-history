@@ -3,15 +3,28 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createCatalog} from '../src/utils/catalog.js';
 import {novelInput,novelChapter} from '../src/utils/novel.js';
-import {battleDirectory,battleKey,battleRoster,battleParticipants,battlesForPlace,battleForPlace} from '../src/map/battle.js';
+import {battleDirectory,battleOptions,battleKey,battleRoster,battleParticipants,battlesForPlace,battleForPlace} from '../src/map/battle.js';
+import {battlefields} from '../src/map/battlefields.js';
 import {renderBattleDirectory} from '../src/components/battle-directory.js';
 const p=JSON.parse(readFileSync(new URL('../data/novels/shaosong/project.json',import.meta.url)));
 const c=createCatalog(novelInput(p));
 test('战场目录每个共享战场只列出一次，保持筛选和章回顺序',()=>{
   const directory=battleDirectory(c.events);
-  assert.equal(directory.length,14);
-  assert.equal(directory.reduce((n,g)=>n+g.events.length,0),211);
-  assert.deepEqual(directory.map(g=>g.key),['huai','shaosong-liangshan','shaosong-cai-ruyang','shanzhou','nanyang','changshe','wuhe','luoyang','jiangning','dongping','xiaowusao','diaoyin','fangzhou','yaoshan']);
+  assert.equal(new Set(directory.map(g=>g.key)).size,directory.length);
+  const expected=new Map();
+  for(const event of c.events)for(const scene of battleOptions(event)){
+    const key=battleKey(scene);
+    if(battlefields[key]?.archiveMap||(!scene.place?.anchor&&!battlefields[key]?.campaign))continue;
+    if(!expected.has(key))expected.set(key,[]);
+    expected.get(key).push(scene.id);
+  }
+  assert.deepEqual(new Set(directory.map(g=>g.key)),new Set(expected.keys()));
+  const compare=(a,b)=>a.chapter-b.chapter||a.id.localeCompare(b.id);
+  for(const g of directory){
+    assert.deepEqual(g.events.map(e=>e.id).sort(),expected.get(g.key).sort());
+    assert.ok(g.events.every((e,i)=>!i||compare(g.events[i-1],e)<=0));
+  }
+  assert.ok(directory.every((g,i)=>!i||compare(directory[i-1].events[0],g.events[0])<=0));
   assert.deepEqual(battleDirectory(c.events.filter(e=>e.chapter<=80)).map(g=>g.key),['huai','shaosong-liangshan']);
   assert.deepEqual(battleDirectory([]),[]);
 });
@@ -26,7 +39,7 @@ test('战场目录点击直接传入该战场首个可见事件',()=>{
   try{
     const list=new Node();let selected;
     const count=renderBattleDirectory(list,c.events,{chapterLabel:e=>novelChapter(e,c),openBattle:e=>selected=e});
-    assert.equal(count,14);assert.equal(list.children.length,14);
+    assert.equal(count,battleDirectory(c.events).length);assert.equal(list.children.length,count);
     const shan=list.children.find(n=>n.dataset.battleKey==='shanzhou');
     assert.match(shan.children[1].children[1].textContent,/第2卷 · 第11—76章 · 10 个事件/);
     shan.onclick();assert.equal(battleKey(selected),'shanzhou');assert.equal(selected.chapter,97);

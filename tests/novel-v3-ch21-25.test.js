@@ -14,7 +14,7 @@ test('第21—25章连续、引用与新增人物地点完整',()=>{
  assert.deepEqual([187,188,189,190,191].map(n=>rows.filter(e=>e.chapter===n).length),[10,6,3,9,7]);
  assert.equal(p.events.filter(e=>e.chapter<=186).length,1056);
  for(const e of rows){
-  assert.ok(e.place.anchor);assert.equal(e.period.id,'shaosong-v3-1129');
+  assert.ok(e.place.anchor);assert.equal(e.period.id,'shaosong-chronology');
   assert.match(e.references[0].label,/第三卷/);
   assert.equal(novelChapter(e,c),`第3卷 · 第${e.chapter-166}章`);
   assert.ok(e.participations.every(x=>x.person&&x.context==='literary'));

@@ -14,7 +14,7 @@ test('第三卷第6—10章、稳定引用与人物地点',()=>{
  assert.deepEqual([172,173,174,175,176].map(n=>rows.filter(e=>e.chapter===n).length),[3,18,7,7,8]);
  assert.equal(p.events.filter(e=>e.chapter<=171).length,928);
  for(const e of rows){
-  assert.ok(e.place.anchor);assert.equal(e.period.id,'shaosong-v3-1129');
+  assert.ok(e.place.anchor);assert.equal(e.period.id,'shaosong-chronology');
   assert.match(e.references[0].label,/第三卷/);
   assert.equal(novelChapter(e,c),`第3卷 · 第${e.chapter-166}章`);
   assert.ok(e.participations.every(x=>x.person&&x.context==='literary'));

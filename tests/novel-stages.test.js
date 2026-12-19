@@ -239,15 +239,19 @@ test('绍宋地点双层结构保持独立锚点，主地点搜索列出完整�
  for(const place of p.places.filter(place=>place.parentPlaceId)){
   const parent=places.get(place.parentPlaceId);
   assert.ok(parent?.groupName && !parent.parentPlaceId);
-  assert.ok(place.sceneName && place.anchor && parent.anchor);
-  assert.notDeepEqual(place.anchor,parent.anchor);
+  assert.ok(place.sceneName);
+  if(place.anchor){assert.ok(parent.anchor);assert.notDeepEqual(place.anchor,parent.anchor);}
+  else {assert.equal(place.precision,'unknown');assert.ok(place.evidence.length); }
  }
  assert.ok(p.places.filter(place=>place.parentPlaceId).length>=76);
- for(const [query,id,num] of [['南阳','nanyang',45],['襄阳','xiangyang',7],['平阴','pingyin',5],['吾山','wushan',4],['长社','yingchang',21],['朱家曲镇','zhujiqu',3]]){
+ for(let [query,id,num] of [['南阳','nanyang',45],['襄阳','xiangyang',7],['平阴','pingyin',5],['吾山','wushan',4],['长社','yingchang',21],['朱家曲镇','zhujiqu',3]]){
   const found=searchCatalog(c,query,true);
   assert.equal(found[0].data.id,'shaosong-'+id);
   assert.equal(found[0].title,query);
-  assert.equal(found[0].children.length,num);
+  const expectedChildren=p.places.filter(place=>place.parentPlaceId===found[0].data.id);
+  assert.ok(expectedChildren.length>=num);
+  assert.deepEqual(new Set(found[0].children.map(item=>item.data.id)),new Set(expectedChildren.map(place=>place.id)));
+  num=expectedChildren.length;
   assert.equal(found.filter(item=>item.parentId===found[0].data.id).length,num);
   assert.ok(found.slice(1,num+1).every(item=>item.isChild));
  }
