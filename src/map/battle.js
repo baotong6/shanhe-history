@@ -1,4 +1,4 @@
-import {battlefields, warScenes, regionalWarSteps} from './battlefields.js';
+import {battlefields, warScenes, regionalWarSteps} from './registry.js';
 
 // Schematic coordinates are illustrative, not surveyed historical geography.
 export function schematicGeometry(event) {
@@ -46,6 +46,7 @@ function warVariant(event,key) {
   return scene&&event.id.startsWith('shaosong-event-')?{...event,schematic:scene}:null;
 }
 function variants(event) {
+  if(!event.id.startsWith('shaosong-'))return [event];
   const v=Object.keys(warScenes).map(key=>warVariant(event,key)).filter(Boolean);
   const key=battleKey(event);
   if(!v.length)return key==='xia-war'||regionalWarSteps[key]?[]:[event];

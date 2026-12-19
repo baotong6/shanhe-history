@@ -1,0 +1,67 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>地图分层回归</title><base href="../">
+<h1>地图分层回归</h1><ol id="report"></ol><iframe title="地图测试视口" height="760"></iframe>
+<script type="module">
+const frame=document.querySelector('iframe'), report=document.querySelector('#report');
+const pause=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+const doc=()=>frame.contentDocument;
+const find=selector=>doc().querySelector(selector);
+function log(text){const li=document.createElement('li');li.textContent=text;report.append(li);}
+async function until(check,label){
+  for(let n=0;n<200;n++){if(check())return;await pause(60);}
+  throw Error(label+' · '+(find('[role=alert]:not([hidden])')?.textContent??frame.contentWindow.location.search));
+}
+async function visit(path,ready){
+  const previous=doc();
+  frame.src=new URL(path,document.baseURI);
+  await until(()=>doc()!==previous && frame.contentWindow.location.pathname===new URL(frame.src).pathname && ready(),path);
+}
+const files=()=>frame.contentWindow.performance.getEntriesByType('resource').map(r=>new URL(r.name).pathname);
+const assert=(condition,label)=>{if(!condition)throw Error(label);};
+function change(selector,value){const control=find(selector);control.value=value;control.dispatchEvent(new Event('change',{bubbles:true}));}
+try{
+  for(const width of [1150,390]){
+    frame.width=width;
+    await visit('',()=>find('#history-stages button:enabled'));
+    assert(!files().some(p=>p.includes('/data/sgz/')||p.includes('/data/atlas/shaosong/')||p.endsWith('/project.json')||p.endsWith('/battle-view.js')),'首页提前下载专题');
+    find('#query').value='张显';find('#query').dispatchEvent(new Event('input'));
+    await until(()=>find('.search-result')?.textContent.includes('张宪'),'跨作品别名检索');
+    find('.search-result').click();
+    await until(()=>find('#person-name')?.textContent==='张宪'&&find('#person-events li'),'旧名人物档案');
+    log(width+'px · 首页、全局搜索、人物档案与经历');
+    await visit('?world=shaosong',()=>find('[data-event-id]'));
+    assert(doc().querySelectorAll('[data-event-id]').length===4,'世界概览记录');
+    assert(!files().some(p=>/\/(events-\d+|battle-[\w-]+)\.json$|\/project\.json$/.test(p)),'概览提前读取详情');
+    assert(find('#explore').hidden===(width<760),'抽屉初始状态');
+    if(width<760)find('#reopen-explore').click();
+    change('#atlas-topic','events');
+    assert(doc().querySelectorAll('[data-event-id]').length===48,'事件分页');
+    find('[data-event-id]').click();
+    await until(()=>find('#detail-content .detail-summary'),'事件详情');
+    assert(width>=760||find('#explore').hidden,'移动端选中后关闭抽屉');
+    find('#close-detail').click();
+    if(width<760)find('#toggle-timeline').click();
+    change('#time-mode','year');
+    assert(!find('#year-display').textContent.includes('—'),'具体月份');
+    find('#reset-time').click();
+    if(width<760)find('#reopen-explore').click();
+    change('#atlas-topic','chapters');find('#event-list button').click();
+    assert(frame.contentWindow.location.search.includes('chapter='),'章回深链接');
+    assert(find('[data-event-id]'),'单章事件');
+    log(width+'px · 世界概览、抽屉、事件分页、月份与章回');
+    await visit('wars.html?war=northern-expedition',()=>find('.archive-frame'));
+    await visit('?world=shaosong&battle=huolu-battle&event=shaosong-event-2510',()=>find('#battle-progress')?.textContent.includes('/'));
+    await until(()=>!find('#battle-panel').hidden && doc().querySelectorAll('.leaflet-overlay-pane img,.leaflet-battle-overlay-pane img').length,'局部图层');
+    const before=find('#battle-progress').textContent;
+    find(find('#battle-next').disabled?'#battle-prev':'#battle-next').click();
+    assert(before!==find('#battle-progress').textContent,'切换军事阶段');
+    find('#battle-close').click();assert(find('#battle-panel').hidden,'退出战场');
+    log(width+'px · 战争档案、局部战场、阶段与返回');
+    await visit('?event=battle-red-cliffs',()=>find('#detail-content .source-disclosure'));
+    const comparison=find('.compare-link');
+    if(comparison){comparison.click();await until(()=>find('#comparison').open,'正史与演义对读');}
+    log(width+'px · 三国史料详情。页面元素 '+doc().querySelectorAll('*').length+
+      (frame.contentWindow.performance.memory?'，当前浏览器堆约 '+Math.round(frame.contentWindow.performance.memory.usedJSHeapSize/1048576)+' MiB':''));
+  }
+  log('全部通过');document.title='双视口回归通过';
+}catch(error){log('失败 · '+error.message);document.title='回归失败 · '+error.message;}
+</script></html>

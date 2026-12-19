@@ -3,7 +3,7 @@ import {searchCatalog} from './index.js';
 
 const KINDS = {ancient:'古地名', modern:'现代', person:'人物', event:'事件'};
 
-export function mountSearch(catalog, choose) {
+export function mountSearch(catalog, choose, lookup=(q,scope)=>searchCatalog(catalog,q,scope)) {
   const form = byId('search-form');
   const input = byId('query');
   const popup = byId('search-results');
@@ -11,7 +11,9 @@ export function mountSearch(catalog, choose) {
   let options = [];
   let items = [];
 
+  let revision=0;
   function close() {
+    revision++;
     popup.hidden = true;
     input.setAttribute('aria-expanded', 'false');
   }
@@ -22,9 +24,21 @@ export function mountSearch(catalog, choose) {
     choose(result);
   }
 
-  function render() {
+  async function render() {
+    const ticket=++revision;
+    items=[];
     const ancientOnly = scope.getAttribute('aria-pressed') === 'true';
-    items = searchCatalog(catalog, input.value.trim(), ancientOnly);
+    const q=input.value.trim();
+    if(!q){close();return;}
+    try {
+      const matches=await lookup(q,ancientOnly);
+      if(ticket!==revision)return;
+      items=matches;
+    } catch {
+      if(ticket!==revision)return;
+      popup.replaceChildren(element('p','empty','检索索引暂时无法读取，请重试。'));
+      popup.hidden=false;input.setAttribute('aria-expanded','true');return;
+    }
     popup.replaceChildren();
     options = items.map(item => {
       const button = element('button',`search-result${item.isParent?' search-parent':''}${item.isChild?' search-child':''}`);

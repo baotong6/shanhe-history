@@ -1,4 +1,4 @@
-import {isLiterary} from './catalog.js';
+import {isLiterary} from './date.js';
 
 export function getActivities(events, personId) {
   return events.flatMap(event => {

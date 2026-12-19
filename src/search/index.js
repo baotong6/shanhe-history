@@ -59,7 +59,7 @@ export function searchCatalog(catalog, text, ancientOnly = false) {
     for (const person of catalog.people) add('person', person, person.name, catalog.world === 'shaosong' ? '《绍宋》人物档案' : '相关历史记录', [person.name, ...person.aliases]);
     for (const event of catalog.records ?? catalog.events) {
       if (catalog.chapterLimit && event.chapter > catalog.chapterLimit) continue;
-      add('event', event, event.title, event.place.ancientName, [event.title, event.summary, event.detail]);
+      add('event', event, event.title, event.place.ancientName, [event.title, event.summary, event.detail,catalog.textIndex?.get(event.id)]);
     }
   }
   // Limit top-level hits, not child rows: a city must not lose scenes to the 12-hit cap.

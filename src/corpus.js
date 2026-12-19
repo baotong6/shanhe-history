@@ -1,4 +1,5 @@
-import {loadCatalog,dateText} from './utils/catalog.js';
+import {dateText} from './utils/date.js';
+import {readJSON,catalogURL} from './atlas/resources.js';
 import {biographyHref,readSgz,geographyRole,annotationLabel} from './utils/sgz.js';
 import {eventHref,personHref} from './utils/links.js';
 import {byId,element} from './utils/dom.js';
@@ -56,7 +57,7 @@ function originalParagraph(paragraph, evidence, reviews) {
         const locations = item.locations.map(location => `${geographyRole(location.role)} ${location.name}`).join(' · ');
         entry.append(element('div','profile-muted',locations));
       }
-      if (event.place.anchor) {
+      if (event.mapped) {
         const mapLink = link('查看地图地点 ↗',eventHref(event.id));
         mapLink.className = 'paragraph-id';
         entry.append(mapLink);
@@ -69,15 +70,19 @@ function originalParagraph(paragraph, evidence, reviews) {
 }
 
 async function start() {
-  const catalogPromise = loadCatalog();
+  const {worlds}=await readJSON(catalogURL);
+  const url=new URL(worlds.find(w=>w.id==='three-kingdoms').manifest,catalogURL);
+  const reader=await readJSON(url);
   const coveragePromise = readSgz('coverage');
   const requested = new URLSearchParams(location.search);
   const selected = Math.min(65,Math.max(1,parseInt(requested.get('volume'),10) || 1));
-  const [catalog,coverage,volume,progress] = await Promise.all([
-    catalogPromise,coveragePromise,readSgz(`corpus/${String(selected).padStart(2,'0')}`),
+  const [manifest,profiles,sectionReview,evidence,coverage,volume,progress] = await Promise.all([
+    readSgz('manifest'),readSgz('profiles'),readSgz('section-review'),
+    reader.volumeEvidence[selected]?readJSON(new URL(reader.volumeEvidence[selected],url)):{},
+    coveragePromise,readSgz(`corpus/${String(selected).padStart(2,'0')}`),
     readSgz('audit/reading-progress').catch(() => ({})),
   ]);
-  const {profiles,volumes} = catalog.sgz;
+  const volumes=new Map(manifest.volumes.map(v=>[v.number,v]));
   const biography = profiles.find(profile => profile.volume === selected && profile.id === requested.get('bio'));
   const activeProfiles = profiles.filter(profile => profile.volume === selected);
   const bookControl = byId('sgz-book');
@@ -100,7 +105,7 @@ async function start() {
   sources.append(element('p','profile-muted',`${volume.book}${volume.bookNumber} · 中文维基文库点校本 · 修订 ${volume.source.revision}`),
     link('查看维基文库固定版本 ↗',volume.source.url,true));
   sources.append(element('span','source-license','公开转录 '),
-    link('CC BY-SA 4.0',catalog.sgz.manifest.license.url,true));
+    link('CC BY-SA 4.0',manifest.license.url,true));
   document.title = `卷${selected} · ${volume.title} · 千古舆图 · ChronoAtlas`;
   const nav = byId('biography-nav');
   nav.append(link('阅读本卷全部段落',`./sgz.html?volume=${selected}`));
@@ -114,19 +119,10 @@ async function start() {
   }
   nav.append(list);
   if (biography) {
-    const profile = catalog.sgz.profilesByPerson.get(biography.personId);
+    const review=sectionReview.find(row=>row.personId===biography.personId);
     byId('selected-profile').append(element('h3','',biography.name),
       link('查看人物档案与活动地图 ↗',personHref(biography.personId)),
-      element('p','profile-muted',profile.review?.status ?? '此传逐段事件提取待推进，原文可阅读。'));
-  }
-  const byParagraph = new Map();
-  for (const event of catalog.records) {
-    for (const item of event.originalEvidence ?? []) {
-      const paragraph = item.citation.paragraphId;
-      if (item.citation.volume !== volume.number) continue;
-      if (!byParagraph.has(paragraph)) byParagraph.set(paragraph,[]);
-      byParagraph.get(paragraph).push({event,item});
-    }
+      element('p','profile-muted',review?.status ?? '此传逐段事件提取待推进，原文可阅读。'));
   }
   const sectionTitles = new Map(volume.sections.map(section => [section.id,section.title]));
   const reviews = Object.fromEntries(Object.entries(progress).filter(([, row]) =>
@@ -139,7 +135,7 @@ async function start() {
       target.append(element('h3','',sectionTitles.get(paragraph.sectionId)));
     }
     previous = paragraph.sectionId;
-    target.append(originalParagraph(paragraph,byParagraph.get(paragraph.id) ?? [],reviews));
+    target.append(originalParagraph(paragraph,evidence[paragraph.id] ?? [],reviews));
   }
 
   const stats = [

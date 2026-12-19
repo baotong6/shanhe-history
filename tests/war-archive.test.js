@@ -225,3 +225,17 @@ test('Taiping encounter plays five sourced steps before the Huolu decision',()=>
   assert.ok(!links(407).includes(map.key));
   assert.equal(links(408)[0],map.key);
 });
+
+
+test('Hutuo crossing preserves the same ordered retreat and pursuit in both entrances',()=>{
+  const playback=key=>battleSeries(catalog.stories,index.maps.get(key).events[0]);
+  const local=playback('hutuo-bridge');
+  const linked=playback('huolu-battle').filter(scene=>battleBackground(scene)==='hutuo-bridge.svg');
+  assert.deepEqual(linked.map(scene=>scene.title),local.map(scene=>scene.title));
+  assert.equal(local.length,6);
+  assert.deepEqual(local.slice(2,5).map(scene=>scene.title),[
+    '成闵等部迎面接战，蒲速越被斩','宋军追压溃军，夺下浮桥','宋军游骑渡河北探真定',
+  ]);
+  assert.ok(local.slice(2,5).every(scene=>scene.id==='shaosong-event-2511'));
+  assert.ok(local.slice(0,3).every(scene=>scene.schematic.units.every(unit=>!unit.label.includes('夺下'))));
+});

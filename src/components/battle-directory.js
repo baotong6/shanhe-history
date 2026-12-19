@@ -52,7 +52,7 @@ export function warMapTree(archive, shown) {
   return {wars,other:[...available.values()].filter(map=>!assigned.has(map.key))};
 }
 
-export function renderWarMapDirectory(list,shown,{archive,expanded,openBattle}) {
+export function renderWarMapDirectory(list,shown,{archive,expanded,openBattle,selectWar}) {
   const {wars,other}=warMapTree(archive,shown);
   list.replaceChildren();
   function group(key,title,hint,children) {
@@ -86,6 +86,11 @@ export function renderWarMapDirectory(list,shown,{archive,expanded,openBattle}) 
   for(const war of wars){
     const context={warId:war.id};
     const children=war.map?[entry(war.map,'战略总图',context)]:[];
+    if(selectWar){
+      const info=element('button','text-button','战争背景与档案');
+      info.onclick=()=>selectWar(war.id);
+      children.unshift(info);
+    }
     for(const campaign of war.campaigns){
       const route={...context,campaignId:campaign.id};
       const maps=campaign.map?[entry(campaign.map,'区域战役图',route)]:[];

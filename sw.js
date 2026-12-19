@@ -1,15 +1,14 @@
-import {CACHE_VERSION,SHELL,publicCacheKey} from './src/pwa-resources.js';
+import {CACHE_VERSION,PRECACHE,publicCacheKey} from './src/pwa-resources.js';
 
 const scope=self.registration.scope;
 const prefix='chronoatlas-'+encodeURIComponent(new URL(scope).pathname)+'-';
 const cacheName=prefix+CACHE_VERSION;
 
 self.addEventListener('install',event=>{
-  // Installation prepares the main atlas, profile page, corpus index and
-  // public data. Unvisited volumes are loaded and cached individually later.
+  // Cache the landing view. World and detail requests populate the cache on use.
   event.waitUntil((async()=>{
     const cache=await caches.open(cacheName);
-    await cache.addAll(SHELL.map(file=>new Request(new URL(file,scope),{cache:'reload'})));
+    await cache.addAll(PRECACHE.map(file=>new Request(new URL(file,scope),{cache:'reload'})));
   })());
 });
 

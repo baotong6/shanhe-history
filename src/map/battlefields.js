@@ -1,3 +1,4 @@
+import {installBattleDirectory} from './registry.js';
 import {archiveSituations, situationPalette} from '../../data/novels/shaosong/archive-situations.js';
 import {archiveBattlefields, archiveBattleScenes} from '../../data/novels/shaosong/archive-battlefields.js';
 import {wars, campaigns} from '../../data/novels/shaosong/wars.js';
@@ -4214,3 +4215,5 @@ export function registerArchiveMaps(project) {
   }
 
 }
+
+installBattleDirectory(battlefields, warScenes, regionalWarSteps);

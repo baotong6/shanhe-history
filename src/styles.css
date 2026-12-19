@@ -722,3 +722,20 @@ body {
   opacity: .7;
 }
 .battle-situation-legend small { flex: 1 0 100%; }
+
+.topic-label {display:block;margin:0 0 5px;color:var(--muted);font-size:12px}
+#atlas-topic,#topic-query {width:100%;font-size:14px;padding:8px 10px}
+#topic-query {margin-top:10px;border:1px solid var(--border);border-radius:5px;background:var(--bg)}
+#world-polities {gap:3px 12px;margin-top:12px}
+#world-polities button {padding:3px 0}
+#event-controls {margin-top:12px;color:var(--muted);font-size:13px}
+#event-controls summary {cursor:pointer}
+#event-controls .filters {margin-top:8px}
+#world-switch {max-width:100px}
+.list-more {margin:10px}
+.cluster.selected .cluster-body {outline:2px solid var(--gold)}
+@media(max-width:760px){
+  #world-switch {max-width:84px;font-size:12px}
+  #atlas-topic,#topic-query{min-height:40px}
+}
+.in-battle .timeline,.in-battle #reopen-explore {display:none}

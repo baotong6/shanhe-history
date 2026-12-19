@@ -1,4 +1,4 @@
-import {loadCatalog} from './utils/catalog.js';
+import {loadWorld} from './atlas/world.js';
 import {byId, element} from './utils/dom.js';
 import {eventHref, personHref} from './utils/links.js';
 import {archiveHref, archiveIndex, coverageText, dateRange, factionText, warMapHref} from './utils/wars.js';
@@ -190,7 +190,7 @@ function archives(index, catalog, war, campaign) {
 }
 
 async function start(){
-  const catalog=await loadCatalog({forceWorld:'shaosong'});
+  const catalog=await loadWorld({worldId:'shaosong'});
   const index=archiveIndex(catalog);
   const war=index.wars.get(params.get('war'));
   const campaign=war?.campaigns.find(entry=>entry.id===params.get('campaign'));

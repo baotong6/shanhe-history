@@ -1,6 +1,6 @@
 import {wars, campaigns, factionNames} from '../../data/novels/shaosong/wars.js';
 import {battleDirectory, sharedGeometry} from '../map/battle.js';
-import {novelChapter, novelDate} from './novel.js';
+import {novelChapter, novelDate} from './novel-format.js';
 
 const eventId = id=>`shaosong-event-${id}`;
 const placeId = id=>`shaosong-${id}`;

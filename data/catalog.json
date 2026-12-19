@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "worlds": [
+    {"id":"three-kingdoms","label":"三国","group":"history","range":"150—280","manifest":"atlas/three-kingdoms/manifest.json","editorial":true,"overview":["yellow-turbans","cao-cao-guandu","battle-red-cliffs","lu-xun-yiling"]},
+    {"id":"three-kingdoms-romance","label":"三国演义","group":"novels","range":"汉末三国","manifest":"atlas/three-kingdoms/manifest.json","literary":true},
+    {"id":"shaosong","label":"绍宋","group":"novels","range":"南宋初年","manifest":"atlas/shaosong/manifest.json","monthly":true,"wars":true,"editorial":true,"overview":["shaosong-event-001","shaosong-event-487","shaosong-event-1849","shaosong-event-2510"]}
+  ]
+}

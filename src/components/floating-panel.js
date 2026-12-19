@@ -5,7 +5,7 @@ export function clampPanelPosition(x,y,parentWidth,parentHeight,width,height,ins
   const minX=Math.min(inset,maxX/2), minY=Math.min(inset,maxY/2);
   return [Math.max(minX,Math.min(x,maxX-minX)),Math.max(minY,Math.min(y,maxY-minY))];
 }
-export function mountFloatingPanel({panel,handle,body,toggle,collapsed=false}) {
+export function mountFloatingPanel({panel,handle,body,toggle,collapsed=false,onExpand=()=>{}}) {
   let drag=null, moved=false;
   const parent=panel.parentElement;
   function clamp(x=panel.offsetLeft,y=panel.offsetTop) {
@@ -17,7 +17,7 @@ export function mountFloatingPanel({panel,handle,body,toggle,collapsed=false}) {
     panel.style.bottom='auto';
   }
   function setCollapsed(value) {
-    body.hidden=Boolean(value);
+    body.hidden=Boolean(value);onExpand(!body.hidden);
     panel.classList.toggle('is-collapsed',body.hidden);
     toggle.setAttribute('aria-expanded',String(!body.hidden));
     toggle.setAttribute('aria-label',body.hidden?'展开详情':'收起详情');

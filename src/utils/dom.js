@@ -16,3 +16,10 @@ export function icon(name) {
   svg.append(use);
   return svg;
 }
+
+export function archiveLink(title,href,embedded=false) {
+  const link=element('a','',title);
+  link.href=href;
+  if(embedded)link.target='_top';
+  return link;
+}

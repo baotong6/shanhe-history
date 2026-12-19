@@ -1,5 +1,5 @@
 import {byId, element} from '../utils/dom.js';
-import {dateText, isLiterary} from '../utils/catalog.js';
+import {dateText, isLiterary} from '../utils/date.js';
 import {eventHref} from '../utils/links.js';
 import {referenceList} from './references.js';
 

@@ -184,6 +184,7 @@ def check(write):
     if write:
         run_check('audit-sgz.py')
     run_check('audit-sgz.py', '--check')
+    run_check('publish-atlas.js', *([] if write else ['--check']))
     print('通过：数据格式、ID、引用、关联、生成数据及精读台账。')
 
 

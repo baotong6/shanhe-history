@@ -1,14 +1,15 @@
+import {loadWorld} from './atlas/world.js';
 import {archiveIndex} from './utils/wars.js';
 import {recordWarLinks} from './components/war-links.js';
 import {referenceList} from './components/references.js';
 import {mountMap} from './map/view.js';
 import {getActivities, getTrajectory, getNovelTrajectory} from './utils/activities.js';
-import {dateText, isLiterary, loadCatalog} from './utils/catalog.js';
+import {dateText, isLiterary} from './utils/date.js';
 import {byId, element} from './utils/dom.js';
 import {eventHref, personHref} from './utils/links.js';
 import {placeHref} from './utils/gazetteer.js';
 import {biographyHref, paragraphHref} from './utils/sgz.js';
-import {novelDate,novelChapter,novelBio} from './utils/novel.js';
+import {novelDate,novelChapter,novelBio} from './utils/novel-format.js';
 
 const eventLink = event => {
   const link = element('a','',event.title);
@@ -45,7 +46,7 @@ function showBiography(profile) {
 }
 
 async function start() {
-  const catalog = await loadCatalog();
+  const catalog = await loadWorld();
   const person = catalog.personIndex.get(new URLSearchParams(location.search).get('id'));
   if (!person) {
     byId('profile-error').textContent = '未找到该人物。可返回探索地图搜索人物。';
@@ -53,8 +54,9 @@ async function start() {
     return;
   }
 
+  await catalog.hydrate('person',person);
   document.title = `${person.name} · 人物档案 · 千古舆图 · ChronoAtlas`;
-  const novel = catalog.world === 'shaosong';
+  const novel = catalog.config.monthly;
   if(novel){
     const matches=archiveIndex(catalog).forPerson(person.id);
     if(matches.length){
@@ -87,7 +89,7 @@ async function start() {
     if (history?.sources?.length) byId('historical-sources').append(referenceList(history.sources));
   }
   byId('person-atlas').href = `./?person=${encodeURIComponent(person.id)}`;
-  if (!novel && person.citations?.length) byId('person-sources').append(referenceList(person.citations.map(catalog.resolveCitation)));
+  if (!novel && person.references?.length) byId('person-sources').append(referenceList(person.references));
 
   const records = catalog.eventsByPerson.get(person.id) ?? [];
   const historical = novel ? [...records].sort((a,b)=>a.chapter-b.chapter) : records.filter(event => !isLiterary(event));
@@ -105,7 +107,7 @@ async function start() {
   }
   byId('person-literature').hidden = !literature.length;
 
-  for (const edge of catalog.relationships) {
+  for (const edge of person.relationships) {
     if (![edge.fromPersonId, edge.toPersonId].includes(person.id)) continue;
     const other = catalog.personIndex.get(edge.fromPersonId === person.id ? edge.toPersonId : edge.fromPersonId);
     const row = element('li');

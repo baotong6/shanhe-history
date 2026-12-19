@@ -25,6 +25,7 @@ function dom(mobile=true) {
  globalThis.document={getElementById:get,createElement:t=>new Node(t),createElementNS:(ns,t)=>Object.assign(new Node(t),{namespaceURI:ns}),activeElement:null};
  globalThis.matchMedia=()=>({matches:mobile});
  globalThis.ResizeObserver=class{constructor(fn){this.fn=fn;}observe(){}};
+ get('time-mode').options=[new Node(),new Node(),new Node()];
  get('time-mode').closest=()=>get('time-options');
  get('toggle-timeline').closest=()=>get('timeline');
  return get;

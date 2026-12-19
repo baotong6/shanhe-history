@@ -30,7 +30,7 @@ function setup(width) {
     attributionControl:{setPrefix(){}},
     createPane(name){const pane={style:{}};panes.set(name,pane);return pane;},
     getPane(name){return panes.get(name);},
-    latLngToContainerPoint(){return {x:0,y:0};},
+    latLngToLayerPoint([lat,lon]){return {x:lon*1000,y:lat*1000};},layerPointToLatLng(p){return [p.y/1000,p.x/1000];},distance(){return 1000;},latLngToContainerPoint(){return {x:0,y:0};},
     getBounds(){return {pad(){return this;},contains(){return true;}};},
     hasLayer(){return false;},
     getSize(){return {x:width,y:800};},
@@ -41,20 +41,20 @@ function setup(width) {
   };
   function layer(kind,options={}){return {kind,options,bindPopup(){return this;},on(){return this;},addTo(target){target.items?.push(this);return this;}};}
   const L={
-    map:()=>map,control:{scale:()=>layer('scale')},
+    point:(x,y)=>({x,y}),polygon:(p,o)=>layer('polygon',o),map:()=>map,control:{scale:()=>layer('scale')},
     imageOverlay:(url,bounds,opts)=>layer('image',opts),tileLayer:()=>layer('tile'),
     layerGroup(){const group={items:[],addTo(){return this;},clearLayers(){this.items=[];},getLayers(){return this.items;}};layers.push(group);return group;},
     geoJSON:()=>layer('geojson'),rectangle:(b,o)=>layer('rectangle',o),polyline:(b,o)=>layer('polyline',o),
     marker:(b,o)=>layer('marker',o),circleMarker:(b,o)=>layer('circle',o),divIcon:o=>o,
   };
-  const globals={L,document:{getElementById:byId,createElement:t=>new Node(t),createElementNS:(_,t)=>new Node(t),addEventListener(){}},
+  const globals={L,cancelAnimationFrame(){},document:{getElementById:byId,createElement:t=>new Node(t),createElementNS:(_,t)=>new Node(t),addEventListener(){}},
     Option:class extends Node{constructor(text,value){super('option',text);this.value=value;}},
     ResizeObserver:class{observe(){}},matchMedia:()=>({matches:false})};
   const originals=new Map(Object.keys(globals).map(k=>[k,Object.getOwnPropertyDescriptor(globalThis,k)]));
   for(const [k,v] of Object.entries(globals))Object.defineProperty(globalThis,k,{configurable:true,writable:true,value:v});
   return {byId,layers,fits,actions,restore(){for(const [k,d] of originals){if(d)Object.defineProperty(globalThis,k,d);else delete globalThis[k];}}};
 }
-for(const width of [1366,390])test(`shared battle renders immediately at viewport width ${width}`,()=>{
+for(const width of [1366,390])test(`shared battle renders immediately at viewport width ${width}`,async()=>{
   const env=setup(width);
   try{
     const reader=mountMap({modern:[],people:catalog.people});
@@ -63,14 +63,14 @@ for(const width of [1366,390])test(`shared battle renders immediately at viewpor
       const scenes=battleSeries(events,first);
       for(const index of [0,Math.min(3,scenes.length-2)]){
         const selected=scenes[index];let returned=0;
-        reader.showBattle(selected,events,()=>returned++);
+        await reader.showBattle(selected,events,()=>returned++);
         assert.equal(env.byId('battle-panel').hidden,false);
         assert.equal(env.byId('battle-progress').textContent,`${index+1} / ${scenes.length}`);
         assert.equal(env.byId('battle-stage').textContent,`第${selected.chapter}章 · ${selected.title}`);
         assert.equal(env.byId('battle-select').value,String(index));
         assert.equal(env.byId('battle-prev').disabled,index===0);
-        assert.ok(env.layers[2].items.some(x=>x.kind==='rectangle'));
-        assert.ok(env.layers[2].items.some(x=>x.kind==='marker'&&x.options.icon?.className==='battle-unit-icon'));
+        assert.ok(env.layers.flatMap(layer=>layer.items).some(x=>x.kind==='rectangle'));
+        assert.ok(env.layers.flatMap(layer=>layer.items).some(x=>x.kind==='marker'&&x.options.icon?.className==='battle-unit-icon'));
         assert.deepEqual(env.actions.slice(-2),['resize','fit']);
         const expected=battleFitPadding({x:width,y:800},env.byId('battle-panel'));
         assert.deepEqual(env.fits.at(-1).options.paddingTopLeft,expected.paddingTopLeft);
@@ -92,7 +92,7 @@ for(const width of [1366,390])test(`shared battle renders immediately at viewpor
         env.byId('battle-list').querySelectorAll('button')[0].onclick();
         assert.equal(env.byId('battle-progress').textContent,`1 / ${scenes.length}`);
         env.byId('battle-close').onclick();assert.equal(returned,1);
-        assert.equal(env.byId('battle-panel').hidden,true);assert.equal(env.layers[2].items.length,0);
+        assert.equal(env.byId('battle-panel').hidden,true);assert.equal(env.layers.at(-1).items.length,0);
       }
     }
   }finally{env.restore();}

@@ -1,9 +1,9 @@
 import {byId, element, icon} from '../utils/dom.js';
-import {isLiterary, yearText} from '../utils/catalog.js';
+import {isLiterary, yearText} from '../utils/date.js';
 import {historyStages, novelStages, stageRange} from './stages.js';
 import {nearestHandle, nextPlaybackYear, monthIndex, fromMonthIndex, monthLabel, eventMonthBounds} from './model.js';
 
-export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOverview = () => {}) {
+export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOverview = () => {}, onExpand = () => {}) {
   const monthly = catalog.world === 'shaosong';
   const bounds = monthly ? catalog.events.map(event => event.time) : catalog.periods;
   const first = Math.min(...bounds.map(item => item.startYear));
@@ -37,6 +37,7 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOvervi
   const timeline=collapseButton.closest('.timeline');
   let collapsed=matchMedia('(max-width: 760px)').matches;
   function syncVisibility() {
+    onExpand(!collapsed);
     timeline.classList.toggle('is-collapsed',collapsed);
     overview.hidden=collapsed||!overviewOpen;
     local.hidden=collapsed||overviewOpen;
@@ -130,16 +131,27 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOvervi
     tick.style.left = `${position(encode(year))}%`;
     byId('year-ticks').append(tick);
   }
-  for (const event of catalog.events) {
-    const [a,b] = monthly ? eventMonthBounds(event.time) : [1,12];
-    const eventStart=encode(event.time.startYear,a), eventEnd=encode(event.time.endYear,b);
-    const length = position(eventEnd) - position(eventStart);
-    const dot = element('i', `time-event${isLiterary(event) ? ' literary' : ''}${length > 0 ? ` time-span ${event.time.kind}` : ''}`);
-    if (event.time.inferredWindow) dot.classList.add('estimated-window');
-    dot.style.left = `${position(eventStart)}%`;
-    if (length > 0) dot.style.width = `${length}%`;
-    byId('time-events').append(dot);
+  let previousRecords;
+  function setRecords(records){
+    if(records===previousRecords)return;
+    previousRecords=records;
+    const seen=new Set(),dots=[];
+    for (const event of records) {
+      const [a,b] = monthly ? eventMonthBounds(event.time) : [1,12];
+      const eventStart=encode(event.time.startYear,a), eventEnd=encode(event.time.endYear,b);
+      const length = position(eventEnd) - position(eventStart);
+      const key=[eventStart,eventEnd,event.kind,event.time.kind,Boolean(event.time.inferredWindow)].join('/');
+      if(seen.has(key))continue;
+      seen.add(key);
+      const dot = element('i', `time-event${isLiterary(event) ? ' literary' : ''}${length > 0 ? ` time-span ${event.time.kind}` : ''}`);
+      if (event.time.inferredWindow) dot.classList.add('estimated-window');
+      dot.style.left = `${position(eventStart)}%`;
+      if (length > 0) dot.style.width = `${length}%`;
+      dots.push(dot);
+    }
+    byId('time-events').replaceChildren(...dots);
   }
+  setRecords(catalog.config?[]:catalog.events);
 
   function update() {
     const upper = yearNumber(end.value);
@@ -223,5 +235,5 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOvervi
   };
 
   reset();
-  return {reset, stop, showOverview, setCollapsed};
+  return {reset, stop, showOverview, setCollapsed,setRecords};
 }

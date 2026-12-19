@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile,access} from 'node:fs/promises';
-import {SHELL,UPDATE_RESOURCES,CACHE_VERSION,publicCacheKey,versionToken} from '../src/pwa-resources.js';
+import {PRECACHE,SHELL,UPDATE_RESOURCES,CACHE_VERSION,publicCacheKey,versionToken} from '../src/pwa-resources.js';
 
 const root=new URL('../',import.meta.url);
 const scope='https://baotong6.github.io/shanhe-history/';
@@ -30,7 +30,7 @@ test('install manifest is subpath-safe, its PNG icons and the complete allowlist
     assert.match(html,/src="\.\/src\/pwa\.js"/);
   }
   assert.equal(new Set(SHELL).size,SHELL.length);
-  for(const resource of [...SHELL,...UPDATE_RESOURCES])await access(local(resource));
+  for(const resource of [...PRECACHE,...SHELL,...UPDATE_RESOURCES])await access(local(resource));
   for(let n=1;n<=65;n++)await access(local('data/sgz/corpus/'+String(n).padStart(2,'0')+'.json'));
 });
 
@@ -103,7 +103,7 @@ test('actual worker handlers use online updates without a worker version change,
     await import('../sw.js');
     await lifecycle('install');
     assert.ok(storage.has(prefix+CACHE_VERSION));
-    assert.equal(storage.get(prefix+CACHE_VERSION).size,SHELL.length);
+    assert.equal(storage.get(prefix+CACHE_VERSION).size,PRECACHE.length);
     storage.set(prefix+'older',new Map());storage.set('unrelated-site',new Map());
     await lifecycle('activate');
     assert.ok(claimed);assert.ok(!storage.has(prefix+'older'));assert.ok(storage.has('unrelated-site'));

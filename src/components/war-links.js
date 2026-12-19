@@ -1,12 +1,5 @@
 import {archiveHref} from '../utils/wars.js';
-import {element} from '../utils/dom.js';
-
-export function archiveLink(title,href,embedded=false) {
-  const link=element('a','',title);
-  link.href=href;
-  if(embedded)link.target='_top';
-  return link;
-}
+import {element,archiveLink} from '../utils/dom.js';
 
 export function recordWarLinks(matches,limit) {
   const list=element('div','archive-links');

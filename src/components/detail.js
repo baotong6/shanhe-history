@@ -1,8 +1,8 @@
-import {archiveIndex} from '../utils/wars.js';
+import {archiveIndex,archiveHref,factionText} from '../utils/wars.js';
 import {recordWarLinks} from './war-links.js';
 import {battlesForPlace,battleSeries,battleName,battleOptions} from '../map/battle.js';
 import {byId, element, icon} from '../utils/dom.js';
-import {dateText, isLiterary} from '../utils/catalog.js';
+import {dateText, isLiterary} from '../utils/date.js';
 import {personHref} from '../utils/links.js';
 import {openComparison} from './comparison.js';
 import {referenceList} from './references.js';
@@ -10,7 +10,7 @@ import {geographyRole} from '../utils/sgz.js';
 import {gazetteerReference, placeHref} from '../utils/gazetteer.js';
 import {placeTitle} from '../search/index.js';
 import {intervalLabel} from '../utils/local-places.js';
-import {novelDate, novelChapter} from '../utils/novel.js';
+import {novelDate, novelChapter} from '../utils/novel-format.js';
 
 const PRECISION = {regional:'区域定位', approximate:'近似点位', exact:'经考证点位', literary:'文学关联区域', unknown:'位置待考'};
 const TIME_KINDS = {event:'发生', duration:'持续', activity:'活动'};
@@ -54,7 +54,7 @@ function placeDetails(geography, catalog, place) {
   if (place.evidence.length) {
     const evidence = element('details');
     evidence.append(element('summary','','地理核对依据'),
-      referenceList(place.evidence.map(item => catalog.resolveCitation({...item, locator:item.method}))));
+      referenceList(place.evidence.map(item => item.reference ?? catalog.resolveCitation({...item, locator:item.method}))));
     geography.append(evidence);
   }
 }
@@ -214,7 +214,11 @@ function renderEvent(content, event, related, choose, catalog, showBattle) {
       content.append(archive);
     }
   }
-  if (event.detail !== event.summary) content.append(element('p','',event.detail));
+  if (event.detail && event.detail !== event.summary) {
+    const more=element('details','detail-section');
+    more.append(element('summary','','阅读全文'),element('p','',event.detail));
+    content.append(more);
+  }
   if (!novel && isLiterary(event)) content.append(element('p','','本条属于小说叙述，年代为阅读索引。'));
   if (event.schematic) {
     const d = event.schematic, block = section(novel?'局部战场':d.title);
@@ -321,7 +325,10 @@ function renderEvent(content, event, related, choose, catalog, showBattle) {
       const button = element('button','detail-event compare-link',other.title);
       button.type = 'button';
       button.append(icon('book'));
-      button.onclick = () => openComparison(pair);
+      button.onclick = async () => {
+        if(catalog.hydrate)await catalog.hydrate('event',other);
+        openComparison(pair);
+      };
       compareSection.append(button);
     }
     content.append(compareSection);
@@ -341,6 +348,15 @@ export function renderDetail(selection, catalog, shown, choose, choosePlace, sho
   content.replaceChildren();
   if (!selection) return;
   const {kind, data} = selection;
+  if(kind==='war'){
+    heading(content,'战争专题',data.name);
+    content.append(element('p','profile-muted',factionText(data.factions)),
+      element('p','detail-summary',data.objectives));
+    const link=element('a','profile-link','阅读战争档案与战略总图 ↗');
+    link.href=archiveHref(data.id,null,catalog.chapterLimit);
+    content.append(link);
+    return;
+  }
   if(kind==='ancient'&&data.localPlace){renderPrivatePlace(content,data,catalog,choosePlace);return;}
   if (kind === 'event') {
     const nearby = data.placeId ? shown.filter(item => item.placeId === data.placeId && item.id !== data.id) : [];
