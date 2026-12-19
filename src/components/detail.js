@@ -1,4 +1,4 @@
-import {archiveIndex,archiveHref,factionText} from '../utils/wars.js';
+import {archiveIndex,archiveHref,factionText,warMapHref,dateRange} from '../utils/wars.js';
 import {recordWarLinks} from './war-links.js';
 import {battlesForPlace,battleSeries,battleName,battleOptions} from '../map/battle.js';
 import {byId, element, icon} from '../utils/dom.js';
@@ -349,12 +349,29 @@ export function renderDetail(selection, catalog, shown, choose, choosePlace, sho
   if (!selection) return;
   const {kind, data} = selection;
   if(kind==='war'){
+    const limit=catalog.chapterLimit;
+    const visible=events=>events.filter(event=>!limit||event.chapter<=limit);
     heading(content,'战争专题',data.name);
-    content.append(element('p','profile-muted',factionText(data.factions)),
-      element('p','detail-summary',data.objectives));
-    const link=element('a','profile-link','阅读战争档案与战略总图 ↗');
-    link.href=archiveHref(data.id,null,catalog.chapterLimit);
-    content.append(link);
+    content.append(element('p','profile-muted',dateRange(visible(data.events))),
+      element('p','detail-summary',data.summary??data.objectives));
+    const goals=section('战略目标');
+    goals.append(element('p','',data.objectives));content.append(goals);
+    const factions=section('参战势力');
+    factions.append(element('p','',factionText(data.factions)));content.append(factions);
+    const maps=section('战事地图');maps.classList.add('battle-entry');
+    const index=archiveIndex(catalog);
+    if(visible(index.maps.get(data.mapId)?.events??[]).length){
+      const mapLink=element('a','battle-entry-button',`进入${data.name} · 战略总图`);
+      mapLink.href=warMapHref(data.mapId,{war:data.id,limit});maps.append(mapLink);
+    }
+    const link=element('a','profile-link','阅读完整战争档案');
+    link.href=archiveHref(data.id,null,limit);maps.append(link);content.append(maps);
+    const campaigns=section('相关战役');
+    for(const campaign of data.campaigns.filter(c=>visible(c.events).length)){
+      const entry=element('a','profile-link',campaign.name);
+      entry.href=archiveHref(data.id,campaign.id,limit);campaigns.append(entry);
+    }
+    if(campaigns.children.length>1)content.append(campaigns);
     return;
   }
   if(kind==='ancient'&&data.localPlace){renderPrivatePlace(content,data,catalog,choosePlace);return;}

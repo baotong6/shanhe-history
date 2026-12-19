@@ -192,7 +192,7 @@ export async function startWorld(config,worlds) {
       map.setHistoricalPlaces(catalog.gazetteer.reviewed);
       let mapEvents=shown;
       if(state.selection?.kind==='person')mapEvents=shown.filter(e=>e.personIds.includes(state.selection.data.id));
-      if(state.selection?.kind==='war'){
+      if(state.selection?.kind==='war'&&state.mode!=='overview'){
         const ids=new Set(state.selection.data.events.map(e=>e.id));
         mapEvents=shown.filter(e=>ids.has(e.id));
       }
@@ -248,7 +248,8 @@ export async function startWorld(config,worlds) {
     byId('event-controls').hidden=mode!=='events';
     byId('place-controls').hidden=mode!=='places';
     topicQuery.hidden=!['events','people','chapters','wars'].includes(mode);
-    byId('world-polities').hidden=mode!=='overview';
+    byId('world-polities-disclosure').hidden=mode!=='overview';
+    explore.classList.toggle('overview-mode',mode==='overview');
     byId('explore-title').textContent=config.label;
     byId('event-list-label').textContent=mode==='places'?'地名记录':'事件';
     battleOnly.checked=mode==='wars';
@@ -323,7 +324,7 @@ export async function startWorld(config,worlds) {
           const end=war?.end?.time.endYear??event.time.endYear;
           const years=start===end?String(start):`${start}—${end}`;
           topicRow(title??war?.name??event.title,`${years} · ${war?'战争专题':event.place.ancientName}`,()=>{
-            if(war){location.href=archiveHref(war.id,null,catalog.chapterLimit);}
+            if(war){select('war',war);floatingDetail.setCollapsed(false);if(mobile.matches)setExplore(false);}
             else chooseEvent(event,true);
           });
         }
@@ -454,6 +455,7 @@ export async function startWorld(config,worlds) {
   topic.onchange=()=>{for(const facet of facets)facet.value='';sourceType=config.literary?'literary':'';setBrowseMode(topic.value);};
   topicQuery.oninput=()=>{page=1;applyFilters();};
   const polities=byId('world-polities');
+  byId('world-polities-label').textContent=`政权与势力（${catalog.polities.length}）`;
   for(const p of catalog.polities){
     const button=element('button','text-button',p.label);
     button.onclick=()=>{polity.value=p.id;setBrowseMode('events');};

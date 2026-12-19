@@ -79,3 +79,11 @@
   .profile-copy > section { padding-block: 12px; }
   .corpus-text { min-width: 0; overflow-wrap: anywhere; }
 }
+
+/* Bound the overview header so large faction lists cannot hide the storyline. */
+#explore.overview-mode .explore-head { flex: 0 1 auto; max-height: 60%; overflow-y: auto; min-height: 0; }
+#explore.overview-mode #event-list { flex: 1 1 0; min-height: 0; overflow-y: auto; }
+#world-polities-disclosure { margin-top: 12px; color: var(--muted); font-size: 13px; }
+#world-polities-disclosure summary { cursor: pointer; padding: 6px 0; }
+#world-polities-disclosure #world-polities { margin-top: 4px; max-height: 150px; overflow-y: auto; }
+#detail .battle-entry a.battle-entry-button { text-decoration: none; box-sizing: border-box; }
