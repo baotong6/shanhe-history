@@ -28,7 +28,7 @@ export async function startWorld(config,worlds) {
   let interactive=false, timeline;
   const syncRoute=()=>{if(interactive)shareState(state,catalog.chapterLimit);};
   const topic=byId('atlas-topic'), topicQuery=byId('topic-query');
-  const featured=new Set(config.overview??[]);
+
   let page=1;
   const pageSize=48;
   const mobile = matchMedia('(max-width: 760px)');
@@ -302,8 +302,33 @@ export async function startWorld(config,worlds) {
     if(chapter)shown=shown.filter(e=>e.sourceIds?.includes(chapter.sourceId));
     if((state.mode==='events'||state.mode==='wars'&&!config.wars)&&query)shown=shown.filter(e=>matches(e.title));
     if(state.mode==='overview'){
-      const candidates=shown.filter(e=>featured.has(e.id));
-      shown=candidates.length?candidates:shown.filter(e=>e.place.anchor).slice(0,6);
+      const eligible=new Map(shown.map(e=>[e.id,e]));
+      const archive=getArchive();
+      const rows=(config.overview??[]).flatMap(entry=>{
+        const event=eligible.get(entry.eventId);
+        const war=entry.warId?archive?.wars.get(entry.warId):null;
+        if(entry.warId&&!war)return [];
+        const active=war?war.events.filter(e=>eligible.has(e.id)):[];
+        if(!event&&!active.length)return [];
+        return [{event:event??active[0],war,title:entry.title}];
+      });
+      shown=[...new Map(rows.map(row=>[row.event.id,row.event])).values()];
+      byId('event-list-label').textContent='历史主线';
+      byId('event-count').textContent=rows.length+' 项';
+      eventList.replaceChildren();
+      if(!eventList.hidden){
+        if(!rows.length)eventList.append(element('p','empty','当前时间范围暂无已配置的主线节点。'));
+        for(const {event,war,title} of rows){
+          const start=war?.start?.time.startYear??event.time.startYear;
+          const end=war?.end?.time.endYear??event.time.endYear;
+          const years=start===end?String(start):`${start}—${end}`;
+          topicRow(title??war?.name??event.title,`${years} · ${war?'战争专题':event.place.ancientName}`,()=>{
+            if(war){location.href=archiveHref(war.id,null,catalog.chapterLimit);}
+            else chooseEvent(event,true);
+          });
+        }
+      }
+      return;
     }
     if(state.mode==='people'){
       const ids=new Set(shown.flatMap(e=>e.personIds));
@@ -351,7 +376,6 @@ export async function startWorld(config,worlds) {
     }
     byId('event-list-label').textContent=novel?'剧情事件':'历史记录';
     if(state.mode==='wars')byId('event-list-label').textContent='军事事件';
-    if(state.mode==='overview')byId('event-list-label').textContent='代表事件';
     if(chapter)byId('event-list-label').textContent=chapter.title??chapter.reference.label;
     const list = byId('event-list');
     list.replaceChildren();

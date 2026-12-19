@@ -1,8 +1,120 @@
 {
   "version": 1,
   "worlds": [
-    {"id":"three-kingdoms","label":"三国","group":"history","range":"150—280","manifest":"atlas/three-kingdoms/manifest.json","editorial":true,"overview":["yellow-turbans","cao-cao-guandu","battle-red-cliffs","lu-xun-yiling"]},
-    {"id":"three-kingdoms-romance","label":"三国演义","group":"novels","range":"汉末三国","manifest":"atlas/three-kingdoms/manifest.json","literary":true},
-    {"id":"shaosong","label":"绍宋","group":"novels","range":"南宋初年","manifest":"atlas/shaosong/manifest.json","monthly":true,"wars":true,"editorial":true,"overview":["shaosong-event-001","shaosong-event-487","shaosong-event-1849","shaosong-event-2510"]}
+    {
+      "id": "three-kingdoms",
+      "label": "三国",
+      "group": "history",
+      "range": "150—280",
+      "manifest": "atlas/three-kingdoms/manifest.json",
+      "editorial": true,
+      "overview": [
+        {
+          "eventId": "yellow-turbans",
+          "title": "黄巾起事"
+        },
+        {
+          "eventId": "dong-zhuo-deposition",
+          "title": "董卓废立与汉室危机"
+        },
+        {
+          "eventId": "cao-cao-guandu",
+          "title": "官渡之战"
+        },
+        {
+          "eventId": "battle-red-cliffs",
+          "title": "赤壁之战"
+        },
+        {
+          "eventId": "cao-pi-abdication",
+          "title": "曹魏建立"
+        },
+        {
+          "eventId": "liu-bei-enthroned",
+          "title": "蜀汉建立"
+        },
+        {
+          "eventId": "lu-xun-yiling",
+          "title": "夷陵之战"
+        },
+        {
+          "eventId": "sun-quan-enthroned",
+          "title": "孙吴称帝"
+        },
+        {
+          "eventId": "fall-of-wu",
+          "title": "晋灭吴与三国终结"
+        }
+      ]
+    },
+    {
+      "id": "three-kingdoms-romance",
+      "label": "三国演义",
+      "group": "novels",
+      "range": "汉末三国",
+      "manifest": "atlas/three-kingdoms/manifest.json",
+      "literary": true,
+      "overview": [
+        {
+          "eventId": "peach-oath"
+        },
+        {
+          "eventId": "three-visits"
+        },
+        {
+          "eventId": "borrow-arrows"
+        },
+        {
+          "eventId": "seven-captures"
+        },
+        {
+          "eventId": "novel-end-wu"
+        }
+      ]
+    },
+    {
+      "id": "shaosong",
+      "label": "绍宋",
+      "group": "novels",
+      "range": "南宋初年",
+      "manifest": "atlas/shaosong/manifest.json",
+      "monthly": true,
+      "wars": true,
+      "editorial": true,
+      "overview": [
+        {
+          "eventId": "shaosong-event-001",
+          "title": "赵玖穿越与南宋开局"
+        },
+        {
+          "warId": "huai-defense",
+          "eventId": "shaosong-event-063"
+        },
+        {
+          "warId": "central-plains-defense",
+          "eventId": "shaosong-event-229"
+        },
+        {
+          "warId": "yellow-river-defense",
+          "eventId": "shaosong-event-1060"
+        },
+        {
+          "warId": "guanxi-war",
+          "eventId": "shaosong-event-1346"
+        },
+        {
+          "warId": "western-xia-war",
+          "eventId": "shaosong-event-1841"
+        },
+        {
+          "warId": "northern-expedition",
+          "eventId": "shaosong-event-2326"
+        },
+        {
+          "eventId": "shaosong-event-2542",
+          "title": "菊花岛议约与战后秩序"
+        }
+      ]
+    }
   ]
 }

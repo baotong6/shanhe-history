@@ -45,3 +45,7 @@
 - `src/components/detail-controller.js` 负责详情异步加载、请求失效保护、重试和滚动位置；`detail.js` 继续负责内容渲染。
 - `src/components/place-list.js` 负责地点分组列表渲染；分页、筛选和选中状态仍由 `main.js` 统一协调。
 - 新增 CSS 必须加入 PWA 预缓存清单；按需加载的 JS 模块加入公开缓存白名单。保留静态部署及相对路径。
+
+### 世界概览主线
+
+`data/catalog.json` 中每个世界的 `overview` 是按编辑顺序排列的主线配置。每项使用 `eventId` 指定地图锚点，可选 `title` 覆盖概览标题；`warId` 关联现有战争档案。概览尊重当前时间和章回筛选，不再以普通事件补齐空列表。战争条目链接至现有战略总图档案。
