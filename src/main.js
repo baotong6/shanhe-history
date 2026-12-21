@@ -1,4 +1,4 @@
-import {personMapRecords} from './utils/activities.js';
+import {associatedMapRecords, personMapRecords} from './utils/activities.js';
 import {imperialEvent,overviewEvents} from '../data/novels/shaosong/overview.js';
 import {shaosongTerritories} from '../data/novels/shaosong/territories.js';
 import {loadWorld} from './atlas/world.js';
@@ -170,7 +170,7 @@ export async function startWorld(config,worlds) {
     }):undefined,
     onPlace(place, events) {
       if (sceneGroups.has(place.id) || battleForPlace(shown,place.id)) select('ancient',place);
-      else if (events.length === 1) chooseEvent(events[0]);
+      else if (events.length === 1 && (novel || catalog.eventIndex.get(events[0].id)?.placeId === place.id)) chooseEvent(novel ? events[0] : catalog.eventIndex.get(events[0].id));
       else select('ancient', place);
     },
     onCluster(groups) { select('cluster', groups.map(group => group.place)); },
@@ -214,7 +214,11 @@ export async function startWorld(config,worlds) {
         mapEvents=shown.filter(e=>ids.has(e.id));
       }
       timeline?.setRecords(imperialOverview?shown:mapEvents);
-      map.setEvents(!novel && state.selection?.kind==='person' ? personMapRecords(catalog,state.selection.data.id,mapEvents) : mapEvents,activePlace);
+      const plotted = !novel && personFilter.value
+        ? associatedMapRecords(catalog,mapEvents)
+        : !novel && state.selection?.kind==='person'
+          ? personMapRecords(catalog,state.selection.data.id,mapEvents) : mapEvents;
+      map.setEvents(plotted,activePlace);
     }
   }
 
@@ -397,15 +401,17 @@ export async function startWorld(config,worlds) {
     if(chapter)byId('event-list-label').textContent=chapter.title??chapter.reference.label;
     const list = byId('event-list');
     list.replaceChildren();
-    const mapped = new Set(shown.filter(event => event.place.anchor).map(event => event.placeId)).size;
+    const personGeography = !novel && Boolean(personFilter.value);
+    const plotted = personGeography ? associatedMapRecords(catalog,shown) : shown.filter(event => event.place.anchor);
+    const mapped = new Set(plotted.map(event => event.placeId)).size;
     const unlocated = shown.filter(event => !event.place.anchor).length;
-    byId('event-count').textContent = novel?`${shown.length} 条 · ${mapped} 地`:`${shown.length} 条 · ${mapped} 地${unlocated ? ` · ${unlocated} 条待定位` : ''}`;
+    byId('event-count').textContent = novel?`${shown.length} 条 · ${mapped} 地`:`${shown.length} 条 · ${mapped} ${personGeography?'关联地点':'地'}${unlocated ? ` · ${unlocated} 条${personGeography?'主地点待考':'待定位'}` : ''}`;
     if(chapter){
       const back=element('button','text-button','‹ 全部章回');back.onclick=()=>setBrowseMode('chapters');list.append(back);
     }
     if (!shown.length) list.append(element('p','empty','当前筛选条件下暂无记录。'));
     for (const event of list.hidden?[]:shown.slice(0,page*pageSize)) {
-      list.append(eventRow(event,catalog,novel,event=>chooseEvent(event,true)));
+      list.append(eventRow(event,catalog,novel,event=>chooseEvent(event,true),personGeography));
     }
     if(!list.hidden)more(shown.length);
   }
@@ -448,6 +454,11 @@ export async function startWorld(config,worlds) {
     personFilter.replaceChildren(new Option('全部人物',''));
     fillOptions(personFilter,sortedPeople.filter(p=>!allowed||allowed.has(p.id)).map(p=>[p.id,p.name]));
     personFilter.value=(!allowed||allowed.has(previous))?previous:'';
+    personFilter.onchange=()=>{
+      if(state.selection?.kind==='person' && state.selection.data.id!==personFilter.value)state.selection=null;
+      applyFilters();
+      if(!novel && personFilter.value && state.mode==='events')map.fitPlaces(associatedMapRecords(catalog,shown).map(e=>e.place));
+    };
     if(personFilter.selectedIndex<0)personFilter.value='';
   }
   syncPersonOptions();

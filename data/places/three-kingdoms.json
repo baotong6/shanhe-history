@@ -4746,8 +4746,12 @@
     "aliases": [
       "東郡"
     ],
-    "anchor": null,
-    "precision": "unknown",
+    "anchor": {
+      "lat": 36.06738,
+      "lon": 115.47488,
+      "label": "东武阳县区域参照"
+    },
+    "precision": "regional",
     "candidates": [
       {
         "name": "河南省濮阳市",
@@ -4760,10 +4764,16 @@
         "lat": 36.234,
         "lon": 115.671,
         "note": "现代行政区参考点"
+      },
+      {
+        "name": "东武阳县区域参照",
+        "lat": 36.06738,
+        "lon": 115.47488,
+        "note": "以初平二年曹操为东郡太守时治东武阳作为郡域索引；其他时期濮阳等治所不等同本点；复用项目既有地理锚点 han-geo-929d0f36dad1，不是事件确址。"
       }
     ],
     "region": "中原",
-    "geographyStatus": "已有历史地理考证；古地名已关联，坐标待考",
+    "geographyStatus": "以初平二年曹操为东郡太守时治东武阳作为郡域索引；其他时期濮阳等治所不等同本点；复用项目既有地理锚点 han-geo-929d0f36dad1，不是事件确址。",
     "evidence": []
   },
   {
@@ -4884,11 +4894,22 @@
     "aliases": [
       "西城"
     ],
-    "anchor": null,
-    "precision": "unknown",
-    "candidates": [],
+    "anchor": {
+      "lat": 32.70532,
+      "lon": 109.01125,
+      "label": "魏兴郡区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "魏兴郡区域参照",
+        "lat": 32.70532,
+        "lon": 109.01125,
+        "note": "曹魏西城县为魏兴郡治，以既有魏兴郡区域索引；复用项目既有地理锚点 han-geo-e5d051d18342，不是事件确址。"
+      }
+    ],
     "region": "汉中",
-    "geographyStatus": "太和四年伐蜀行军涉及西城，汉中旧县及魏兴郡治区域。",
+    "geographyStatus": "曹魏西城县为魏兴郡治，以既有魏兴郡区域索引；复用项目既有地理锚点 han-geo-e5d051d18342，不是事件确址。",
     "evidence": []
   },
   {
@@ -4908,11 +4929,22 @@
     "id": "sgz-wei-geo-5590fc5e416c",
     "ancientName": "斜谷",
     "aliases": [],
-    "anchor": null,
-    "precision": "unknown",
-    "candidates": [],
+    "anchor": {
+      "lat": 34.1796,
+      "lon": 107.6604,
+      "label": "斜峪关（褒斜道北口）区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "斜峪关（褒斜道北口）区域参照",
+        "lat": 34.1796,
+        "lon": 107.6604,
+        "note": "褒斜道北口作整条道路索引；不以北口代替曹魏、蜀汉行军在谷中具体位置。"
+      }
+    ],
     "region": "关中",
-    "geographyStatus": "秦岭褒斜道北段所涉谷道，原文往来路径，非单一地点。",
+    "geographyStatus": "褒斜道北口作整条道路索引；不以北口代替曹魏、蜀汉行军在谷中具体位置。",
     "evidence": []
   },
   {
@@ -4957,11 +4989,22 @@
     "id": "sgz-wei-geo-916668f4a649",
     "ancientName": "祁山",
     "aliases": [],
-    "anchor": null,
-    "precision": "unknown",
-    "candidates": [],
+    "anchor": {
+      "lat": 34.23061,
+      "lon": 105.39391,
+      "label": "礼县祁山堡区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "礼县祁山堡区域参照",
+        "lat": 34.23061,
+        "lon": 105.39391,
+        "note": "采用祁山堡现存遗址的公开区域坐标，非所有历次祁山战事确址。"
+      }
+    ],
     "region": "陇右",
-    "geographyStatus": "建兴六年诸葛亮北伐所涉祁山区域。",
+    "geographyStatus": "采用祁山堡现存遗址的公开区域坐标，非所有历次祁山战事确址。",
     "evidence": []
   },
   {
@@ -4970,11 +5013,22 @@
     "aliases": [
       "散關"
     ],
-    "anchor": null,
-    "precision": "unknown",
-    "candidates": [],
+    "anchor": {
+      "lat": 34.2667,
+      "lon": 107.0167,
+      "label": "大散关区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "大散关区域参照",
+        "lat": 34.2667,
+        "lon": 107.0167,
+        "note": "据公开关隘地名坐标与宝鸡市文旅资料定位，古关及历代道路范围不作精确战址。"
+      }
+    ],
     "region": "关中",
-    "geographyStatus": "陈仓西南散关，关隘具体遗址待核。",
+    "geographyStatus": "据公开关隘地名坐标与宝鸡市文旅资料定位，古关及历代道路范围不作精确战址。",
     "evidence": []
   },
   {
@@ -5087,11 +5141,22 @@
       "陈留县",
       "陳留縣"
     ],
-    "anchor": null,
-    "precision": "unknown",
-    "candidates": [],
+    "anchor": {
+      "lat": 34.67111,
+      "lon": 114.52917,
+      "label": "今陈留镇区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "今陈留镇区域参照",
+        "lat": 34.67111,
+        "lon": 114.52917,
+        "note": "现代陈留镇地名延续，县治区域索引，非某次募兵、获封或战事确址。"
+      }
+    ],
     "region": "中原",
-    "geographyStatus": "既有行政区划档案；治所坐标待考。",
+    "geographyStatus": "现代陈留镇地名延续，县治区域索引，非某次募兵、获封或战事确址。",
     "evidence": []
   },
   {
@@ -5126,11 +5191,22 @@
     "id": "sgz-wei-geo-a68b3db8bafa",
     "ancientName": "孟津",
     "aliases": [],
-    "anchor": null,
-    "precision": "unknown",
-    "candidates": [],
+    "anchor": {
+      "lat": 34.81243,
+      "lon": 112.63873,
+      "label": "会盟镇（旧孟津）区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "会盟镇（旧孟津）区域参照",
+        "lat": 34.81243,
+        "lon": 112.63873,
+        "note": "孟津古渡河道随时期变化，旧孟津所在会盟镇只作区域索引。"
+      }
+    ],
     "region": "中原",
-    "geographyStatus": "汉魏黄河渡口，孟津渡确址待考。",
+    "geographyStatus": "孟津古渡河道随时期变化，旧孟津所在会盟镇只作区域索引。",
     "evidence": []
   },
   {
@@ -5203,22 +5279,44 @@
     "aliases": [
       "揚州"
     ],
-    "anchor": null,
-    "precision": "unknown",
-    "candidates": [],
+    "anchor": {
+      "lat": 32.57,
+      "lon": 116.81,
+      "label": "寿春区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "寿春区域参照",
+        "lat": 32.57,
+        "lon": 116.81,
+        "note": "采用曹魏扬州治所寿春作为区域索引，汉末扬州治所曾迁、孙吴扬州另有治所，不能视为全时期驻地；复用项目既有地理锚点 shouchun，不是事件确址。"
+      }
+    ],
     "region": "江淮与江东",
-    "geographyStatus": "汉末与魏吴并立时的州级区划，不能等同于今扬州市。",
+    "geographyStatus": "采用曹魏扬州治所寿春作为区域索引，汉末扬州治所曾迁、孙吴扬州另有治所，不能视为全时期驻地；复用项目既有地理锚点 shouchun，不是事件确址。",
     "evidence": []
   },
   {
     "id": "eh-ji-zhou",
     "ancientName": "冀州",
     "aliases": [],
-    "anchor": null,
-    "precision": "unknown",
-    "candidates": [],
+    "anchor": {
+      "lat": 36.27,
+      "lon": 114.4,
+      "label": "邺区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "邺区域参照",
+        "lat": 36.27,
+        "lon": 114.4,
+        "note": "采用汉末袁绍、曹操时期的州治邺作冀州区域索引；东汉早期高邑、曹魏信都等治所并非同一地点，不表示各年代史事均发生于邺；复用项目既有地理锚点 ye，不是事件确址。"
+      }
+    ],
     "region": "河北与河东",
-    "geographyStatus": "既有行政区划档案；治所坐标待考。",
+    "geographyStatus": "采用汉末袁绍、曹操时期的州治邺作冀州区域索引；东汉早期高邑、曹魏信都等治所并非同一地点，不表示各年代史事均发生于邺；复用项目既有地理锚点 ye，不是事件确址。",
     "evidence": []
   },
   {
@@ -5498,11 +5596,22 @@
     "id": "sgz-wei-geo-0e16543ac983",
     "ancientName": "青州",
     "aliases": [],
-    "anchor": null,
-    "precision": "unknown",
-    "candidates": [],
+    "anchor": {
+      "lat": 36.89019,
+      "lon": 118.33789,
+      "label": "临淄齐故城区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "临淄齐故城区域参照",
+        "lat": 36.89019,
+        "lon": 118.33789,
+        "note": "以东汉、曹魏青州临淄治所所在城址区域作州域索引，非全州边界或具体事件地点。"
+      }
+    ],
     "region": "山东",
-    "geographyStatus": "东汉及曹魏刺史部；辖界随时期变化。",
+    "geographyStatus": "以东汉、曹魏青州临淄治所所在城址区域作州域索引，非全州边界或具体事件地点。",
     "evidence": []
   },
   {
@@ -5740,11 +5849,22 @@
     "id": "sgz-v01-site-liucheng",
     "ancientName": "柳城",
     "aliases": [],
-    "anchor": null,
-    "precision": "unknown",
-    "candidates": [],
+    "anchor": {
+      "lat": 41.53674,
+      "lon": 120.41413,
+      "label": "朝阳县柳城街道区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "朝阳县柳城街道区域参照",
+        "lat": 41.53674,
+        "lon": 120.41413,
+        "note": "袁台子遗址出土柳城字样瓦件；采用遗址所在柳城街道公开区域参考点，不称为古城确址。"
+      }
+    ],
     "region": "河北与河东",
-    "geographyStatus": "已有历史地理考证；古地名已关联，坐标待考",
+    "geographyStatus": "袁台子遗址出土柳城字样瓦件；采用遗址所在柳城街道公开区域参考点，不称为古城确址。",
     "evidence": []
   },
   {
@@ -5835,11 +5955,22 @@
     "aliases": [
       "蒲坂津"
     ],
-    "anchor": null,
-    "precision": "unknown",
-    "candidates": [],
+    "anchor": {
+      "lat": 34.8468,
+      "lon": 110.28656,
+      "label": "蒲津渡区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "蒲津渡区域参照",
+        "lat": 34.8468,
+        "lon": 110.28656,
+        "note": "蒲阪津、蒲津渡为黄河古渡地域索引；以公开古渡资料坐标作为区域点，不固定汉末河岸。"
+      }
+    ],
     "region": "关陇",
-    "geographyStatus": "已有历史地理考证；古地名已关联，坐标待考",
+    "geographyStatus": "蒲阪津、蒲津渡为黄河古渡地域索引；以公开古渡资料坐标作为区域点，不固定汉末河岸。",
     "evidence": []
   },
   {
@@ -5909,11 +6040,22 @@
     "aliases": [
       "陳倉"
     ],
-    "anchor": null,
-    "precision": "unknown",
-    "candidates": [],
+    "anchor": {
+      "lat": 34.4,
+      "lon": 107.23,
+      "label": "陈仓城（曹魏下城）区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "陈仓城（曹魏下城）区域参照",
+        "lat": 34.4,
+        "lon": 107.23,
+        "note": "古陈仓相关地域与曹魏陈仓城均在宝鸡一带；用已考证下城区域索引，不主张二者城址完全重叠；复用项目既有地理锚点 sgz-v03-site-chencang-lower，不是事件确址。"
+      }
+    ],
     "region": "关陇",
-    "geographyStatus": "已有历史地理考证；古地名已关联，坐标待考",
+    "geographyStatus": "古陈仓相关地域与曹魏陈仓城均在宝鸡一带；用已考证下城区域索引，不主张二者城址完全重叠；复用项目既有地理锚点 sgz-v03-site-chencang-lower，不是事件确址。",
     "evidence": []
   },
   {
@@ -6058,11 +6200,22 @@
     "aliases": [
       "兗州"
     ],
-    "anchor": null,
-    "precision": "unknown",
-    "candidates": [],
+    "anchor": {
+      "lat": 35.14277,
+      "lon": 116.12354,
+      "label": "昌邑县区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "昌邑县区域参照",
+        "lat": 35.14277,
+        "lon": 116.12354,
+        "note": "采用东汉末昌邑为兖州区域索引；曹魏治所迁徙另考；复用项目既有地理锚点 han-geo-6455f987dd1e，不是事件确址。"
+      }
+    ],
     "region": "中原",
-    "geographyStatus": "既有行政区划档案；治所坐标待考。",
+    "geographyStatus": "采用东汉末昌邑为兖州区域索引；曹魏治所迁徙另考；复用项目既有地理锚点 han-geo-6455f987dd1e，不是事件确址。",
     "evidence": []
   },
   {
@@ -6224,11 +6377,22 @@
     "aliases": [
       "荊州"
     ],
-    "anchor": null,
-    "precision": "unknown",
-    "candidates": [],
+    "anchor": {
+      "lat": 32.01,
+      "lon": 112.15,
+      "label": "襄阳区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "襄阳区域参照",
+        "lat": 32.01,
+        "lon": 112.15,
+        "note": "采用汉末刘表治襄阳作为荆州区域索引；曹魏分治及孙吴辖境不等同此点；复用项目既有地理锚点 xiangyang，不是事件确址。"
+      }
+    ],
     "region": "荆襄",
-    "geographyStatus": "汉末与魏蜀吴并立时辖界变化，州级地名。",
+    "geographyStatus": "采用汉末刘表治襄阳作为荆州区域索引；曹魏分治及孙吴辖境不等同此点；复用项目既有地理锚点 xiangyang，不是事件确址。",
     "evidence": []
   },
   {
@@ -6426,11 +6590,22 @@
     "aliases": [
       "西都"
     ],
-    "anchor": null,
-    "precision": "unknown",
-    "candidates": [],
+    "anchor": {
+      "lat": 36.62,
+      "lon": 101.79,
+      "label": "西平郡区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "西平郡区域参照",
+        "lat": 36.62,
+        "lon": 101.79,
+        "note": "西都县为西平郡相关治所，采用既有西宁区域点；复用项目既有地理锚点 sgz-v01-site-xiping-jun，不是事件确址。"
+      }
+    ],
     "region": "陇右",
-    "geographyStatus": "太和元年西平郡麴英起事所及西都县；非长安别称。",
+    "geographyStatus": "西都县为西平郡相关治所，采用既有西宁区域点；复用项目既有地理锚点 sgz-v01-site-xiping-jun，不是事件确址。",
     "evidence": []
   },
   {
@@ -6551,11 +6726,22 @@
     "id": "sgz-wei-geo-2b0f94e70422",
     "ancientName": "幽州",
     "aliases": [],
-    "anchor": null,
-    "precision": "unknown",
-    "candidates": [],
+    "anchor": {
+      "lat": 39.88,
+      "lon": 116.34,
+      "label": "蓟区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "蓟区域参照",
+        "lat": 39.88,
+        "lon": 116.34,
+        "note": "以汉魏幽州治蓟作州域参照，非辖区内个人确址；复用项目既有地理锚点 ji-han，不是事件确址。"
+      }
+    ],
     "region": "河北与河东",
-    "geographyStatus": "东汉至曹魏州级辖区；州域并非一城，具体事件地点从原文另定。",
+    "geographyStatus": "以汉魏幽州治蓟作州域参照，非辖区内个人确址；复用项目既有地理锚点 ji-han，不是事件确址。",
     "evidence": []
   },
   {
@@ -6654,11 +6840,22 @@
       "乐浪",
       "樂浪"
     ],
-    "anchor": null,
-    "precision": "unknown",
-    "candidates": [],
+    "anchor": {
+      "lat": 39.0265,
+      "lon": 125.74097,
+      "label": "平壤区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "平壤区域参照",
+        "lat": 39.0265,
+        "lon": 125.74097,
+        "note": "汉魏乐浪郡治朝鲜县相关地域在平壤一带；公开现代城市索引非确址。"
+      }
+    ],
     "region": "辽东",
-    "geographyStatus": "汉魏乐浪郡，非辽东郡。",
+    "geographyStatus": "汉魏乐浪郡治朝鲜县相关地域在平壤一带；公开现代城市索引非确址。",
     "evidence": []
   },
   {
@@ -6733,11 +6930,22 @@
       "秦国",
       "秦"
     ],
-    "anchor": null,
-    "precision": "unknown",
-    "candidates": [],
+    "anchor": {
+      "lat": 34.31,
+      "lon": 108.86,
+      "label": "长安区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "长安区域参照",
+        "lat": 34.31,
+        "lon": 108.86,
+        "note": "曹魏秦国改置京兆郡，以长安作封国区域索引，非曹询实际在地；复用项目既有地理锚点 changan，不是事件确址。"
+      }
+    ],
     "region": "关中",
-    "geographyStatus": "曹魏曹询所封秦国，正始五年改京兆郡；非先秦秦国。",
+    "geographyStatus": "曹魏秦国改置京兆郡，以长安作封国区域索引，非曹询实际在地；复用项目既有地理锚点 changan，不是事件确址。",
     "evidence": []
   },
   {
@@ -6848,11 +7056,22 @@
     "id": "sgz-wei-geo-18e35d715fe1",
     "ancientName": "豫州",
     "aliases": [],
-    "anchor": null,
-    "precision": "unknown",
-    "candidates": [],
+    "anchor": {
+      "lat": 33.87929,
+      "lon": 115.7709,
+      "label": "谯县区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "谯县区域参照",
+        "lat": 33.87929,
+        "lon": 115.7709,
+        "note": "以东汉末谯县所在区域作为豫州索引，州治变化及各史事地点另考；复用项目既有地理锚点 han-geo-d70c983135af，不是事件确址。"
+      }
+    ],
     "region": "中原",
-    "geographyStatus": "东汉及曹魏州级辖区。",
+    "geographyStatus": "以东汉末谯县所在区域作为豫州索引，州治变化及各史事地点另考；复用项目既有地理锚点 han-geo-d70c983135af，不是事件确址。",
     "evidence": []
   },
   {
@@ -7001,11 +7220,22 @@
     "aliases": [
       "上邽"
     ],
-    "anchor": null,
-    "precision": "unknown",
-    "candidates": [],
+    "anchor": {
+      "lat": 34.73754,
+      "lon": 105.44848,
+      "label": "天水郡区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "天水郡区域参照",
+        "lat": 34.73754,
+        "lon": 105.44848,
+        "note": "上邽县为天水郡治，以既有天水郡地域索引；复用项目既有地理锚点 han-geo-bca083b4a6bd，不是事件确址。"
+      }
+    ],
     "region": "陇右",
-    "geographyStatus": "甘露元年邓艾与姜维战于上邽，陇右天水区域。",
+    "geographyStatus": "上邽县为天水郡治，以既有天水郡地域索引；复用项目既有地理锚点 han-geo-bca083b4a6bd，不是事件确址。",
     "evidence": []
   },
   {
@@ -7328,11 +7558,22 @@
     "aliases": [
       "玄菟"
     ],
-    "anchor": null,
-    "precision": "unknown",
-    "candidates": [],
+    "anchor": {
+      "lat": 41.88,
+      "lon": 123.92,
+      "label": "抚顺区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "抚顺区域参照",
+        "lat": 41.88,
+        "lon": 123.92,
+        "note": "东汉玄菟郡第三次内迁后治所在今抚顺一带，古城址存在不同考证；公开现代城市点仅作郡域索引。"
+      }
+    ],
     "region": "辽东",
-    "geographyStatus": "汉魏玄菟郡，治所曾迁移；不与辽东郡合并。",
+    "geographyStatus": "东汉玄菟郡第三次内迁后治所在今抚顺一带，古城址存在不同考证；公开现代城市点仅作郡域索引。",
     "evidence": []
   },
   {
@@ -7834,11 +8075,22 @@
       "馆陶县",
       "館陶縣"
     ],
-    "anchor": null,
-    "precision": "unknown",
-    "candidates": [],
+    "anchor": {
+      "lat": 36.52857,
+      "lon": 115.31971,
+      "label": "今冠县东古城镇区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "今冠县东古城镇区域参照",
+        "lat": 36.52857,
+        "lon": 115.31971,
+        "note": "汉魏馆陶与后世迁址馆陶区别；采用东古城镇区域参照，古县城确址待核。"
+      }
+    ],
     "region": "河北与河东",
-    "geographyStatus": "既有行政区划档案；治所坐标待考。",
+    "geographyStatus": "汉魏馆陶与后世迁址馆陶区别；采用东古城镇区域参照，古县城确址待核。",
     "evidence": []
   },
   {
@@ -8081,11 +8333,22 @@
     "aliases": [
       "太原"
     ],
-    "anchor": null,
-    "precision": "unknown",
-    "candidates": [],
+    "anchor": {
+      "lat": 37.73958,
+      "lon": 112.48875,
+      "label": "并州区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "并州区域参照",
+        "lat": 37.73958,
+        "lon": 112.48875,
+        "note": "太原郡治晋阳及并州旧治所区域参照；复用项目既有地理锚点 han-geo-12b6ce6c15e1，不是事件确址。"
+      }
+    ],
     "region": "河北与河东",
-    "geographyStatus": "东汉并州太原郡，臧旻担任太守。",
+    "geographyStatus": "太原郡治晋阳及并州旧治所区域参照；复用项目既有地理锚点 han-geo-12b6ce6c15e1，不是事件确址。",
     "evidence": []
   },
   {
@@ -8295,6 +8558,1397 @@
     "candidates": [],
     "region": "巴蜀",
     "geographyStatus": "张陵入蜀学道之山，亦有鹤鸣山异名，确址待核。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-v01-site-handan",
+    "ancientName": "邯郸",
+    "aliases": [
+      "邯鄲"
+    ],
+    "anchor": {
+      "lat": 36.6,
+      "lon": 114.5,
+      "label": "邯郸区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "邯郸区域参照",
+        "lat": 36.6,
+        "lon": 114.5,
+        "note": "邯郸历史事件地名已有同名区域索引；不选择私库冲突古址坐标；复用项目既有地理锚点 wei-site-90af-90f8，不是事件确址。"
+      }
+    ],
+    "region": "河北与河东",
+    "geographyStatus": "邯郸历史事件地名已有同名区域索引；不选择私库冲突古址坐标；复用项目既有地理锚点 wei-site-90af-90f8，不是事件确址。",
+    "evidence": []
+  },
+  {
+    "id": "weiguo-dongjun",
+    "ancientName": "卫国",
+    "aliases": [
+      "衛國",
+      "衞國",
+      "卫国县",
+      "衛國縣",
+      "畔观",
+      "畔觀"
+    ],
+    "anchor": {
+      "lat": 35.88519,
+      "lon": 115.11117,
+      "label": "卫国区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "卫国区域参照",
+        "lat": 35.88519,
+        "lon": 115.11117,
+        "note": "东郡卫公国与站内卫国县级封国身份相合，不作先秦卫国位置；复用项目既有地理锚点 han-geo-329e4c558379，不是事件确址。"
+      }
+    ],
+    "region": "中原",
+    "geographyStatus": "东郡卫公国与站内卫国县级封国身份相合，不作先秦卫国位置；复用项目既有地理锚点 han-geo-329e4c558379，不是事件确址。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-25b5cec084b3",
+    "ancientName": "孙吴（政权地域）",
+    "aliases": [
+      "吴"
+    ],
+    "anchor": {
+      "lat": 32.06,
+      "lon": 118.8,
+      "label": "建业区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "建业区域参照",
+        "lat": 32.06,
+        "lon": 118.8,
+        "note": "此处吴为孙吴政权地域，非吴县；使节派遣及归附只按原史事角色，建业为政权中心参照。；复用项目既有地理锚点 jianye，不是事件确址。"
+      }
+    ],
+    "region": "江东",
+    "geographyStatus": "此处吴为孙吴政权地域，非吴县；使节派遣及归附只按原史事角色，建业为政权中心参照。；复用项目既有地理锚点 jianye，不是事件确址。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-2bbbd4ad1de7",
+    "ancientName": "蜀汉（政权地域）",
+    "aliases": [
+      "蜀"
+    ],
+    "anchor": {
+      "lat": 30.67,
+      "lon": 104.07,
+      "label": "成都区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "成都区域参照",
+        "lat": 30.67,
+        "lon": 104.07,
+        "note": "蜀指刘备政权地域，成都仅作政权中心，不作死亡或活动确址。；复用项目既有地理锚点 chengdu，不是事件确址。"
+      }
+    ],
+    "region": "巴蜀",
+    "geographyStatus": "蜀指刘备政权地域，成都仅作政权中心，不作死亡或活动确址。；复用项目既有地理锚点 chengdu，不是事件确址。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-a60471e16ca6",
+    "ancientName": "魏国（汉末封国）",
+    "aliases": [
+      "魏國",
+      "魏"
+    ],
+    "anchor": {
+      "lat": 36.27,
+      "lon": 114.4,
+      "label": "邺区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "邺区域参照",
+        "lat": 36.27,
+        "lon": 114.4,
+        "note": "213—220年汉廷所封魏国，以邺为封国中心，不等同后来的曹魏疆域。；复用项目既有地理锚点 ye，不是事件确址。"
+      }
+    ],
+    "region": "河北与河东",
+    "geographyStatus": "213—220年汉廷所封魏国，以邺为封国中心，不等同后来的曹魏疆域。；复用项目既有地理锚点 ye，不是事件确址。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-2308af5a22cb",
+    "ancientName": "关中",
+    "aliases": [],
+    "anchor": {
+      "lat": 34.31,
+      "lon": 108.86,
+      "label": "长安区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "长安区域参照",
+        "lat": 34.31,
+        "lon": 108.86,
+        "note": "原文指关中区域，长安为关中区域参照，非行军确址。；复用项目既有地理锚点 changan，不是事件确址。"
+      }
+    ],
+    "region": "关中",
+    "geographyStatus": "原文指关中区域，长安为关中区域参照，非行军确址。；复用项目既有地理锚点 changan，不是事件确址。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-002c1b9a6176",
+    "ancientName": "关西",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "关陇",
+    "geographyStatus": "汉末关西泛指关隘以西的地域，具体所指宽窄随语境变化。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-8a04c25bb9e5",
+    "ancientName": "陇右",
+    "aliases": [
+      "關右"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "关陇",
+    "geographyStatus": "陇山以西地区，历次辖境有变化，不以某县代替整个地域。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-214f2de00ef9",
+    "ancientName": "淮南",
+    "aliases": [],
+    "anchor": {
+      "lat": 32.57,
+      "lon": 116.81,
+      "label": "寿春区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "寿春区域参照",
+        "lat": 32.57,
+        "lon": 116.81,
+        "note": "淮河以南魏吴交界地域，寿春为魏淮南重镇区域参照。；复用项目既有地理锚点 shouchun，不是事件确址。"
+      }
+    ],
+    "region": "淮南",
+    "geographyStatus": "淮河以南魏吴交界地域，寿春为魏淮南重镇区域参照。；复用项目既有地理锚点 shouchun，不是事件确址。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-3436d8ce4f5a",
+    "ancientName": "西域",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "西域",
+    "geographyStatus": "泛指汉魏时代西域诸国，具体国家与校尉辖境分别记录。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-2d0b64257295",
+    "ancientName": "三郡乌丸",
+    "aliases": [
+      "三郡烏丸"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "河北与河东",
+    "geographyStatus": "辽西、右北平等乌丸部众之泛称，第三郡有上谷、辽东属国等不同解释，不等同单城或单次战役地点。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-335d40913727",
+    "ancientName": "乌丸部众地域",
+    "aliases": [
+      "乌丸"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "河北与河东",
+    "geographyStatus": "泛指乌丸诸部，部落范围随时迁动，不能统一为单点。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-a45e6d4333da",
+    "ancientName": "鲜卑部众地域",
+    "aliases": [
+      "鲜卑"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "塞外",
+    "geographyStatus": "原文指鲜卑诸部，所至部落及其驻地未明。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-8e63b5944738",
+    "ancientName": "濊貊地域",
+    "aliases": [
+      "濊貃",
+      "濊貊地区"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "辽东与朝鲜半岛",
+    "geographyStatus": "国族地名，涉及范围较广，各部地点不明。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-da8d807cab53",
+    "ancientName": "肃慎地域",
+    "aliases": [
+      "肅慎",
+      "肃慎国"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "东北",
+    "geographyStatus": "晋魏记载之肃慎国族，不能用现代一地代替。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-7e3b879bed58",
+    "ancientName": "扶余国",
+    "aliases": [
+      "扶餘"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "东北",
+    "geographyStatus": "220年使节所称扶余国，具体都城地点待核。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-2839e8c89b18",
+    "ancientName": "倭国",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "海外",
+    "geographyStatus": "三世纪使节所称倭国，邪马台国定位有争议，不置单一坐标。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-11eb773b2e36",
+    "ancientName": "漠北",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "塞外",
+    "geographyStatus": "戈壁以北，地域广泛，不以今城市代替。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-bba8d3f73f29",
+    "ancientName": "羌中",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "关陇",
+    "geographyStatus": "羌人居住区域，并非唯一确定的具体聚落。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-05a2a2d9f2d0",
+    "ancientName": "河洛",
+    "aliases": [],
+    "anchor": {
+      "lat": 34.72,
+      "lon": 112.62,
+      "label": "洛阳区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "洛阳区域参照",
+        "lat": 34.72,
+        "lon": 112.62,
+        "note": "黄河与洛水流域，公孙渊表中进取意向，洛阳区域索引非在地。；复用项目既有地理锚点 luoyang，不是事件确址。"
+      }
+    ],
+    "region": "中原",
+    "geographyStatus": "黄河与洛水流域，公孙渊表中进取意向，洛阳区域索引非在地。；复用项目既有地理锚点 luoyang，不是事件确址。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-54a93cf39789",
+    "ancientName": "黑山（汉末）",
+    "aliases": [
+      "黑山"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "河北与河东",
+    "geographyStatus": "张燕、杨凤相关黑山部众活动范围，非某一确定山头；仍待分辨各部驻地。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-cec9d7b23ba9",
+    "ancientName": "费亭",
+    "aliases": [
+      "費亭"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "中原",
+    "geographyStatus": "曹腾与曹操均曾封费亭侯，属封爵不可视作在地；亭址未定。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-9184620cb414",
+    "ancientName": "楚郡（东汉）",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "中原",
+    "geographyStatus": "明帝时楚王案，楚国改郡的阶段，与先秦楚地有别。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-22fcbf181c7b",
+    "ancientName": "齐郡白亭",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "山东",
+    "geographyStatus": "卞氏出生地据裴注所引魏书，齐郡范围已知，白亭确址待考。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-eacdf1964610",
+    "ancientName": "郦西山",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "荆楚",
+    "geographyStatus": "韩嵩隐居郦西山，汉南阳郦县西部山地范围，确址待考。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-2cdec753780c",
+    "ancientName": "新安（汉弘农）",
+    "aliases": [
+      "新安"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "中原",
+    "geographyStatus": "董卓从关中向雒阳进军所称新安，应属弘农郡汉新安县，义马一带旧城与另一个浙江同名县不同。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-fb16d00712d2",
+    "ancientName": "显阳苑",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "中原",
+    "geographyStatus": "董卓迎驾前屯显阳苑，城郊苑囿具体位置待考。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-514f2625b361",
+    "ancientName": "朱爵阙（洛阳）",
+    "aliases": [
+      "朱爵阙下"
+    ],
+    "anchor": {
+      "lat": 34.72,
+      "lon": 112.62,
+      "label": "洛阳区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "洛阳区域参照",
+        "lat": 34.72,
+        "lon": 112.62,
+        "note": "汉末洛阳宫城朱爵阙；以洛阳故城区域作索引，阙具体位置未明。；复用项目既有地理锚点 luoyang，不是事件确址。"
+      }
+    ],
+    "region": "中原",
+    "geographyStatus": "汉末洛阳宫城朱爵阙；以洛阳故城区域作索引，阙具体位置未明。；复用项目既有地理锚点 luoyang，不是事件确址。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-5cc8aecf4a48",
+    "ancientName": "邟乡",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "中原",
+    "geographyStatus": "董卓封袁绍邟乡侯，乡级封地待考，非袁绍赴任地点。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-f282a7b79948",
+    "ancientName": "朝歌清水口",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "河北与河东",
+    "geographyStatus": "韩馥交印相关清水口，古水道河口确址待考。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-c7e3ebe94b0b",
+    "ancientName": "长平观（关中）",
+    "aliases": [
+      "长平观"
+    ],
+    "anchor": {
+      "lat": 34.31,
+      "lon": 108.86,
+      "label": "长安区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "长安区域参照",
+        "lat": 34.31,
+        "lon": 108.86,
+        "note": "马腾围攻长安相关长平观，长安周边区域参照。；复用项目既有地理锚点 changan，不是事件确址。"
+      }
+    ],
+    "region": "关中",
+    "geographyStatus": "马腾围攻长安相关长平观，长安周边区域参照。；复用项目既有地理锚点 changan，不是事件确址。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-53cd359ff92d",
+    "ancientName": "宣平门（长安）",
+    "aliases": [
+      "宣平门"
+    ],
+    "anchor": {
+      "lat": 34.31,
+      "lon": 108.86,
+      "label": "长安区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "长安区域参照",
+        "lat": 34.31,
+        "lon": 108.86,
+        "note": "献帝离长安途中所经宣平门，汉长安城域参照，不作门址确点。；复用项目既有地理锚点 changan，不是事件确址。"
+      }
+    ],
+    "region": "关中",
+    "geographyStatus": "献帝离长安途中所经宣平门，汉长安城域参照，不作门址确点。；复用项目既有地理锚点 changan，不是事件确址。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-41e7a6f24461",
+    "ancientName": "轘辕",
+    "aliases": [
+      "轘轅"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "中原",
+    "geographyStatus": "洛阳至颍川的轘辕古道，确切路段待考。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-d21b19d7056e",
+    "ancientName": "箕关",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "河北与河东",
+    "geographyStatus": "献帝东归途中经箕关下轵道，关址待考。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-3b68301f6467",
+    "ancientName": "轵道",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "河北与河东",
+    "geographyStatus": "献帝东归途中自箕关下轵道，此为河内路线而非关中同名地。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-c6fc7eee5a98",
+    "ancientName": "袁绍墓",
+    "aliases": [
+      "紹墓"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "河北与河东",
+    "geographyStatus": "曹操克邺祭袁绍墓，墓址未明确，不以邺城作墓点。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-7d3f5ecac57b",
+    "ancientName": "阳平亭（邺西）",
+    "aliases": [
+      "阳平亭"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "河北与河东",
+    "geographyStatus": "袁尚由西山救邺，原文距邺十七里，未确定具体方向和距离换算。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-e6b4d88337a9",
+    "ancientName": "滥口",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "河北与河东",
+    "geographyStatus": "袁尚救邺相关水口，具体古水道待考。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-776350616ba7",
+    "ancientName": "阴平（氐）",
+    "aliases": [
+      "陰平"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "关陇",
+    "geographyStatus": "吴兰为阴平氐强端所杀，218年早于曹魏阴平郡置郡记录，按部族所在地域，非郡治点。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-5007fb63aed4",
+    "ancientName": "西门豹祠西原",
+    "aliases": [
+      "西門豹祠西原"
+    ],
+    "anchor": {
+      "lat": 36.24,
+      "lon": 114.26,
+      "label": "曹操高陵区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "曹操高陵区域参照",
+        "lat": 36.24,
+        "lon": 114.26,
+        "note": "曹操建安二十三年规划寿陵的西门豹祠西原，以已考证曹操高陵所在区域参照，不把祠址或规划原址定为墓室。；复用项目既有地理锚点 sgz-v01-site-gaoling，不是事件确址。"
+      }
+    ],
+    "region": "河北与河东",
+    "geographyStatus": "曹操建安二十三年规划寿陵的西门豹祠西原，以已考证曹操高陵所在区域参照，不把祠址或规划原址定为墓室。；复用项目既有地理锚点 sgz-v01-site-gaoling，不是事件确址。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-b0cea481223c",
+    "ancientName": "梁县（河南尹）",
+    "aliases": [
+      "梁"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "中原",
+    "geographyStatus": "关羽樊城事所述梁, 郏、陆浑等区域；与杨奉屯梁事件分开。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-2da24c3d1c41",
+    "ancientName": "焉耆国",
+    "aliases": [
+      "焉耆"
+    ],
+    "anchor": {
+      "lat": 42.06111,
+      "lon": 86.56694,
+      "label": "焉耆盆地现代县域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "焉耆盆地现代县域参照",
+        "lat": 42.06111,
+        "lon": 86.56694,
+        "note": "古焉耆国所在的焉耆盆地现代区域点，非使节实际驻地。"
+      }
+    ],
+    "region": "西域",
+    "geographyStatus": "古焉耆国所在的焉耆盆地现代区域点，非使节实际驻地。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-fbe536cdd6d2",
+    "ancientName": "于阗国",
+    "aliases": [
+      "于闐"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "西域",
+    "geographyStatus": "汉魏于阗国，今和田一带，具体时期治所和坐标待公开依据。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-3200309c8969",
+    "ancientName": "鄯善国",
+    "aliases": [
+      "鄯善"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "西域",
+    "geographyStatus": "汉魏楼兰、鄯善国，历史中心变化，不用今鄯善县名同一。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-233d1dd4d189",
+    "ancientName": "龟兹国",
+    "aliases": [
+      "龜茲"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "西域",
+    "geographyStatus": "汉魏龟兹国，今库车一带，古城位置待考。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-907a9f167b41",
+    "ancientName": "大月氏国",
+    "aliases": [
+      "大月氏"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "中亚",
+    "geographyStatus": "魏册封大月氏王波调所指国域，不将族群泛称当作单一地点。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-a683265c86f2",
+    "ancientName": "康居国",
+    "aliases": [
+      "康居"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "中亚",
+    "geographyStatus": "三国史料所载康居国，治所与疆界待考。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-0f9b52666b9c",
+    "ancientName": "大宛国",
+    "aliases": [
+      "大宛"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "中亚",
+    "geographyStatus": "三国时代史料所载大宛，费尔干纳盆地历史区域，治所具体点未核。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-ad23629d6d73",
+    "ancientName": "巫峡",
+    "aliases": [],
+    "anchor": {
+      "lat": 31.09457,
+      "lon": 109.88927,
+      "label": "巫县区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "巫县区域参照",
+        "lat": 31.09457,
+        "lon": 109.88927,
+        "note": "长江三峡巫峡，采用巫县区域参照而非全峡中心或作战点。；复用项目既有地理锚点 han-geo-be5f14123c3b，不是事件确址。"
+      }
+    ],
+    "region": "荆楚",
+    "geographyStatus": "长江三峡巫峡，采用巫县区域参照而非全峡中心或作战点。；复用项目既有地理锚点 han-geo-be5f14123c3b，不是事件确址。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-dd401426d821",
+    "ancientName": "沛郡（曹魏）",
+    "aliases": [
+      "沛郡"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "中原",
+    "geographyStatus": "曹魏沛郡行政地域，需区别沛县与汉魏沛国治所相县，不以沛县代替郡治。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-4bbb98fe0e17",
+    "ancientName": "嘉福殿（洛阳）",
+    "aliases": [
+      "嘉福殿"
+    ],
+    "anchor": {
+      "lat": 34.72,
+      "lon": 112.62,
+      "label": "洛阳区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "洛阳区域参照",
+        "lat": 34.72,
+        "lon": 112.62,
+        "note": "曹丕去世所处洛阳嘉福殿，宫城区域索引非具体建筑址。；复用项目既有地理锚点 luoyang，不是事件确址。"
+      }
+    ],
+    "region": "中原",
+    "geographyStatus": "曹丕去世所处洛阳嘉福殿，宫城区域索引非具体建筑址。；复用项目既有地理锚点 luoyang，不是事件确址。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-f4ecb8c09bb6",
+    "ancientName": "江夏南部都尉辖境",
+    "aliases": [
+      "江夏南部"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "荆楚",
+    "geographyStatus": "曹魏分江夏南部所置都尉辖境，郡内南部具体范围待考。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-23094919838e",
+    "ancientName": "魏昌安城乡",
+    "aliases": [
+      "中山魏昌安城乡"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "河北与河东",
+    "geographyStatus": "甄逸封中山魏昌安城乡，乡级管辖范围待考，不与别处安城混用。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-04ddc1303efe",
+    "ancientName": "城固（成固）",
+    "aliases": [
+      "城固"
+    ],
+    "anchor": {
+      "lat": 33.15417,
+      "lon": 107.32528,
+      "label": "今城固县地域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "今城固县地域参照",
+        "lat": 33.15417,
+        "lon": 107.32528,
+        "note": "以现代城固县行政位置作区域索引，非赤坂或城固战事具体现场。"
+      }
+    ],
+    "region": "汉中",
+    "geographyStatus": "以现代城固县行政位置作区域索引，非赤坂或城固战事具体现场。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-b99e16eda230",
+    "ancientName": "赤坂",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "汉中",
+    "geographyStatus": "230年魏军分路入汉中相关地名，尚无可靠坐标。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-44bd34f41363",
+    "ancientName": "洛阳后宫",
+    "aliases": [
+      "後宮"
+    ],
+    "anchor": {
+      "lat": 34.72,
+      "lon": 112.62,
+      "label": "洛阳区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "洛阳区域参照",
+        "lat": 34.72,
+        "lon": 112.62,
+        "note": "曹叡安置登女于后宫及曹芳后园相关记录分别核实，后宫仅以洛阳宫城区域参考。；复用项目既有地理锚点 luoyang，不是事件确址。"
+      }
+    ],
+    "region": "中原",
+    "geographyStatus": "曹叡安置登女于后宫及曹芳后园相关记录分别核实，后宫仅以洛阳宫城区域参考。；复用项目既有地理锚点 luoyang，不是事件确址。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-8d2bc247ebd1",
+    "ancientName": "洛阳后园",
+    "aliases": [
+      "后园"
+    ],
+    "anchor": {
+      "lat": 34.72,
+      "lon": 112.62,
+      "label": "洛阳区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "洛阳区域参照",
+        "lat": 34.72,
+        "lon": 112.62,
+        "note": "曹芳后园活动见本纪，仅以宫城作为区域参照。；复用项目既有地理锚点 luoyang，不是事件确址。"
+      }
+    ],
+    "region": "中原",
+    "geographyStatus": "曹芳后园活动见本纪，仅以宫城作为区域参照。；复用项目既有地理锚点 luoyang，不是事件确址。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-b33b8addca5c",
+    "ancientName": "魏阳",
+    "aliases": [
+      "魏陽"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "荆楚",
+    "geographyStatus": "景初元年复置上庸郡相关县名，须核对安富、魏阳等置省沿革。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-d298120d1d63",
+    "ancientName": "汶县（辽东）",
+    "aliases": [
+      "汶县"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "辽东",
+    "geographyStatus": "辽东流民迁徙相关的汶县，区别齐郡新汶县。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-70235f60a168",
+    "ancientName": "北丰县（辽东）",
+    "aliases": [
+      "北丰县"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "辽东",
+    "geographyStatus": "辽东流民迁徙相关北丰县，区别齐郡新南丰。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-e7d1f91ae983",
+    "ancientName": "津阳城门外（洛阳）",
+    "aliases": [
+      "津阳城门外"
+    ],
+    "anchor": {
+      "lat": 34.72,
+      "lon": 112.62,
+      "label": "洛阳区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "洛阳区域参照",
+        "lat": 34.72,
+        "lon": 112.62,
+        "note": "曹芳为司马懿送行所及津阳城门，洛阳故城区域参照非门址。；复用项目既有地理锚点 luoyang，不是事件确址。"
+      }
+    ],
+    "region": "中原",
+    "geographyStatus": "曹芳为司马懿送行所及津阳城门，洛阳故城区域参照非门址。；复用项目既有地理锚点 luoyang，不是事件确址。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-5afe8f5ef1c4",
+    "ancientName": "三州口",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "荆楚",
+    "geographyStatus": "魏吴樊城军事冲突所涉及三州口，确址待考。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-2896340c122e",
+    "ancientName": "大石山（洛阳南）",
+    "aliases": [
+      "大石山"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "中原",
+    "geographyStatus": "孙盛记高平陵在洛水南大石山，具体山地及陵址关系待考。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-951d2c194e18",
+    "ancientName": "太清陵",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "中原",
+    "geographyStatus": "怀甄后安葬处，陵墓确址未明。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-7efa841fe3d2",
+    "ancientName": "重门（河内）",
+    "aliases": [
+      "重门"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "河北与河东",
+    "geographyStatus": "曹芳被废后营齐王宫于河内重门，非地名仅见同名现代村即定位。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-2bb011398ef0",
+    "ancientName": "长乐乡（郭脩封邑）",
+    "aliases": [
+      "长乐乡"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "关陇",
+    "geographyStatus": "魏追封郭脩长乐乡侯，乡址待考。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-ddb1a09934bc",
+    "ancientName": "广明乡",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "中原",
+    "geographyStatus": "魏封王后父王夔封邑，具体乡址待考。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-80a649d5f517",
+    "ancientName": "宣阳乡",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "中原",
+    "geographyStatus": "田氏受封宣阳乡君，具体乡址待考。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-c7a5502457b2",
+    "ancientName": "钟题（洮西）",
+    "aliases": [
+      "钟题"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "关陇",
+    "geographyStatus": "姜维洮西战事所涉钟题，与钟提等异文及位置须核。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-6ff920185a31",
+    "ancientName": "南阙（洛阳）",
+    "aliases": [
+      "南阙下"
+    ],
+    "anchor": {
+      "lat": 34.72,
+      "lon": 112.62,
+      "label": "洛阳区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "洛阳区域参照",
+        "lat": 34.72,
+        "lon": 112.62,
+        "note": "曹髦被杀的南阙下，汉魏洛阳城域区域索引非现场精确点。；复用项目既有地理锚点 luoyang，不是事件确址。"
+      }
+    ],
+    "region": "中原",
+    "geographyStatus": "曹髦被杀的南阙下，汉魏洛阳城域区域索引非现场精确点。；复用项目既有地理锚点 luoyang，不是事件确址。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-65ab2cc1e752",
+    "ancientName": "云龙门（洛阳）",
+    "aliases": [
+      "云龙门"
+    ],
+    "anchor": {
+      "lat": 34.72,
+      "lon": 112.62,
+      "label": "洛阳区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "洛阳区域参照",
+        "lat": 34.72,
+        "lon": 112.62,
+        "note": "裴注所述曹髦出云龙门，保留其史料角色，洛阳城域参照。；复用项目既有地理锚点 luoyang，不是事件确址。"
+      }
+    ],
+    "region": "中原",
+    "geographyStatus": "裴注所述曹髦出云龙门，保留其史料角色，洛阳城域参照。；复用项目既有地理锚点 luoyang，不是事件确址。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-6943eed933f6",
+    "ancientName": "瀍涧之滨",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "中原",
+    "geographyStatus": "裴注所引曹髦安葬位置洛阳西北之瀍涧区域，具体墓址待考。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-881bb867f70a",
+    "ancientName": "侯和",
+    "aliases": [],
+    "anchor": {
+      "lat": 34.67271,
+      "lon": 103.59318,
+      "label": "今临潭新城镇区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "今临潭新城镇区域参照",
+        "lat": 34.67271,
+        "lon": 103.59318,
+        "note": "据临潭县志262年侯和史事的地理考证，取现代新城镇公开区域点，不是战场确址。"
+      }
+    ],
+    "region": "关陇",
+    "geographyStatus": "据临潭县志262年侯和史事的地理考证，取现代新城镇公开区域点，不是战场确址。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-b5c20b4c3678",
+    "ancientName": "洮阳（陇右）",
+    "aliases": [
+      "洮阳"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "关陇",
+    "geographyStatus": "侯和军事语境的洮阳，区别广西同名洮阳县，陇右具体坐标待考。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-230d13a342e5",
+    "ancientName": "甘松",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "关陇",
+    "geographyStatus": "魏伐蜀时所述甘松，313年前后建置不能直接反推历史战事点。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-bf05aa75c75d",
+    "ancientName": "高楼（伐蜀）",
+    "aliases": [
+      "高楼"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "关陇",
+    "geographyStatus": "魏伐蜀部署所述高楼，前述军事地名待核。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-81a4a5872850",
+    "ancientName": "进乘县",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "巴蜀与交州",
+    "geographyStatus": "吕兴遣使向霍弋报请的进乘县，行政隶属与确址待核。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-2ceb2af6b9ff",
+    "ancientName": "朐䏰县",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "巴蜀",
+    "geographyStatus": "巴郡朐䏰县，蜀地县级行政实体，三国归魏后献灵龟；具体古县治待核。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-f6824b7223c3",
+    "ancientName": "邵陵县（西晋封邑）",
+    "aliases": [
+      "邵陵县"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "中原",
+    "geographyStatus": "曹芳泰始十年去世时的邵陵县公封邑，非其死地。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-1f5da3319745",
+    "ancientName": "蜀郡北部都尉辖境",
+    "aliases": [
+      "蜀郡北部"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "巴蜀",
+    "geographyStatus": "董卓历任蜀郡北部都尉所涉辖境，驻地及疆界待考。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-843b91d4d9f5",
+    "ancientName": "纶氏县（颍川）",
+    "aliases": [
+      "颍川纶氏"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "中原",
+    "geographyStatus": "董卓父董君雅所任颍川纶氏县尉，其辖县与其他同名地分开。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-a6cb3fc820cf",
+    "ancientName": "澹津亭",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "中原",
+    "geographyStatus": "士孙萌所封亭号，地点待考。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-6ba91698c01f",
+    "ancientName": "沛西南",
+    "aliases": [],
+    "anchor": {
+      "lat": 34.73799,
+      "lon": 116.92695,
+      "label": "沛县区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "沛县区域参照",
+        "lat": 34.73799,
+        "lon": 116.92695,
+        "note": "吕布射戟解围纪灵与刘备的史事所在沛县西南区域，采用沛县区域参照非射戟位置。；复用项目既有地理锚点 han-geo-14b453969c8a，不是事件确址。"
+      }
+    ],
+    "region": "中原",
+    "geographyStatus": "吕布射戟解围纪灵与刘备的史事所在沛县西南区域，采用沛县区域参照非射戟位置。；复用项目既有地理锚点 han-geo-14b453969c8a，不是事件确址。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-33448ee597e4",
+    "ancientName": "山阳界",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "中原",
+    "geographyStatus": "吕布受封诏书遗失于山阳界，原称边界并非城中心，确址待考。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-d6e3319816c9",
+    "ancientName": "平陶县（太原）",
+    "aliases": [
+      "平陶"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "河北与河东",
+    "geographyStatus": "吕布受封平陶侯，太原郡县级历史身份与后世同名地待据史地资料细核。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-78c03f24ea31",
+    "ancientName": "甘陵国",
+    "aliases": [
+      "甘陵"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "河北与河东",
+    "geographyStatus": "刘虞任甘陵相涉及甘陵国；甘陵国治所异说并有沿革，先保留身份。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-fdebe795a583",
+    "ancientName": "南宫（洛阳）",
+    "aliases": [
+      "南宫"
+    ],
+    "anchor": {
+      "lat": 34.72,
+      "lon": 112.62,
+      "label": "洛阳区域参照"
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "洛阳区域参照",
+        "lat": 34.72,
+        "lon": 112.62,
+        "note": "灵帝南宫灾后免刘虞出资，汉代洛阳南宫区域参照。；复用项目既有地理锚点 luoyang，不是事件确址。"
+      }
+    ],
+    "region": "中原",
+    "geographyStatus": "灵帝南宫灾后免刘虞出资，汉代洛阳南宫区域参照。；复用项目既有地理锚点 luoyang，不是事件确址。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-34ab96007d20",
+    "ancientName": "永宁乡（公孙度封邑）",
+    "aliases": [
+      "永宁"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "辽东",
+    "geographyStatus": "曹操表公孙度为永宁乡侯，封号地点未明，非温州永宁县。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-5c266545a1a9",
+    "ancientName": "瘿陶县",
+    "aliases": [
+      "瘿陶"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "河北与河东",
+    "geographyStatus": "张牛角、褚燕攻瘿陶的汉代县级实体，治所待查。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-ba077593966e",
+    "ancientName": "宣威侯封邑",
+    "aliases": [
+      "宣威"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "关陇",
+    "geographyStatus": "张绣封宣威侯所涉封邑，不以籍贯或战斗地点代替。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-wei-geo-42ced63a606a",
+    "ancientName": "武关道口",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "关中",
+    "geographyStatus": "刘雄鸣被击后南奔汉中相关武关道口，具体道路口待考。",
     "evidence": []
   }
 ]

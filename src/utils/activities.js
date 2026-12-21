@@ -55,20 +55,29 @@ export function getNovelTrajectory(activities) {
   return segments;
 }
 
+// Expand a filtered set of records into mapped locations without changing the
+// canonical event or asserting that a secondary association is its primary site.
+export function associatedMapRecords(catalog, records) {
+  const result = [];
+  for (const event of records) {
+    const places = new Map();
+    if (event.place?.anchor) places.set(event.placeId, event.place);
+    if (!isLiterary(event)) {
+      for (const {place} of catalog.gazetteer.linksByEvent.get(event.id) ?? []) {
+        if (place?.anchor) places.set(place.id, place);
+      }
+    }
+    for (const [placeId, place] of places) {
+      result.push(placeId === event.placeId ? event : {...event, placeId, place});
+    }
+  }
+  return result;
+}
+
 // Person geography is broader than the dated timeline or attested trajectory.
 export function personMapRecords(catalog, personId, datedRecords = null) {
   const records = catalog.eventsByPerson.get(personId) ?? [];
   const allowed = datedRecords && new Set(datedRecords.map(event => event.id));
-  const result = [];
-  for (const event of records) {
-    if (isLiterary(event)) continue;
-    if (allowed && Number.isInteger(event.time.startYear) && Number.isInteger(event.time.endYear) && !allowed.has(event.id)) continue;
-    const places = new Map();
-    if (event.place?.anchor) places.set(event.placeId, event.place);
-    for (const {place} of catalog.gazetteer.linksByEvent.get(event.id) ?? []) {
-      if (place?.anchor) places.set(place.id, place);
-    }
-    for (const [placeId, place] of places) result.push({...event, placeId, place});
-  }
-  return result;
+  return associatedMapRecords(catalog, records.filter(event => !isLiterary(event) &&
+    (!allowed || !Number.isInteger(event.time.startYear) || !Number.isInteger(event.time.endYear) || allowed.has(event.id))));
 }

@@ -3190,7 +3190,7 @@
           "name": "东郡",
           "role": "辖地",
           "placeId": "dongjun",
-          "precision": "unknown"
+          "precision": "historical-region"
         },
         {
           "name": "乡里",
@@ -3384,7 +3384,7 @@
           "name": "西城",
           "role": "途经",
           "placeId": "sgz-wei-geo-820a32fc4fe5",
-          "precision": "unknown"
+          "precision": "historical-region"
         },
         {
           "name": "子午",
@@ -3396,7 +3396,7 @@
           "name": "斜谷",
           "role": "途经",
           "placeId": "sgz-wei-geo-5590fc5e416c",
-          "precision": "unknown"
+          "precision": "historical-region"
         },
         {
           "name": "汉中",
@@ -3407,13 +3407,13 @@
         {
           "name": "城固",
           "role": "现场",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "sgz-wei-geo-04ddc1303efe",
+          "precision": "historical-region"
         },
         {
           "name": "赤坂",
           "role": "现场",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-b99e16eda230",
           "precision": "unknown"
         }
       ]
@@ -4272,7 +4272,7 @@
           "name": "东郡",
           "role": "辖地",
           "placeId": "dongjun",
-          "precision": "unknown"
+          "precision": "historical-region"
         },
         {
           "name": "魏郡",
@@ -4303,30 +4303,6 @@
           "role": "辖地",
           "placeId": "han-geo-bdc14323e2e5",
           "precision": "historical-region"
-        }
-      ]
-    },
-    {
-      "id": "sgz-cao-cao-chenliu-189",
-      "title": "曹操到陈留散家财聚集义兵",
-      "locations": [
-        {
-          "name": "陈留",
-          "role": "到达",
-          "placeId": "eh-chenliu-01",
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
-      "id": "sgz-cao-cao-mengjin-214",
-      "title": "曹操到孟津",
-      "locations": [
-        {
-          "name": "孟津",
-          "role": "到达",
-          "placeId": "sgz-wei-geo-a68b3db8bafa",
-          "precision": "unknown"
         }
       ]
     },
@@ -4384,18 +4360,6 @@
       "locations": []
     },
     {
-      "id": "sgz-cao-cao-yangzhou-recruit-190",
-      "title": "曹操与夏侯惇赴扬州募兵",
-      "locations": [
-        {
-          "name": "揚州",
-          "role": "现场",
-          "placeId": "sgz-wei-geo-85d19bf766e7",
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
       "id": "sgz-liu-dai-qiao-mao-190",
       "title": "刘岱杀桥瑁并以王肱领东郡太守",
       "locations": [
@@ -4403,7 +4367,7 @@
           "name": "東郡",
           "role": "辖地",
           "placeId": "dongjun",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -4416,18 +4380,6 @@
       "id": "sgz-liu-yu-declines-191",
       "title": "刘虞拒绝称帝",
       "locations": []
-    },
-    {
-      "id": "sgz-bao-xin-welcomes-cao-dongjun-192",
-      "title": "鲍信、万潜赴东郡迎曹操",
-      "locations": [
-        {
-          "name": "東郡",
-          "role": "现场",
-          "placeId": "dongjun",
-          "precision": "unknown"
-        }
-      ]
     },
     {
       "id": "sgz-liu-xiang-kuangting-193",
@@ -4556,7 +4508,7 @@
           "name": "青州",
           "role": "辖地",
           "placeId": "sgz-wei-geo-0e16543ac983",
-          "precision": "unknown"
+          "precision": "historical-region"
         },
         {
           "name": "徐州",
@@ -4768,18 +4720,6 @@
       ]
     },
     {
-      "id": "sgz-cao-cao-handan-204",
-      "title": "曹操取沮鹄守卫的邯郸",
-      "locations": [
-        {
-          "name": "邯鄲",
-          "role": "现场",
-          "placeId": "wei-site-90af-90f8",
-          "precision": "historical-region"
-        }
-      ]
-    },
-    {
       "id": "sgz-liang-qi-she-204",
       "title": "涉长梁岐举县归降",
       "locations": [
@@ -4798,7 +4738,7 @@
         {
           "name": "紹墓",
           "role": "现场",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-c6fc7eee5a98",
           "precision": "unknown"
         }
       ]
@@ -4822,7 +4762,7 @@
         {
           "name": "三郡烏丸",
           "role": "到达",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-2d0b64257295",
           "precision": "unknown"
         }
       ]
@@ -4887,18 +4827,6 @@
       ]
     },
     {
-      "id": "sgz-cao-cao-liucheng-207",
-      "title": "曹操从柳城回军",
-      "locations": [
-        {
-          "name": "柳城",
-          "role": "现场",
-          "placeId": "sgz-v01-site-liucheng",
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
       "id": "sgz-cao-cao-yishui-207",
       "title": "曹操到易水受诸乌丸首领来贺",
       "locations": [
@@ -4936,30 +4864,6 @@
           "role": "辖地",
           "placeId": "han-geo-e2f5d3c7cfa9",
           "precision": "historical-region"
-        }
-      ]
-    },
-    {
-      "id": "sgz-xu-huang-pubanjin-211",
-      "title": "徐晃朱灵渡蒲阪津",
-      "locations": [
-        {
-          "name": "蒲阪津",
-          "role": "现场",
-          "placeId": "sgz-v01-site-pubanjin",
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
-      "id": "sgz-cao-cao-wei-ancestral-213",
-      "title": "魏国始建社稷宗庙",
-      "locations": [
-        {
-          "name": "魏國",
-          "role": "现场",
-          "placeId": null,
-          "precision": "unknown"
         }
       ]
     },
@@ -5014,18 +4918,6 @@
       "locations": []
     },
     {
-      "id": "sgz-cao-cao-chencang-215",
-      "title": "曹操西征张鲁抵陈仓",
-      "locations": [
-        {
-          "name": "陳倉",
-          "role": "到达",
-          "placeId": "sgz-v01-site-chencang",
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
       "id": "sgz-cao-cao-hechi-215",
       "title": "曹操出散关到河池",
       "locations": [
@@ -5039,7 +4931,7 @@
           "name": "散關",
           "role": "途经",
           "placeId": "sgz-wei-geo-3affc371a4f9",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -5086,18 +4978,6 @@
           "name": "巴中",
           "role": "述及",
           "placeId": "sgz-wei-geo-be3b12507fd4",
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
-      "id": "sgz-huchuquan-court-216",
-      "title": "呼厨泉来朝并留在魏国",
-      "locations": [
-        {
-          "name": "魏",
-          "role": "到达",
-          "placeId": null,
           "precision": "unknown"
         }
       ]
@@ -5157,7 +5037,7 @@
         {
           "name": "陰平",
           "role": "述及",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-776350616ba7",
           "precision": "unknown"
         }
       ]
@@ -5197,7 +5077,7 @@
         {
           "name": "費亭",
           "role": "辖地",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-cec9d7b23ba9",
           "precision": "unknown"
         }
       ]
@@ -5239,7 +5119,7 @@
           "name": "兖州",
           "role": "辖地",
           "placeId": "eh-yan-zhou",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -5255,7 +5135,7 @@
         {
           "name": "費亭",
           "role": "辖地",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-cec9d7b23ba9",
           "precision": "unknown"
         }
       ]
@@ -5278,7 +5158,7 @@
           "name": "冀州",
           "role": "辖地",
           "placeId": "eh-ji-zhou",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -5290,7 +5170,7 @@
           "name": "冀州",
           "role": "辖地",
           "placeId": "eh-ji-zhou",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -5395,25 +5275,25 @@
         {
           "name": "濊貃",
           "role": "述及",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-8e63b5944738",
           "precision": "unknown"
         },
         {
           "name": "扶餘",
           "role": "述及",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-7e3b879bed58",
           "precision": "unknown"
         },
         {
           "name": "焉耆",
           "role": "述及",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "sgz-wei-geo-2da24c3d1c41",
+          "precision": "historical-region"
         },
         {
           "name": "于闐",
           "role": "述及",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-fbe536cdd6d2",
           "precision": "unknown"
         }
       ]
@@ -5651,25 +5531,25 @@
         {
           "name": "鄯善",
           "role": "述及",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-3200309c8969",
           "precision": "unknown"
         },
         {
           "name": "龜茲",
           "role": "述及",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-233d1dd4d189",
           "precision": "unknown"
         },
         {
           "name": "于闐",
           "role": "述及",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-fbe536cdd6d2",
           "precision": "unknown"
         },
         {
           "name": "西域",
           "role": "辖地",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-3436d8ce4f5a",
           "precision": "unknown"
         }
       ]
@@ -5723,7 +5603,7 @@
           "name": "荊州",
           "role": "辖地",
           "placeId": "sgz-wei-geo-a694ed2096d1",
-          "precision": "unknown"
+          "precision": "historical-region"
         },
         {
           "name": "郢州",
@@ -5741,7 +5621,7 @@
           "name": "冀州",
           "role": "辖地",
           "placeId": "eh-ji-zhou",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -5822,7 +5702,7 @@
           "name": "冀州",
           "role": "辖地",
           "placeId": "eh-ji-zhou",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -5844,7 +5724,7 @@
         {
           "name": "沛郡",
           "role": "辖地",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-dd401426d821",
           "precision": "unknown"
         }
       ]
@@ -6039,7 +5919,7 @@
         {
           "name": "江夏南部",
           "role": "辖地",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-f4ecb8c09bb6",
           "precision": "unknown"
         }
       ]
@@ -6104,8 +5984,8 @@
         {
           "name": "焉耆",
           "role": "出发",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "sgz-wei-geo-2da24c3d1c41",
+          "precision": "historical-region"
         }
       ]
     },
@@ -6180,7 +6060,7 @@
         {
           "name": "關右",
           "role": "辖地",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-8a04c25bb9e5",
           "precision": "unknown"
         }
       ]
@@ -6251,7 +6131,7 @@
         {
           "name": "大月氏",
           "role": "出发",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-907a9f167b41",
           "precision": "unknown"
         }
       ]
@@ -6345,18 +6225,6 @@
       "locations": []
     },
     {
-      "id": "sgz-kebineng-youzhou-231",
-      "title": "轲比能、儿禅至幽州贡马",
-      "locations": [
-        {
-          "name": "幽州",
-          "role": "到达",
-          "placeId": "sgz-wei-geo-2b0f94e70422",
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
       "id": "sgz-xiongnu-command-office-231",
       "title": "魏恢复护匈奴中郎将",
       "locations": []
@@ -6440,7 +6308,7 @@
         {
           "name": "漠北",
           "role": "述及",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-11eb773b2e36",
           "precision": "unknown"
         }
       ]
@@ -6459,7 +6327,7 @@
           "name": "樂浪",
           "role": "辖地",
           "placeId": "sgz-wei-geo-37e108a94aa3",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -6586,7 +6454,7 @@
           "name": "秦",
           "role": "辖地",
           "placeId": "sgz-wei-geo-44deffe9b0b7",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -6619,7 +6487,7 @@
         {
           "name": "肅慎",
           "role": "出发",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-da8d807cab53",
           "precision": "unknown"
         }
       ]
@@ -6628,24 +6496,6 @@
       "id": "sgz-cao-rui-judicial-review-236",
       "title": "曹叡命天下死刑案件从宽审理并核奏求恩",
       "locations": []
-    },
-    {
-      "id": "sgz-goguryeo-wei-236",
-      "title": "高句丽王宫遣人至幽州向魏示好",
-      "locations": [
-        {
-          "name": "幽州",
-          "role": "到达",
-          "placeId": "sgz-wei-geo-2b0f94e70422",
-          "precision": "unknown"
-        },
-        {
-          "name": "高句驪",
-          "role": "出发",
-          "placeId": "sgz-wei-geo-ad294e4c6318",
-          "precision": "unknown"
-        }
-      ]
     },
     {
       "id": "sgz-chen-qun-dies-236",
@@ -6676,7 +6526,7 @@
         {
           "name": "魏陽",
           "role": "辖地",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-b33b8addca5c",
           "precision": "unknown"
         },
         {
@@ -6765,25 +6615,25 @@
           "name": "青州",
           "role": "辖地",
           "placeId": "sgz-wei-geo-0e16543ac983",
-          "precision": "unknown"
+          "precision": "historical-region"
         },
         {
           "name": "兖州",
           "role": "辖地",
           "placeId": "eh-yan-zhou",
-          "precision": "unknown"
+          "precision": "historical-region"
         },
         {
           "name": "幽州",
           "role": "辖地",
           "placeId": "sgz-wei-geo-2b0f94e70422",
-          "precision": "unknown"
+          "precision": "historical-region"
         },
         {
           "name": "冀州",
           "role": "辖地",
           "placeId": "eh-ji-zhou",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -6795,13 +6645,13 @@
           "name": "冀州",
           "role": "辖地",
           "placeId": "eh-ji-zhou",
-          "precision": "unknown"
+          "precision": "historical-region"
         },
         {
           "name": "兖州",
           "role": "辖地",
           "placeId": "eh-yan-zhou",
-          "precision": "unknown"
+          "precision": "historical-region"
         },
         {
           "name": "徐州",
@@ -6813,7 +6663,7 @@
           "name": "豫州",
           "role": "辖地",
           "placeId": "sgz-wei-geo-18e35d715fe1",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -6990,24 +6840,6 @@
       "locations": []
     },
     {
-      "id": "sgz-deng-nu-palace-235",
-      "title": "寿春农妇被称登女并安置后宫",
-      "locations": [
-        {
-          "name": "壽春",
-          "role": "述及",
-          "placeId": "shouchun",
-          "precision": "historical-region"
-        },
-        {
-          "name": "後宮",
-          "role": "到达",
-          "placeId": null,
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
       "id": "sgz-deng-nu-dies-238",
       "title": "曹叡病中登女遇害",
       "locations": []
@@ -7137,18 +6969,6 @@
       "id": "sgz-wei-04-39-1",
       "title": "卫将军胡遵去世",
       "locations": []
-    },
-    {
-      "id": "sgz-wei-04-40-1",
-      "title": "邓艾在上邽击败姜维",
-      "locations": [
-        {
-          "name": "上邽",
-          "role": "现场",
-          "placeId": "sgz-wei-geo-b104452b230b",
-          "precision": "unknown"
-        }
-      ]
     },
     {
       "id": "sgz-wei-04-42-1",
@@ -8402,18 +8222,6 @@
       ]
     },
     {
-      "id": "sgz-cao-fang-jinyang-gate-241",
-      "title": "曹芳送司马懿出征",
-      "locations": [
-        {
-          "name": "津阳城门外",
-          "role": "现场",
-          "placeId": null,
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
       "id": "sgz-zhuge-jin-bu-zhi-zhazhong-241",
       "title": "诸葛瑾、步骘进攻柤中",
       "locations": [
@@ -8432,7 +8240,7 @@
         {
           "name": "三州口",
           "role": "现场",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-5afe8f5ef1c4",
           "precision": "unknown"
         }
       ]
@@ -8444,7 +8252,7 @@
         {
           "name": "濊貊地区",
           "role": "现场",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-8e63b5944738",
           "precision": "unknown"
         }
       ]
@@ -8510,13 +8318,13 @@
         {
           "name": "汶县",
           "role": "出发",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-d298120d1d63",
           "precision": "unknown"
         },
         {
           "name": "北丰县",
           "role": "出发",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-70235f60a168",
           "precision": "unknown"
         },
         {
@@ -8655,8 +8463,8 @@
         {
           "name": "后园",
           "role": "述及",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "sgz-wei-geo-8d2bc247ebd1",
+          "precision": "historical-region"
         }
       ]
     },
@@ -8667,8 +8475,8 @@
         {
           "name": "后园",
           "role": "述及",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "sgz-wei-geo-8d2bc247ebd1",
+          "precision": "historical-region"
         }
       ]
     },
@@ -8729,7 +8537,7 @@
         {
           "name": "太清陵",
           "role": "现场",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-951d2c194e18",
           "precision": "unknown"
         }
       ]
@@ -8782,7 +8590,7 @@
         {
           "name": "长乐乡",
           "role": "辖地",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-2bb011398ef0",
           "precision": "unknown"
         }
       ]
@@ -8794,7 +8602,7 @@
         {
           "name": "重门",
           "role": "现场",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-7efa841fe3d2",
           "precision": "unknown"
         },
         {
@@ -8812,7 +8620,7 @@
         {
           "name": "邵陵县",
           "role": "辖地",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-f6824b7223c3",
           "precision": "unknown"
         }
       ]
@@ -8840,8 +8648,8 @@
         {
           "name": "吴",
           "role": "到达",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "sgz-wei-geo-25b5cec084b3",
+          "precision": "historical-region"
         }
       ]
     },
@@ -8896,7 +8704,7 @@
           "name": "玄菟郡",
           "role": "辖地",
           "placeId": "sgz-wei-geo-ef03514fc081",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -8907,8 +8715,8 @@
         {
           "name": "淮南",
           "role": "述及",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "sgz-wei-geo-214f2de00ef9",
+          "precision": "historical-region"
         }
       ]
     },
@@ -8990,8 +8798,8 @@
         {
           "name": "淮南",
           "role": "述及",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "sgz-wei-geo-214f2de00ef9",
+          "precision": "historical-region"
         }
       ]
     },
@@ -9064,7 +8872,7 @@
         {
           "name": "瀍涧之滨",
           "role": "现场",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-6943eed933f6",
           "precision": "unknown"
         }
       ]
@@ -9104,7 +8912,7 @@
           "name": "乐浪",
           "role": "述及",
           "placeId": "sgz-wei-geo-37e108a94aa3",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -9121,25 +8929,7 @@
         {
           "name": "肃慎国",
           "role": "出发",
-          "placeId": null,
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
-      "id": "sgz-v4-houhe",
-      "title": "邓艾在侯和击败姜维",
-      "locations": [
-        {
-          "name": "侯和",
-          "role": "现场",
-          "placeId": null,
-          "precision": "unknown"
-        },
-        {
-          "name": "洮阳",
-          "role": "述及",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-da8d807cab53",
           "precision": "unknown"
         }
       ]
@@ -9156,7 +8946,7 @@
         {
           "name": "甘松",
           "role": "述及",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-230d13a342e5",
           "precision": "unknown"
         },
         {
@@ -9174,7 +8964,7 @@
         {
           "name": "高楼",
           "role": "述及",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-bf05aa75c75d",
           "precision": "unknown"
         },
         {
@@ -9243,7 +9033,7 @@
         {
           "name": "进乘县",
           "role": "述及",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-81a4a5872850",
           "precision": "unknown"
         }
       ]
@@ -9255,8 +9045,8 @@
         {
           "name": "吴",
           "role": "计划到达",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "sgz-wei-geo-25b5cec084b3",
+          "precision": "historical-region"
         }
       ]
     },
@@ -9272,8 +9062,8 @@
         {
           "name": "吴",
           "role": "出发",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "sgz-wei-geo-25b5cec084b3",
+          "precision": "historical-region"
         }
       ]
     },
@@ -9312,7 +9102,7 @@
           "name": "秦国",
           "role": "辖地",
           "placeId": "sgz-wei-geo-44deffe9b0b7",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -9439,7 +9229,7 @@
         {
           "name": "陇右",
           "role": "辖地",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-8a04c25bb9e5",
           "precision": "unknown"
         },
         {
@@ -9592,13 +9382,13 @@
         {
           "name": "康居",
           "role": "出发",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-a683265c86f2",
           "precision": "unknown"
         },
         {
           "name": "大宛",
           "role": "出发",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-0f9b52666b9c",
           "precision": "unknown"
         }
       ]
@@ -9686,13 +9476,13 @@
         {
           "name": "广明乡",
           "role": "辖地",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-ddb1a09934bc",
           "precision": "unknown"
         },
         {
           "name": "宣阳乡",
           "role": "辖地",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-80a649d5f517",
           "precision": "unknown"
         }
       ]
@@ -9772,7 +9562,7 @@
           "name": "陈留",
           "role": "辖地",
           "placeId": "eh-chenliu-01",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -9847,7 +9637,7 @@
         {
           "name": "进乘县",
           "role": "到达",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-81a4a5872850",
           "precision": "unknown"
         }
       ]
@@ -9877,7 +9667,7 @@
         {
           "name": "朐䏰县",
           "role": "出发",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-2ceb2af6b9ff",
           "precision": "unknown"
         }
       ]
@@ -9924,7 +9714,7 @@
         {
           "name": "齐郡白亭",
           "role": "现场",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-22fcbf181c7b",
           "precision": "unknown"
         }
       ]
@@ -10000,25 +9790,13 @@
       "locations": []
     },
     {
-      "id": "sgz-v5-bian-mengjin",
-      "title": "卞氏随军留孟津，病愈后致书甄氏",
-      "locations": [
-        {
-          "name": "孟津",
-          "role": "现场",
-          "placeId": "sgz-wei-geo-a68b3db8bafa",
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
       "id": "sgz-v5-zhen-yi-honours",
       "title": "魏追封甄逸并由甄像袭爵",
       "locations": [
         {
           "name": "中山魏昌安城乡",
           "role": "封邑",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-23094919838e",
           "precision": "unknown"
         }
       ]
@@ -10041,7 +9819,7 @@
           "name": "扬州",
           "role": "述及",
           "placeId": "sgz-wei-geo-85d19bf766e7",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -10259,7 +10037,7 @@
         {
           "name": "蜀郡北部",
           "role": "辖地",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-1f5da3319745",
           "precision": "unknown"
         }
       ]
@@ -10276,7 +10054,7 @@
         {
           "name": "颍川纶氏",
           "role": "辖地",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-843b91d4d9f5",
           "precision": "unknown"
         }
       ]
@@ -10336,18 +10114,6 @@
       "id": "sgz-v6-he-jin-general",
       "title": "黄巾起后何进拜大将军",
       "locations": []
-    },
-    {
-      "id": "sgz-v6-miao-dies",
-      "title": "吴匡、董旻攻杀何苗",
-      "locations": [
-        {
-          "name": "朱爵阙下",
-          "role": "现场",
-          "placeId": null,
-          "precision": "unknown"
-        }
-      ]
     },
     {
       "id": "sgz-v6-bao-xin",
@@ -10518,7 +10284,7 @@
         {
           "name": "澹津亭",
           "role": "封邑",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-a6cb3fc820cf",
           "precision": "unknown"
         }
       ]
@@ -10545,7 +10311,7 @@
         {
           "name": "楚郡",
           "role": "辖地",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-9184620cb414",
           "precision": "unknown"
         }
       ]
@@ -10568,18 +10334,6 @@
       ]
     },
     {
-      "id": "sgz-v6-shao-flees",
-      "title": "袁绍与董卓议废立后出奔冀州",
-      "locations": [
-        {
-          "name": "冀州",
-          "role": "到达",
-          "placeId": "eh-ji-zhou",
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
       "id": "sgz-v6-shao-bohai",
       "title": "董卓拜袁绍为勃海太守",
       "locations": [
@@ -10592,7 +10346,7 @@
         {
           "name": "邟乡",
           "role": "封邑",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-5cc8aecf4a48",
           "precision": "unknown"
         }
       ]
@@ -10664,13 +10418,13 @@
           "name": "青州",
           "role": "辖地",
           "placeId": "sgz-wei-geo-0e16543ac983",
-          "precision": "unknown"
+          "precision": "historical-region"
         },
         {
           "name": "幽州",
           "role": "辖地",
           "placeId": "sgz-wei-geo-2b0f94e70422",
-          "precision": "unknown"
+          "precision": "historical-region"
         },
         {
           "name": "并州",
@@ -10757,7 +10511,7 @@
           "name": "馆陶",
           "role": "述及",
           "placeId": "eh-wei-08",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -10774,7 +10528,7 @@
           "name": "荆州",
           "role": "计划到达",
           "placeId": "sgz-wei-geo-a694ed2096d1",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -10786,7 +10540,7 @@
           "name": "扬州",
           "role": "辖地",
           "placeId": "sgz-wei-geo-85d19bf766e7",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -10827,7 +10581,7 @@
           "name": "扬州",
           "role": "述及",
           "placeId": "sgz-wei-geo-85d19bf766e7",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -10861,7 +10615,7 @@
           "name": "荆州",
           "role": "辖地",
           "placeId": "sgz-wei-geo-a694ed2096d1",
-          "precision": "unknown"
+          "precision": "historical-region"
         },
         {
           "name": "成武",
@@ -10884,7 +10638,7 @@
           "name": "荆州",
           "role": "辖地",
           "placeId": "sgz-wei-geo-a694ed2096d1",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -10912,7 +10666,7 @@
           "name": "柳城",
           "role": "述及",
           "placeId": "sgz-v01-site-liucheng",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -10936,7 +10690,7 @@
           "name": "青州",
           "role": "辖地",
           "placeId": "sgz-wei-geo-0e16543ac983",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -10962,7 +10716,7 @@
         {
           "name": "羌中",
           "role": "现场",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-bba8d3f73f29",
           "precision": "unknown"
         }
       ]
@@ -11074,7 +10828,7 @@
         {
           "name": "郦西山",
           "role": "出发",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-eacdf1964610",
           "precision": "unknown"
         }
       ]
@@ -11143,7 +10897,7 @@
           "name": "陈留",
           "role": "辖地",
           "placeId": "eh-chenliu-01",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -11168,18 +10922,6 @@
       "locations": []
     },
     {
-      "id": "sgz-v7-ji-ling",
-      "title": "纪灵攻刘备，吕布在沛西南射戟解围",
-      "locations": [
-        {
-          "name": "沛西南",
-          "role": "现场",
-          "placeId": null,
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
       "id": "sgz-v7-rice",
       "title": "袁术致书吕布，许送米二十万斛",
       "locations": []
@@ -11192,7 +10934,7 @@
           "name": "兖州",
           "role": "意向",
           "placeId": "eh-yan-zhou",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -11237,13 +10979,13 @@
         {
           "name": "山阳界",
           "role": "现场",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-33448ee597e4",
           "precision": "unknown"
         },
         {
           "name": "平陶",
           "role": "封邑",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-d6e3319816c9",
           "precision": "unknown"
         }
       ]
@@ -11451,24 +11193,12 @@
           "name": "扬州",
           "role": "辖地",
           "placeId": "sgz-wei-geo-85d19bf766e7",
-          "precision": "unknown"
+          "precision": "historical-region"
         },
         {
           "name": "丹杨",
           "role": "辖地",
           "placeId": "sgz-wei-geo-15712bde7634",
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
-      "id": "sgz-v7-chenliu",
-      "title": "臧洪劝张超起兵，同至陈留见张邈计事",
-      "locations": [
-        {
-          "name": "陈留",
-          "role": "现场",
-          "placeId": "eh-chenliu-01",
           "precision": "unknown"
         }
       ]
@@ -11493,7 +11223,7 @@
           "name": "青州",
           "role": "辖地",
           "placeId": "sgz-wei-geo-0e16543ac983",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -11511,7 +11241,7 @@
           "name": "青州",
           "role": "辖地",
           "placeId": "sgz-wei-geo-0e16543ac983",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -11565,7 +11295,7 @@
           "name": "太原",
           "role": "辖地",
           "placeId": "sgz-wei-geo-fc71b8562bce",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -11577,7 +11307,7 @@
           "name": "幽州",
           "role": "辖地",
           "placeId": "sgz-wei-geo-2b0f94e70422",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -11588,7 +11318,7 @@
         {
           "name": "鲜卑",
           "role": "到达",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-a45e6d4333da",
           "precision": "unknown"
         }
       ]
@@ -11612,7 +11342,7 @@
         {
           "name": "甘陵",
           "role": "辖地",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-78c03f24ea31",
           "precision": "unknown"
         }
       ]
@@ -11636,8 +11366,8 @@
         {
           "name": "南宫",
           "role": "述及",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "sgz-wei-geo-fdebe795a583",
+          "precision": "historical-region"
         }
       ]
     },
@@ -11684,7 +11414,7 @@
           "name": "孟津",
           "role": "述及",
           "placeId": "sgz-wei-geo-a68b3db8bafa",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -11696,19 +11426,19 @@
           "name": "冀州",
           "role": "辖地",
           "placeId": "eh-ji-zhou",
-          "precision": "unknown"
+          "precision": "historical-region"
         },
         {
           "name": "青州",
           "role": "辖地",
           "placeId": "sgz-wei-geo-0e16543ac983",
-          "precision": "unknown"
+          "precision": "historical-region"
         },
         {
           "name": "兖州",
           "role": "辖地",
           "placeId": "eh-yan-zhou",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -11748,7 +11478,7 @@
           "name": "幽州",
           "role": "辖地",
           "placeId": "sgz-wei-geo-2b0f94e70422",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -11783,7 +11513,7 @@
           "name": "幽州",
           "role": "辖地",
           "placeId": "sgz-wei-geo-2b0f94e70422",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -11874,18 +11604,6 @@
       ]
     },
     {
-      "id": "sgz-v8-xiyuan",
-      "title": "丁原遣张杨率兵赴蹇硕处，为假司马",
-      "locations": [
-        {
-          "name": "京都",
-          "role": "现场",
-          "placeId": null,
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
       "id": "sgz-v8-grain",
       "title": "张杨向还洛的天子送粮，至洛阳后还野王，拜大司马",
       "locations": [
@@ -11964,7 +11682,13 @@
         {
           "name": "永宁",
           "role": "封邑",
-          "placeId": "han-geo-6078ce6e190c",
+          "placeId": "sgz-wei-geo-34ab96007d20",
+          "precision": "unknown"
+        },
+        {
+          "name": "辽东",
+          "role": "辖地",
+          "placeId": "sgz-v03-site-liaodong",
           "precision": "historical-region"
         }
       ]
@@ -11988,8 +11712,8 @@
         {
           "name": "河洛",
           "role": "意向",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "sgz-wei-geo-05a2a2d9f2d0",
+          "precision": "historical-region"
         }
       ]
     },
@@ -12007,7 +11731,7 @@
           "name": "玄菟",
           "role": "辖地",
           "placeId": "sgz-wei-geo-ef03514fc081",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -12077,7 +11801,7 @@
         {
           "name": "瘿陶",
           "role": "现场",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-5c266545a1a9",
           "precision": "unknown"
         }
       ]
@@ -12089,7 +11813,7 @@
         {
           "name": "黑山",
           "role": "辖地",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-54a93cf39789",
           "precision": "unknown"
         }
       ]
@@ -12106,7 +11830,7 @@
         {
           "name": "黑山",
           "role": "辖地",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-54a93cf39789",
           "precision": "unknown"
         }
       ]
@@ -12136,7 +11860,7 @@
           "name": "柳城",
           "role": "意向",
           "placeId": "sgz-v01-site-liucheng",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -12182,7 +11906,7 @@
         {
           "name": "关西",
           "role": "出发",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-002c1b9a6176",
           "precision": "unknown"
         }
       ]
@@ -12229,7 +11953,7 @@
           "name": "幽州",
           "role": "意向",
           "placeId": "sgz-wei-geo-2b0f94e70422",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -12240,7 +11964,7 @@
         {
           "name": "三郡乌丸",
           "role": "述及",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-2d0b64257295",
           "precision": "unknown"
         }
       ]
@@ -12270,13 +11994,13 @@
           "name": "玄菟",
           "role": "辖地",
           "placeId": "sgz-wei-geo-ef03514fc081",
-          "precision": "unknown"
+          "precision": "historical-region"
         },
         {
           "name": "冀州",
           "role": "辖地",
           "placeId": "eh-ji-zhou",
-          "precision": "unknown"
+          "precision": "historical-region"
         }
       ]
     },
@@ -12293,7 +12017,7 @@
         {
           "name": "乌丸",
           "role": "意向",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-335d40913727",
           "precision": "unknown"
         }
       ]
@@ -12305,7 +12029,7 @@
         {
           "name": "永宁",
           "role": "封邑",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-34ab96007d20",
           "precision": "unknown"
         }
       ]
@@ -12317,8 +12041,8 @@
         {
           "name": "吴",
           "role": "意向",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "sgz-wei-geo-25b5cec084b3",
+          "precision": "historical-region"
         }
       ]
     },
@@ -12358,7 +12082,7 @@
         {
           "name": "宣威",
           "role": "封邑",
-          "placeId": null,
+          "placeId": "sgz-wei-geo-ba077593966e",
           "precision": "unknown"
         }
       ]
@@ -12389,18 +12113,6 @@
       "id": "sgz-v8-yang-pardon",
       "title": "张杨发觉部下谋反后宽赦",
       "locations": []
-    },
-    {
-      "id": "sgz-v8-du-father",
-      "title": "公孙延避吏居玄菟，公孙度为郡吏",
-      "locations": [
-        {
-          "name": "玄菟",
-          "role": "现场",
-          "placeId": "sgz-wei-geo-ef03514fc081",
-          "precision": "unknown"
-        }
-      ]
     },
     {
       "id": "sgz-v8-zan-longhe",
