@@ -9194,7 +9194,94 @@
         "layer": "body",
         "quote": "布敗，東出武關"
       },
-      "summary": "吕布败于李傕郭汜后由武关东出，具体过关位置待考。"
+      "summary": "吕布败于李傕郭汜后由武关东出，具体过关位置待考。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 192,
+            "endYear": 192,
+            "polityId": "han",
+            "era": "初平",
+            "eraYear": 3,
+            "original": "初平三年"
+          },
+          "participants": [
+            {
+              "name": "李傕",
+              "personId": "p-0043",
+              "role": "攻城",
+              "presence": "unspecified"
+            },
+            {
+              "name": "吕布",
+              "personId": "person-7",
+              "role": "出走",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [
+            {
+              "name": "长安",
+              "role": "出发",
+              "placeId": "changan",
+              "precision": "historical-region"
+            },
+            {
+              "name": "武关",
+              "role": "途经",
+              "placeId": null,
+              "precision": "unknown"
+            }
+          ],
+          "citation": {
+            "volume": 7,
+            "paragraphId": "sgz-v07-p0003",
+            "sectionId": "sgz-v07-s01",
+            "layer": "body",
+            "quote": "將數百騎出武關"
+          },
+          "summary": "李傕等攻入长安，吕布率数百骑出武关。"
+        },
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 192,
+            "endYear": 192,
+            "polityId": "han",
+            "era": "初平",
+            "eraYear": 3,
+            "original": "初平三年"
+          },
+          "participants": [
+            {
+              "name": "吕布",
+              "personId": "person-7",
+              "role": "败走",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [
+            {
+              "name": "武关",
+              "role": "途经",
+              "placeId": null,
+              "precision": "unknown"
+            }
+          ],
+          "citation": {
+            "volume": 7,
+            "paragraphId": "sgz-v07-p0003",
+            "sectionId": "sgz-v07-s01",
+            "layer": "annotation",
+            "quote": "時又無閏，不及六旬",
+            "annotationId": "sgz-v07-p0003-n02",
+            "citedWork": "裴松之案"
+          },
+          "summary": "裴松之据四月二十三日诛卓、六月一日败走，驳正文六旬之说。",
+          "variantAccount": true
+        }
+      ]
     },
     {
       "id": "sgz-huangjin-dongping-192",
@@ -10177,7 +10264,44 @@
         "layer": "body",
         "quote": "東屯山陽"
       },
-      "summary": "吕布由乘氏向东，屯在山阳郡域。"
+      "summary": "吕布由乘氏向东，屯在山阳郡域。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 194,
+            "endYear": 194,
+            "polityId": "han",
+            "era": "兴平",
+            "eraYear": 1,
+            "original": "兴平元年"
+          },
+          "participants": [
+            {
+              "name": "吕布",
+              "personId": "person-7",
+              "role": "驻屯",
+              "presence": "attested"
+            }
+          ],
+          "locations": [
+            {
+              "name": "山阳",
+              "role": "现场",
+              "placeId": null,
+              "precision": "unknown"
+            }
+          ],
+          "citation": {
+            "volume": 7,
+            "paragraphId": "sgz-v07-p0006",
+            "sectionId": "sgz-v07-s02",
+            "layer": "body",
+            "quote": "布東屯山陽"
+          },
+          "summary": "旱蝗少谷，吕布东屯山阳。"
+        }
+      ]
     },
     {
       "id": "sgz-cao-cao-dingtao-195",
@@ -10461,6 +10585,48 @@
             "quote": "陳都尉。從擊呂布於濮陽，張超於雍丘，橋曨於苦，皆先登有功，封廣昌亭侯。從征張"
           },
           "summary": "曹操围雍丘，张超自尽。"
+        },
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 195,
+            "endYear": 195,
+            "polityId": "han",
+            "era": "兴平",
+            "eraYear": 2,
+            "original": "兴平二年"
+          },
+          "participants": [
+            {
+              "name": "张超",
+              "personId": null,
+              "role": "被围",
+              "presence": "attested"
+            },
+            {
+              "name": "曹操",
+              "personId": "person-6",
+              "role": "攻城",
+              "presence": "attested"
+            }
+          ],
+          "locations": [
+            {
+              "name": "雍丘",
+              "role": "现场",
+              "placeId": null,
+              "precision": "unknown"
+            }
+          ],
+          "citation": {
+            "volume": 7,
+            "paragraphId": "sgz-v07-p0007",
+            "sectionId": "sgz-v07-s02",
+            "layer": "body",
+            "quote": "斬超及其家"
+          },
+          "summary": "张邈传记曹操破雍丘后斩张超，与武帝纪自杀说存异。",
+          "variantAccount": true
         }
       ]
     },
@@ -34495,7 +34661,101 @@
         "layer": "body",
         "quote": "士夜掩殺布，不獲。事露，布走河內，與張楊合。紹令眾追之，皆畏布，莫敢逼近者"
       },
-      "summary": "吕布离开袁绍后投奔河内张杨。"
+      "summary": "吕布离开袁绍后投奔河内张杨。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "与张燕交兵后"
+          },
+          "participants": [
+            {
+              "name": "袁绍",
+              "personId": "p-0030",
+              "role": "遣兵",
+              "presence": "unspecified"
+            },
+            {
+              "name": "吕布",
+              "personId": "person-7",
+              "role": "脱身",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [
+            {
+              "name": "洛阳",
+              "role": "意向",
+              "placeId": "luoyang",
+              "precision": "historical-region"
+            }
+          ],
+          "citation": {
+            "volume": 7,
+            "paragraphId": "sgz-v07-p0004",
+            "sectionId": "sgz-v07-s01",
+            "layer": "annotation",
+            "quote": "偽使人於帳中鼓箏",
+            "annotationId": "sgz-v07-p0004-n02",
+            "citedWork": "《英雄记》"
+          },
+          "summary": "袁绍假吕布领司隶校尉，吕布逃离后避过夜袭。"
+        },
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "吕布依张杨后"
+          },
+          "participants": [
+            {
+              "name": "张杨",
+              "personId": "sgz-b08-04",
+              "role": "保护",
+              "presence": "unspecified"
+            },
+            {
+              "name": "吕布",
+              "personId": "person-7",
+              "role": "受任",
+              "presence": "unspecified"
+            },
+            {
+              "name": "郭汜",
+              "personId": "p-0044",
+              "role": "授官",
+              "presence": "unspecified"
+            },
+            {
+              "name": "李傕",
+              "personId": "p-0043",
+              "role": "授官",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [
+            {
+              "name": "颍川",
+              "role": "辖地",
+              "placeId": null,
+              "precision": "unknown"
+            }
+          ],
+          "citation": {
+            "volume": 7,
+            "paragraphId": "sgz-v07-p0004",
+            "sectionId": "sgz-v07-s01",
+            "layer": "annotation",
+            "quote": "內實保護布",
+            "annotationId": "sgz-v07-p0004-n03",
+            "citedWork": "《英雄记》"
+          },
+          "summary": "张杨暗中保护吕布，李傕郭汜转而授布颍川太守。"
+        }
+      ]
     },
     {
       "id": "sgz-wei-07-5-1",
@@ -34570,7 +34830,61 @@
         "layer": "body",
         "quote": "備東擊術，布襲取下邳，備還歸布。布遣備屯小沛。布自稱徐州刺史"
       },
-      "summary": "吕布乘刘备与袁术交战袭取下邳。"
+      "summary": "吕布乘刘备与袁术交战袭取下邳。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "刘备东击袁术时"
+          },
+          "participants": [
+            {
+              "name": "许耽",
+              "personId": null,
+              "role": "遣使",
+              "presence": "unspecified"
+            },
+            {
+              "name": "章诳",
+              "personId": null,
+              "role": "报信",
+              "presence": "unspecified"
+            },
+            {
+              "name": "吕布",
+              "personId": "person-7",
+              "role": "入城",
+              "presence": "attested"
+            },
+            {
+              "name": "曹豹",
+              "personId": null,
+              "role": "被述及",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [
+            {
+              "name": "下邳",
+              "role": "现场",
+              "placeId": "xiapi",
+              "precision": "historical-region"
+            }
+          ],
+          "citation": {
+            "volume": 7,
+            "paragraphId": "sgz-v07-p0008",
+            "sectionId": "sgz-v07-s02",
+            "layer": "annotation",
+            "quote": "天明，丹楊兵悉開門內布兵",
+            "annotationId": "sgz-v07-p0008-n01",
+            "citedWork": "《英雄记》"
+          },
+          "summary": "许耽遣章诳夜见吕布，章诳称张飞杀曹豹，丹杨兵开门纳布。"
+        }
+      ]
     },
     {
       "id": "sgz-wei-07-16-1",
@@ -34614,7 +34928,53 @@
         "layer": "body",
         "quote": "見兄邈計事。邈亦素有心，會於酸棗，邈謂超曰：「聞弟為郡守，政教威恩，不由己"
       },
-      "summary": "臧洪与张邈等在酸枣会盟。"
+      "summary": "臧洪与张邈等在酸枣会盟。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 190,
+            "endYear": 190,
+            "polityId": "han",
+            "era": "初平",
+            "eraYear": 1,
+            "original": "初平元年"
+          },
+          "participants": [
+            {
+              "name": "臧洪",
+              "personId": "sgz-b07-05",
+              "role": "主盟",
+              "presence": "attested"
+            },
+            {
+              "name": "刘表",
+              "personId": "p-0070",
+              "role": "被辨非与盟者",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [
+            {
+              "name": "酸枣",
+              "role": "现场",
+              "placeId": "suanzao",
+              "precision": "historical-region"
+            }
+          ],
+          "citation": {
+            "volume": 7,
+            "paragraphId": "sgz-v07-p0016",
+            "sectionId": "sgz-v07-s05",
+            "layer": "annotation",
+            "quote": "何由得與洪同壇而盟乎",
+            "annotationId": "sgz-v07-p0016-n01",
+            "citedWork": "裴松之案《魏氏春秋》"
+          },
+          "summary": "裴松之据盟辞驳刘表等与盟之说。",
+          "variantAccount": true
+        }
+      ]
     },
     {
       "id": "sgz-wei-07-17-1",
@@ -56717,7 +57077,49 @@
         "layer": "body",
         "quote": "卓又使呂布殺執金吾丁原"
       },
-      "summary": "吕布杀丁原，董卓兼并其部众。"
+      "summary": "吕布杀丁原，董卓兼并其部众。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 189,
+            "endYear": 189,
+            "polityId": "han",
+            "era": "中平",
+            "eraYear": 6,
+            "original": "中平六年"
+          },
+          "participants": [
+            {
+              "name": "吕布",
+              "personId": "person-7",
+              "role": "斩丁原",
+              "presence": "unspecified"
+            },
+            {
+              "name": "董卓",
+              "personId": "p-0032",
+              "role": "授官",
+              "presence": "unspecified"
+            },
+            {
+              "name": "丁原",
+              "personId": null,
+              "role": "被杀",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 7,
+            "paragraphId": "sgz-v07-p0001",
+            "sectionId": "sgz-v07-s01",
+            "layer": "body",
+            "quote": "布斬原首詣卓"
+          },
+          "summary": "吕布持丁原首级见董卓，拜骑都尉。"
+        }
+      ]
     },
     {
       "id": "sgz-v6-he-jin-general",
@@ -63429,6 +63831,3176 @@
         "citedWork": "《先贤行状》"
       },
       "summary": "韩嵩避居郦西山中，黄巾起后南走。"
+    },
+    {
+      "id": "sgz-v7-clerk",
+      "category": "人物活动",
+      "title": "丁原屯河内时任吕布为主簿",
+      "placeId": null,
+      "sourceOrder": 7001772,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "灵帝崩前"
+      },
+      "participants": [
+        {
+          "name": "丁原",
+          "personId": null,
+          "role": "任用",
+          "presence": "unspecified"
+        },
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "受任",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "河内",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0001",
+        "sectionId": "sgz-v07-s01",
+        "layer": "body",
+        "quote": "以布為主簿"
+      },
+      "summary": "丁原屯河内时任吕布为主簿。"
+    },
+    {
+      "id": "sgz-v7-ding-officer",
+      "category": "人物活动",
+      "title": "丁原早年为南县吏",
+      "placeId": null,
+      "sourceOrder": 7001774,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "未载任年"
+      },
+      "participants": [
+        {
+          "name": "丁原",
+          "personId": null,
+          "role": "任吏",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "南县",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0001",
+        "sectionId": "sgz-v07-s01",
+        "layer": "annotation",
+        "quote": "為南縣吏",
+        "annotationId": "sgz-v07-p0001-n01",
+        "citedWork": "《英雄记》"
+      },
+      "summary": "丁原早年为南县吏。"
+    },
+    {
+      "id": "sgz-v7-general",
+      "category": "人物活动",
+      "title": "吕布升中郎将，封都亭侯",
+      "placeId": null,
+      "sourceOrder": 7001875,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 189,
+        "endYear": 192,
+        "original": "归董卓后至卓死前"
+      },
+      "participants": [
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0002",
+        "sectionId": "sgz-v07-s01",
+        "layer": "body",
+        "quote": "稍遷至中郎將"
+      },
+      "summary": "吕布升中郎将，封都亭侯。"
+    },
+    {
+      "id": "sgz-v7-halberd",
+      "category": "人物活动",
+      "title": "董卓因小事向吕布掷戟，吕布避开",
+      "placeId": null,
+      "sourceOrder": 7001876,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 189,
+        "endYear": 192,
+        "original": "归卓后至卓死前"
+      },
+      "participants": [
+        {
+          "name": "董卓",
+          "personId": "p-0032",
+          "role": "掷戟",
+          "presence": "unspecified"
+        },
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "避戟",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0002",
+        "sectionId": "sgz-v07-s01",
+        "layer": "body",
+        "quote": "拔手戟擲布"
+      },
+      "summary": "董卓因小事向吕布掷戟，吕布避开。"
+    },
+    {
+      "id": "sgz-v7-guard",
+      "category": "人物活动",
+      "title": "吕布守中阁时与董卓侍婢私通",
+      "placeId": null,
+      "sourceOrder": 7001877,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "向王允陈情前"
+      },
+      "participants": [
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "守阁",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "中阁",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0002",
+        "sectionId": "sgz-v07-s01",
+        "layer": "body",
+        "quote": "布與卓侍婢私通"
+      },
+      "summary": "吕布守中阁时与董卓侍婢私通。"
+    },
+    {
+      "id": "sgz-v7-wenhou",
+      "category": "任官",
+      "title": "吕布假节进封温侯，与王允掌朝政",
+      "placeId": null,
+      "sourceOrder": 7001979,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 192,
+        "endYear": 192,
+        "polityId": "han",
+        "era": "初平",
+        "eraYear": 3,
+        "original": "初平三年"
+      },
+      "participants": [
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "受封",
+          "presence": "unspecified"
+        },
+        {
+          "name": "王允",
+          "personId": "p-0041",
+          "role": "授官",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0003",
+        "sectionId": "sgz-v07-s01",
+        "layer": "body",
+        "quote": "假節，儀比三司"
+      },
+      "summary": "吕布假节进封温侯，与王允掌朝政。"
+    },
+    {
+      "id": "sgz-v7-guo-si",
+      "category": "人物活动",
+      "title": "郭汜在长安城北与吕布交战受伤",
+      "placeId": "changan",
+      "sourceOrder": 7001981,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 192,
+        "endYear": 192,
+        "polityId": "han",
+        "era": "初平",
+        "eraYear": 3,
+        "original": "初平三年"
+      },
+      "participants": [
+        {
+          "name": "郭汜",
+          "personId": "p-0044",
+          "role": "交战",
+          "presence": "attested"
+        },
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "交战",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "长安",
+          "role": "现场",
+          "placeId": "changan",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0003",
+        "sectionId": "sgz-v07-s01",
+        "layer": "annotation",
+        "quote": "布以矛刺中汜",
+        "annotationId": "sgz-v07-p0003-n01",
+        "citedWork": "《英雄记》"
+      },
+      "summary": "郭汜在长安城北与吕布交战受伤。"
+    },
+    {
+      "id": "sgz-v7-shu-refuses",
+      "category": "人物活动",
+      "title": "袁术拒纳吕布，吕布北投袁绍",
+      "placeId": null,
+      "sourceOrder": 7002083,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "出武关后"
+      },
+      "participants": [
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "投奔",
+          "presence": "unspecified"
+        },
+        {
+          "name": "袁术",
+          "personId": "p-0031",
+          "role": "拒纳",
+          "presence": "unspecified"
+        },
+        {
+          "name": "袁绍",
+          "personId": "p-0030",
+          "role": "接纳",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0004",
+        "sectionId": "sgz-v07-s01",
+        "layer": "body",
+        "quote": "術惡其反覆，拒而不受"
+      },
+      "summary": "袁术拒纳吕布，吕布北投袁绍。"
+    },
+    {
+      "id": "sgz-v7-changshan",
+      "category": "战事",
+      "title": "吕布与袁绍合击张燕于常山",
+      "placeId": null,
+      "sourceOrder": 7002084,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 192,
+        "endYear": 194,
+        "original": "出武关后至入兖州前"
+      },
+      "participants": [
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "交战",
+          "presence": "attested"
+        },
+        {
+          "name": "袁绍",
+          "personId": "p-0030",
+          "role": "合击",
+          "presence": "unspecified"
+        },
+        {
+          "name": "张燕",
+          "personId": "sgz-b08-07",
+          "role": "交战",
+          "presence": "attested"
+        },
+        {
+          "name": "成廉",
+          "personId": null,
+          "role": "随战",
+          "presence": "attested"
+        },
+        {
+          "name": "魏越",
+          "personId": null,
+          "role": "随战",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "常山",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0004",
+        "sectionId": "sgz-v07-s01",
+        "layer": "body",
+        "quote": "紹與布擊張燕于常山"
+      },
+      "summary": "吕布与袁绍合击张燕于常山。"
+    },
+    {
+      "id": "sgz-v7-miao-office",
+      "category": "任官",
+      "title": "张邈由骑都尉迁陈留太守",
+      "placeId": null,
+      "sourceOrder": 7002187,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "起兵讨董前"
+      },
+      "participants": [
+        {
+          "name": "张邈",
+          "personId": "p-0033",
+          "role": "任官",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "陈留",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0005",
+        "sectionId": "sgz-v07-s02",
+        "layer": "body",
+        "quote": "遷陳留太守"
+      },
+      "summary": "张邈由骑都尉迁陈留太守。"
+    },
+    {
+      "id": "sgz-v7-miao-protected",
+      "category": "人物活动",
+      "title": "曹操拒绝袁绍杀张邈的要求",
+      "placeId": null,
+      "sourceOrder": 7002188,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "袁绍为盟主后"
+      },
+      "participants": [
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "拒绝",
+          "presence": "unspecified"
+        },
+        {
+          "name": "袁绍",
+          "personId": "p-0030",
+          "role": "请杀",
+          "presence": "unspecified"
+        },
+        {
+          "name": "张邈",
+          "personId": "p-0033",
+          "role": "被保护",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0005",
+        "sectionId": "sgz-v07-s02",
+        "layer": "body",
+        "quote": "紹使太祖殺邈，太祖不聽"
+      },
+      "summary": "曹操拒绝袁绍杀张邈的要求。"
+    },
+    {
+      "id": "sgz-v7-oath",
+      "category": "人物活动",
+      "title": "吕布经过张邈处，与之执手为誓",
+      "placeId": null,
+      "sourceOrder": 7002289,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 192,
+        "endYear": 194,
+        "original": "投张杨途中至迎布前"
+      },
+      "participants": [
+        {
+          "name": "张邈",
+          "personId": "p-0033",
+          "role": "盟誓",
+          "presence": "unspecified"
+        },
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "盟誓",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0006",
+        "sectionId": "sgz-v07-s02",
+        "layer": "body",
+        "quote": "把手共誓"
+      },
+      "summary": "吕布经过张邈处，与之执手为誓。"
+    },
+    {
+      "id": "sgz-v7-welcome",
+      "category": "人物活动",
+      "title": "陈宫等说张邈迎吕布据濮阳",
+      "placeId": "puyang",
+      "sourceOrder": 7002290,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 194,
+        "endYear": 194,
+        "polityId": "han",
+        "era": "兴平",
+        "eraYear": 1,
+        "original": "兴平元年"
+      },
+      "participants": [
+        {
+          "name": "陈宫",
+          "personId": "p-0047",
+          "role": "迎立",
+          "presence": "unspecified"
+        },
+        {
+          "name": "张邈",
+          "personId": "p-0033",
+          "role": "同意",
+          "presence": "unspecified"
+        },
+        {
+          "name": "张超",
+          "personId": null,
+          "role": "参与",
+          "presence": "unspecified"
+        },
+        {
+          "name": "许汜",
+          "personId": null,
+          "role": "参与",
+          "presence": "unspecified"
+        },
+        {
+          "name": "王楷",
+          "personId": null,
+          "role": "参与",
+          "presence": "unspecified"
+        },
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "据城",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "濮阳",
+          "role": "现场",
+          "placeId": "puyang",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0006",
+        "sectionId": "sgz-v07-s02",
+        "layer": "body",
+        "quote": "東迎布爲兖州牧"
+      },
+      "summary": "陈宫等说张邈迎吕布据濮阳。"
+    },
+    {
+      "id": "sgz-v7-juye",
+      "category": "人物活动",
+      "title": "吕布在钜野战败，东奔刘备",
+      "placeId": null,
+      "sourceOrder": 7002293,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 195,
+        "endYear": 195,
+        "polityId": "han",
+        "era": "兴平",
+        "eraYear": 2,
+        "original": "兴平二年"
+      },
+      "participants": [
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "攻布",
+          "presence": "attested"
+        },
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "败走",
+          "presence": "attested"
+        },
+        {
+          "name": "刘备",
+          "personId": "person-1",
+          "role": "受投",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "钜野",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0006",
+        "sectionId": "sgz-v07-s02",
+        "layer": "body",
+        "quote": "擊破布於鉅野"
+      },
+      "summary": "吕布在钜野战败，东奔刘备。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "东奔刘备后"
+          },
+          "participants": [
+            {
+              "name": "吕布",
+              "personId": "person-7",
+              "role": "设饮",
+              "presence": "unspecified"
+            },
+            {
+              "name": "刘备",
+              "personId": "person-1",
+              "role": "赴会",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 7,
+            "paragraphId": "sgz-v07-p0007",
+            "sectionId": "sgz-v07-s02",
+            "layer": "annotation",
+            "quote": "名備爲弟",
+            "annotationId": "sgz-v07-p0007-n01",
+            "citedWork": "《英雄记》"
+          },
+          "summary": "吕布东投刘备后设饮相见，称备为弟。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-miao-death",
+      "category": "人物活动",
+      "title": "张邈赴袁术处求援，途中为部下所杀",
+      "placeId": null,
+      "sourceOrder": 7002395,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 195,
+        "endYear": 195,
+        "polityId": "han",
+        "era": "兴平",
+        "eraYear": 2,
+        "original": "兴平二年"
+      },
+      "participants": [
+        {
+          "name": "张邈",
+          "personId": "p-0033",
+          "role": "求援遇害",
+          "presence": "unspecified"
+        },
+        {
+          "name": "袁术",
+          "personId": "p-0031",
+          "role": "求援对象",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0007",
+        "sectionId": "sgz-v07-s02",
+        "layer": "body",
+        "quote": "自爲其兵所殺"
+      },
+      "summary": "张邈赴袁术处求援，途中为部下所杀。"
+    },
+    {
+      "id": "sgz-v7-miao-remonstrates",
+      "category": "人物活动",
+      "title": "献帝春秋记张邈劝袁术勿称尊号，裴松之存疑",
+      "placeId": null,
+      "sourceOrder": 7002397,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "与张邈求援遇害的记载难合"
+      },
+      "participants": [
+        {
+          "name": "张邈",
+          "personId": "p-0033",
+          "role": "进谏",
+          "presence": "unspecified"
+        },
+        {
+          "name": "袁术",
+          "personId": "p-0031",
+          "role": "议称号",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0007",
+        "sectionId": "sgz-v07-s02",
+        "layer": "annotation",
+        "quote": "何爲捨此而欲稱制",
+        "annotationId": "sgz-v07-p0007-n02",
+        "citedWork": "《献帝春秋》"
+      },
+      "summary": "献帝春秋记张邈劝袁术勿称尊号，裴松之存疑。",
+      "variantAccount": true
+    },
+    {
+      "id": "sgz-v7-xiaopei",
+      "category": "人物活动",
+      "title": "吕布遣刘备屯小沛，自称徐州刺史",
+      "placeId": null,
+      "sourceOrder": 7002498,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "袭取下邳后"
+      },
+      "participants": [
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "遣屯",
+          "presence": "unspecified"
+        },
+        {
+          "name": "刘备",
+          "personId": "person-1",
+          "role": "屯驻",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "小沛",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0008",
+        "sectionId": "sgz-v07-s02",
+        "layer": "body",
+        "quote": "布遣備屯小沛"
+      },
+      "summary": "吕布遣刘备屯小沛，自称徐州刺史。"
+    },
+    {
+      "id": "sgz-v7-ji-ling",
+      "category": "战事",
+      "title": "纪灵攻刘备，吕布在沛西南射戟解围",
+      "placeId": null,
+      "sourceOrder": 7002499,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "刘备屯小沛后"
+      },
+      "participants": [
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "解围",
+          "presence": "attested"
+        },
+        {
+          "name": "纪灵",
+          "personId": null,
+          "role": "罢兵",
+          "presence": "attested"
+        },
+        {
+          "name": "刘备",
+          "personId": "person-1",
+          "role": "求救",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "沛西南",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0008",
+        "sectionId": "sgz-v07-s02",
+        "layer": "body",
+        "quote": "布舉弓射戟，正中小支"
+      },
+      "summary": "纪灵攻刘备，吕布在沛西南射戟解围。"
+    },
+    {
+      "id": "sgz-v7-rice",
+      "category": "人物活动",
+      "title": "袁术致书吕布，许送米二十万斛",
+      "placeId": null,
+      "sourceOrder": 7002500,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "吕布初入徐州"
+      },
+      "participants": [
+        {
+          "name": "袁术",
+          "personId": "p-0031",
+          "role": "许米",
+          "presence": "unspecified"
+        },
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "收书",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0008",
+        "sectionId": "sgz-v07-s02",
+        "layer": "annotation",
+        "quote": "今送米二十萬斛",
+        "annotationId": "sgz-v07-p0008-n01",
+        "citedWork": "《英雄记》"
+      },
+      "summary": "袁术致书吕布，许送米二十万斛。"
+    },
+    {
+      "id": "sgz-v7-jin-shang",
+      "category": "人物活动",
+      "title": "金尚赴兖州不成，南依袁术",
+      "placeId": null,
+      "sourceOrder": 7002501,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "曹操已临兖州时"
+      },
+      "participants": [
+        {
+          "name": "金尚",
+          "personId": null,
+          "role": "赴任",
+          "presence": "unspecified"
+        },
+        {
+          "name": "袁术",
+          "personId": "p-0031",
+          "role": "接纳",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "兖州",
+          "role": "意向",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0008",
+        "sectionId": "sgz-v07-s02",
+        "layer": "annotation",
+        "quote": "尚南依袁術",
+        "annotationId": "sgz-v07-p0008-n01",
+        "citedWork": "《典略》"
+      },
+      "summary": "金尚赴兖州不成，南依袁术。"
+    },
+    {
+      "id": "sgz-v7-jin-death",
+      "category": "人物活动",
+      "title": "金尚拒受太尉，逃归时被袁术所害",
+      "placeId": null,
+      "sourceOrder": 7002502,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "approximate",
+        "startYear": 197,
+        "endYear": 197,
+        "original": "建安初，术僭号后"
+      },
+      "participants": [
+        {
+          "name": "金尚",
+          "personId": null,
+          "role": "遇害",
+          "presence": "unspecified"
+        },
+        {
+          "name": "袁术",
+          "personId": "p-0031",
+          "role": "杀害",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0008",
+        "sectionId": "sgz-v07-s02",
+        "layer": "annotation",
+        "quote": "尚逃還，爲術所害",
+        "annotationId": "sgz-v07-p0008-n01",
+        "citedWork": "《典略》"
+      },
+      "summary": "金尚拒受太尉，逃归时被袁术所害。"
+    },
+    {
+      "id": "sgz-v7-jin-wei",
+      "category": "任官",
+      "title": "金尚丧至京师，诏百官吊祭并拜其子金玮为郎中",
+      "placeId": null,
+      "sourceOrder": 7002503,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "金尚死后"
+      },
+      "participants": [
+        {
+          "name": "金尚",
+          "personId": null,
+          "role": "获吊祭",
+          "presence": "unspecified"
+        },
+        {
+          "name": "金玮",
+          "personId": null,
+          "role": "受任",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "京师",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0008",
+        "sectionId": "sgz-v07-s02",
+        "layer": "annotation",
+        "quote": "拜子瑋郎中",
+        "annotationId": "sgz-v07-p0008-n01",
+        "citedWork": "《典略》"
+      },
+      "summary": "金尚丧至京师，诏百官吊祭并拜其子金玮为郎中。"
+    },
+    {
+      "id": "sgz-v7-hao-meng",
+      "category": "战事",
+      "title": "郝萌反于下邳，高顺与曹性平乱",
+      "placeId": "xiapi",
+      "sourceOrder": 7002505,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 196,
+        "endYear": 196,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 1,
+        "original": "建安元年六月",
+        "month": "六月"
+      },
+      "participants": [
+        {
+          "name": "郝萌",
+          "personId": null,
+          "role": "反叛",
+          "presence": "attested"
+        },
+        {
+          "name": "高顺",
+          "personId": null,
+          "role": "平乱",
+          "presence": "attested"
+        },
+        {
+          "name": "曹性",
+          "personId": null,
+          "role": "反击",
+          "presence": "attested"
+        },
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "避乱",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "下邳",
+          "role": "现场",
+          "placeId": "xiapi",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0008",
+        "sectionId": "sgz-v07-s02",
+        "layer": "annotation",
+        "quote": "郝萌反，將兵入布所治下邳府",
+        "annotationId": "sgz-v07-p0008-n01",
+        "citedWork": "《英雄记》"
+      },
+      "summary": "郝萌反于下邳，高顺与曹性平乱。"
+    },
+    {
+      "id": "sgz-v7-cao-xing",
+      "category": "人物活动",
+      "title": "曹性指陈宫同谋，伤愈后接领郝萌旧营",
+      "placeId": null,
+      "sourceOrder": 7002506,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "郝萌反后"
+      },
+      "participants": [
+        {
+          "name": "曹性",
+          "personId": null,
+          "role": "领营",
+          "presence": "unspecified"
+        },
+        {
+          "name": "陈宫",
+          "personId": "p-0047",
+          "role": "被指同谋",
+          "presence": "unspecified"
+        },
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "任命",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0008",
+        "sectionId": "sgz-v07-s02",
+        "layer": "annotation",
+        "quote": "使安撫萌故營，領其衆",
+        "annotationId": "sgz-v07-p0008-n01",
+        "citedWork": "《英雄记》"
+      },
+      "summary": "曹性指陈宫同谋，伤愈后接领郝萌旧营。"
+    },
+    {
+      "id": "sgz-v7-marriage",
+      "category": "人物活动",
+      "title": "陈珪说吕布绝婚，韩胤被械送许市处死",
+      "placeId": null,
+      "sourceOrder": 7002607,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 197,
+        "endYear": 197,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 2,
+        "original": "建安二年"
+      },
+      "participants": [
+        {
+          "name": "陈珪",
+          "personId": null,
+          "role": "劝说",
+          "presence": "unspecified"
+        },
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "绝婚",
+          "presence": "unspecified"
+        },
+        {
+          "name": "韩胤",
+          "personId": null,
+          "role": "被杀",
+          "presence": "attested"
+        },
+        {
+          "name": "袁术",
+          "personId": "p-0031",
+          "role": "求婚",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "许市",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0009",
+        "sectionId": "sgz-v07-s02",
+        "layer": "body",
+        "quote": "械送韓胤，梟首許市"
+      },
+      "summary": "陈珪说吕布绝婚，韩胤被械送许市处死。"
+    },
+    {
+      "id": "sgz-v7-deng-office",
+      "category": "任官",
+      "title": "吕布拜左将军，遣陈登谢恩，曹操拜登为广陵太守",
+      "placeId": null,
+      "sourceOrder": 7002608,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "与袁术绝婚后"
+      },
+      "participants": [
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "遣使",
+          "presence": "unspecified"
+        },
+        {
+          "name": "陈登",
+          "personId": "person-5",
+          "role": "奉章受任",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "授官",
+          "presence": "unspecified"
+        },
+        {
+          "name": "陈珪",
+          "personId": null,
+          "role": "增秩",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "广陵",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0009",
+        "sectionId": "sgz-v07-s02",
+        "layer": "body",
+        "quote": "拜登廣陵太守"
+      },
+      "summary": "吕布拜左将军，遣陈登谢恩，曹操拜登为广陵太守。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "山阳界失诏后"
+          },
+          "participants": [
+            {
+              "name": "王则",
+              "personId": null,
+              "role": "持诏",
+              "presence": "unspecified"
+            },
+            {
+              "name": "吕布",
+              "personId": "person-7",
+              "role": "受印",
+              "presence": "unspecified"
+            },
+            {
+              "name": "陈登",
+              "personId": "person-5",
+              "role": "奉章",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 7,
+            "paragraphId": "sgz-v07-p0009",
+            "sectionId": "sgz-v07-s02",
+            "layer": "annotation",
+            "quote": "又封平東將軍印綬來拜布",
+            "annotationId": "sgz-v07-p0009-n01",
+            "citedWork": "《英雄记》"
+          },
+          "summary": "《英雄记》记王则重授平东将军印绶，继言陈登奉章。正文在陈登奉章前记拜左将军，两层记载分列。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-edict",
+      "category": "任官",
+      "title": "吕布受封平陶侯，诏书在山阳界遗失",
+      "placeId": null,
+      "sourceOrder": 7002609,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "天子在河东时"
+      },
+      "participants": [
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "山阳界",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "平陶",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0009",
+        "sectionId": "sgz-v07-s02",
+        "layer": "annotation",
+        "quote": "使人於山陽界亡失文字",
+        "annotationId": "sgz-v07-p0009-n01",
+        "citedWork": "《英雄记》"
+      },
+      "summary": "吕布受封平陶侯，诏书在山阳界遗失。"
+    },
+    {
+      "id": "sgz-v7-xuzhou",
+      "category": "人物活动",
+      "title": "吕布求徐州牧未获，陈登转述曹操鹰虎之喻",
+      "placeId": null,
+      "sourceOrder": 7002710,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "陈登奉章归后"
+      },
+      "participants": [
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "求官",
+          "presence": "unspecified"
+        },
+        {
+          "name": "陈登",
+          "personId": "person-5",
+          "role": "答问",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "被转述",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "徐州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0010",
+        "sectionId": "sgz-v07-s02",
+        "layer": "body",
+        "quote": "始，布因登求徐州牧"
+      },
+      "summary": "吕布求徐州牧未获，陈登转述曹操鹰虎之喻。"
+    },
+    {
+      "id": "sgz-v7-zhang-xun",
+      "category": "战事",
+      "title": "韩暹杨奉转助吕布，张勋兵败",
+      "placeId": null,
+      "sourceOrder": 7002811,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 197,
+        "endYear": 197,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 2,
+        "original": "建安二年"
+      },
+      "participants": [
+        {
+          "name": "韩暹",
+          "personId": null,
+          "role": "转向",
+          "presence": "unspecified"
+        },
+        {
+          "name": "杨奉",
+          "personId": "p-0050",
+          "role": "转向",
+          "presence": "unspecified"
+        },
+        {
+          "name": "张勋",
+          "personId": null,
+          "role": "败军",
+          "presence": "unspecified"
+        },
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "说合",
+          "presence": "unspecified"
+        },
+        {
+          "name": "陈珪",
+          "personId": null,
+          "role": "献策",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0011",
+        "sectionId": "sgz-v07-s02",
+        "layer": "body",
+        "quote": "於是暹、奉從之，勳大破敗"
+      },
+      "summary": "韩暹杨奉转助吕布，张勋兵败。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 197,
+            "endYear": 197,
+            "polityId": "han",
+            "era": "建安",
+            "eraYear": 2,
+            "original": "建安二年"
+          },
+          "participants": [
+            {
+              "name": "吕布",
+              "personId": "person-7",
+              "role": "致书",
+              "presence": "unspecified"
+            },
+            {
+              "name": "韩暹",
+              "personId": null,
+              "role": "应布",
+              "presence": "unspecified"
+            },
+            {
+              "name": "杨奉",
+              "personId": "p-0050",
+              "role": "应布",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 7,
+            "paragraphId": "sgz-v07-p0011",
+            "sectionId": "sgz-v07-s02",
+            "layer": "annotation",
+            "quote": "暹、奉得書，即迴計從布",
+            "annotationId": "sgz-v07-p0011-n01",
+            "citedWork": "《九州春秋》"
+          },
+          "summary": "九州春秋录吕布致韩暹杨奉书及二军响应。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-zhongli",
+      "category": "人物活动",
+      "title": "吕布与韩暹杨奉至钟离而还，渡淮后留书袁术",
+      "placeId": null,
+      "sourceOrder": 7002813,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "张勋兵败后"
+      },
+      "participants": [
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "行军",
+          "presence": "attested"
+        },
+        {
+          "name": "杨奉",
+          "personId": "p-0050",
+          "role": "同行",
+          "presence": "unspecified"
+        },
+        {
+          "name": "韩暹",
+          "personId": null,
+          "role": "同行",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "钟离",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "淮水",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "寿春",
+          "role": "意向",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0011",
+        "sectionId": "sgz-v07-s02",
+        "layer": "annotation",
+        "quote": "到鍾離，大獲而還",
+        "annotationId": "sgz-v07-p0011-n01",
+        "citedWork": "《英雄记》"
+      },
+      "summary": "吕布与韩暹杨奉至钟离而还，渡淮后留书袁术。"
+    },
+    {
+      "id": "sgz-v7-xiao-jian",
+      "category": "人物活动",
+      "title": "琅邪相萧建得吕布书，遣主簿贡马",
+      "placeId": null,
+      "sourceOrder": 7002814,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "臧霸袭莒前"
+      },
+      "participants": [
+        {
+          "name": "萧建",
+          "personId": null,
+          "role": "遣使",
+          "presence": "unspecified"
+        },
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "致书",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "莒",
+          "role": "治所",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0011",
+        "sectionId": "sgz-v07-s02",
+        "layer": "annotation",
+        "quote": "貢良馬五匹",
+        "annotationId": "sgz-v07-p0011-n01",
+        "citedWork": "《英雄记》"
+      },
+      "summary": "琅邪相萧建得吕布书，遣主簿贡马。"
+    },
+    {
+      "id": "sgz-v7-ju",
+      "category": "战事",
+      "title": "臧霸袭破萧建，吕布随后攻莒不克，还下邳后复和",
+      "placeId": null,
+      "sourceOrder": 7002815,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "萧建贡马后"
+      },
+      "participants": [
+        {
+          "name": "臧霸",
+          "personId": "sgz-b18-03",
+          "role": "守城",
+          "presence": "attested"
+        },
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "攻城",
+          "presence": "attested"
+        },
+        {
+          "name": "萧建",
+          "personId": null,
+          "role": "被袭",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "莒",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "下邳",
+          "role": "到达",
+          "placeId": "xiapi",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0011",
+        "sectionId": "sgz-v07-s02",
+        "layer": "annotation",
+        "quote": "布不能拔，引還下邳",
+        "annotationId": "sgz-v07-p0011-n01",
+        "citedWork": "《英雄记》"
+      },
+      "summary": "臧霸袭破萧建，吕布随后攻莒不克，还下邳后复和。"
+    },
+    {
+      "id": "sgz-v7-gao-pei",
+      "category": "战事",
+      "title": "高顺攻破沛城刘备军，又败夏侯惇援军",
+      "placeId": null,
+      "sourceOrder": 7002916,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 198,
+        "endYear": 198,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 3,
+        "original": "建安三年"
+      },
+      "participants": [
+        {
+          "name": "高顺",
+          "personId": null,
+          "role": "攻沛",
+          "presence": "attested"
+        },
+        {
+          "name": "刘备",
+          "personId": "person-1",
+          "role": "被攻",
+          "presence": "attested"
+        },
+        {
+          "name": "夏侯惇",
+          "personId": "sgz-b09-01",
+          "role": "救援",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "沛",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0012",
+        "sectionId": "sgz-v07-s02",
+        "layer": "body",
+        "quote": "遣高順攻劉備於沛"
+      },
+      "summary": "高顺攻破沛城刘备军，又败夏侯惇援军。"
+    },
+    {
+      "id": "sgz-v7-send-daughter",
+      "category": "人物活动",
+      "title": "许汜王楷向袁术告急，吕布夜送女受阻还城",
+      "placeId": null,
+      "sourceOrder": 7002919,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 198,
+        "endYear": 198,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 3,
+        "original": "建安三年"
+      },
+      "participants": [
+        {
+          "name": "许汜",
+          "personId": null,
+          "role": "求援",
+          "presence": "unspecified"
+        },
+        {
+          "name": "王楷",
+          "personId": null,
+          "role": "求援",
+          "presence": "unspecified"
+        },
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "送女",
+          "presence": "attested"
+        },
+        {
+          "name": "袁术",
+          "personId": "p-0031",
+          "role": "受请",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "下邳",
+          "role": "出发",
+          "placeId": "xiapi",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0012",
+        "sectionId": "sgz-v07-s02",
+        "layer": "annotation",
+        "quote": "格射不得過，復還城",
+        "annotationId": "sgz-v07-p0012-n02",
+        "citedWork": "《英雄记》"
+      },
+      "summary": "许汜王楷向袁术告急，吕布夜送女受阻还城。"
+    },
+    {
+      "id": "sgz-v7-hou-cheng",
+      "category": "人物活动",
+      "title": "侯成追回失马，献酒受吕布责备",
+      "placeId": null,
+      "sourceOrder": 7002920,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "下邳降曹前"
+      },
+      "participants": [
+        {
+          "name": "侯成",
+          "personId": null,
+          "role": "献酒",
+          "presence": "unspecified"
+        },
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "责备",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0012",
+        "sectionId": "sgz-v07-s02",
+        "layer": "annotation",
+        "quote": "布禁酒，卿釀酒",
+        "annotationId": "sgz-v07-p0012-n03",
+        "citedWork": "《九州春秋》"
+      },
+      "summary": "侯成追回失马，献酒受吕布责备。"
+    },
+    {
+      "id": "sgz-v7-wei-xu",
+      "category": "人物活动",
+      "title": "郝萌反后吕布将高顺部众交魏续统领",
+      "placeId": null,
+      "sourceOrder": 7002922,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 196,
+        "endYear": 198,
+        "original": "郝萌反后至下邳陷前"
+      },
+      "participants": [
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "改授",
+          "presence": "unspecified"
+        },
+        {
+          "name": "高顺",
+          "personId": null,
+          "role": "失兵权",
+          "presence": "unspecified"
+        },
+        {
+          "name": "魏续",
+          "personId": null,
+          "role": "领兵",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0012",
+        "sectionId": "sgz-v07-s02",
+        "layer": "annotation",
+        "quote": "悉奪順所將兵以與續",
+        "annotationId": "sgz-v07-p0012-n05",
+        "citedWork": "《英雄记》"
+      },
+      "summary": "郝萌反后吕布将高顺部众交魏续统领。"
+    },
+    {
+      "id": "sgz-v7-family",
+      "category": "人物活动",
+      "title": "陈宫死后曹操奉养其母，嫁其女",
+      "placeId": null,
+      "sourceOrder": 7003023,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "下邳陷后"
+      },
+      "participants": [
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "奉养",
+          "presence": "unspecified"
+        },
+        {
+          "name": "陈宫",
+          "personId": "p-0047",
+          "role": "家属受养",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0013",
+        "sectionId": "sgz-v07-s03",
+        "layer": "body",
+        "quote": "太祖召養其母終其身"
+      },
+      "summary": "陈宫死后曹操奉养其母，嫁其女。"
+    },
+    {
+      "id": "sgz-v7-fubo",
+      "category": "战事",
+      "title": "陈登以助攻吕布之功加伏波将军",
+      "placeId": null,
+      "sourceOrder": 7003125,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "下邳破后"
+      },
+      "participants": [
+        {
+          "name": "陈登",
+          "personId": "person-5",
+          "role": "受任",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0014",
+        "sectionId": "sgz-v07-s04",
+        "layer": "body",
+        "quote": "加伏波將軍"
+      },
+      "summary": "陈登以助攻吕布之功加伏波将军。"
+    },
+    {
+      "id": "sgz-v7-deng-death",
+      "category": "人物活动",
+      "title": "陈登卒，年三十九",
+      "placeId": null,
+      "sourceOrder": 7003126,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "本传只载享年"
+      },
+      "participants": [
+        {
+          "name": "陈登",
+          "personId": "person-5",
+          "role": "去世",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0014",
+        "sectionId": "sgz-v07-s04",
+        "layer": "body",
+        "quote": "年三十九卒"
+      },
+      "summary": "陈登卒，年三十九。"
+    },
+    {
+      "id": "sgz-v7-xu-si",
+      "category": "人物活动",
+      "title": "许汜在刘表席上追忆下邳见陈登，刘备与之论陈登",
+      "placeId": null,
+      "sourceOrder": 7003127,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "陈登死后"
+      },
+      "participants": [
+        {
+          "name": "许汜",
+          "personId": null,
+          "role": "追忆",
+          "presence": "unspecified"
+        },
+        {
+          "name": "刘备",
+          "personId": "person-1",
+          "role": "评论",
+          "presence": "unspecified"
+        },
+        {
+          "name": "刘表",
+          "personId": "p-0070",
+          "role": "座主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "陈登",
+          "personId": "person-5",
+          "role": "被述及",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "下邳",
+          "role": "述及",
+          "placeId": "xiapi",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0014",
+        "sectionId": "sgz-v07-s04",
+        "layer": "body",
+        "quote": "昔遭亂過下邳，見元龍"
+      },
+      "summary": "许汜在刘表席上追忆下邳见陈登，刘备与之论陈登。"
+    },
+    {
+      "id": "sgz-v7-dongyang",
+      "category": "任官",
+      "title": "陈登二十五岁举孝廉，除东阳长",
+      "placeId": null,
+      "sourceOrder": 7003128,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "任典农校尉前"
+      },
+      "participants": [
+        {
+          "name": "陈登",
+          "personId": "person-5",
+          "role": "受任",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "东阳",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0014",
+        "sectionId": "sgz-v07-s04",
+        "layer": "annotation",
+        "quote": "舉孝廉，除東陽長",
+        "annotationId": "sgz-v07-p0014-n01",
+        "citedWork": "《先贤行状》"
+      },
+      "summary": "陈登二十五岁举孝廉，除东阳长。"
+    },
+    {
+      "id": "sgz-v7-diannong",
+      "category": "任官",
+      "title": "陶谦表陈登任典农校尉，陈登巡田兴灌溉",
+      "placeId": null,
+      "sourceOrder": 7003129,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "陶谦为州牧时"
+      },
+      "participants": [
+        {
+          "name": "陈登",
+          "personId": "person-5",
+          "role": "治田",
+          "presence": "unspecified"
+        },
+        {
+          "name": "陶谦",
+          "personId": "person-4",
+          "role": "表荐",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0014",
+        "sectionId": "sgz-v07-s04",
+        "layer": "annotation",
+        "quote": "州牧陶謙表登爲典農校尉",
+        "annotationId": "sgz-v07-p0014-n01",
+        "citedWork": "《先贤行状》"
+      },
+      "summary": "陶谦表陈登任典农校尉，陈登巡田兴灌溉。"
+    },
+    {
+      "id": "sgz-v7-xue-zhou",
+      "category": "人物活动",
+      "title": "薛州部众在陈登治广陵时归附",
+      "placeId": null,
+      "sourceOrder": 7003130,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "陈登任广陵太守时"
+      },
+      "participants": [
+        {
+          "name": "薛州",
+          "personId": null,
+          "role": "归附",
+          "presence": "unspecified"
+        },
+        {
+          "name": "陈登",
+          "personId": "person-5",
+          "role": "受降",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "广陵",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0014",
+        "sectionId": "sgz-v07-s04",
+        "layer": "annotation",
+        "quote": "海賊薛州之羣萬有餘戶，束手歸命",
+        "annotationId": "sgz-v07-p0014-n01",
+        "citedWork": "《先贤行状》"
+      },
+      "summary": "薛州部众在陈登治广陵时归附。"
+    },
+    {
+      "id": "sgz-v7-deng-brothers",
+      "category": "战事",
+      "title": "下邳围急，张弘夜送陈登三弟出城",
+      "placeId": "xiapi",
+      "sourceOrder": 7003131,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 198,
+        "endYear": 198,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 3,
+        "original": "建安三年"
+      },
+      "participants": [
+        {
+          "name": "张弘",
+          "personId": null,
+          "role": "护送",
+          "presence": "attested"
+        },
+        {
+          "name": "陈登",
+          "personId": "person-5",
+          "role": "接应",
+          "presence": "unspecified"
+        },
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "扣押",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "下邳",
+          "role": "现场",
+          "placeId": "xiapi",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0014",
+        "sectionId": "sgz-v07-s04",
+        "layer": "annotation",
+        "quote": "夜將登三弟出就登",
+        "annotationId": "sgz-v07-p0014-n01",
+        "citedWork": "《先贤行状》"
+      },
+      "summary": "下邳围急，张弘夜送陈登三弟出城。"
+    },
+    {
+      "id": "sgz-v7-kuangqi",
+      "category": "战事",
+      "title": "孙策遣军攻匡琦，陈登守城击退来军",
+      "placeId": null,
+      "sourceOrder": 7003132,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 198,
+        "endYear": 200,
+        "original": "下邳陷后至孙策死前"
+      },
+      "participants": [
+        {
+          "name": "孙策",
+          "personId": "p-0052",
+          "role": "遣军",
+          "presence": "unspecified"
+        },
+        {
+          "name": "陈登",
+          "personId": "person-5",
+          "role": "守城",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "匡琦城",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0014",
+        "sectionId": "sgz-v07-s04",
+        "layer": "annotation",
+        "quote": "孫策遣軍攻登於匡琦城",
+        "annotationId": "sgz-v07-p0014-n01",
+        "citedWork": "《先贤行状》"
+      },
+      "summary": "孙策遣军攻匡琦，陈登守城击退来军。"
+    },
+    {
+      "id": "sgz-v7-kuangqi-relief",
+      "category": "战事",
+      "title": "敌军复攻陈登，陈矫奉命求援，陈登追击败军",
+      "placeId": null,
+      "sourceOrder": 7003133,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "匡琦初战后"
+      },
+      "participants": [
+        {
+          "name": "陈登",
+          "personId": "person-5",
+          "role": "守城",
+          "presence": "attested"
+        },
+        {
+          "name": "陈矫",
+          "personId": "sgz-b22-04",
+          "role": "求援",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "求援对象",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "匡琦城",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0014",
+        "sectionId": "sgz-v07-s04",
+        "layer": "annotation",
+        "quote": "使功曹陳矯求救於太祖",
+        "annotationId": "sgz-v07-p0014-n01",
+        "citedWork": "《先贤行状》"
+      },
+      "summary": "敌军复攻陈登，陈矫奉命求援，陈登追击败军。"
+    },
+    {
+      "id": "sgz-v7-dongcheng",
+      "category": "任官",
+      "title": "陈登迁东城太守，劝广陵随行吏民返回",
+      "placeId": null,
+      "sourceOrder": 7003134,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "两次守城后"
+      },
+      "participants": [
+        {
+          "name": "陈登",
+          "personId": "person-5",
+          "role": "迁官",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "东城",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0014",
+        "sectionId": "sgz-v07-s04",
+        "layer": "annotation",
+        "quote": "遷登爲東城太守",
+        "annotationId": "sgz-v07-p0014-n01",
+        "citedWork": "《先贤行状》"
+      },
+      "summary": "陈登迁东城太守，劝广陵随行吏民返回。"
+    },
+    {
+      "id": "sgz-v7-chen-su",
+      "category": "任官",
+      "title": "魏文帝追念陈登之功，拜陈肃为郎中",
+      "placeId": null,
+      "sourceOrder": 7003135,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 220,
+        "endYear": 226,
+        "original": "曹丕在位期间"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "授官",
+          "presence": "unspecified"
+        },
+        {
+          "name": "陈肃",
+          "personId": null,
+          "role": "受任",
+          "presence": "unspecified"
+        },
+        {
+          "name": "陈登",
+          "personId": "person-5",
+          "role": "追念",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0014",
+        "sectionId": "sgz-v07-s04",
+        "layer": "annotation",
+        "quote": "拜登息肅爲郎中",
+        "annotationId": "sgz-v07-p0014-n01",
+        "citedWork": "《先贤行状》"
+      },
+      "summary": "魏文帝追念陈登之功，拜陈肃为郎中。"
+    },
+    {
+      "id": "sgz-v7-jiqiu",
+      "category": "任官",
+      "title": "臧洪举孝廉为郎，后任即丘长",
+      "placeId": null,
+      "sourceOrder": 7003236,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "灵帝末弃官前"
+      },
+      "participants": [
+        {
+          "name": "臧洪",
+          "personId": "sgz-b07-05",
+          "role": "任官",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "即丘",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0015",
+        "sectionId": "sgz-v07-s05",
+        "layer": "body",
+        "quote": "洪即丘長"
+      },
+      "summary": "臧洪举孝廉为郎，后任即丘长。"
+    },
+    {
+      "id": "sgz-v7-gongcao",
+      "category": "人物活动",
+      "title": "臧洪弃官还家，张超请为功曹",
+      "placeId": null,
+      "sourceOrder": 7003237,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "approximate",
+        "startYear": 189,
+        "endYear": 189,
+        "original": "灵帝末"
+      },
+      "participants": [
+        {
+          "name": "臧洪",
+          "personId": "sgz-b07-05",
+          "role": "弃官受辟",
+          "presence": "unspecified"
+        },
+        {
+          "name": "张超",
+          "personId": null,
+          "role": "征辟",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0015",
+        "sectionId": "sgz-v07-s05",
+        "layer": "body",
+        "quote": "太守張超請洪為功曹"
+      },
+      "summary": "臧洪弃官还家，张超请为功曹。"
+    },
+    {
+      "id": "sgz-v7-zang-min",
+      "category": "任官",
+      "title": "臧旻由卢奴令历扬州刺史、丹杨太守，迁匈奴中郎将",
+      "placeId": null,
+      "sourceOrder": 7003238,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "征拜议郎前"
+      },
+      "participants": [
+        {
+          "name": "臧旻",
+          "personId": null,
+          "role": "迁官",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "卢奴",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "扬州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "丹杨",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0015",
+        "sectionId": "sgz-v07-s05",
+        "layer": "annotation",
+        "quote": "遷揚州刺史、丹楊太守",
+        "annotationId": "sgz-v07-p0015-n01",
+        "citedWork": "谢承《后汉书》"
+      },
+      "summary": "臧旻由卢奴令历扬州刺史、丹杨太守，迁匈奴中郎将。"
+    },
+    {
+      "id": "sgz-v7-western-regions",
+      "category": "人物活动",
+      "title": "臧旻征拜议郎还京师，向袁逢述西域地理风俗",
+      "placeId": null,
+      "sourceOrder": 7003239,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "任匈奴中郎将后"
+      },
+      "participants": [
+        {
+          "name": "臧旻",
+          "personId": null,
+          "role": "答问",
+          "presence": "unspecified"
+        },
+        {
+          "name": "袁逢",
+          "personId": null,
+          "role": "问询",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "京师",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "西域",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0015",
+        "sectionId": "sgz-v07-s05",
+        "layer": "annotation",
+        "quote": "逢問其西域諸國土地",
+        "annotationId": "sgz-v07-p0015-n01",
+        "citedWork": "谢承《后汉书》"
+      },
+      "summary": "臧旻征拜议郎还京师，向袁逢述西域地理风俗。"
+    },
+    {
+      "id": "sgz-v7-chenliu",
+      "category": "人物活动",
+      "title": "臧洪劝张超起兵，同至陈留见张邈计事",
+      "placeId": null,
+      "sourceOrder": 7003340,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "酸枣会盟前"
+      },
+      "participants": [
+        {
+          "name": "臧洪",
+          "personId": "sgz-b07-05",
+          "role": "议事",
+          "presence": "attested"
+        },
+        {
+          "name": "张超",
+          "personId": null,
+          "role": "议事",
+          "presence": "attested"
+        },
+        {
+          "name": "张邈",
+          "personId": "p-0033",
+          "role": "议事",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "陈留",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0016",
+        "sectionId": "sgz-v07-s05",
+        "layer": "body",
+        "quote": "與洪西至陳留"
+      },
+      "summary": "臧洪劝张超起兵，同至陈留见张邈计事。"
+    },
+    {
+      "id": "sgz-v7-hejian",
+      "category": "人物活动",
+      "title": "臧洪奉张超命访刘虞，至河间因交兵未达",
+      "placeId": null,
+      "sourceOrder": 7003442,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "领青州前"
+      },
+      "participants": [
+        {
+          "name": "臧洪",
+          "personId": "sgz-b07-05",
+          "role": "出使",
+          "presence": "attested"
+        },
+        {
+          "name": "刘虞",
+          "personId": "sgz-b08-02",
+          "role": "拟访",
+          "presence": "unspecified"
+        },
+        {
+          "name": "张超",
+          "personId": null,
+          "role": "遣使",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "河间",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0017",
+        "sectionId": "sgz-v07-s05",
+        "layer": "body",
+        "quote": "至河間，遇幽、冀二州交兵"
+      },
+      "summary": "臧洪奉张超命访刘虞，至河间因交兵未达。"
+    },
+    {
+      "id": "sgz-v7-qingzhou",
+      "category": "人物活动",
+      "title": "焦和卒，袁绍使臧洪领青州，在任二年",
+      "placeId": null,
+      "sourceOrder": 7003443,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "迁东郡太守前"
+      },
+      "participants": [
+        {
+          "name": "焦和",
+          "personId": null,
+          "role": "去世",
+          "presence": "unspecified"
+        },
+        {
+          "name": "袁绍",
+          "personId": "p-0030",
+          "role": "委任",
+          "presence": "unspecified"
+        },
+        {
+          "name": "臧洪",
+          "personId": "sgz-b07-05",
+          "role": "领州",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "青州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0017",
+        "sectionId": "sgz-v07-s05",
+        "layer": "body",
+        "quote": "紹使洪領青州以撫其眾"
+      },
+      "summary": "焦和卒，袁绍使臧洪领青州，在任二年。"
+    },
+    {
+      "id": "sgz-v7-jiao-he",
+      "category": "战事",
+      "title": "初平中焦和率军渡河向西，州中黄巾势盛",
+      "placeId": null,
+      "sourceOrder": 7003444,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 190,
+        "endYear": 193,
+        "original": "初平中"
+      },
+      "participants": [
+        {
+          "name": "焦和",
+          "personId": null,
+          "role": "出兵",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "黄河",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "青州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0017",
+        "sectionId": "sgz-v07-s05",
+        "layer": "annotation",
+        "quote": "引軍逾河而西",
+        "annotationId": "sgz-v07-p0017-n01",
+        "citedWork": "《九州春秋》"
+      },
+      "summary": "初平中焦和率军渡河向西，州中黄巾势盛。"
+    },
+    {
+      "id": "sgz-v7-rescue",
+      "category": "人物活动",
+      "title": "臧洪请兵救张超未获袁绍准许，遂与绍绝交",
+      "placeId": null,
+      "sourceOrder": 7003545,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 195,
+        "endYear": 195,
+        "polityId": "han",
+        "era": "兴平",
+        "eraYear": 2,
+        "original": "兴平二年"
+      },
+      "participants": [
+        {
+          "name": "臧洪",
+          "personId": "sgz-b07-05",
+          "role": "请援",
+          "presence": "unspecified"
+        },
+        {
+          "name": "袁绍",
+          "personId": "p-0030",
+          "role": "不许",
+          "presence": "unspecified"
+        },
+        {
+          "name": "张超",
+          "personId": null,
+          "role": "被围",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "雍丘",
+          "role": "意向",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0018",
+        "sectionId": "sgz-v07-s05",
+        "layer": "body",
+        "quote": "求欲救超，而紹終不聽許"
+      },
+      "summary": "臧洪请兵救张超未获袁绍准许，遂与绍绝交。"
+    },
+    {
+      "id": "sgz-v7-siege",
+      "category": "战事",
+      "title": "袁绍围臧洪，令陈琳致书劝降",
+      "placeId": null,
+      "sourceOrder": 7003546,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "张超死后"
+      },
+      "participants": [
+        {
+          "name": "袁绍",
+          "personId": "p-0030",
+          "role": "围攻",
+          "presence": "unspecified"
+        },
+        {
+          "name": "臧洪",
+          "personId": "sgz-b07-05",
+          "role": "被围",
+          "presence": "unspecified"
+        },
+        {
+          "name": "陈琳",
+          "personId": "sgz-b21-03",
+          "role": "致书",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0018",
+        "sectionId": "sgz-v07-s05",
+        "layer": "body",
+        "quote": "紹令洪邑人陳琳書與洪"
+      },
+      "summary": "袁绍围臧洪，令陈琳致书劝降。"
+    },
+    {
+      "id": "sgz-v7-reply",
+      "category": "人物活动",
+      "title": "臧洪答陈琳书，申述与袁绍决裂缘由",
+      "placeId": null,
+      "sourceOrder": 7003647,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "袁绍围城时"
+      },
+      "participants": [
+        {
+          "name": "臧洪",
+          "personId": "sgz-b07-05",
+          "role": "答书",
+          "presence": "unspecified"
+        },
+        {
+          "name": "陈琳",
+          "personId": "sgz-b21-03",
+          "role": "收信",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0019",
+        "sectionId": "sgz-v07-s05",
+        "layer": "body",
+        "quote": "重獲來命，援引古今"
+      },
+      "summary": "臧洪答陈琳书，申述与袁绍决裂缘由。"
+    },
+    {
+      "id": "sgz-v7-famine",
+      "category": "战事",
+      "title": "围城粮尽，臧洪分粥、杀妾食军，传称男女七八千人死",
+      "placeId": null,
+      "sourceOrder": 7003749,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "臧洪答书后城陷前"
+      },
+      "participants": [
+        {
+          "name": "臧洪",
+          "personId": "sgz-b07-05",
+          "role": "分粥",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0020",
+        "sectionId": "sgz-v07-s05",
+        "layer": "body",
+        "quote": "男女七八千人相枕而死"
+      },
+      "summary": "围城粮尽，臧洪分粥、杀妾食军，传称男女七八千人死。"
+    },
+    {
+      "id": "sgz-v7-zang-death",
+      "category": "人物活动",
+      "title": "城陷后臧洪拒绝屈服，袁绍杀之",
+      "placeId": null,
+      "sourceOrder": 7003850,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "围城粮尽后"
+      },
+      "participants": [
+        {
+          "name": "臧洪",
+          "personId": "sgz-b07-05",
+          "role": "遇害",
+          "presence": "unspecified"
+        },
+        {
+          "name": "袁绍",
+          "personId": "p-0030",
+          "role": "杀洪",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0021",
+        "sectionId": "sgz-v07-s05",
+        "layer": "body",
+        "quote": "知終不為己用，乃殺之"
+      },
+      "summary": "城陷后臧洪拒绝屈服，袁绍杀之。"
+    },
+    {
+      "id": "sgz-v7-chen-rong",
+      "category": "人物活动",
+      "title": "东郡丞陈容为臧洪申辩，同日被杀",
+      "placeId": null,
+      "sourceOrder": 7003851,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "与臧洪同日"
+      },
+      "participants": [
+        {
+          "name": "陈容",
+          "personId": null,
+          "role": "遇害",
+          "presence": "unspecified"
+        },
+        {
+          "name": "臧洪",
+          "personId": "sgz-b07-05",
+          "role": "被申辩",
+          "presence": "unspecified"
+        },
+        {
+          "name": "袁绍",
+          "personId": "p-0030",
+          "role": "听谏",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0021",
+        "sectionId": "sgz-v07-s05",
+        "layer": "body",
+        "quote": "今日寧與臧洪同日而死"
+      },
+      "summary": "东郡丞陈容为臧洪申辩，同日被杀。"
+    },
+    {
+      "id": "sgz-v7-envoys",
+      "category": "人物活动",
+      "title": "臧洪遣两司马向吕布求救，二人返回时城陷，赴敌而死",
+      "placeId": null,
+      "sourceOrder": 7003852,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "城陷前出使、陷后还"
+      },
+      "participants": [
+        {
+          "name": "臧洪",
+          "personId": "sgz-b07-05",
+          "role": "遣使",
+          "presence": "unspecified"
+        },
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "求援对象",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0021",
+        "sectionId": "sgz-v07-s05",
+        "layer": "body",
+        "quote": "比還，城已陷，皆赴敵死"
+      },
+      "summary": "臧洪遣两司马向吕布求救，二人返回时城陷，赴敌而死。"
+    },
+    {
+      "id": "sgz-v7-bu-death",
+      "category": "人物生平",
+      "title": "吕布被缢杀，与陈宫、高顺等首级一并送许",
+      "placeId": "xiapi",
+      "sourceOrder": 7002956,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 198,
+        "endYear": 198,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 3,
+        "original": "建安三年"
+      },
+      "participants": [
+        {
+          "name": "吕布",
+          "personId": "person-7",
+          "role": "被杀",
+          "presence": "attested"
+        },
+        {
+          "name": "陈宫",
+          "personId": "p-0047",
+          "role": "被杀",
+          "presence": "unspecified"
+        },
+        {
+          "name": "高顺",
+          "personId": null,
+          "role": "被杀",
+          "presence": "unspecified"
+        },
+        {
+          "name": "刘备",
+          "personId": "person-1",
+          "role": "进言",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "下邳",
+          "role": "现场",
+          "placeId": "xiapi",
+          "precision": "historical-region"
+        },
+        {
+          "name": "许",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0012",
+        "sectionId": "sgz-v07-s02",
+        "layer": "body",
+        "quote": "於是縊殺布"
+      },
+      "summary": "刘备请曹操回顾丁原、董卓旧事。吕布死后，与陈宫、高顺等首级一并送许，随后下葬。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 198,
+            "endYear": 198,
+            "polityId": "han",
+            "era": "建安",
+            "eraYear": 3,
+            "original": "建安三年"
+          },
+          "participants": [
+            {
+              "name": "王必",
+              "personId": "p-0102",
+              "role": "劝阻",
+              "presence": "attested"
+            },
+            {
+              "name": "曹操",
+              "personId": "person-6",
+              "role": "听谏",
+              "presence": "attested"
+            },
+            {
+              "name": "吕布",
+              "personId": "person-7",
+              "role": "被执",
+              "presence": "attested"
+            }
+          ],
+          "locations": [
+            {
+              "name": "下邳",
+              "role": "现场",
+              "placeId": "xiapi",
+              "precision": "historical-region"
+            }
+          ],
+          "citation": {
+            "volume": 7,
+            "paragraphId": "sgz-v07-p0012",
+            "sectionId": "sgz-v07-s02",
+            "layer": "annotation",
+            "quote": "主簿王必趨進曰",
+            "annotationId": "sgz-v07-p0012-n04",
+            "citedWork": "《献帝春秋》"
+          },
+          "summary": "王必以吕布部众尚在城外为由，劝阻曹操宽缚。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-min-taiyuan",
+      "category": "任官",
+      "title": "臧旻转拜长水校尉，终任太原太守",
+      "placeId": null,
+      "sourceOrder": 7003258,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "议郎答袁逢后"
+      },
+      "participants": [
+        {
+          "name": "臧旻",
+          "personId": null,
+          "role": "迁官",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "太原",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 7,
+        "paragraphId": "sgz-v07-p0015",
+        "sectionId": "sgz-v07-s05",
+        "layer": "annotation",
+        "quote": "旻轉拜長水校尉，終太原太守",
+        "annotationId": "sgz-v07-p0015-n01",
+        "citedWork": "谢承《后汉书》"
+      },
+      "summary": "谢承记臧旻晚年官历，未载赴任年月。"
     }
   ],
   "existingEvidence": {
@@ -63864,6 +67436,294 @@
           "quote": "布將宋憲、魏續等執陳宮，舉城降"
         },
         "summary": "曹操攻取下邳，吕布陈宫等被俘。荀攸郭嘉参与议策，不因这一句标记在场。"
+      },
+      {
+        "time": {
+          "precision": "exact",
+          "startYear": 198,
+          "endYear": 198,
+          "polityId": "han",
+          "era": "建安",
+          "eraYear": 3,
+          "original": "建安三年"
+        },
+        "participants": [
+          {
+            "name": "侯成",
+            "personId": null,
+            "role": "归降",
+            "presence": "attested"
+          },
+          {
+            "name": "宋宪",
+            "personId": null,
+            "role": "归降",
+            "presence": "attested"
+          },
+          {
+            "name": "魏续",
+            "personId": null,
+            "role": "归降",
+            "presence": "attested"
+          },
+          {
+            "name": "陈宫",
+            "personId": "p-0047",
+            "role": "被执",
+            "presence": "attested"
+          },
+          {
+            "name": "吕布",
+            "personId": "person-7",
+            "role": "被执",
+            "presence": "attested"
+          }
+        ],
+        "locations": [
+          {
+            "name": "下邳",
+            "role": "现场",
+            "placeId": "xiapi",
+            "precision": "historical-region"
+          }
+        ],
+        "citation": {
+          "volume": 7,
+          "paragraphId": "sgz-v07-p0012",
+          "sectionId": "sgz-v07-s02",
+          "layer": "body",
+          "quote": "其將侯成、宋憲、魏續縛陳宮"
+        },
+        "summary": "侯成宋宪魏续缚陈宫投降，吕布下白门楼被执。"
+      },
+      {
+        "time": {
+          "precision": "exact",
+          "startYear": 198,
+          "endYear": 198,
+          "polityId": "han",
+          "era": "建安",
+          "eraYear": 3,
+          "original": "建安三年"
+        },
+        "participants": [
+          {
+            "name": "陈宫",
+            "personId": "p-0047",
+            "role": "劝阻",
+            "presence": "attested"
+          },
+          {
+            "name": "吕布",
+            "personId": "person-7",
+            "role": "议降",
+            "presence": "attested"
+          }
+        ],
+        "locations": [
+          {
+            "name": "下邳",
+            "role": "现场",
+            "placeId": "xiapi",
+            "precision": "historical-region"
+          }
+        ],
+        "citation": {
+          "volume": 7,
+          "paragraphId": "sgz-v07-p0012",
+          "sectionId": "sgz-v07-s02",
+          "layer": "annotation",
+          "quote": "布於白門樓上謂軍士",
+          "annotationId": "sgz-v07-p0012-n01",
+          "citedWork": "《献帝春秋》"
+        },
+        "summary": "陈宫主张迎击，围急又在白门楼阻吕布投降。"
+      },
+      {
+        "time": {
+          "precision": "exact",
+          "startYear": 198,
+          "endYear": 198,
+          "polityId": "han",
+          "era": "建安",
+          "eraYear": 3,
+          "original": "建安三年"
+        },
+        "participants": [
+          {
+            "name": "吕布",
+            "personId": "person-7",
+            "role": "求用",
+            "presence": "attested"
+          },
+          {
+            "name": "曹操",
+            "personId": "person-6",
+            "role": "问答",
+            "presence": "attested"
+          }
+        ],
+        "locations": [
+          {
+            "name": "下邳",
+            "role": "现场",
+            "placeId": "xiapi",
+            "precision": "historical-region"
+          },
+          {
+            "name": "温氏园",
+            "role": "述及",
+            "placeId": null,
+            "precision": "unknown"
+          }
+        ],
+        "citation": {
+          "volume": 7,
+          "paragraphId": "sgz-v07-p0012",
+          "sectionId": "sgz-v07-s02",
+          "layer": "annotation",
+          "quote": "昔在洛，會溫氏園",
+          "annotationId": "sgz-v07-p0012-n04",
+          "citedWork": "《献帝春秋》"
+        },
+        "summary": "吕布被执后向曹操求用，追述早年曾会于洛阳温氏园。"
+      },
+      {
+        "time": {
+          "precision": "exact",
+          "startYear": 198,
+          "endYear": 198,
+          "polityId": "han",
+          "era": "建安",
+          "eraYear": 3,
+          "original": "建安三年"
+        },
+        "participants": [
+          {
+            "name": "陈宫",
+            "personId": "p-0047",
+            "role": "答问",
+            "presence": "attested"
+          },
+          {
+            "name": "曹操",
+            "personId": "person-6",
+            "role": "问答",
+            "presence": "attested"
+          }
+        ],
+        "locations": [
+          {
+            "name": "下邳",
+            "role": "现场",
+            "placeId": "xiapi",
+            "precision": "historical-region"
+          }
+        ],
+        "citation": {
+          "volume": 7,
+          "paragraphId": "sgz-v07-p0013",
+          "sectionId": "sgz-v07-s03",
+          "layer": "annotation",
+          "quote": "下邳敗，軍士執布及宮",
+          "annotationId": "sgz-v07-p0013-n01",
+          "citedWork": "鱼氏《典略》"
+        },
+        "summary": "典略记陈宫被执后与曹操谈及旧事及老母。"
+      },
+      {
+        "time": {
+          "precision": "exact",
+          "startYear": 198,
+          "endYear": 198,
+          "polityId": "han",
+          "era": "建安",
+          "eraYear": 3,
+          "original": "建安三年"
+        },
+        "participants": [
+          {
+            "name": "吕布",
+            "personId": "person-7",
+            "role": "发议",
+            "presence": "unspecified"
+          },
+          {
+            "name": "陈宫",
+            "personId": "p-0047",
+            "role": "被议及",
+            "presence": "unspecified"
+          },
+          {
+            "name": "高顺",
+            "personId": null,
+            "role": "被议及",
+            "presence": "unspecified"
+          }
+        ],
+        "locations": [
+          {
+            "name": "下邳",
+            "role": "现场",
+            "placeId": "xiapi",
+            "precision": "historical-region"
+          }
+        ],
+        "citation": {
+          "volume": 7,
+          "paragraphId": "sgz-v07-p0012",
+          "sectionId": "sgz-v07-s02",
+          "layer": "annotation",
+          "quote": "布欲令陳宮、高順守城",
+          "annotationId": "sgz-v07-p0012-n02",
+          "citedWork": "《英雄记》"
+        },
+        "summary": "此书记吕布先提议，被妻谏阻。",
+        "variantAccount": true
+      },
+      {
+        "time": {
+          "precision": "exact",
+          "startYear": 198,
+          "endYear": 198,
+          "polityId": "han",
+          "era": "建安",
+          "eraYear": 3,
+          "original": "建安三年"
+        },
+        "participants": [
+          {
+            "name": "陈宫",
+            "personId": "p-0047",
+            "role": "发议",
+            "presence": "unspecified"
+          },
+          {
+            "name": "吕布",
+            "personId": "person-7",
+            "role": "纳谏后止",
+            "presence": "unspecified"
+          }
+        ],
+        "locations": [
+          {
+            "name": "下邳",
+            "role": "现场",
+            "placeId": "xiapi",
+            "precision": "historical-region"
+          }
+        ],
+        "citation": {
+          "volume": 7,
+          "paragraphId": "sgz-v07-p0012",
+          "sectionId": "sgz-v07-s02",
+          "layer": "annotation",
+          "quote": "布然之",
+          "annotationId": "sgz-v07-p0012-n02",
+          "citedWork": "《魏氏春秋》"
+        },
+        "summary": "该书以陈宫为发议者，布妻所虑为陈宫可能生变。",
+        "variantAccount": true
       }
     ],
     "liu-bei-xinye": [
@@ -66444,6 +70304,47 @@
           "quote": "攻鄄城不能下，西屯濮陽"
         },
         "summary": "吕布未能攻下鄄城，转向濮阳屯兵，曹操遂进军交战。"
+      },
+      {
+        "time": {
+          "precision": "exact",
+          "startYear": 194,
+          "endYear": 194,
+          "polityId": "han",
+          "era": "兴平",
+          "eraYear": 1,
+          "original": "兴平元年"
+        },
+        "participants": [
+          {
+            "name": "曹操",
+            "personId": "person-6",
+            "role": "交战",
+            "presence": "attested"
+          },
+          {
+            "name": "吕布",
+            "personId": "person-7",
+            "role": "交战",
+            "presence": "attested"
+          }
+        ],
+        "locations": [
+          {
+            "name": "濮阳",
+            "role": "现场",
+            "placeId": "puyang",
+            "precision": "historical-region"
+          }
+        ],
+        "citation": {
+          "volume": 7,
+          "paragraphId": "sgz-v07-p0006",
+          "sectionId": "sgz-v07-s02",
+          "layer": "body",
+          "quote": "相持百餘日"
+        },
+        "summary": "曹操还军与吕布战于濮阳，相持百余日。"
       }
     ],
     "he-jin-killed": [
@@ -67124,6 +71025,55 @@
           "citedWork": "《九州春秋》"
         },
         "summary": "韩馥遣子至黎阳交印绶。"
+      },
+      {
+        "time": {
+          "precision": "exact",
+          "startYear": 191,
+          "endYear": 191,
+          "polityId": "han",
+          "era": "初平",
+          "eraYear": 2,
+          "original": "初平二年"
+        },
+        "participants": [
+          {
+            "name": "韩馥",
+            "personId": "p-0038",
+            "role": "让位",
+            "presence": "unspecified"
+          },
+          {
+            "name": "袁绍",
+            "personId": "p-0030",
+            "role": "遣使",
+            "presence": "unspecified"
+          },
+          {
+            "name": "张景明",
+            "personId": null,
+            "role": "游说",
+            "presence": "unspecified"
+          }
+        ],
+        "locations": [
+          {
+            "name": "冀州",
+            "role": "辖地",
+            "placeId": null,
+            "precision": "unknown"
+          }
+        ],
+        "citation": {
+          "volume": 7,
+          "paragraphId": "sgz-v07-p0019",
+          "sectionId": "sgz-v07-s05",
+          "layer": "annotation",
+          "quote": "使讓冀州",
+          "annotationId": "sgz-v07-p0019-n01",
+          "citedWork": "裴松之引《英雄记》"
+        },
+        "summary": "裴松之引英雄记说明张景明等曾说韩馥让冀州。"
       }
     ],
     "dong-zhuo-killed": [
@@ -67228,6 +71178,59 @@
           "quote": "布曰「有詔」，遂殺卓"
         },
         "summary": "王允、士孙瑞与吕布谋诛董卓。"
+      },
+      {
+        "time": {
+          "precision": "exact",
+          "startYear": 192,
+          "endYear": 192,
+          "polityId": "han",
+          "era": "初平",
+          "eraYear": 3,
+          "original": "初平三年"
+        },
+        "participants": [
+          {
+            "name": "王允",
+            "personId": "p-0041",
+            "role": "主谋",
+            "presence": "unspecified"
+          },
+          {
+            "name": "士孙瑞",
+            "personId": null,
+            "role": "同谋",
+            "presence": "unspecified"
+          },
+          {
+            "name": "吕布",
+            "personId": "person-7",
+            "role": "刺卓",
+            "presence": "attested"
+          },
+          {
+            "name": "董卓",
+            "personId": "p-0032",
+            "role": "被杀",
+            "presence": "attested"
+          }
+        ],
+        "locations": [
+          {
+            "name": "长安",
+            "role": "现场",
+            "placeId": "changan",
+            "precision": "historical-region"
+          }
+        ],
+        "citation": {
+          "volume": 7,
+          "paragraphId": "sgz-v07-p0003",
+          "sectionId": "sgz-v07-s01",
+          "layer": "body",
+          "quote": "布遂許之，手刃刺卓"
+        },
+        "summary": "王允与士孙瑞谋诛董卓，吕布应允为内应。"
       }
     ],
     "li-jue-changan": [

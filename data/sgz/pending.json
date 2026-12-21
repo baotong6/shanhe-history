@@ -1,46 +1,6 @@
 {
   "biographies": [
     {
-      "id": "sgz-b07-01",
-      "personId": "person-7",
-      "name": "吕布",
-      "volume": 7,
-      "sectionId": "sgz-v07-s01",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b07-02",
-      "personId": "p-0033",
-      "name": "张邈",
-      "volume": 7,
-      "sectionId": "sgz-v07-s02",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b07-03",
-      "personId": "p-0047",
-      "name": "陈宫",
-      "volume": 7,
-      "sectionId": "sgz-v07-s03",
-      "status": "待初提"
-    },
-    {
-      "id": "sgz-b07-04",
-      "personId": "person-5",
-      "name": "陈登",
-      "volume": 7,
-      "sectionId": "sgz-v07-s04",
-      "status": "待初提"
-    },
-    {
-      "id": "sgz-b07-05",
-      "personId": "sgz-b07-05",
-      "name": "臧洪",
-      "volume": 7,
-      "sectionId": "sgz-v07-s05",
-      "status": "已有部分段落事件"
-    },
-    {
       "id": "sgz-b08-01",
       "personId": "p-0059",
       "name": "公孙瓒",
@@ -11628,6 +11588,592 @@
           "precision": "unknown"
         }
       ]
+    },
+    {
+      "id": "sgz-v7-clerk",
+      "title": "丁原屯河内时任吕布为主簿",
+      "locations": [
+        {
+          "name": "河内",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-ding-officer",
+      "title": "丁原早年为南县吏",
+      "locations": [
+        {
+          "name": "南县",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-general",
+      "title": "吕布升中郎将，封都亭侯",
+      "locations": []
+    },
+    {
+      "id": "sgz-v7-halberd",
+      "title": "董卓因小事向吕布掷戟，吕布避开",
+      "locations": []
+    },
+    {
+      "id": "sgz-v7-guard",
+      "title": "吕布守中阁时与董卓侍婢私通",
+      "locations": [
+        {
+          "name": "中阁",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-wenhou",
+      "title": "吕布假节进封温侯，与王允掌朝政",
+      "locations": []
+    },
+    {
+      "id": "sgz-v7-shu-refuses",
+      "title": "袁术拒纳吕布，吕布北投袁绍",
+      "locations": []
+    },
+    {
+      "id": "sgz-v7-changshan",
+      "title": "吕布与袁绍合击张燕于常山",
+      "locations": [
+        {
+          "name": "常山",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-miao-office",
+      "title": "张邈由骑都尉迁陈留太守",
+      "locations": [
+        {
+          "name": "陈留",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-miao-protected",
+      "title": "曹操拒绝袁绍杀张邈的要求",
+      "locations": []
+    },
+    {
+      "id": "sgz-v7-oath",
+      "title": "吕布经过张邈处，与之执手为誓",
+      "locations": []
+    },
+    {
+      "id": "sgz-v7-juye",
+      "title": "吕布在钜野战败，东奔刘备",
+      "locations": [
+        {
+          "name": "钜野",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-miao-death",
+      "title": "张邈赴袁术处求援，途中为部下所杀",
+      "locations": []
+    },
+    {
+      "id": "sgz-v7-miao-remonstrates",
+      "title": "献帝春秋记张邈劝袁术勿称尊号，裴松之存疑",
+      "locations": []
+    },
+    {
+      "id": "sgz-v7-xiaopei",
+      "title": "吕布遣刘备屯小沛，自称徐州刺史",
+      "locations": [
+        {
+          "name": "小沛",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-ji-ling",
+      "title": "纪灵攻刘备，吕布在沛西南射戟解围",
+      "locations": [
+        {
+          "name": "沛西南",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-rice",
+      "title": "袁术致书吕布，许送米二十万斛",
+      "locations": []
+    },
+    {
+      "id": "sgz-v7-jin-shang",
+      "title": "金尚赴兖州不成，南依袁术",
+      "locations": [
+        {
+          "name": "兖州",
+          "role": "意向",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-jin-death",
+      "title": "金尚拒受太尉，逃归时被袁术所害",
+      "locations": []
+    },
+    {
+      "id": "sgz-v7-jin-wei",
+      "title": "金尚丧至京师，诏百官吊祭并拜其子金玮为郎中",
+      "locations": [
+        {
+          "name": "京师",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-cao-xing",
+      "title": "曹性指陈宫同谋，伤愈后接领郝萌旧营",
+      "locations": []
+    },
+    {
+      "id": "sgz-v7-marriage",
+      "title": "陈珪说吕布绝婚，韩胤被械送许市处死",
+      "locations": [
+        {
+          "name": "许市",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-deng-office",
+      "title": "吕布拜左将军，遣陈登谢恩，曹操拜登为广陵太守",
+      "locations": [
+        {
+          "name": "广陵",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-edict",
+      "title": "吕布受封平陶侯，诏书在山阳界遗失",
+      "locations": [
+        {
+          "name": "山阳界",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "平陶",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-xuzhou",
+      "title": "吕布求徐州牧未获，陈登转述曹操鹰虎之喻",
+      "locations": [
+        {
+          "name": "徐州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-zhang-xun",
+      "title": "韩暹杨奉转助吕布，张勋兵败",
+      "locations": []
+    },
+    {
+      "id": "sgz-v7-zhongli",
+      "title": "吕布与韩暹杨奉至钟离而还，渡淮后留书袁术",
+      "locations": [
+        {
+          "name": "钟离",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "淮水",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "寿春",
+          "role": "意向",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-xiao-jian",
+      "title": "琅邪相萧建得吕布书，遣主簿贡马",
+      "locations": [
+        {
+          "name": "莒",
+          "role": "治所",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-ju",
+      "title": "臧霸袭破萧建，吕布随后攻莒不克，还下邳后复和",
+      "locations": [
+        {
+          "name": "莒",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "下邳",
+          "role": "到达",
+          "placeId": "xiapi",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-gao-pei",
+      "title": "高顺攻破沛城刘备军，又败夏侯惇援军",
+      "locations": [
+        {
+          "name": "沛",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-send-daughter",
+      "title": "许汜王楷向袁术告急，吕布夜送女受阻还城",
+      "locations": [
+        {
+          "name": "下邳",
+          "role": "出发",
+          "placeId": "xiapi",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-hou-cheng",
+      "title": "侯成追回失马，献酒受吕布责备",
+      "locations": []
+    },
+    {
+      "id": "sgz-v7-wei-xu",
+      "title": "郝萌反后吕布将高顺部众交魏续统领",
+      "locations": []
+    },
+    {
+      "id": "sgz-v7-family",
+      "title": "陈宫死后曹操奉养其母，嫁其女",
+      "locations": []
+    },
+    {
+      "id": "sgz-v7-fubo",
+      "title": "陈登以助攻吕布之功加伏波将军",
+      "locations": []
+    },
+    {
+      "id": "sgz-v7-deng-death",
+      "title": "陈登卒，年三十九",
+      "locations": []
+    },
+    {
+      "id": "sgz-v7-xu-si",
+      "title": "许汜在刘表席上追忆下邳见陈登，刘备与之论陈登",
+      "locations": [
+        {
+          "name": "下邳",
+          "role": "述及",
+          "placeId": "xiapi",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-dongyang",
+      "title": "陈登二十五岁举孝廉，除东阳长",
+      "locations": [
+        {
+          "name": "东阳",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-diannong",
+      "title": "陶谦表陈登任典农校尉，陈登巡田兴灌溉",
+      "locations": []
+    },
+    {
+      "id": "sgz-v7-xue-zhou",
+      "title": "薛州部众在陈登治广陵时归附",
+      "locations": [
+        {
+          "name": "广陵",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-kuangqi",
+      "title": "孙策遣军攻匡琦，陈登守城击退来军",
+      "locations": [
+        {
+          "name": "匡琦城",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-kuangqi-relief",
+      "title": "敌军复攻陈登，陈矫奉命求援，陈登追击败军",
+      "locations": [
+        {
+          "name": "匡琦城",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-dongcheng",
+      "title": "陈登迁东城太守，劝广陵随行吏民返回",
+      "locations": [
+        {
+          "name": "东城",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-chen-su",
+      "title": "魏文帝追念陈登之功，拜陈肃为郎中",
+      "locations": []
+    },
+    {
+      "id": "sgz-v7-jiqiu",
+      "title": "臧洪举孝廉为郎，后任即丘长",
+      "locations": [
+        {
+          "name": "即丘",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-gongcao",
+      "title": "臧洪弃官还家，张超请为功曹",
+      "locations": []
+    },
+    {
+      "id": "sgz-v7-zang-min",
+      "title": "臧旻由卢奴令历扬州刺史、丹杨太守，迁匈奴中郎将",
+      "locations": [
+        {
+          "name": "卢奴",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "扬州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "丹杨",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-western-regions",
+      "title": "臧旻征拜议郎还京师，向袁逢述西域地理风俗",
+      "locations": [
+        {
+          "name": "京师",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "西域",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-chenliu",
+      "title": "臧洪劝张超起兵，同至陈留见张邈计事",
+      "locations": [
+        {
+          "name": "陈留",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-hejian",
+      "title": "臧洪奉张超命访刘虞，至河间因交兵未达",
+      "locations": [
+        {
+          "name": "河间",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-qingzhou",
+      "title": "焦和卒，袁绍使臧洪领青州，在任二年",
+      "locations": [
+        {
+          "name": "青州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-jiao-he",
+      "title": "初平中焦和率军渡河向西，州中黄巾势盛",
+      "locations": [
+        {
+          "name": "黄河",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "青州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-rescue",
+      "title": "臧洪请兵救张超未获袁绍准许，遂与绍绝交",
+      "locations": [
+        {
+          "name": "雍丘",
+          "role": "意向",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v7-siege",
+      "title": "袁绍围臧洪，令陈琳致书劝降",
+      "locations": []
+    },
+    {
+      "id": "sgz-v7-reply",
+      "title": "臧洪答陈琳书，申述与袁绍决裂缘由",
+      "locations": []
+    },
+    {
+      "id": "sgz-v7-famine",
+      "title": "围城粮尽，臧洪分粥、杀妾食军，传称男女七八千人死",
+      "locations": []
+    },
+    {
+      "id": "sgz-v7-zang-death",
+      "title": "城陷后臧洪拒绝屈服，袁绍杀之",
+      "locations": []
+    },
+    {
+      "id": "sgz-v7-chen-rong",
+      "title": "东郡丞陈容为臧洪申辩，同日被杀",
+      "locations": []
+    },
+    {
+      "id": "sgz-v7-envoys",
+      "title": "臧洪遣两司马向吕布求救，二人返回时城陷，赴敌而死",
+      "locations": []
+    },
+    {
+      "id": "sgz-v7-min-taiyuan",
+      "title": "臧旻转拜长水校尉，终任太原太守",
+      "locations": [
+        {
+          "name": "太原",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
     }
   ],
   "unresolvedActors": [
@@ -11830,6 +12376,8 @@
         "sgz-xian-di-anyi-195",
         "sgz-cao-cao-luoyang-196",
         "sgz-v6-han-xian",
+        "sgz-v7-zhang-xun",
+        "sgz-v7-zhongli",
         "xian-di-luoyang"
       ]
     },
@@ -11961,7 +12509,8 @@
     {
       "name": "曹豹",
       "events": [
-        "sgz-cao-cao-tan-194"
+        "sgz-cao-cao-tan-194",
+        "sgz-wei-07-8-1"
       ]
     },
     {
@@ -11991,7 +12540,12 @@
     {
       "name": "张超",
       "events": [
-        "sgz-zhang-chao-yongqiu-195"
+        "sgz-zhang-chao-yongqiu-195",
+        "sgz-v7-welcome",
+        "sgz-v7-gongcao",
+        "sgz-v7-chenliu",
+        "sgz-v7-hejian",
+        "sgz-v7-rescue"
       ]
     },
     {
@@ -12853,7 +13407,21 @@
       "name": "丁原",
       "events": [
         "sgz-wei-07-1-1",
-        "sgz-v6-ding-yuan"
+        "sgz-v6-ding-yuan",
+        "sgz-v7-clerk",
+        "sgz-v7-ding-officer"
+      ]
+    },
+    {
+      "name": "许耽",
+      "events": [
+        "sgz-wei-07-8-1"
+      ]
+    },
+    {
+      "name": "章诳",
+      "events": [
+        "sgz-wei-07-8-1"
       ]
     },
     {
@@ -13582,7 +14150,8 @@
     {
       "name": "袁逢",
       "events": [
-        "sgz-v6-shao-parentage"
+        "sgz-v6-shao-parentage",
+        "sgz-v7-western-regions"
       ]
     },
     {
@@ -13677,7 +14246,10 @@
     {
       "name": "陈珪",
       "events": [
-        "sgz-v6-chen-gui"
+        "sgz-v6-chen-gui",
+        "sgz-v7-marriage",
+        "sgz-v7-deng-office",
+        "sgz-v7-zhang-xun"
       ]
     },
     {
@@ -13853,6 +14425,154 @@
       ]
     },
     {
+      "name": "成廉",
+      "events": [
+        "sgz-v7-changshan"
+      ]
+    },
+    {
+      "name": "魏越",
+      "events": [
+        "sgz-v7-changshan"
+      ]
+    },
+    {
+      "name": "许汜",
+      "events": [
+        "sgz-v7-welcome",
+        "sgz-v7-send-daughter",
+        "sgz-v7-xu-si"
+      ]
+    },
+    {
+      "name": "王楷",
+      "events": [
+        "sgz-v7-welcome",
+        "sgz-v7-send-daughter"
+      ]
+    },
+    {
+      "name": "纪灵",
+      "events": [
+        "sgz-v7-ji-ling"
+      ]
+    },
+    {
+      "name": "金尚",
+      "events": [
+        "sgz-v7-jin-shang",
+        "sgz-v7-jin-death",
+        "sgz-v7-jin-wei"
+      ]
+    },
+    {
+      "name": "金玮",
+      "events": [
+        "sgz-v7-jin-wei"
+      ]
+    },
+    {
+      "name": "郝萌",
+      "events": [
+        "sgz-v7-hao-meng"
+      ]
+    },
+    {
+      "name": "高顺",
+      "events": [
+        "sgz-v7-hao-meng",
+        "sgz-v7-gao-pei",
+        "sgz-v7-wei-xu",
+        "sgz-v7-bu-death",
+        "battle-xiapi"
+      ]
+    },
+    {
+      "name": "曹性",
+      "events": [
+        "sgz-v7-hao-meng",
+        "sgz-v7-cao-xing"
+      ]
+    },
+    {
+      "name": "韩胤",
+      "events": [
+        "sgz-v7-marriage"
+      ]
+    },
+    {
+      "name": "王则",
+      "events": [
+        "sgz-v7-deng-office"
+      ]
+    },
+    {
+      "name": "张勋",
+      "events": [
+        "sgz-v7-zhang-xun"
+      ]
+    },
+    {
+      "name": "萧建",
+      "events": [
+        "sgz-v7-xiao-jian",
+        "sgz-v7-ju"
+      ]
+    },
+    {
+      "name": "侯成",
+      "events": [
+        "sgz-v7-hou-cheng",
+        "battle-xiapi"
+      ]
+    },
+    {
+      "name": "魏续",
+      "events": [
+        "sgz-v7-wei-xu",
+        "battle-xiapi"
+      ]
+    },
+    {
+      "name": "薛州",
+      "events": [
+        "sgz-v7-xue-zhou"
+      ]
+    },
+    {
+      "name": "张弘",
+      "events": [
+        "sgz-v7-deng-brothers"
+      ]
+    },
+    {
+      "name": "陈肃",
+      "events": [
+        "sgz-v7-chen-su"
+      ]
+    },
+    {
+      "name": "臧旻",
+      "events": [
+        "sgz-v7-zang-min",
+        "sgz-v7-western-regions",
+        "sgz-v7-min-taiyuan"
+      ]
+    },
+    {
+      "name": "焦和",
+      "events": [
+        "sgz-v7-qingzhou",
+        "sgz-v7-jiao-he"
+      ]
+    },
+    {
+      "name": "陈容",
+      "events": [
+        "sgz-v7-chen-rong"
+      ]
+    },
+    {
       "name": "张音",
       "events": [
         "cao-pi-abdication"
@@ -13860,12 +14580,6 @@
     },
     {
       "name": "宋宪",
-      "events": [
-        "battle-xiapi"
-      ]
-    },
-    {
-      "name": "魏续",
       "events": [
         "battle-xiapi"
       ]
@@ -13926,6 +14640,12 @@
     },
     {
       "name": "程奂",
+      "events": [
+        "yuan-shao-jizhou"
+      ]
+    },
+    {
+      "name": "张景明",
       "events": [
         "yuan-shao-jizhou"
       ]
