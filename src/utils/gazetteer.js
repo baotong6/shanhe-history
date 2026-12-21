@@ -29,7 +29,16 @@ export function addGazetteer(catalog, review, mentions, coverage) {
   }
 
   const recordsByPlace = new Map();
+  const linksByEvent = new Map();
+  function addLink(event, place, role) {
+    if (!linksByEvent.has(event.id)) linksByEvent.set(event.id, []);
+    const links = linksByEvent.get(event.id);
+    if (!links.some(link => link.place.id === place.id && link.role === role)) links.push({place,role});
+  }
   function associate(id, event, role) {
+    const place = places.get(id);
+    if (!place || !event) return;
+    if (event.kind === 'historical' && role !== '地图关联地点') addLink(event, place, role);
     if (!recordsByPlace.has(id)) recordsByPlace.set(id, new Map());
     const records = recordsByPlace.get(id);
     if (!records.has(event.id)) records.set(event.id,{event, roles:new Set()});
@@ -43,12 +52,15 @@ export function addGazetteer(catalog, review, mentions, coverage) {
       }
     }
   }
-  const linksByEvent = new Map();
   for (const link of review.eventLinks) {
     const event = catalog.eventIndex.get(link.eventId);
     const place = places.get(link.placeId);
     associate(link.placeId, event, link.role);
     if (link.map) {
+      if (event.kind === 'historical' && event.placeId && event.placeId !== place.id) {
+        const previous = places.get(event.placeId);
+        if (previous) addLink(event, previous, '地图关联地点');
+      }
       event.placeId = place.id;
       event.place = place;
       event.geography = {
@@ -57,8 +69,7 @@ export function addGazetteer(catalog, review, mentions, coverage) {
           `${link.role} · 历史地点已关联，坐标待考。`,
       };
     }
-    if (!linksByEvent.has(event.id)) linksByEvent.set(event.id, []);
-    linksByEvent.get(event.id).push({place,role:link.role});
+    addLink(event, place, link.role);
   }
 
   const indexedNames = [];
