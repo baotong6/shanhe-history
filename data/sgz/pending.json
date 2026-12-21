@@ -12080,30 +12080,6 @@
       ]
     },
     {
-      "id": "sgz-v8-frontier",
-      "title": "公孙瓒任辽东属国长史，巡塞时遇鲜卑骑兵",
-      "locations": [
-        {
-          "name": "辽东属国",
-          "role": "辖地",
-          "placeId": null,
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
-      "id": "sgz-v8-tan",
-      "title": "乌丸贪至王率众归降，公孙瓒迁中郎将进屯属国",
-      "locations": [
-        {
-          "name": "辽东属国",
-          "role": "辖地",
-          "placeId": null,
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
       "id": "sgz-v8-yu-pacify",
       "title": "刘虞任幽州牧，遣使招抚，丘力居等遣译自归",
       "locations": [
@@ -12211,24 +12187,6 @@
       ]
     },
     {
-      "id": "sgz-v8-fan",
-      "title": "公孙瓒屯磐河，公孙范受勃海太守印后率兵助瓒",
-      "locations": [
-        {
-          "name": "磐河",
-          "role": "现场",
-          "placeId": null,
-          "precision": "unknown"
-        },
-        {
-          "name": "勃海",
-          "role": "辖地",
-          "placeId": "bohai-han",
-          "precision": "historical-region"
-        }
-      ]
-    },
-    {
       "id": "sgz-v8-indictment",
       "title": "《典略》载公孙瓒列袁绍十罪上表，刘勋遇害等属表中指控",
       "locations": [
@@ -12261,24 +12219,6 @@
           "role": "辖地",
           "placeId": null,
           "precision": "unknown"
-        }
-      ]
-    },
-    {
-      "id": "sgz-v8-yu-death",
-      "title": "公孙瓒攻拔居庸，执刘虞还蓟，胁段训杀虞",
-      "locations": [
-        {
-          "name": "居庸",
-          "role": "现场",
-          "placeId": "juyong-han",
-          "precision": "unknown"
-        },
-        {
-          "name": "蓟",
-          "role": "到达",
-          "placeId": "ji-han",
-          "precision": "historical-region"
         }
       ]
     },
@@ -12317,7 +12257,7 @@
         {
           "name": "龙河",
           "role": "述及",
-          "placeId": null,
+          "placeId": "longhe-han",
           "precision": "unknown"
         }
       ]
@@ -12846,8 +12786,8 @@
         {
           "name": "辽西",
           "role": "辖地",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "liaoxi-han",
+          "precision": "historical-region"
         }
       ]
     },
@@ -13046,6 +12986,18 @@
           "name": "玄菟",
           "role": "现场",
           "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v8-zan-longhe",
+      "title": "袁绍书追述龙河交兵",
+      "locations": [
+        {
+          "name": "龙河",
+          "role": "现场",
+          "placeId": "longhe-han",
           "precision": "unknown"
         }
       ]
@@ -15610,7 +15562,8 @@
       "name": "公孙范",
       "events": [
         "sgz-v8-fan",
-        "sgz-v8-return-ji"
+        "sgz-v8-return-ji",
+        "sgz-v8-zan-yellow-turbans"
       ]
     },
     {
@@ -15622,7 +15575,8 @@
     {
       "name": "段训",
       "events": [
-        "sgz-v8-yu-death"
+        "sgz-v8-yu-death",
+        "sgz-v8-zan-yu-ji"
       ]
     },
     {

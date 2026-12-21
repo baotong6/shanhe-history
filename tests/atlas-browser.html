@@ -28,8 +28,10 @@ try{
     find('.search-result').click();
     await until(()=>find('#person-name')?.textContent==='张宪'&&find('#person-events li'),'旧名人物档案');
     log(width+'px · 首页、全局搜索、人物档案与经历');
-    await visit('?world=shaosong',()=>find('[data-event-id]'));
-    assert(doc().querySelectorAll('[data-event-id]').length===4,'世界概览记录');
+    await visit('?world=shaosong',()=>find('#event-list .event-row'));
+    find('#reset-time').click();
+    const worlds=(await (await fetch('data/catalog.json')).json()).worlds;
+    assert(doc().querySelectorAll('#event-list .event-row').length===worlds.find(w=>w.id==='shaosong').overview.length,'世界概览主线');
     assert(!files().some(p=>/\/(events-\d+|battle-[\w-]+)\.json$|\/project\.json$/.test(p)),'概览提前读取详情');
     assert(find('#explore').hidden===(width<760),'抽屉初始状态');
     if(width<760)find('#reopen-explore').click();

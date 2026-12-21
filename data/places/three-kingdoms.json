@@ -1648,11 +1648,21 @@
     "id": "juyong-han",
     "ancientName": "居庸",
     "aliases": [],
-    "anchor": null,
-    "precision": "unknown",
-    "candidates": [],
+    "anchor": {
+      "lat": 40.35,
+      "lon": 116.08
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "北京延庆至居庸关一带，汉县区域参照",
+        "lat": 40.35,
+        "lon": 116.08,
+        "note": "区域参照，非事件确址"
+      }
+    ],
     "region": "河北与河东",
-    "geographyStatus": "区域索引待专题考证",
+    "geographyStatus": "北京延庆至居庸关一带，汉县区域参照",
     "evidence": []
   },
   {
@@ -1779,6 +1789,238 @@
     ],
     "region": "河北与河东",
     "geographyStatus": "区域索引待专题考证",
+    "evidence": []
+  },
+  {
+    "id": "panhe-han",
+    "ancientName": "磐河",
+    "aliases": [],
+    "anchor": {
+      "lat": 37.6,
+      "lon": 117.35
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "《后汉书》注：乐陵东南古钩盘河区域",
+        "lat": 37.6,
+        "lon": 117.35,
+        "note": "区域参照，非事件确址"
+      }
+    ],
+    "region": "河北与河东",
+    "geographyStatus": "《后汉书》注：乐陵东南古钩盘河区域",
+    "evidence": []
+  },
+  {
+    "id": "liaodong-shuguo",
+    "ancientName": "辽东属国",
+    "aliases": [],
+    "anchor": {
+      "lat": 41.1,
+      "lon": 121.1
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "辽西走廊至辽东属国辖境区域参照，非治所确址",
+        "lat": 41.1,
+        "lon": 121.1,
+        "note": "区域参照，非事件确址"
+      }
+    ],
+    "region": "河北与河东",
+    "geographyStatus": "辽西走廊至辽东属国辖境区域参照，非治所确址",
+    "evidence": []
+  },
+  {
+    "id": "liaoxi-han",
+    "ancientName": "辽西郡",
+    "aliases": [],
+    "anchor": {
+      "lat": 39.85,
+      "lon": 119.0
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "卢龙附近郡域参照，非东汉治所确址",
+        "lat": 39.85,
+        "lon": 119.0,
+        "note": "区域参照，非事件确址"
+      }
+    ],
+    "region": "河北与河东",
+    "geographyStatus": "卢龙附近郡域参照，非东汉治所确址",
+    "evidence": []
+  },
+  {
+    "id": "longhe-han",
+    "ancientName": "龙河",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "河北与河东",
+    "geographyStatus": "袁绍书所述交兵地点，河道待考",
+    "evidence": []
+  },
+  {
+    "id": "dongguang-han",
+    "ancientName": "东光",
+    "aliases": [],
+    "anchor": {
+      "lat": 37.85282,
+      "lon": 116.6434
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "东光县东找王村南，历史县治参照",
+        "lat": 37.85282,
+        "lon": 116.6434,
+        "note": "区域参照，非事件确址"
+      }
+    ],
+    "region": "河北与河东",
+    "geographyStatus": "东光县东找王村南，历史县治参照",
+    "evidence": []
+  },
+  {
+    "id": "guma-water",
+    "ancientName": "巨马水",
+    "aliases": [],
+    "anchor": {
+      "lat": 39.35,
+      "lon": 115.75
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "易县至涿州拒马河流域区域参照",
+        "lat": 39.35,
+        "lon": 115.75,
+        "note": "区域参照，非事件确址"
+      }
+    ],
+    "region": "河北与河东",
+    "geographyStatus": "易县至涿州拒马河流域区域参照",
+    "evidence": []
+  },
+  {
+    "id": "baoqiu-water",
+    "ancientName": "鲍丘",
+    "aliases": [],
+    "anchor": {
+      "lat": 40.02,
+      "lon": 117.0
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "三河西部古鲍丘水流域区域参照",
+        "lat": 40.02,
+        "lon": 117.0,
+        "note": "区域参照，非事件确址"
+      }
+    ],
+    "region": "河北与河东",
+    "geographyStatus": "三河西部古鲍丘水流域区域参照",
+    "evidence": []
+  },
+  {
+    "id": "shimen-shuguo",
+    "ancientName": "属国石门",
+    "aliases": [],
+    "anchor": {
+      "lat": 41.48,
+      "lon": 120.3
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "朝阳西南柳城附近，依后汉书注区域参照",
+        "lat": 41.48,
+        "lon": 120.3,
+        "note": "区域参照，非事件确址"
+      }
+    ],
+    "region": "河北与河东",
+    "geographyStatus": "朝阳西南柳城附近，依后汉书注区域参照",
+    "evidence": []
+  },
+  {
+    "id": "guanzi-city",
+    "ancientName": "管子城",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "河北与河东",
+    "geographyStatus": "辽西管子城确址待考",
+    "evidence": []
+  },
+  {
+    "id": "gaotang-han",
+    "ancientName": "高唐",
+    "aliases": [],
+    "anchor": {
+      "lat": 36.77739,
+      "lon": 116.55947
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "禹城伦镇西，历史县治参照",
+        "lat": 36.77739,
+        "lon": 116.55947,
+        "note": "区域参照，非事件确址"
+      }
+    ],
+    "region": "河北与河东",
+    "geographyStatus": "禹城伦镇西，历史县治参照",
+    "evidence": []
+  },
+  {
+    "id": "goushi-han",
+    "ancientName": "缑氏",
+    "aliases": [],
+    "anchor": {
+      "lat": 34.58003,
+      "lon": 112.84392
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "偃师缑氏东南，历史县域参照",
+        "lat": 34.58003,
+        "lon": 112.84392,
+        "note": "区域参照，非事件确址"
+      }
+    ],
+    "region": "河北与河东",
+    "geographyStatus": "偃师缑氏东南，历史县域参照",
+    "evidence": []
+  },
+  {
+    "id": "guan-han",
+    "ancientName": "故安",
+    "aliases": [],
+    "anchor": {
+      "lat": 39.288,
+      "lon": 115.56625
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "易县东南东固安，历史县治参照",
+        "lat": 39.288,
+        "lon": 115.56625,
+        "note": "区域参照，非事件确址"
+      }
+    ],
+    "region": "河北与河东",
+    "geographyStatus": "易县东南东固安，历史县治参照",
     "evidence": []
   }
 ]

@@ -9440,7 +9440,7 @@
       "id": "sgz-liu-bei-gaotang-192",
       "category": "人物活动",
       "title": "刘备受公孙瓒派遣屯高唐",
-      "placeId": null,
+      "placeId": "gaotang-han",
       "sourceOrder": 1002141,
       "reviewStatus": "原文定位，待专题复核",
       "time": {
@@ -9473,8 +9473,8 @@
         {
           "name": "高唐",
           "role": "现场",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "gaotang-han",
+          "precision": "historical-region"
         }
       ],
       "citation": {
@@ -35932,7 +35932,7 @@
       "id": "sgz-wei-08-1-2",
       "category": "政局",
       "title": "公孙瓒迁任涿令",
-      "placeId": null,
+      "placeId": "zhuoxian",
       "sourceOrder": 8000921,
       "reviewStatus": "原文定位，待专题复核",
       "time": {
@@ -35952,7 +35952,7 @@
       "locations": [
         {
           "name": "涿县",
-          "role": "辖地",
+          "role": "现场",
           "placeId": "zhuoxian",
           "precision": "historical-region"
         }
@@ -68392,7 +68392,7 @@
       "id": "sgz-v8-frontier",
       "category": "人物活动",
       "title": "公孙瓒任辽东属国长史，巡塞时遇鲜卑骑兵",
-      "placeId": null,
+      "placeId": "liaodong-shuguo",
       "sourceOrder": 8001860,
       "reviewStatus": "原文定位，待专题复核",
       "time": {
@@ -68412,9 +68412,9 @@
       "locations": [
         {
           "name": "辽东属国",
-          "role": "辖地",
-          "placeId": null,
-          "precision": "unknown"
+          "role": "现场",
+          "placeId": "liaodong-shuguo",
+          "precision": "historical-region"
         }
       ],
       "citation": {
@@ -68509,7 +68509,7 @@
       "id": "sgz-v8-tan",
       "category": "任官",
       "title": "乌丸贪至王率众归降，公孙瓒迁中郎将进屯属国",
-      "placeId": null,
+      "placeId": "liaodong-shuguo",
       "sourceOrder": 8001862,
       "reviewStatus": "原文定位，待专题复核",
       "time": {
@@ -68535,9 +68535,9 @@
       "locations": [
         {
           "name": "辽东属国",
-          "role": "辖地",
-          "placeId": null,
-          "precision": "unknown"
+          "role": "现场",
+          "placeId": "liaodong-shuguo",
+          "precision": "historical-region"
         }
       ],
       "citation": {
@@ -68995,7 +68995,7 @@
       "id": "sgz-v8-fan",
       "category": "任官",
       "title": "公孙瓒屯磐河，公孙范受勃海太守印后率兵助瓒",
-      "placeId": null,
+      "placeId": "panhe-han",
       "sourceOrder": 8002176,
       "reviewStatus": "原文定位，待专题复核",
       "time": {
@@ -69028,8 +69028,8 @@
         {
           "name": "磐河",
           "role": "现场",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "panhe-han",
+          "precision": "historical-region"
         },
         {
           "name": "勃海",
@@ -69169,7 +69169,7 @@
       "id": "sgz-v8-yu-death",
       "category": "战事",
       "title": "公孙瓒攻拔居庸，执刘虞还蓟，胁段训杀虞",
-      "placeId": null,
+      "placeId": "juyong-han",
       "sourceOrder": 8002480,
       "reviewStatus": "原文定位，待专题复核",
       "time": {
@@ -69203,7 +69203,7 @@
           "name": "居庸",
           "role": "现场",
           "placeId": "juyong-han",
-          "precision": "unknown"
+          "precision": "historical-region"
         },
         {
           "name": "蓟",
@@ -69498,7 +69498,7 @@
         {
           "name": "龙河",
           "role": "述及",
-          "placeId": null,
+          "placeId": "longhe-han",
           "precision": "unknown"
         }
       ],
@@ -72298,8 +72298,8 @@
         {
           "name": "辽西",
           "role": "辖地",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "liaoxi-han",
+          "precision": "historical-region"
         }
       ],
       "citation": {
@@ -73423,6 +73423,221 @@
         "quote": "戰於潞北，大破之，斬丹"
       },
       "summary": "阎柔率军在潞北击败公孙瓒所置漁阳太守邹丹。"
+    },
+    {
+      "id": "sgz-v8-zan-liaoxi-clerk",
+      "category": "任官",
+      "title": "公孙瓒任辽西郡门下书佐",
+      "placeId": "liaoxi-han",
+      "sourceOrder": 8002015,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "从卢植读经前"
+      },
+      "participants": [
+        {
+          "name": "公孙瓒",
+          "personId": "p-0059",
+          "role": "任职",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "辽西",
+          "role": "现场",
+          "placeId": "liaoxi-han",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 8,
+        "paragraphId": "sgz-v08-p0001",
+        "sectionId": "sgz-v08-s01",
+        "layer": "body",
+        "quote": "為郡門下書佐"
+      },
+      "summary": "公孙瓒早年在辽西郡任门下书佐。"
+    },
+    {
+      "id": "sgz-v8-zan-ji-march",
+      "category": "军事行动",
+      "title": "公孙瓒领幽州突骑抵蓟",
+      "placeId": "ji-han",
+      "sourceOrder": 8002016,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 178,
+        "endYear": 184,
+        "original": "光和年间"
+      },
+      "participants": [
+        {
+          "name": "公孙瓒",
+          "personId": "p-0059",
+          "role": "领军",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "蓟",
+          "role": "到达",
+          "placeId": "ji-han",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 8,
+        "paragraphId": "sgz-v08-p0001",
+        "sectionId": "sgz-v08-s01",
+        "layer": "body",
+        "quote": "軍到薊中"
+      },
+      "summary": "原拟领兵应对凉州叛乱，军至蓟中。"
+    },
+    {
+      "id": "sgz-v8-zan-yellow-turbans",
+      "category": "战事",
+      "title": "公孙瓒与公孙范击破青徐黄巾",
+      "placeId": "dongguang-han",
+      "sourceOrder": 8002317,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "approximate",
+        "startYear": 191,
+        "endYear": 191,
+        "original": "初平二年，参后汉书"
+      },
+      "participants": [
+        {
+          "name": "公孙瓒",
+          "personId": "p-0059",
+          "role": "交战",
+          "presence": "attested"
+        },
+        {
+          "name": "公孙范",
+          "personId": null,
+          "role": "助战",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "东光南",
+          "role": "现场",
+          "placeId": "dongguang-han",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 8,
+        "paragraphId": "sgz-v08-p0004",
+        "sectionId": "sgz-v08-s02",
+        "layer": "body",
+        "quote": "破青、徐黃巾"
+      },
+      "summary": "本传记破黄巾，后汉书卷七十三补记战于东光南。"
+    },
+    {
+      "id": "sgz-v8-zan-yu-ji",
+      "category": "政局",
+      "title": "公孙瓒押刘虞回蓟并胁段训杀之",
+      "placeId": "ji-han",
+      "sourceOrder": 8002618,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "approximate",
+        "startYear": 193,
+        "endYear": 193,
+        "original": "初平四年"
+      },
+      "participants": [
+        {
+          "name": "公孙瓒",
+          "personId": "p-0059",
+          "role": "在场",
+          "presence": "attested"
+        },
+        {
+          "name": "刘虞",
+          "personId": "sgz-b08-02",
+          "role": "被执",
+          "presence": "unspecified"
+        },
+        {
+          "name": "段训",
+          "personId": null,
+          "role": "受胁",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "蓟",
+          "role": "现场",
+          "placeId": "ji-han",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 8,
+        "paragraphId": "sgz-v08-p0007",
+        "sectionId": "sgz-v08-s02",
+        "layer": "body",
+        "quote": "脅訓斬虞"
+      },
+      "summary": "刘虞被执回蓟后遇害。"
+    },
+    {
+      "id": "sgz-v8-zan-longhe",
+      "category": "战事",
+      "title": "袁绍书追述龙河交兵",
+      "placeId": null,
+      "sourceOrder": 8002719,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "界桥战后"
+      },
+      "participants": [
+        {
+          "name": "公孙瓒",
+          "personId": "p-0059",
+          "role": "交兵",
+          "presence": "unspecified"
+        },
+        {
+          "name": "袁绍",
+          "personId": "p-0030",
+          "role": "致书",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "龙河",
+          "role": "现场",
+          "placeId": "longhe-han",
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 8,
+        "paragraphId": "sgz-v08-p0008",
+        "sectionId": "sgz-v08-s02",
+        "layer": "body",
+        "quote": "用及龍河之師"
+      },
+      "summary": "此役见袁绍致公孙瓒书，具体位置待考。"
     }
   ],
   "existingEvidence": {
