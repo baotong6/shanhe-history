@@ -80,8 +80,8 @@ const snapshot = {
 
 export function threeKingdomsTerritories(time) {
   if (!time) return null;
-  const coversYear = time.mode === 'range'
-    ? time.start <= snapshot.year && snapshot.year <= time.end
-    : time.end === snapshot.year;
-  return coversYear ? snapshot : null;
+  const preset = time.mode === 'range' && time.periodId === 'three-kingdoms';
+  const singleYear = time.end === snapshot.year && (time.mode === 'year' ||
+    (time.mode === 'range' && time.start === time.end));
+  return preset || singleYear ? snapshot : null;
 }

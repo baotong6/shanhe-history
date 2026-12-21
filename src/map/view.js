@@ -349,6 +349,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
     byId('toggle-layers').setAttribute('aria-expanded', String(!picker.hidden));
   };
   byId('layer-picker').onchange = event => {
+    if(event.target.id==='kingdoms-territory-layer')return;
     onMapState({layers:{base:event.target.name==='map-layer'?event.target.value:mode,places:!!byId('historical-places-layer')?.checked}});
     if (event.target.id === 'historical-places-layer') {
       updateView();

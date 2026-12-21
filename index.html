@@ -103,12 +103,13 @@
         </div>
         <button id="home-map" class="icon-button" type="button" aria-label="返回全国视图" title="返回全国视图"><svg class="icon"><use href="./assets/icons.svg#target"></use></svg></button>
         <button id="locate-map" class="icon-button" type="button" aria-label="定位到当前位置" title="定位到当前位置"><svg class="icon"><use href="./assets/icons.svg#locate"></use></svg></button>
-        <button id="toggle-layers" class="icon-button" type="button" aria-label="切换底图" aria-controls="layer-picker" aria-expanded="false" title="切换底图"><svg class="icon"><use href="./assets/icons.svg#layers"></use></svg></button>
+        <button id="toggle-layers" class="icon-button" type="button" aria-label="地图图层" aria-controls="layer-picker" aria-expanded="false" title="地图图层"><svg class="icon"><use href="./assets/icons.svg#layers"></use></svg></button>
         <fieldset id="layer-picker" class="popover" hidden>
           <legend>地图图层</legend>
           <label><input type="radio" name="map-layer" value="auto" checked> 地形与街道</label>
           <label><input type="radio" name="map-layer" value="relief"> 离线地形</label>
           <label><input type="radio" name="map-layer" value="streets"> 现代街道</label>
+          <label hidden><input type="checkbox" id="kingdoms-territory-layer" checked> 229 年魏蜀吴疆域</label>
           <label><input type="checkbox" id="historical-places-layer"> 历史地名（史事模式）</label>
         </fieldset>
       </div>

@@ -146,7 +146,12 @@ export async function startWorld(config,worlds) {
   const boundaryProvider=historicalTerritories
     ? (await import('../data/history/three-kingdoms/territories.js')).threeKingdomsTerritories
     : novel ? shaosongTerritories : undefined;
-  const showTerritories=()=>state.mode==='overview'||(historicalTerritories&&state.mode==='events');
+  const territoryToggle=byId('kingdoms-territory-layer');
+  territoryToggle.parentElement.hidden=!historicalTerritories;
+  const showTerritories=()=>historicalTerritories
+    ? territoryToggle.checked && ['overview','events'].includes(state.mode)
+    : state.mode==='overview';
+  territoryToggle.onchange=()=>map.setTerritoryVisible(showTerritories()&&!state.battle);
   const map = mountMap({
     modern:catalog.modern,
     boundaryProvider,
