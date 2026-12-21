@@ -13,7 +13,7 @@ import {mountFloatingPanel} from './components/floating-panel.js';
 import {novelChapter} from './utils/novel-format.js';
 import {mountMap} from './map/view.js';
 import {mountSearch} from './search/view.js';
-import {queryEvents,queryPlaces} from './atlas/query.js';
+import {queryAtlasEvents,queryPlaces} from './atlas/query.js';
 import {mountSidebarResize} from './components/sidebar-resize.js';
 import {eventRow} from './components/event-row.js';
 import {mountTimeline} from './timeline/view.js';
@@ -305,7 +305,7 @@ export async function startWorld(config,worlds) {
   function applyFilters() {
     syncListDisclosure();
     syncPersonOptions();
-    shown=queryEvents(catalog.events,{time:state.time,mode:state.mode,warMaps:config.wars,
+    shown=queryAtlasEvents(catalog,{time:state.time,mode:state.mode,warMaps:config.wars,
       through:Number(chapterLimit.value),source:sourceType,category:category.value,polity:polity.value,
       person:personFilter.value,region:region.value});
     inRange=shown;
@@ -361,6 +361,7 @@ export async function startWorld(config,worlds) {
       eventList.replaceChildren();
       if(!eventList.hidden){
         for(const p of rows.slice(0,page*pageSize))topicRow(p.name,p.aliases.join(' · '),()=>{
+          if(!novel&&!config.literary){focusHistoricalPerson(p);if(mobile.matches)setExplore(false);return;}
           select('person',p);if(mobile.matches)setExplore(false);
           map.fitPlaces((novel?shown.filter(e=>e.personIds.includes(p.id)):personMapRecords(catalog,p.id,shown)).map(e=>e.place));
         });
@@ -405,7 +406,8 @@ export async function startWorld(config,worlds) {
     const plotted = personGeography ? associatedMapRecords(catalog,shown) : shown.filter(event => event.place.anchor);
     const mapped = new Set(plotted.map(event => event.placeId)).size;
     const unlocated = shown.filter(event => !event.place.anchor).length;
-    byId('event-count').textContent = novel?`${shown.length} 条 · ${mapped} 地`:`${shown.length} 条 · ${mapped} ${personGeography?'关联地点':'地'}${unlocated ? ` · ${unlocated} 条${personGeography?'主地点待考':'待定位'}` : ''}`;
+    const undated = personGeography ? shown.filter(event=>!Number.isInteger(event.time.startYear)||!Number.isInteger(event.time.endYear)).length : 0;
+    byId('event-count').textContent = novel?`${shown.length} 条 · ${mapped} 地`:`${shown.length} 条 · ${mapped} ${personGeography?'关联地点':'地'}${unlocated ? ` · ${unlocated} 条${personGeography?'主地点待考':'待定位'}` : ''}${undated ? ` · ${undated} 条年代未详` : ''}`;
     if(chapter){
       const back=element('button','text-button','‹ 全部章回');back.onclick=()=>setBrowseMode('chapters');list.append(back);
     }
@@ -441,7 +443,7 @@ export async function startWorld(config,worlds) {
   fillOptions(polity, catalog.polities.map(value => [value.id,value.label]));
   const sortedPeople=[...catalog.people].sort((a,b)=>a.name.localeCompare(b.name,'zh-CN'));
   const peopleByPolity=new Map();
-  for(const event of catalog.events)for(const id of event.polityIds){
+  for(const event of !novel&&!config.literary?catalog.records:catalog.events)for(const id of event.polityIds){
     if(!peopleByPolity.has(id))peopleByPolity.set(id,new Set());
     for(const personId of event.personIds)peopleByPolity.get(id).add(personId);
   }
@@ -454,21 +456,29 @@ export async function startWorld(config,worlds) {
     personFilter.replaceChildren(new Option('全部人物',''));
     fillOptions(personFilter,sortedPeople.filter(p=>!allowed||allowed.has(p.id)).map(p=>[p.id,p.name]));
     personFilter.value=(!allowed||allowed.has(previous))?previous:'';
+    if(!novel&&!config.literary&&previous&&!personFilter.value&&state.selection?.kind==='person')state.selection=null;
     personFilter.onchange=()=>{
       if(state.selection?.kind==='person' && state.selection.data.id!==personFilter.value)state.selection=null;
+      if(!novel&&!config.literary&&personFilter.value&&state.selection?.kind!=='person')state.selection=null;
       applyFilters();
-      if(!novel && personFilter.value && state.mode==='events')map.fitPlaces(associatedMapRecords(catalog,shown).map(e=>e.place));
+      if(!novel && !config.literary && personFilter.value && ['events','people'].includes(state.mode)){
+        // A newly selected person starts in the full-life view, not the default era.
+        timeline?.reset();
+        map.fitPlaces(associatedMapRecords(catalog,shown).map(e=>e.place));
+      }
     };
     if(personFilter.selectedIndex<0)personFilter.value='';
   }
   syncPersonOptions();
   byId('clear-facets').onclick = () => {
+    if(state.selection?.kind==='person')state.selection=null;
     for (const facet of facets) facet.value = '';
     battleOnly.checked=false;
     sourceType = '';
     applyFilters();
   };
   if (linkedPerson) {
+    if(!novel&&!config.literary)sourceType='historical';
     personFilter.value = linkedPerson.id;
     byId('extra-filters').open = true;
   }
@@ -525,6 +535,17 @@ export async function startWorld(config,worlds) {
     applyFilters();
   };
 
+  function focusHistoricalPerson(person){
+    for(const facet of facets)facet.value='';
+    sourceType='historical';
+    syncPersonOptions();
+    personFilter.value=person.id;
+    byId('extra-filters').open=true;
+    setBrowseMode('events');
+    timeline.reset();
+    select('person',person);
+    map.fitPlaces(associatedMapRecords(catalog,shown).map(e=>e.place));
+  }
   function allowResult(predicate) {
     if (shown.some(predicate) || !catalog.events.some(predicate)) return;
     sourceType = '';
@@ -549,6 +570,7 @@ export async function startWorld(config,worlds) {
       return;
     }
     if (kind === 'person') {
+      if(!novel&&!config.literary){focusHistoricalPerson(data);return;}
       allowResult(event => event.personIds.includes(data.id));
       setBrowseMode('people');select(kind, data);
       if(!novel)map.fitPlaces(personMapRecords(catalog,data.id,shown).map(e=>e.place));
@@ -583,7 +605,7 @@ export async function startWorld(config,worlds) {
     byId('map').focus({preventScroll:true});
   };
   byId('open-about').onclick = () => about.showModal();
-  byId('catalog-about').textContent = catalog.world ? `《绍宋》已收录 ${catalog.chapters.length} 章、${catalog.events.length} 条事件。` : `三国数据库收录 ${catalog.historicalEvents.length} 条历史事件与 ${catalog.stories.length} 条文学故事。年代未详的条目可从搜索、人物档案及《三国志》文献目录阅读。`;
+  byId('catalog-about').textContent = catalog.world ? `《绍宋》已收录 ${catalog.chapters.length} 章、${catalog.events.length} 条事件。` : `三国数据库收录 ${catalog.historicalEvents.length} 条历史事件与 ${catalog.stories.length} 条文学故事。年代未详的条目可从完整人物筛选、搜索、人物档案及《三国志》文献目录阅读。`;
   byId('stage-source-nav').hidden=!activeStage?.source;
   byId('chapter-index-title').parentElement.hidden=true;
   byId('battle-filter-label').hidden=true;
@@ -595,7 +617,7 @@ export async function startWorld(config,worlds) {
   if(modern){select('modern',modern);map.focusModern(modern);}
   if (linked) map.focusPlace(linked.place);
   if (linkedPlace) map.focusPlace(linkedPlace);
-  if (linkedPerson) map.fitPlaces((novel?shown:personMapRecords(catalog,linkedPerson.id,shown)).map(event => event.place));
+  if (linkedPerson) map.fitPlaces((novel?shown:config.literary?personMapRecords(catalog,linkedPerson.id,shown):associatedMapRecords(catalog,shown)).map(event => event.place));
   if(config.wars&&params.has('war')&&!params.has('battle')){
     const war=getArchive().wars.get(params.get('war'));
     if(war)select('war',war);

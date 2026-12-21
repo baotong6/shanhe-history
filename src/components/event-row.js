@@ -1,5 +1,5 @@
 import {element,icon} from '../utils/dom.js';
-import {isLiterary,yearText} from '../utils/date.js';
+import {isLiterary,yearText,dateText} from '../utils/date.js';
 import {novelChapter} from '../utils/novel-format.js';
 import {hasBattle} from '../map/battle.js';
 
@@ -20,7 +20,7 @@ export function eventRow(event,catalog,novel,choose,showAssociated=false){
     }
     if(related.size)copy.append(element('small','', '关联：'+[...related.values()].map(({name,roles})=>name+'（'+[...roles].join('、')+'）').join(' · ')));
   }
-  const year = element('time','',`${!novel&&event.time.precision === 'approximate' ? '≈' : ''}${yearText(event.time.startYear)}`);
+  const year = element('time','',!Number.isInteger(event.time.startYear) ? dateText(event.time) : `${!novel&&event.time.precision === 'approximate' ? '≈' : ''}${yearText(event.time.startYear)}`);
   if (event.time.inferredWindow && event.time.startYear !== event.time.endYear) {
     year.textContent = `${yearText(event.time.startYear)}—\n${yearText(event.time.endYear)}`;
     year.style.whiteSpace = 'pre-line';

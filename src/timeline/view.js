@@ -140,6 +140,9 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOvervi
     previousRecords=records;
     const seen=new Set(),dots=[];
     for (const event of records) {
+      // Undated and pre/post-era biographical evidence has no position on this axis.
+      if(!Number.isInteger(event.time.startYear)||!Number.isInteger(event.time.endYear)||
+        event.time.endYear<first||event.time.startYear>last)continue;
       const [a,b] = monthly ? eventMonthBounds(event.time) : [1,12];
       const eventStart=encode(event.time.startYear,a), eventEnd=encode(event.time.endYear,b);
       const length = position(eventEnd) - position(eventStart);
