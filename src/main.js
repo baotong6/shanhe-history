@@ -452,12 +452,13 @@ export async function startWorld(config,worlds) {
   }
 
   syncTopic();
+  const objectLink = ['event','id','person','place','modern','war','battle','chapter'].some(key=>params.has(key));
   timeline = mountTimeline(catalog, range => {
     state.time = range;
     map.setTime(range);
     applyFilters();
     syncRoute();
-  },undefined,undefined,open=>{state.panels.timeline=open;},{startAtBeginning:state.mode==='overview'&&!params.has('war')&&!params.has('modern'),at:params.get('at')});
+  },undefined,undefined,open=>{state.panels.timeline=open;},{defaultPeriod:!objectLink&&['overview','events'].includes(state.mode)?config.defaultPeriod:null,startAtBeginning:state.mode==='overview'&&!params.has('war')&&!params.has('modern'),at:params.get('at')});
   byId('history-toggle').hidden=true;
   topic.onchange=()=>{for(const facet of facets)facet.value='';sourceType=config.literary?'literary':'';setBrowseMode(topic.value);};
   topicQuery.oninput=()=>{page=1;applyFilters();};

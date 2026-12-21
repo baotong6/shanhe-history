@@ -110,6 +110,14 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOvervi
   periods.hidden = monthly;
   periods.replaceChildren();
   periods.style.gridTemplateColumns = catalog.periods.map(p => `minmax(0, ${p.endYear - p.startYear + 1}fr)`).join(' ');
+  function selectPeriod(period) {
+    stop();
+    periodId = period.id;
+    mode.value = 'range';
+    start.value = encode(period.startYear);
+    end.value = encode(period.endYear,12);
+    update();
+  }
   for (const period of monthly ? [] : catalog.periods) {
     const button = element('button', 'period', period.label);
     button.type = 'button';
@@ -117,12 +125,7 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOvervi
     button.title = `${period.startYear}—${period.endYear} 年`;
     button.onclick = () => {
       if (periodId === period.id) return reset();
-      stop();
-      periodId = period.id;
-      mode.value = 'range';
-      start.value = encode(period.startYear);
-      end.value = encode(period.endYear,12);
-      update();
+      selectPeriod(period);
     };
     periods.append(button);
   }
@@ -234,10 +237,13 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOvervi
     }, 360);
   };
 
+  const defaultPeriod = catalog.periods.find(period => period.id === initial.defaultPeriod);
   if(initial.at && /^-?\d+(?:-\d{1,2})?$/.test(initial.at)) {
     const parts=initial.at.match(/^(-?\d+)(?:-(\d{1,2}))?$/);
     const value=encode(Number(parts[1]),Math.max(1,Math.min(12,Number(parts[2])||1)));
     mode.value='year';start.value=min;end.value=Math.max(min,Math.min(max,value));update();
+  } else if(defaultPeriod) {
+    selectPeriod(defaultPeriod);
   } else if(initial.startAtBeginning) {
     mode.value='year';start.value=min;end.value=min;update();
   } else reset();
