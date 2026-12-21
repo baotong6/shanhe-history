@@ -30,7 +30,8 @@
         "兗州"
       ],
       "seatId": "eh-shanyang-01",
-      "expectedChildren": 8
+      "expectedChildren": 8,
+      "reuseExisting": true
     },
     {
       "id": "eh-ji-zhou",
@@ -42,7 +43,8 @@
       "sourceId": "hh110",
       "locator": "冀州",
       "aliases": [],
-      "partialCoverage": true
+      "partialCoverage": true,
+      "reuseExisting": true
     },
     {
       "id": "eh-chenliu-jun",
@@ -72,7 +74,8 @@
         "陳留",
         "陈留县",
         "陳留縣"
-      ]
+      ],
+      "reuseExisting": true
     },
     {
       "id": "eh-chenliu-02",
@@ -744,7 +747,8 @@
       "locator": "泰山郡",
       "aliases": [],
       "seatId": "eh-taishan-01",
-      "expectedChildren": 12
+      "expectedChildren": 12,
+      "reuseExisting": true
     },
     {
       "id": "eh-taishan-01",
@@ -1479,7 +1483,8 @@
         "館陶",
         "馆陶县",
         "館陶縣"
-      ]
+      ],
+      "reuseExisting": true
     },
     {
       "id": "eh-wei-09",
