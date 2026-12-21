@@ -65,12 +65,19 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
   const territoryLabels=L.layerGroup();
   const imperialLayer=L.layerGroup();
   const boundaryLayer=L.geoJSON(null,{pane:'territories',interactive:false,style:f=>{
-    const side=f.properties.side,color=situationPalette[side]?.[1]??'#aacc9d';
+    const side=f.properties.side,color=f.properties.color??situationPalette[side]?.[1]??'#aacc9d';
     return {color,weight:1.15,opacity:.55,fillOpacity:side==='mongol'?.15:.27,lineCap:'round',lineJoin:'round',smoothFactor:.35,dashArray:side==='mongol'?'5 5':undefined};
   }});
   let territoryVisible=false;
+  let territoryCaption='';
+  function syncTerritoryCaption(){
+    const caption=byId('territory-caption');
+    caption.textContent=territoryCaption;
+    caption.hidden=!territoryVisible||!territoryCaption;
+  }
   function setTerritoryVisible(show){
     territoryVisible=show;
+    syncTerritoryCaption();
     for(const layer of [boundaryLayer,territoryLabels,imperialLayer]){if(show&&boundaryProvider){if(!map.hasLayer(layer))layer.addTo(map);}else if(map.hasLayer(layer))map.removeLayer(layer);}
   }
   let mode = 'auto';
@@ -409,10 +416,12 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
       activeTime = time;
       boundaryLayer.clearLayers();
       const boundaries = boundaryProvider?.(time);
+      territoryCaption=boundaries?.caption??'';
+      syncTerritoryCaption();
       territoryLabels.clearLayers();
       if(boundaries){boundaryLayer.addData(boundaries);
         for(const f of boundaries.features){const {side,label,name}=f.properties;if(!label)continue;
-          const [title,color]=situationPalette[side];
+          const [title,color]=situationPalette[side]??[name,f.properties.color];
           const node=document.createElement('span');node.textContent=name??title;node.style.color=color;
           node.style.cssText+=';font-size:18px;font-weight:700;white-space:nowrap;text-shadow:0 1px 4px #000,0 0 5px #000;pointer-events:none';
           L.marker([label[1],label[0]],{interactive:false,keyboard:false,icon:L.divIcon({className:'territory-name',html:node,iconSize:[0,0]})}).addTo(territoryLabels);

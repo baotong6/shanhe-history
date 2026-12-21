@@ -142,13 +142,18 @@ export async function startWorld(config,worlds) {
   }
   byId('atlas-years').textContent = `公元 ${catalog.periods[0].startYear}—${catalog.periods.at(-1).endYear} 年`;
 
+  const historicalTerritories=config.id==='three-kingdoms';
+  const boundaryProvider=historicalTerritories
+    ? (await import('../data/history/three-kingdoms/territories.js')).threeKingdomsTerritories
+    : novel ? shaosongTerritories : undefined;
+  const showTerritories=()=>state.mode==='overview'||(historicalTerritories&&state.mode==='events');
   const map = mountMap({
     modern:catalog.modern,
-    boundaryProvider:novel?shaosongTerritories:undefined,
+    boundaryProvider,
     people:catalog.people,
     historicalPlaces:catalog.gazetteer.reviewed,
     prepareBattle:catalog.prepareBattle,
-    onMapState(change){Object.assign(state,change);if('battle' in change){state.panels.battle=Boolean(change.battle);document.body.classList.toggle('in-battle',state.panels.battle);if(change.battle)timeline?.stop();map.setTerritoryVisible(state.mode==='overview'&&!change.battle);syncRoute();}},
+    onMapState(change){Object.assign(state,change);if('battle' in change){state.panels.battle=Boolean(change.battle);document.body.classList.toggle('in-battle',state.panels.battle);if(change.battle)timeline?.stop();map.setTerritoryVisible(showTerritories()&&!change.battle);syncRoute();}},
     scenePlaces:novel?catalog.places:[],
     chapterLabel:novel?event=>novelChapter(event,catalog):undefined,
     archiveNavigation:config.wars?key=>mapArchiveNavigation(getArchive(),key,{
@@ -186,7 +191,7 @@ export async function startWorld(config,worlds) {
   const refreshDetail=createDetailController({state,catalog,detail,detailBody,floatingDetail,getShown:()=>shown,chooseEvent,choosePlace,openBattle});
 
   function refreshMap() {
-    map.setTerritoryVisible(state.mode==='overview'&&!state.battle);
+    map.setTerritoryVisible(showTerritories()&&!state.battle);
     const imperialOverview=novel&&state.mode==='overview'&&!state.battle;
     map.setImperialPosition(imperialOverview?imperialEvent(catalog.events,state.time, catalog.chapterLimit):null);
     const activePlace = state.selection?.kind === 'event' ? state.selection.data.placeId : state.selection?.kind === 'ancient' ? state.selection.data.id : '';
