@@ -35953,8 +35953,8 @@
         {
           "name": "涿县",
           "role": "辖地",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "zhuoxian",
+          "precision": "historical-region"
         }
       ],
       "citation": {
@@ -61010,7 +61010,7 @@
       "id": "sgz-v6-jieqiao",
       "category": "战事",
       "title": "界桥之战麴义破公孙瓒军",
-      "placeId": null,
+      "placeId": "jieqiao",
       "sourceOrder": 6003340,
       "reviewStatus": "原文定位，待专题复核",
       "time": {
@@ -61044,8 +61044,8 @@
         {
           "name": "界桥南",
           "role": "现场",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "jieqiao",
+          "precision": "historical-region"
         }
       ],
       "citation": {
@@ -61093,14 +61093,14 @@
             {
               "name": "勃海",
               "role": "途经",
-              "placeId": null,
-              "precision": "unknown"
+              "placeId": "bohai-han",
+              "precision": "historical-region"
             },
             {
               "name": "蓟",
               "role": "到达",
-              "placeId": null,
-              "precision": "unknown"
+              "placeId": "ji-han",
+              "precision": "historical-region"
             }
           ],
           "citation": {
@@ -68348,7 +68348,7 @@
       "id": "sgz-v8-escort",
       "category": "任官",
       "title": "公孙瓒为刘太守御车，在北芒辞先人；刘太守赴日南途中获赦",
-      "placeId": null,
+      "placeId": "beimang",
       "sourceOrder": 8001859,
       "reviewStatus": "原文定位，待专题复核",
       "time": {
@@ -68369,8 +68369,8 @@
         {
           "name": "北芒",
           "role": "现场",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "beimang",
+          "precision": "historical-region"
         },
         {
           "name": "日南",
@@ -68430,7 +68430,7 @@
       "id": "sgz-v8-chun",
       "category": "人物活动",
       "title": "张纯与丘力居等起兵，公孙瓒追讨有功迁骑都尉",
-      "placeId": null,
+      "placeId": "ji-han",
       "sourceOrder": 8001861,
       "reviewStatus": "原文定位，待专题复核",
       "time": {
@@ -68456,15 +68456,15 @@
           "name": "公孙瓒",
           "personId": "p-0059",
           "role": "追讨",
-          "presence": "unspecified"
+          "presence": "attested"
         }
       ],
       "locations": [
         {
           "name": "蓟中",
           "role": "现场",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "ji-han",
+          "precision": "historical-region"
         }
       ],
       "citation": {
@@ -68683,8 +68683,8 @@
         {
           "name": "蓟",
           "role": "封邑",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "ji-han",
+          "precision": "historical-region"
         }
       ],
       "citation": {
@@ -69034,8 +69034,8 @@
         {
           "name": "勃海",
           "role": "辖地",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "bohai-han",
+          "precision": "historical-region"
         }
       ],
       "citation": {
@@ -69189,7 +69189,7 @@
           "name": "公孙瓒",
           "personId": "p-0059",
           "role": "执虞",
-          "presence": "unspecified"
+          "presence": "attested"
         },
         {
           "name": "段训",
@@ -69202,14 +69202,14 @@
         {
           "name": "居庸",
           "role": "现场",
-          "placeId": null,
+          "placeId": "juyong-han",
           "precision": "unknown"
         },
         {
           "name": "蓟",
           "role": "到达",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "ji-han",
+          "precision": "historical-region"
         }
       ],
       "citation": {
@@ -69304,8 +69304,8 @@
             {
               "name": "蓟市",
               "role": "现场",
-              "placeId": null,
-              "precision": "unknown"
+              "placeId": "ji-han",
+              "precision": "historical-region"
             }
           ],
           "citation": {
@@ -69492,8 +69492,8 @@
         {
           "name": "界桥",
           "role": "述及",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "jieqiao",
+          "precision": "historical-region"
         },
         {
           "name": "龙河",
@@ -72317,7 +72317,7 @@
       "id": "sgz-v8-drawdown",
       "category": "人物活动",
       "title": "刘虞上请罢诸屯兵，留公孙瓒部屯右北平",
-      "placeId": null,
+      "placeId": "youbeiping",
       "sourceOrder": 8002079,
       "reviewStatus": "原文定位，待专题复核",
       "time": {
@@ -72344,8 +72344,8 @@
         {
           "name": "右北平",
           "role": "现场",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "youbeiping",
+          "precision": "historical-region"
         }
       ],
       "citation": {
@@ -73281,6 +73281,148 @@
         "quote": "將軍楊祚等降"
       },
       "summary": "霖雨后襄平被围，城中粮尽，杨祚等在公孙渊突围前投降。"
+    },
+    {
+      "id": "sgz-v8-native-lingzhi",
+      "category": "人物生平",
+      "title": "公孙瓒籍贯辽西令支",
+      "placeId": null,
+      "sourceOrder": 8002011,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "生年未载"
+      },
+      "participants": [
+        {
+          "name": "公孙瓒",
+          "personId": "p-0059",
+          "role": "籍贯",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "令支",
+          "role": "籍贯",
+          "placeId": "lingzhi",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 8,
+        "paragraphId": "sgz-v08-p0001",
+        "sectionId": "sgz-v08-s01",
+        "layer": "body",
+        "quote": "遼西令支人也"
+      },
+      "summary": "公孙瓒为辽西令支人，史书未明载出生地点。"
+    },
+    {
+      "id": "sgz-v8-return-ji",
+      "category": "战事",
+      "title": "公孙瓒败还蓟城并筑小城",
+      "placeId": "ji-han",
+      "sourceOrder": 8002512,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 192,
+        "endYear": 192,
+        "polityId": "han",
+        "era": "初平",
+        "eraYear": 3,
+        "original": "初平三年"
+      },
+      "participants": [
+        {
+          "name": "公孙瓒",
+          "personId": "p-0059",
+          "role": "败还",
+          "presence": "attested"
+        },
+        {
+          "name": "公孙范",
+          "personId": null,
+          "role": "同行",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "蓟",
+          "role": "现场",
+          "placeId": "ji-han",
+          "precision": "historical-region"
+        },
+        {
+          "name": "勃海",
+          "role": "途经",
+          "placeId": "bohai-han",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 8,
+        "paragraphId": "sgz-v08-p0006",
+        "sectionId": "sgz-v08-s02",
+        "layer": "body",
+        "quote": "與範俱還薊，於大城東南築小城"
+      },
+      "summary": "界桥交兵失利后，公孙瓒与公孙范回蓟，在大城东南筑小城。"
+    },
+    {
+      "id": "sgz-v8-lubei-battle",
+      "category": "战事",
+      "title": "阎柔在潞北击败邹丹",
+      "placeId": "lu-han",
+      "sourceOrder": 8002613,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 193,
+        "endYear": 199,
+        "original": "刘虞遇害后、易京失守前"
+      },
+      "participants": [
+        {
+          "name": "阎柔",
+          "personId": null,
+          "role": "领军",
+          "presence": "attested"
+        },
+        {
+          "name": "邹丹",
+          "personId": null,
+          "role": "败亡",
+          "presence": "attested"
+        },
+        {
+          "name": "公孙瓒",
+          "personId": "p-0059",
+          "role": "所属势力",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "潞北",
+          "role": "现场",
+          "placeId": "lu-han",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 8,
+        "paragraphId": "sgz-v08-p0007",
+        "sectionId": "sgz-v08-s02",
+        "layer": "body",
+        "quote": "戰於潞北，大破之，斬丹"
+      },
+      "summary": "阎柔率军在潞北击败公孙瓒所置漁阳太守邹丹。"
     }
   ],
   "existingEvidence": {

@@ -6228,6 +6228,68 @@
       "valid": null,
       "region": "河内朝歌",
       "precision": "unknown"
+    },
+    {
+      "id": "lingzhi",
+      "name": "令支",
+      "kind": "历史县域参照",
+      "aliases": [],
+      "history": [
+        "历史县域区域参照"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v08-p0001",
+          "locator": "遼西令支人也"
+        }
+      ],
+      "modern": [
+        {
+          "name": "河北迁安镇西，县域参照",
+          "lat": 39.999,
+          "lon": 118.664,
+          "note": "历史地理区域参照，非事件确址"
+        }
+      ],
+      "anchor": {
+        "lat": 39.999,
+        "lon": 118.664,
+        "label": "历史县域参照"
+      },
+      "valid": null,
+      "region": "河北与河东",
+      "precision": "regional"
+    },
+    {
+      "id": "zhuoxian",
+      "name": "涿县",
+      "kind": "历史县域参照",
+      "aliases": [],
+      "history": [
+        "历史县域区域参照"
+      ],
+      "references": [
+        {
+          "paragraphId": "sgz-v08-p0001",
+          "locator": "遷為涿令"
+        }
+      ],
+      "modern": [
+        {
+          "name": "河北涿州，县治区域",
+          "lat": 39.487,
+          "lon": 115.968,
+          "note": "历史地理区域参照，非事件确址"
+        }
+      ],
+      "anchor": {
+        "lat": 39.487,
+        "lon": 115.968,
+        "label": "历史县域参照"
+      },
+      "valid": null,
+      "region": "河北与河东",
+      "precision": "regional"
     }
   ],
   "cases": [
@@ -8210,6 +8272,18 @@
       "eventId": "sgz-v6-niu-fu-dies",
       "placeId": "wei-site-9655-9655",
       "role": "出逃前驻地"
+    },
+    {
+      "eventId": "sgz-v8-native-lingzhi",
+      "placeId": "lingzhi",
+      "role": "籍贯",
+      "map": true
+    },
+    {
+      "eventId": "sgz-wei-08-1-2",
+      "placeId": "zhuoxian",
+      "role": "任职辖地",
+      "map": true
     }
   ],
   "lexicon": [

@@ -7342,18 +7342,6 @@
       "locations": []
     },
     {
-      "id": "sgz-wei-08-1-2",
-      "title": "公孙瓒迁任涿令",
-      "locations": [
-        {
-          "name": "涿县",
-          "role": "辖地",
-          "placeId": null,
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
       "id": "sgz-wei-09-2-1",
       "title": "夏侯惇筑陂蓄水，亲自负土劝种水稻",
       "locations": [
@@ -10994,18 +10982,6 @@
       "locations": []
     },
     {
-      "id": "sgz-v6-jieqiao",
-      "title": "界桥之战麴义破公孙瓒军",
-      "locations": [
-        {
-          "name": "界桥南",
-          "role": "现场",
-          "placeId": null,
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
       "id": "sgz-v6-yu-du",
       "title": "袁绍至朝歌鹿场山苍岩谷攻破于毒",
       "locations": [
@@ -12104,42 +12080,12 @@
       ]
     },
     {
-      "id": "sgz-v8-escort",
-      "title": "公孙瓒为刘太守御车，在北芒辞先人；刘太守赴日南途中获赦",
-      "locations": [
-        {
-          "name": "北芒",
-          "role": "现场",
-          "placeId": null,
-          "precision": "unknown"
-        },
-        {
-          "name": "日南",
-          "role": "意向",
-          "placeId": null,
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
       "id": "sgz-v8-frontier",
       "title": "公孙瓒任辽东属国长史，巡塞时遇鲜卑骑兵",
       "locations": [
         {
           "name": "辽东属国",
           "role": "辖地",
-          "placeId": null,
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
-      "id": "sgz-v8-chun",
-      "title": "张纯与丘力居等起兵，公孙瓒追讨有功迁骑都尉",
-      "locations": [
-        {
-          "name": "蓟中",
-          "role": "现场",
           "placeId": null,
           "precision": "unknown"
         }
@@ -12188,8 +12134,8 @@
         {
           "name": "蓟",
           "role": "封邑",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "ji-han",
+          "precision": "historical-region"
         }
       ]
     },
@@ -12277,8 +12223,8 @@
         {
           "name": "勃海",
           "role": "辖地",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "bohai-han",
+          "precision": "historical-region"
         }
       ]
     },
@@ -12325,14 +12271,14 @@
         {
           "name": "居庸",
           "role": "现场",
-          "placeId": null,
+          "placeId": "juyong-han",
           "precision": "unknown"
         },
         {
           "name": "蓟",
           "role": "到达",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "ji-han",
+          "precision": "historical-region"
         }
       ]
     },
@@ -12365,8 +12311,8 @@
         {
           "name": "界桥",
           "role": "述及",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "jieqiao",
+          "precision": "historical-region"
         },
         {
           "name": "龙河",
@@ -12900,18 +12846,6 @@
         {
           "name": "辽西",
           "role": "辖地",
-          "placeId": null,
-          "precision": "unknown"
-        }
-      ]
-    },
-    {
-      "id": "sgz-v8-drawdown",
-      "title": "刘虞上请罢诸屯兵，留公孙瓒部屯右北平",
-      "locations": [
-        {
-          "name": "右北平",
-          "role": "现场",
           "placeId": null,
           "precision": "unknown"
         }
@@ -15675,7 +15609,8 @@
     {
       "name": "公孙范",
       "events": [
-        "sgz-v8-fan"
+        "sgz-v8-fan",
+        "sgz-v8-return-ji"
       ]
     },
     {
@@ -15740,13 +15675,15 @@
         "sgz-v8-horses",
         "sgz-v8-fuhonours",
         "sgz-v8-wuhuan",
-        "sgz-v8-rou-heir"
+        "sgz-v8-rou-heir",
+        "sgz-v8-lubei-battle"
       ]
     },
     {
       "name": "邹丹",
       "events": [
-        "sgz-v8-lou"
+        "sgz-v8-lou",
+        "sgz-v8-lubei-battle"
       ]
     },
     {
