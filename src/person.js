@@ -3,7 +3,7 @@ import {archiveIndex} from './utils/wars.js';
 import {recordWarLinks} from './components/war-links.js';
 import {referenceList} from './components/references.js';
 import {mountMap} from './map/view.js';
-import {getActivities, getTrajectory, getNovelTrajectory} from './utils/activities.js';
+import {getActivities, getTrajectory, getNovelTrajectory, personMapRecords} from './utils/activities.js';
 import {dateText, isLiterary} from './utils/date.js';
 import {byId, element} from './utils/dom.js';
 import {eventHref, personHref} from './utils/links.js';
@@ -96,11 +96,12 @@ async function start() {
   const literature = novel ? [] : records.filter(isLiterary);
   const activities = getActivities(records, person.id);
   const segments = novel ? getNovelTrajectory(activities) : getTrajectory(activities);
-  const visited = new Set(activities.map(event => event.placeId));
+  const mapRecords = novel ? activities : personMapRecords(catalog,person.id);
+  const visited = new Set(mapRecords.map(event => event.placeId));
   byId('life-range').textContent = historical.length ? `数据库关联 ${historical.length} 条历史记录。` : '当前暂无已录入的历史记录。';
   if (novel) byId('life-range').textContent = `已关联 ${records.length} 条小说记录，展示全部已收录章回。`;
   byId('activity-summary').textContent = visited.size ?
-    `${visited.size} 处地点 · ${activities.length} 条活动记录` : '当前暂无活动地点。';
+    `${visited.size} 处关联地点 · ${activities.length} 条活动记录` : '当前暂无活动地点。';
   for (const story of literature) {
     const row = element('li'); row.append(eventLink(story));
     byId('literature-list').append(row);
@@ -138,9 +139,9 @@ async function start() {
     onCluster(groups) { revealPlace(`${groups.length} 处活动地点`, groups.flatMap(group => group.events)); },
     onEmpty() { revealPlace('此位置暂无已收录的在地活动。', []); },
   });
-  map.setEvents(activities, '');
+  map.setEvents(mapRecords, '');
   map.setTrajectory(segments);
-  const recenter = () => visited.size ? map.fitPlaces(activities.map(event => event.place)) : map.resetOverview();
+  const recenter = () => visited.size ? map.fitPlaces(mapRecords.map(event => event.place)) : map.resetOverview();
   byId('home-map').onclick = recenter;
   recenter();
 
@@ -167,8 +168,8 @@ async function start() {
       locate.setAttribute('aria-label',`在活动地图查看 ${event.title}`);
       locate.onclick = () => {
         map.focusPlace(event.place);
-        map.setEvents(activities, event.placeId);
-        revealPlace(event.place.ancientName, activities.filter(item => item.placeId === event.placeId));
+        map.setEvents(mapRecords, event.placeId);
+        revealPlace(event.place.ancientName, mapRecords.filter(item => item.placeId === event.placeId));
         if (matchMedia('(max-width: 760px)').matches) byId('activity-title').scrollIntoView();
       };
       row.append(locate);

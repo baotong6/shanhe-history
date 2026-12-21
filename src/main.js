@@ -1,3 +1,4 @@
+import {personMapRecords} from './utils/activities.js';
 import {imperialEvent,overviewEvents} from '../data/novels/shaosong/overview.js';
 import {shaosongTerritories} from '../data/novels/shaosong/territories.js';
 import {loadWorld} from './atlas/world.js';
@@ -213,7 +214,7 @@ export async function startWorld(config,worlds) {
         mapEvents=shown.filter(e=>ids.has(e.id));
       }
       timeline?.setRecords(imperialOverview?shown:mapEvents);
-      map.setEvents(mapEvents,activePlace);
+      map.setEvents(!novel && state.selection?.kind==='person' ? personMapRecords(catalog,state.selection.data.id,mapEvents) : mapEvents,activePlace);
     }
   }
 
@@ -357,7 +358,7 @@ export async function startWorld(config,worlds) {
       if(!eventList.hidden){
         for(const p of rows.slice(0,page*pageSize))topicRow(p.name,p.aliases.join(' · '),()=>{
           select('person',p);if(mobile.matches)setExplore(false);
-          map.fitPlaces(shown.filter(e=>e.personIds.includes(p.id)).map(e=>e.place));
+          map.fitPlaces((novel?shown.filter(e=>e.personIds.includes(p.id)):personMapRecords(catalog,p.id,shown)).map(e=>e.place));
         });
         more(rows.length);
       }
@@ -539,6 +540,7 @@ export async function startWorld(config,worlds) {
     if (kind === 'person') {
       allowResult(event => event.personIds.includes(data.id));
       setBrowseMode('people');select(kind, data);
+      if(!novel)map.fitPlaces(personMapRecords(catalog,data.id,shown).map(e=>e.place));
       return;
     }
     choosePlace(data);
@@ -582,7 +584,7 @@ export async function startWorld(config,worlds) {
   if(modern){select('modern',modern);map.focusModern(modern);}
   if (linked) map.focusPlace(linked.place);
   if (linkedPlace) map.focusPlace(linkedPlace);
-  if (linkedPerson) map.fitPlaces(shown.filter(event => catalog.world === 'shaosong' || !isLiterary(event)).map(event => event.place));
+  if (linkedPerson) map.fitPlaces((novel?shown:personMapRecords(catalog,linkedPerson.id,shown)).map(event => event.place));
   if(config.wars&&params.has('war')&&!params.has('battle')){
     const war=getArchive().wars.get(params.get('war'));
     if(war)select('war',war);
