@@ -12,6 +12,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="千古舆图">
   <script type="module" src="./src/pwa.js"></script>
+  <script type="module" src="./src/components/feedback.js"></script>
   <link rel="preload" href="./assets/map/relief.webp" as="image" type="image/webp">
   <link rel="stylesheet" href="./assets/vendor/leaflet/leaflet.css">
   <link rel="stylesheet" href="./src/styles.css">
@@ -38,6 +39,7 @@
       <button id="toggle-explore" class="nav-button current" type="button" aria-label="探索地图" aria-controls="explore"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#compass"></use></svg><span>探索地图</span></button>
       <a id="stage-source-nav" hidden class="nav-button corpus-nav" href="./sgz.html">《三国志》</a>
       <button id="open-about" class="nav-button" type="button" aria-label="地图与史料"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#book"></use></svg><span>地图与史料</span></button>
+      <button class="nav-button feedback-nav" data-feedback-general type="button" aria-haspopup="dialog" aria-label="反馈与贡献" title="反馈与贡献"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#feedback"></use></svg><span>反馈与贡献</span></button>
     </nav>
   </header>
   <main class="atlas">
@@ -91,7 +93,7 @@
       <div id="map-notice" role="status" hidden></div>
       <section id="battle-panel" hidden aria-label="局部示意图层">
         <div class="battle-panel-scroll"><div id="battle-drag" aria-label="拖动战场面板"><strong id="battle-title"></strong><span aria-hidden="true">⠿</span></div>
-        <div id="battle-archive-nav" hidden></div><p id="battle-stage"></p><div class="battle-nav"><button class="filter" id="battle-prev" type="button" aria-label="上一章">上一章</button><span id="battle-progress"></span><button class="filter" id="battle-next" type="button" aria-label="下一章">下一章</button></div><div class="battle-actions"><button id="battle-play" class="filter" type="button" hidden>播放</button><button class="filter" id="battle-close" type="button">返回地图</button></div><details id="battle-details"><summary>战场详情</summary><select id="battle-select" aria-label="战场事件时间轴"></select><p id="battle-summary"></p><section id="battle-people" aria-label="参战人物"><h4>参战人物</h4><div id="battle-current-people" class="battle-person-links"></div><details id="battle-other-people"><summary>其他阶段人物</summary><div id="battle-other-links" class="battle-person-links"></div></details></section><details id="battle-scenes"><summary>战场阶段与事件</summary><div id="battle-list"></div></details>
+        <div id="battle-archive-nav" hidden></div><p id="battle-stage"></p><div class="battle-nav"><button class="filter" id="battle-prev" type="button" aria-label="上一章">上一章</button><span id="battle-progress"></span><button class="filter" id="battle-next" type="button" aria-label="下一章">下一章</button></div><div class="battle-actions"><button id="battle-play" class="filter" type="button" hidden>播放</button><button class="filter" id="feedback-battle" type="button" aria-label="纠错此战场" title="纠错此战场">纠错</button><button class="filter" id="battle-close" type="button">返回地图</button></div><details id="battle-details"><summary>战场详情</summary><select id="battle-select" aria-label="战场事件时间轴"></select><p id="battle-summary"></p><section id="battle-people" aria-label="参战人物"><h4>参战人物</h4><div id="battle-current-people" class="battle-person-links"></div><details id="battle-other-people"><summary>其他阶段人物</summary><div id="battle-other-links" class="battle-person-links"></div></details></section><details id="battle-scenes"><summary>战场阶段与事件</summary><div id="battle-list"></div></details>
         <label><input id="battle-names" type="checkbox" checked> 显示人物与部队名称</label><label><input id="battle-routes" type="checkbox" checked> 显示行动路线</label><label>透明度 <input id="battle-opacity" type="range" min="20" max="100" value="85"></label>
         <div><button class="filter" id="battle-refocus" type="button">重新定位</button></div></details></div>
         <div id="battle-resize" role="button" tabindex="0" aria-label="调整战场窗口大小（方向键）"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13L13 3M8 13L13 8M12 13L13 12" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg></div>

@@ -1,3 +1,4 @@
+import {feedbackButton} from './feedback.js';
 import {archiveIndex,archiveHref,factionText,warMapHref,dateRange} from '../utils/wars.js';
 import {recordWarLinks} from './war-links.js';
 import {battlesForPlace,battleSeries,battleName,battleOptions} from '../map/battle.js';
@@ -348,6 +349,13 @@ export function renderDetail(selection, catalog, shown, choose, choosePlace, sho
   content.replaceChildren();
   if (!selection) return;
   const {kind, data} = selection;
+  const feedbackKind={event:'event',person:'person',ancient:'place',war:'war'}[kind];
+  if(feedbackKind && !data.localPlace){
+    const literary=kind==='event'&&(novel||isLiterary(data));
+    content.append(feedbackButton({kind:feedbackKind,id:data.id,
+      name:kind==='ancient'?placeTitle(data):data.title??data.name,world:catalog.config?.id,
+      type:literary?'literary':undefined,chapter:novel&&kind==='event'?novelChapter(data,catalog):undefined}));
+  }
   if(kind==='war'){
     const limit=catalog.chapterLimit;
     const visible=events=>events.filter(event=>!limit||event.chapter<=limit);

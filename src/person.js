@@ -1,3 +1,4 @@
+import {feedbackButton} from './components/feedback.js';
 import {loadWorld} from './atlas/world.js';
 import {archiveIndex} from './utils/wars.js';
 import {recordWarLinks} from './components/war-links.js';
@@ -67,6 +68,7 @@ async function start() {
   const profile = catalog.sgz.profilesByPerson.get(person.id);
   document.body.classList.toggle('novel-world',novel);
   byId('person-name').textContent = person.name;
+  byId('person-atlas').after(feedbackButton({kind:'person',id:person.id,name:person.name,world:catalog.config?.id}));
   byId('person-aliases').textContent = (person.aliases ?? []).join(' · ');
   byId('person-bio').textContent = person.bio ?? (profile ?
     `《三国志》${profile.category}人物。档案依卷内原文与已提取史事整理。` : '现有档案按下列可追溯的史事整理。');

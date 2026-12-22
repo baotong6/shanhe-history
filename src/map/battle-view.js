@@ -1,3 +1,4 @@
+import {openFeedback} from '../components/feedback.js';
 import {situationPalette,deploymentColor} from './palette.js';
 import {battleCampaign} from './registry.js';
 import {sharedGeometry, positionSnapshot, battleSeries, battleName, battleGroups, battlePhase, battleBackground, battleRoster, battleFitPadding, battleDirectory, battleKey} from './battle.js';
@@ -13,6 +14,13 @@ export function mountBattlePlayer({map,L,people,archiveNavigation,chapterLabel,p
   let missionLegend = null;
   function clearMissionLegend(){if(missionLegend){missionLegend.remove();missionLegend=null;}}
   let battleEvent = null, series = [], previousView = null, onReturn = null;
+  const feedbackButton=byId('feedback-battle');
+  if(feedbackButton)feedbackButton.onclick=()=>{
+    if(!battleEvent)return;
+    const world=new URLSearchParams(location.search).get('world')??'shaosong';
+    openFeedback({kind:'battle',id:battleKey(battleEvent),name:battleName(battleEvent),world,
+      stageId:battleEvent.id,stageName:battleEvent.title,chapter:chapterLabel(battleEvent)},feedbackButton);
+  };
   let archiveNav=null, battleTimer=null, openArchiveMap=null;
   const playButton=byId('battle-play');
   function stopBattlePlayback(){

@@ -1,3 +1,4 @@
+import {feedbackButton} from './components/feedback.js';
 import {loadWorld} from './atlas/world.js';
 import {byId, element} from './utils/dom.js';
 import {eventHref, personHref} from './utils/links.js';
@@ -94,7 +95,8 @@ function archives(index, catalog, war, campaign) {
   const current=element('span','',campaign?.name??war.name);
   current.setAttribute('aria-current','page');
   crumbs.append(current);
-  root.append(crumbs,element('h1','',campaign?.name??war.name));
+  root.append(crumbs,element('h1','',campaign?.name??war.name),
+    feedbackButton({kind:campaign?'campaign':'war',id:campaign?.id??war.id,name:campaign?.name??war.name,world:'shaosong',warId:campaign?war.id:undefined}));
   document.title=`${campaign?.name??war.name} · 绍宋战争档案`;
 
   if(!campaign){

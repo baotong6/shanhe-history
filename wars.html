@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="./src/styles.css">
   <link rel="stylesheet" href="./src/war-archive.css">
   <script type="module" src="./src/pwa.js"></script>
+  <script type="module" src="./src/components/feedback.js"></script>
   <script type="module" src="./src/war-archive.js"></script>
 </head>
 <body class="war-archive">
@@ -21,6 +22,7 @@
     </a>
     <nav class="archive-top-links" aria-label="主导航">
       <a href="./?world=shaosong">返回绍宋地图</a>
+      <button class="nav-button feedback-nav" data-feedback-general type="button" aria-haspopup="dialog" aria-label="反馈与贡献" title="反馈与贡献"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#feedback"></use></svg><span>反馈与贡献</span></button>
     </nav>
   </header>
   <main id="war-archive" class="archive-content" aria-busy="true">
