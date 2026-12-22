@@ -1,4 +1,4 @@
-import {associatedMapRecords, personMapRecords} from './utils/activities.js';
+import {associatedMapRecords, getActivities, getPersonItinerary, personMapRecords} from './utils/activities.js';
 import {imperialEvent,overviewEvents} from '../data/novels/shaosong/overview.js';
 import {shaosongTerritories} from '../data/novels/shaosong/territories.js';
 import {loadWorld} from './atlas/world.js';
@@ -10,7 +10,7 @@ import {battleForPlace, battleKey, battleOptions, battleName} from './map/battle
 import {renderWarMapDirectory} from './components/battle-directory.js';
 import {createDetailController} from './components/detail-controller.js';
 import {mountFloatingPanel} from './components/floating-panel.js';
-import {novelChapter} from './utils/novel-format.js';
+import {novelChapter, novelDate} from './utils/novel-format.js';
 import {mountMap} from './map/view.js';
 import {mountSearch} from './search/view.js';
 import {queryAtlasEvents,queryPlaces} from './atlas/query.js';
@@ -19,7 +19,7 @@ import {eventRow} from './components/event-row.js';
 import {mountTimeline} from './timeline/view.js';
 import {historyStages} from './timeline/stages.js';
 import {byId, element, icon} from './utils/dom.js';
-import {isLiterary} from './utils/date.js';
+import {dateText, isLiterary} from './utils/date.js';
 import {importLocalPlaces, validPlaceAtTime} from './utils/local-places.js';
 import {groupPlaceRows} from './search/index.js';
 import {renderPlaceList as renderPlaceRows} from './components/place-list.js';
@@ -68,7 +68,24 @@ export async function startWorld(config,worlds) {
   const types = byId('source-filters');
 
   const linked = catalog.eventIndex.get(params.get('event'));
-  const linkedPerson = catalog.personIndex.get(params.get('person'));
+  const linkedPerson = catalog.personIndex.get(params.get('person')??state.routePerson);
+  const routePerson = catalog.personIndex.get(state.routePerson);
+  if(routePerson) {
+    await catalog.hydrate('person',routePerson);
+    state.routePerson=routePerson.id;
+    byId('person-route-panel').hidden=false;
+    byId('person-route-name').textContent=routePerson.name;
+    byId('person-route-visible').onchange=()=>{
+      state.routePerson=byId('person-route-visible').checked?routePerson.id:null;
+      refreshMap();syncRoute();
+    };
+    byId('person-route-fit').onclick=()=>{
+      byId('person-route-visible').checked=true;state.routePerson=routePerson.id;
+      refreshMap();
+      map.fitPlaces(getActivities(shown,routePerson.id).map(event=>event.place));
+      syncRoute();
+    };
+  } else state.routePerson=null;
   const linkedPlace = catalog.gazetteer.places.get(params.get('place'));
   catalog.importedPlaces=[];
   let matchedPlaces=[], placeLimit=48;
@@ -159,7 +176,7 @@ export async function startWorld(config,worlds) {
     people:catalog.people,
     historicalPlaces:catalog.gazetteer.reviewed,
     prepareBattle:catalog.prepareBattle,
-    onMapState(change){Object.assign(state,change);if('battle' in change){state.panels.battle=Boolean(change.battle);document.body.classList.toggle('in-battle',state.panels.battle);if(change.battle)timeline?.stop();map.setTerritoryVisible(showTerritories()&&!change.battle);syncRoute();}},
+    onMapState(change){Object.assign(state,change);if('battle' in change){state.panels.battle=Boolean(change.battle);document.body.classList.toggle('in-battle',state.panels.battle);if(change.battle){timeline?.stop();map.setPersonRoute([]);}byId('person-route-panel').hidden=!routePerson||Boolean(change.battle);map.setTerritoryVisible(showTerritories()&&!change.battle);syncRoute();}},
     scenePlaces:novel?catalog.places:[],
     chapterLabel:novel?event=>novelChapter(event,catalog):undefined,
     archiveNavigation:config.wars?key=>mapArchiveNavigation(getArchive(),key,{
@@ -220,6 +237,15 @@ export async function startWorld(config,worlds) {
           ? personMapRecords(catalog,state.selection.data.id,mapEvents) : mapEvents;
       map.setEvents(plotted,activePlace);
     }
+    const activities=routePerson?getActivities(shown,routePerson.id):[];
+    const itinerary=getPersonItinerary(activities,{novel});
+    const routeShown=Boolean(state.routePerson)&&!state.battle&&state.mode!=='places';
+    const when=event=>novel?novelDate(event)+' · '+novelChapter(event,catalog):dateText(event.activityTime??event.time);
+    map.setPersonRoute(routeShown?itinerary.legs.map(leg=>({...leg,
+      timeLabel:when(leg.from.events.at(-1))+' → '+when(leg.to.events[0]),
+    })):[]);
+    if(routePerson)byId('person-route-count').textContent=routeShown?
+      `${itinerary.groups.length} 个时间节点 · ${itinerary.legs.length} 段连线`:'轨迹已隐藏';
   }
 
   function markSelected() {
@@ -618,6 +644,7 @@ export async function startWorld(config,worlds) {
   if (linked) map.focusPlace(linked.place);
   if (linkedPlace) map.focusPlace(linkedPlace);
   if (linkedPerson) map.fitPlaces((novel?shown:config.literary?personMapRecords(catalog,linkedPerson.id,shown):associatedMapRecords(catalog,shown)).map(event => event.place));
+  if (routePerson) map.fitPlaces(getActivities(shown,routePerson.id).map(event=>event.place));
   if(config.wars&&params.has('war')&&!params.has('battle')){
     const war=getArchive().wars.get(params.get('war'));
     if(war)select('war',war);

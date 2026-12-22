@@ -91,6 +91,11 @@
       <div class="map-caption"><span class="map-indicator"></span><span id="map-level">全国视图</span><span class="caption-divider"></span><span id="map-style">现代地形</span><span id="territory-caption" hidden></span></div>
       <button id="reopen-explore" class="filter" type="button" aria-controls="explore" aria-expanded="false" hidden><span aria-hidden="true">☰</span> <span id="reopen-explore-label">三国纪事</span></button>
       <div id="map-notice" role="status" hidden></div>
+      <div id="person-route-panel" class="person-route-panel" hidden>
+        <label><input id="person-route-visible" type="checkbox" checked> <span id="person-route-name"></span>轨迹</label>
+        <span id="person-route-count" aria-live="polite"></span>
+        <button id="person-route-fit" class="filter" type="button">定位轨迹</button>
+      </div>
       <section id="battle-panel" hidden aria-label="局部示意图层">
         <div class="battle-panel-scroll"><div id="battle-drag" aria-label="拖动战场面板"><strong id="battle-title"></strong><span aria-hidden="true">⠿</span></div>
         <div id="battle-archive-nav" hidden></div><p id="battle-stage"></p><div class="battle-nav"><button class="filter" id="battle-prev" type="button" aria-label="上一章">上一章</button><span id="battle-progress"></span><button class="filter" id="battle-next" type="button" aria-label="下一章">下一章</button></div><div class="battle-actions"><button id="battle-play" class="filter" type="button" hidden>播放</button><button class="filter" id="feedback-battle" type="button" aria-label="纠错此战场" title="纠错此战场">纠错</button><button class="filter" id="battle-close" type="button">返回地图</button></div><details id="battle-details"><summary>战场详情</summary><select id="battle-select" aria-label="战场事件时间轴"></select><p id="battle-summary"></p><section id="battle-people" aria-label="参战人物"><h4>参战人物</h4><div id="battle-current-people" class="battle-person-links"></div><details id="battle-other-people"><summary>其他阶段人物</summary><div id="battle-other-links" class="battle-person-links"></div></details></section><details id="battle-scenes"><summary>战场阶段与事件</summary><div id="battle-list"></div></details>

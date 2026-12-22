@@ -65,8 +65,13 @@
 .activity-route-toolbar {display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;}
 .activity-route-toolbar label {display:flex;align-items:center;gap:5px;font-weight:650;font-size:13px;color:var(--green);}
 .activity-route-toolbar input {accent-color:var(--green);}
-.activity-route-actions {display:flex;gap:5px;}
+.activity-route-actions {display:flex;gap:5px;flex-wrap:wrap;}
 .activity-route-actions .filter {min-height:32px;padding:4px 10px;}
+.activity-route-actions a.filter {display:inline-flex;align-items:center;text-decoration:none;}
+.person-route-panel {position:absolute;z-index:1000;top:108px;left:14px;max-width:calc(100% - 76px);display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 10px;border:1px solid var(--border);border-radius:var(--radius-panel);background:var(--panel);font-size:13px;box-shadow:var(--shadow);}
+.person-route-panel label {display:flex;align-items:center;gap:4px;color:var(--green);font-weight:650;}
+.person-route-panel input {accent-color:var(--green);}
+#person-route-count {color:var(--muted);font-size:12px;}
 .activity-route-actions [aria-pressed=true] {border-color:var(--border-active);background:var(--green-dark);color:var(--green);}
 #activity-route-progress {width:100%;margin:1px 0;accent-color:var(--gold);}
 #activity-route-current {color:var(--text);font-size:12px;line-height:1.45;overflow-wrap:anywhere;min-height:18px;}
@@ -83,6 +88,8 @@
 .activity-route-popup .profile-muted {color:#465749;}
 .activity-key>span {display:inline;border:0;width:auto;margin:0;}
 @media(max-width:760px){
+  .person-route-panel {left:8px;gap:6px;}
+  .person-route-panel .filter,.person-route-panel label {min-height:40px;}
   .activity-route-controls {padding:8px;}
   #activity-route-progress {min-height:28px;}
   .activity-route-actions .filter,.activity-route-stop-places .text-button {min-height:40px;}

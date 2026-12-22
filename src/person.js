@@ -91,6 +91,7 @@ async function start() {
     if (history?.sources?.length) byId('historical-sources').append(referenceList(history.sources));
   }
   byId('person-atlas').href = novel ? `./?person=${encodeURIComponent(person.id)}` : `./?world=three-kingdoms&topic=events&person=${encodeURIComponent(person.id)}`;
+  byId('activity-route-atlas').href = `./?${new URLSearchParams({world:catalog.config.id,topic:'events',person:person.id,'route-person':person.id})}`;
   if (!novel && person.references?.length) byId('person-sources').append(referenceList(person.references));
 
   const records = catalog.eventsByPerson.get(person.id) ?? [];

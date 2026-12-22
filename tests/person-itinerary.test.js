@@ -70,3 +70,27 @@ test('published person archives produce useful routes without replacing geograph
     }
   }finally{globalThis.fetch=before;}
 });
+
+test('published Xia campaign routes include attested actions and keep reports and planned destinations out',async()=>{
+  const before=globalThis.fetch;
+  globalThis.fetch=async url=>({ok:true,json:async()=>JSON.parse(await readFile(url,'utf8'))});
+  try {
+    const catalog=await loadWorld({worldId:'shaosong'});
+    const person=catalog.people.find(p=>p.name==='岳飞');
+    await catalog.hydrate('person',person);
+    const activities=getActivities(catalog.eventsByPerson.get(person.id),person.id);
+    const ids=new Set(activities.map(e=>e.id));
+    for(const id of ['1867','1874','1886','1890','1907','1910','1964','1985','2067'])
+      assert.ok(ids.has('shaosong-event-'+id),id+' is a physical action');
+    for(const id of ['1866','1912','1913','1914','1915','1918','1919','1921','1962','1997'])
+      assert.ok(!ids.has('shaosong-event-'+id),id+' does not locate Yue Fei');
+    const route=getPersonItinerary(activities,{novel:true});
+    assert.ok(route.legs.some(leg=>leg.to.events.some(e=>e.id==='shaosong-event-1907')));
+    assert.ok(route.groups.some(g=>g.stops.some(s=>s.events.some(e=>e.id==='shaosong-event-1985'))));
+    for(const [name,id] of [['曲端','1874'],['胡闳休','1889'],['张宪','1886'],['王德','1997']]){
+      const other=catalog.people.find(p=>p.name===name);
+      await catalog.hydrate('person',other);
+      assert.ok(getActivities(catalog.eventsByPerson.get(other.id),other.id).some(e=>e.id==='shaosong-event-'+id),name);
+    }
+  } finally {globalThis.fetch=before;}
+});
