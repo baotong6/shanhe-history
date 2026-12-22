@@ -100709,9 +100709,9 @@
     },
     {
       "id": "shaosong-event-2307",
-      "title": "御驾从瓜州渡江",
-      "summary": "赵玖在瓜州渡过长江。同日《凤凰旬刊》刊出吕本中改订的赵玖诗作。",
-      "detail": "赵玖在瓜州渡过长江。同日《凤凰旬刊》刊出吕本中改订的赵玖诗作。",
+      "title": "御驾从瓜洲渡江",
+      "summary": "赵玖在瓜洲渡过长江。同日《凤凰旬刊》刊出吕本中改订的赵玖诗作。",
+      "detail": "赵玖在瓜洲渡过长江。同日《凤凰旬刊》刊出吕本中改订的赵玖诗作。",
       "chapter": 367,
       "time": {
         "startYear": 1135,
@@ -100721,7 +100721,7 @@
         "original": "建炎九年七月初一"
       },
       "periodId": "shaosong-v3-1129",
-      "placeId": "shaosong-guazhou",
+      "placeId": "shaosong-guazhou-yangzhou",
       "geography": {
         "precision": "regional",
         "note": "区域定位"
@@ -128177,6 +128177,28 @@
       ],
       "region": "西夏",
       "geographyStatus": "地点待考"
+    },
+    {
+      "id": "shaosong-guazhou-yangzhou",
+      "ancientName": "瓜洲",
+      "aliases": [
+        "瓜洲渡"
+      ],
+      "anchor": {
+        "lat": 32.25,
+        "lon": 119.4
+      },
+      "precision": "regional",
+      "candidates": [],
+      "evidence": [
+        {
+          "sourceId": "shaosong-ch-367",
+          "locator": "第五卷·第四十章 安排",
+          "note": "御驾北归时渡长江，随后抵达淮甸。"
+        }
+      ],
+      "region": "江淮与中原",
+      "geographyStatus": "以今扬州市瓜洲镇为长江北岸渡口的区域参照。"
     }
   ],
   "parallels": [],
