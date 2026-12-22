@@ -164,6 +164,8 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOvervi
     const lower = mode.value === 'year' ? upper : mode.value === 'through' ? min : yearNumber(start.value);
     const low = position(lower);
     const high = position(upper);
+    // Mark the full-range preset while both handles cover the novel.
+    if(monthly)byId('reset-time').setAttribute('aria-pressed',String(mode.value==='range'&&!periodId&&lower===min&&upper===max));
     start.hidden = mode.value !== 'range';
     end.setAttribute('aria-label', mode.value === 'range' ? (monthly?'结束月份':'结束年份') : (monthly?'所选月份':'所选年份'));
     start.setAttribute('aria-valuetext', label(lower));
@@ -245,6 +247,10 @@ export function mountTimeline(catalog, onChange, onLiterary = () => {}, onOvervi
     const parts=initial.at.match(/^(-?\d+)(?:-(\d{1,2}))?$/);
     const value=encode(Number(parts[1]),Math.max(1,Math.min(12,Number(parts[2])||1)));
     mode.value='year';start.value=min;end.value=Math.max(min,Math.min(max,value));update();
+  } else if(monthly) {
+    // Entering the novel starts with every published month and chapter
+    // visible. Explicit moment links above still take precedence.
+    reset();
   } else if(defaultPeriod) {
     selectPeriod(defaultPeriod);
   } else if(initial.startAtBeginning) {

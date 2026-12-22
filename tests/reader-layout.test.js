@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {mountFloatingPanel,clampPanelPosition} from '../src/components/floating-panel.js';
 import {mountTimeline} from '../src/timeline/view.js';
+import {matchesTime,monthIndex} from '../src/timeline/model.js';
 import {renderDetail} from '../src/components/detail.js';
 import {createCatalog} from '../src/utils/catalog.js';
 import {novelInput} from '../src/utils/novel.js';
@@ -79,4 +80,31 @@ test('小说详情展示正文与章回，隐藏原始考证和网址',()=>{
  renderDetail({kind:'ancient',data:place},c,c.events,()=>{},()=>{},()=>{});
  assert.doesNotMatch(get('detail-content').text(),/https?:\/\/|确址待考/);
  renderDetail(null,c,c.events,()=>{});assert.equal(get('detail').hidden,true);
+});
+
+test('绍宋首页初始全时段，覆盖全部已收录月份',()=>{
+ const get=dom(false),changes=[];
+ const events=JSON.parse(readFileSync(new URL('../data/atlas/shaosong/index-events.json',import.meta.url)));
+ const first=Math.min(...events.map(e=>e.time.startYear)),last=Math.max(...events.map(e=>e.time.endYear));
+ mountTimeline({world:'shaosong',config:{monthly:true},periods:[{id:'p',label:'绍宋',startYear:first,endYear:last}],events},v=>changes.push(v),undefined,undefined,undefined,{startAtBeginning:true});
+ const range=changes.at(-1);
+ assert.deepEqual(range,{mode:'range',start:first,end:last,periodId:'',startMonth:1,endMonth:12});
+ assert.equal(events.filter(e=>matchesTime(e,range)).length,events.length);
+ assert.equal(get('year-start').value,monthIndex(first,1));
+ assert.equal(get('year-end').value,monthIndex(last,12));
+ assert.equal(get('reset-time').attrs['aria-pressed'],'true');
+ get('year-end').value=monthIndex(first,8);get('year-end').oninput();
+ assert.equal(get('reset-time').attrs['aria-pressed'],'false');
+ get('reset-time').onclick();
+ assert.deepEqual(changes.at(-1),range);
+});
+test('绍宋具体月份分享链接优先，其他历史阶段开局行为不变',()=>{
+ const get=dom(false),changes=[];
+ const events=[{kind:'literary',time:{startYear:1127,endYear:1136}}];
+ mountTimeline({world:'shaosong',periods:[{id:'p',label:'绍宋',startYear:1127,endYear:1136}],events},v=>changes.push(v),undefined,undefined,undefined,{startAtBeginning:true,at:'1132-7'});
+ assert.deepEqual(changes.at(-1),{mode:'year',start:1132,end:1132,periodId:'',startMonth:7,endMonth:7});
+ assert.equal(get('reset-time').attrs['aria-pressed'],'false');
+ dom(false);changes.length=0;
+ mountTimeline({periods:[{id:'p',label:'历史阶段',startYear:184,endYear:280}],events:[]},v=>changes.push(v),undefined,undefined,undefined,{startAtBeginning:true});
+ assert.deepEqual(changes.at(-1),{mode:'year',start:184,end:184,periodId:''});
 });

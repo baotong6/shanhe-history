@@ -52,3 +52,7 @@
   .timeline-toggle {padding-inline:6px;font-size:11px;}
 }
 
+
+/* Full-range preset: visible selection without adding another control. */
+.novel-world #reset-time {border:1px solid transparent;border-radius:var(--radius-control);}
+.novel-world #reset-time[aria-pressed="true"] {border-color:var(--border-active);background:var(--green-dark);color:var(--green);font-weight:650;}
