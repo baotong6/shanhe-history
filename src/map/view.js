@@ -66,6 +66,18 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
   const imperialLayer=L.layerGroup();
   const boundaryLayer=L.geoJSON(null,{pane:'territories',interactive:false,style:f=>{
     const side=f.properties.side,color=f.properties.color??situationPalette[side]?.[1]??'#aacc9d';
+    if(f.properties.topology){
+      // A shared geographic edge must not be simplified independently for
+      // each SVG path: at low zoom that can produce slivers and overlaps.
+      if(f.properties.kind==='territory-border'){
+        const shared=f.properties.border==='shared';
+        return {color:shared?'#ead9b5':color,weight:shared?1.05:1.15,opacity:shared?.74:.72,
+          fill:false,stroke:true,smoothFactor:0,lineCap:'round',lineJoin:'round',
+          dashArray:!shared&&side==='mongol'?'5 5':undefined};
+      }
+      return {color,fillColor:color,stroke:false,fill:true,fillOpacity:f.properties.fillOpacity,
+        smoothFactor:0,fillRule:'evenodd'};
+    }
     return {color,weight:1.15,opacity:.55,fillOpacity:f.properties.fillOpacity??(side==='mongol'?.15:.27),lineCap:'round',lineJoin:'round',smoothFactor:.35,dashArray:side==='mongol'?'5 5':undefined};
   }});
   let territoryVisible=false;
@@ -425,6 +437,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
           const [title,color]=situationPalette[side]??[name,f.properties.color];
           const node=document.createElement('span');node.textContent=name??title;node.style.color=color;
           node.style.cssText+=';font-size:18px;font-weight:700;white-space:nowrap;text-shadow:0 1px 4px #000,0 0 5px #000;pointer-events:none';
+          if(f.properties.topology)node.style.cssText+=';display:inline-block;transform:translate(-50%,-50%);letter-spacing:.08em;text-shadow:0 1px 2px #121a17,0 0 5px #121a17';
           L.marker([label[1],label[0]],{interactive:false,keyboard:false,icon:L.divIcon({className:'territory-name',html:node,iconSize:[0,0]})}).addTo(territoryLabels);
         }
       }
