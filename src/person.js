@@ -4,7 +4,7 @@ import {archiveIndex} from './utils/wars.js';
 import {recordWarLinks} from './components/war-links.js';
 import {referenceList} from './components/references.js';
 import {mountMap} from './map/view.js';
-import {getActivities, getTrajectory, getNovelTrajectory, personMapRecords} from './utils/activities.js';
+import {getActivities, getPersonItinerary, personMapRecords} from './utils/activities.js';
 import {dateText, isLiterary} from './utils/date.js';
 import {byId, element} from './utils/dom.js';
 import {eventHref, personHref} from './utils/links.js';
@@ -79,7 +79,7 @@ async function start() {
     byId('person-world').textContent = '《绍宋》人物档案';
     byId('life-title').textContent = '小说经历时间轴';
     byId('activity-title').textContent = '小说活动地点与轨迹';
-    byId('activity-key').textContent = '虚线连接人物依章回先后出现的地点。';
+    byId('activity-key').textContent = '箭头按章回叙事先后连接活动地点，重复往返保留；点击线路查看日期。连接线是小说活动示意，并非实际行军道路。';
     byId('person-bio').textContent=novelBio(person.bio);
     byId('person-bio').hidden=!byId('person-bio').textContent;
     const history=person.historicalProfile;
@@ -97,7 +97,7 @@ async function start() {
   const historical = novel ? [...records].sort((a,b)=>a.chapter-b.chapter) : records.filter(event => !isLiterary(event));
   const literature = novel ? [] : records.filter(isLiterary);
   const activities = getActivities(records, person.id);
-  const segments = novel ? getNovelTrajectory(activities) : getTrajectory(activities);
+  const itinerary = getPersonItinerary(activities,{novel});
   const mapRecords = novel ? activities : personMapRecords(catalog,person.id);
   const visited = new Set(mapRecords.map(event => event.placeId));
   byId('life-range').textContent = historical.length ? `数据库关联 ${historical.length} 条历史记录。` : '当前暂无已录入的历史记录。';
@@ -142,7 +142,88 @@ async function start() {
     onEmpty() { revealPlace('此位置暂无已收录的在地活动。', []); },
   });
   map.setEvents(mapRecords, '');
-  map.setTrajectory(segments);
+  const controls=byId('activity-route-controls'),visibleRoute=byId('activity-route-visible'),
+    progress=byId('activity-route-progress'),current=byId('activity-route-current'),
+    play=byId('activity-route-play'),all=byId('activity-route-all'),
+    routeList=byId('activity-route-list'),stops=byId('activity-route-stops');
+  const {groups,legs,undated}=itinerary;
+  const last=groups.length-1;
+  let timer=null;
+  const when=event=>{
+    if(novel)return novelDate(event)+' · '+novelChapter(event,catalog);
+    const time=event.activityTime??event.time;
+    return dateText(!time.original&&['day','month'].includes(time.precision)?{...time,precision:'exact'}:time);
+  };
+  const eventRange=events=>{
+    const a=when(events[0]),b=when(events.at(-1));
+    return a===b?a:a+' → '+b;
+  };
+  const groupLabel=group=>{
+    const labels=[...new Set(group.stops.map(stop=>eventRange(stop.events)))];
+    return labels.length===1?labels[0]:labels[0]+' 等';
+  };
+  const routes=legs.map(leg=>({...leg,timeLabel:when(leg.from.events.at(-1))+' → '+when(leg.to.events[0])}));
+  function stopPlayback(){
+    clearInterval(timer);timer=null;play.textContent='播放';play.setAttribute('aria-label','播放时间轨迹');
+  }
+  function drawRoute(){
+    const index=Number(progress.value),group=groups[index];
+    if(!group)return;
+    const full=index===last;
+    const activeRoutes=routes.filter(leg=>leg.toIndex<=index);
+    map.setPersonRoute(visibleRoute.checked?activeRoutes:[],visibleRoute.checked&&!full?group.stops.map(s=>s.place):[]);
+    const count=activeRoutes.length;
+    const label=full?'全程 · '+groups.length+' 个时间节点 · '+routes.length+' 段连线':
+      (index+1)+'/'+groups.length+' · '+groupLabel(group)+' · '+group.stops.map(s=>s.place.ancientName).join('、');
+    current.textContent=label+(visibleRoute.checked?'':'（轨迹已隐藏）');
+    progress.setAttribute('aria-valuetext',label);
+    all.setAttribute('aria-pressed',String(full&&visibleRoute.checked));
+    byId('activity-route-list-title').textContent='查看时间轨迹（'+groups.length+' 个时间节点，'+routes.length+' 段）';
+    play.disabled=!visibleRoute.checked||groups.length<2;
+    progress.disabled=!visibleRoute.checked||groups.length<2;
+    if(!full)current.title='当前已显示 '+count+' 段连线';
+    else current.removeAttribute('title');
+  }
+  if(groups.length){
+    controls.hidden=false;routeList.hidden=false;
+    progress.max=String(last);progress.value=String(last);
+    visibleRoute.onchange=()=>{stopPlayback();drawRoute();};
+    progress.oninput=()=>{stopPlayback();drawRoute();};
+    all.onclick=()=>{stopPlayback();visibleRoute.checked=true;progress.value=String(last);drawRoute();};
+    play.onclick=()=>{
+      if(timer){stopPlayback();return;}
+      if(Number(progress.value)>=last){progress.value='0';drawRoute();}
+      play.textContent='暂停';play.setAttribute('aria-label','暂停时间轨迹');
+      timer=setInterval(()=>{
+        const next=Number(progress.value)+1;
+        progress.value=String(Math.min(last,next));drawRoute();
+        if(next>=last)stopPlayback();
+      },400);
+    };
+    routeList.addEventListener('toggle',()=>{
+      if(!routeList.open||stops.children.length)return;
+      for(let i=0;i<groups.length;i++){
+        const group=groups[i],row=element('li');
+        row.append(element('time','profile-muted',groupLabel(group)));
+        if(group.uncertain)row.append(element('span','profile-muted',' · 时间约略或先后未定'));
+        const places=element('div','activity-route-stop-places');
+        for(const stop of group.stops){
+          const button=element('button','text-button',stop.place.ancientName);
+          button.type='button';button.title='定位并查看该时段活动';
+          button.onclick=()=>{
+            stopPlayback();visibleRoute.checked=true;progress.value=String(i);drawRoute();
+            map.focusPlace(stop.place);map.setEvents(mapRecords,stop.placeId);
+            revealPlace(stop.place.ancientName,stop.events);
+          };
+          places.append(button);
+        }
+        row.append(places);stops.append(row);
+      }
+      if(undated)stops.append(element('li','profile-muted','另有 '+undated+' 条在地活动缺少可排序时间，仅保留地图地点。'));
+    });
+    if(!legs.length)byId('activity-key').append(element('span','profile-muted',' 当前尚无可判定先后的跨地点连线。'));
+    drawRoute();
+  }else byId('activity-key').textContent='暂无可按时间排序的在地活动；地图仍保留已收录的关联地点。';
   const recenter = () => visited.size ? map.fitPlaces(mapRecords.map(event => event.place)) : map.resetOverview();
   byId('home-map').onclick = recenter;
   recenter();

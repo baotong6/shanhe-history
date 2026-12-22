@@ -76,6 +76,19 @@
     <section class="profile-geography" aria-labelledby="activity-title">
       <h2 id="activity-title">活动地点与轨迹</h2>
       <p id="activity-summary" class="profile-muted"></p>
+      <div id="activity-route-controls" class="activity-route-controls" hidden>
+        <div class="activity-route-toolbar">
+          <label><input id="activity-route-visible" type="checkbox" checked> 显示时间轨迹</label>
+          <div class="activity-route-actions">
+            <button type="button" class="filter" id="activity-route-play" aria-label="播放时间轨迹">播放</button>
+            <button type="button" class="filter" id="activity-route-all">全程</button>
+          </div>
+        </div>
+        <label class="sr-only" for="activity-route-progress">轨迹时间进度</label>
+        <input id="activity-route-progress" type="range" min="0" max="0" value="0" step="1">
+        <output id="activity-route-current" aria-live="polite"></output>
+        <div class="activity-route-gradient"><span>较早</span><i aria-hidden="true"></i><span>较晚</span></div>
+      </div>
       <section class="map-stage profile-map" aria-label="人物活动地图">
         <div id="map" aria-label="人物活动地点和连线"></div>
         <div class="map-caption"><span class="map-indicator"></span><span id="map-level">区域概览</span><span class="caption-divider"></span><span id="map-style">现代地形</span></div>
@@ -95,7 +108,11 @@
           </fieldset>
         </div>
       </section>
-      <p class="activity-key" id="activity-key"><span aria-hidden="true"></span>虚线连接史料可定位、先后可判定的活动地点。沿途路线及停靠地点待考。</p>
+      <p class="activity-key" id="activity-key">箭头连接史料可定位、先后可判定的活动地点；同一时段先后未定的地点只列出，不强行连线。连线不代表实际经过的道路。</p>
+      <details class="activity-route-list" id="activity-route-list" hidden>
+        <summary id="activity-route-list-title">查看时间轨迹</summary>
+        <ol id="activity-route-stops"></ol>
+      </details>
       <section id="activity-selection" class="detail-section" aria-live="polite" hidden>
         <h3 id="activity-selection-title"></h3>
         <ul id="activity-links"></ul>

@@ -60,6 +60,65 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
     return player.showBattle(event,events,callback);
   }
   const trajectories = L.layerGroup().addTo(map);
+  let profileLegs=[],routeCursor=[];
+  const profileRouteLayers=new Map(),routeCursorLayer=L.layerGroup().addTo(map);
+  let profileRoutePane;
+  function routeColor(progress){
+    const stops=[[96,207,197],[240,196,105],[243,119,107]];
+    const position=Math.max(0,Math.min(1,progress))*2,index=Math.min(1,Math.floor(position));
+    return 'rgb('+stops[index].map((c,i)=>Math.round(c+(stops[index+1][i]-c)*(position-index))).join(',')+')';
+  }
+  function ensureProfileRoutePane(){
+    if(!profileRoutePane){profileRoutePane=map.createPane('person-trajectory');profileRoutePane.style.zIndex=440;}
+  }
+  function buildPersonLeg(leg){
+    ensureProfileRoutePane();
+    const group=L.layerGroup(),from=leg.from.place.anchor,to=leg.to.place.anchor;
+    const a=map.latLngToLayerPoint([from.lat,from.lon]),b=map.latLngToLayerPoint([to.lat,to.lon]);
+    const dx=b.x-a.x,dy=b.y-a.y,length=Math.hypot(dx,dy);
+    if(length<3)return group;
+    const nx=-dy/length,ny=dx/length;
+    const bend=Math.sign(leg.lane)*Math.min(length*.46,9+Math.abs(leg.lane)*Math.min(14,length*.13));
+    const curve=t=>L.point(a.x+dx*t+nx*4*bend*t*(1-t),a.y+dy*t+ny*4*bend*t*(1-t));
+    const points=Array.from({length:25},(_,i)=>map.layerPointToLatLng(curve(i/24)));
+    const color=routeColor(leg.progress);
+    const opts={pane:'person-trajectory',lineCap:'round',lineJoin:'round',smoothFactor:0};
+    L.polyline(points,{...opts,color:'#10221f',weight:5,opacity:.65,interactive:false}).addTo(group);
+    const title=leg.from.place.ancientName+' → '+leg.to.place.ancientName;
+    const line=L.polyline(points,{...opts,color,weight:2.6,opacity:.92,dashArray:'6 4',bubblingMouseEvents:false,className:'activity-route'});
+    line.bindTooltip(()=>element('span','',title+' · '+leg.timeLabel),{sticky:true,direction:'top',className:'activity-route-tooltip'});
+    line.bindPopup(()=>{
+      const popup=element('div','activity-route-popup');
+      popup.append(element('strong','',title),element('p','',leg.timeLabel),
+        element('p','profile-muted',leg.skipped?'中间另有未纳入此线的活动记录；此线只连接两个可排序记录。':'连接先后记录的活动地点，不是实测道路。'));
+      return popup;
+    },{maxWidth:270});line.addTo(group);
+    if(length>=12){
+      const t=.58,tip=curve(t),tail=curve(t-.035),vx=tip.x-tail.x,vy=tip.y-tail.y,n=Math.hypot(vx,vy)||1;
+      const ux=vx/n,uy=vy/n,size=Math.min(10,length*.32),h=size*.46;
+      const arrow=[tip,L.point(tip.x-ux*size-uy*h,tip.y-uy*size+ux*h),L.point(tip.x-ux*size+uy*h,tip.y-uy*size-ux*h)]
+        .map(point=>map.layerPointToLatLng(point));
+      L.polygon(arrow,{...opts,color:'#10221f',weight:.8,fillColor:color,fillOpacity:1,interactive:false}).addTo(group);
+    }
+    return group;
+  }
+  function drawPersonRoute(rebuild=false){
+    // Curves use screen-space offsets; regenerate on zoom, not every
+    // animation step. Scrubbing only adds/removes the affected leg layers.
+    if(rebuild){trajectories.clearLayers();profileRouteLayers.clear();}
+    const active=new Set(profileLegs);
+    for(const [leg,layer] of profileRouteLayers)if(!active.has(leg)&&trajectories.hasLayer(layer))trajectories.removeLayer(layer);
+    for(const leg of profileLegs){
+      if(!profileRouteLayers.has(leg))profileRouteLayers.set(leg,buildPersonLeg(leg));
+      const layer=profileRouteLayers.get(leg);
+      if(!trajectories.hasLayer(layer))trajectories.addLayer(layer);
+    }
+    routeCursorLayer.clearLayers();
+    if(routeCursor.length)ensureProfileRoutePane();
+    for(const place of routeCursor)if(place.anchor)L.circleMarker([place.anchor.lat,place.anchor.lon],
+      {pane:'person-trajectory',radius:13,color:'#ffe2a0',weight:2,fill:false,interactive:false}).addTo(routeCursorLayer);
+  }
+  map.on('zoomend',()=>{if(profileRouteLayers.size||profileLegs.length||routeCursor.length)drawPersonRoute(true);});
   map.createPane('territories').style.zIndex=350;
   map.getPane('territories').style.pointerEvents='none';
   const territoryLabels=L.layerGroup();
@@ -452,7 +511,12 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
       focusPoint([place.lat, place.lon], place.zoom);
     },
     clearSelectionPoint,
+    setPersonRoute(legs,cursor=[]){
+      profileLegs=legs;routeCursor=cursor;
+      drawPersonRoute();
+    },
     setTrajectory(segments) {
+      profileLegs=[];routeCursor=[];profileRouteLayers.clear();routeCursorLayer.clearLayers();
       trajectories.clearLayers();
       for (const segment of segments) L.polyline(segment.map(point => [point.lat,point.lon]), {
         interactive:false, color:'#e2b47e', weight:2, opacity:.82, dashArray:'5 6', className:'activity-route',
