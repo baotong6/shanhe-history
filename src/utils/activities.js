@@ -3,9 +3,10 @@ import {eventMonthBounds,monthIndex} from '../timeline/model.js';
 
 export function getActivities(events, personId) {
   return events.flatMap(event => {
-    if (!event.place.anchor || (isLiterary(event) && !event.id.startsWith('shaosong-'))) return [];
+    if (isLiterary(event) && !event.id.startsWith('shaosong-')) return [];
     const participant = event.participations.find(edge => edge.personId === personId && edge.presence === 'attested');
-    return participant ? [{...event,activityTime:participant.activityTime}] : [];
+    const place = participant?.activityPlaceId ? participant.activityPlace : participant?.activityPlace??event.place;
+    return participant && place?.anchor ? [{...event,place,placeId:place.id??event.placeId,activityTime:participant.activityTime}] : [];
   });
 }
 

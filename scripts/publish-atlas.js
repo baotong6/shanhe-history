@@ -45,13 +45,13 @@ for (const world of worlds) {
   }));
   const eventDetails = await chunks('events',records,e=>({
     ...pick(e,['summary','detail','references','accounts','geography','reviewStatus','originalEvidence','unresolvedPeople']),
-    participations:e.participations.map(p=>pick(p,['personId','roles','presence','activityTime','context'])),
+    participations:e.participations.map(p=>pick(p,['personId','roles','presence','activityTime','activityPlaceId','context'])),
   }));
   const personDetails = await chunks('people',people,p=>({
     person:{...p,references:p.citations?.map(catalog.resolveCitation)},
     profile:catalog.sgz.profilesByPerson.get(p.id),
     relationships:catalog.relationships.filter(r=>r.fromPersonId===p.id||r.toPersonId===p.id),
-    activities:(catalog.eventsByPerson.get(p.id)??[]).map(e=>[e.id,pick(e.participations.find(r=>r.personId===p.id),['roles','presence','activityTime'])]),
+    activities:(catalog.eventsByPerson.get(p.id)??[]).map(e=>[e.id,pick(e.participations.find(r=>r.personId===p.id),['roles','presence','activityTime','activityPlaceId'])]),
   }));
   const allPlaces=[...places,...catalog.gazetteer.indexedNames];
   const placeDetails=await chunks('places',allPlaces,p=>({

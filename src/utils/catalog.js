@@ -1,5 +1,6 @@
 
 import {addGazetteer} from './gazetteer.js';
+import {resolveActivityPlace} from './activity-place.js';
 import {addSgz, readSgz} from './sgz.js';
 import {loadGazetteer} from './gazetteer.js';
 
@@ -52,6 +53,9 @@ export function createCatalog({events, places, modern, people, periods, polities
   function resolveEvent(event, kind) {
     const participations = (participantsBySubject.get(event.id) ?? []).map(edge => ({
       ...edge, person:personIndex.get(edge.personId),
+      ...(edge.activityPlaceId||event.id.startsWith('shaosong-')?{
+        activityPlace:resolveActivityPlace(placeIndex.get(edge.activityPlaceId??event.placeId),placeIndex,event.id.startsWith('shaosong-')),
+      }:{}),
     }));
     const references = event.citations.map(resolveCitation);
     return {

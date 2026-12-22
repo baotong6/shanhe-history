@@ -1,6 +1,6 @@
 // Explicitly allowlist only the public resources used by the app. Do not
 // precache directories, local research imports, or third-party map tiles.
-export const CACHE_VERSION = 'v98';
+export const CACHE_VERSION = 'v99';
 export const SHELL = [
   'index.html','wars.html','person.html','sgz.html','offline.html','manifest.webmanifest',
   'assets/map/daming-battle.svg','assets/map/hedong-city-night.svg','assets/map/tieling-huishui.svg','assets/map/pujin-east-bank.svg','assets/map/fen-south-flank.svg','assets/map/taiyuan-siege.svg','assets/map/queshu-valley.svg','assets/map/huolu-battle.svg',
@@ -33,7 +33,7 @@ export const PRECACHE = [
   'src/styles.css','src/design-tokens.css',
   'src/styles/base.css','src/styles/profiles.css','src/styles/corpus.css','src/styles/app-shell.css','src/styles/overview.css','src/styles/battle-base.css','src/styles/world-scenes.css','src/styles/battle-controls.css','src/styles/detail-timeline.css','src/styles/battle-directory.css','src/styles/explorer.css','src/styles/world-layout.css','src/styles/feedback.css','src/components/feedback.js','src/war-archive.css','src/pwa.js','src/pwa-resources.js',
   'src/atlas/entry.js','src/atlas/home.js','src/atlas/resources.js','src/atlas/route.js','src/atlas/search.js',
-  'src/utils/dom.js','src/utils/links.js','src/utils/local-places.js','src/utils/date.js',
+  'src/utils/dom.js','src/utils/links.js','src/utils/local-places.js','src/utils/date.js','src/utils/activity-place.js','data/novels/shaosong/archive-maps.js',
   'src/search/index.js','src/search/view.js','src/map/view.js','src/map/battle.js',
   'src/map/registry.js','src/map/palette.js','src/map/clustering.js','src/timeline/stages.js',
 ];

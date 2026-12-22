@@ -230,6 +230,7 @@ async function start() {
   recenter();
 
   const activityIds = new Set(activities.map(event => event.id));
+  const activityIndex = new Map(activities.map(event=>[event.id,event]));
   for (const event of historical) {
     const row = element('li');
     const copy = element('div','life-copy');
@@ -251,9 +252,10 @@ async function start() {
       locate.type = 'button';
       locate.setAttribute('aria-label',`在活动地图查看 ${event.title}`);
       locate.onclick = () => {
-        map.focusPlace(event.place);
-        map.setEvents(mapRecords, event.placeId);
-        revealPlace(event.place.ancientName, mapRecords.filter(item => item.placeId === event.placeId));
+        const activity=activityIndex.get(event.id);
+        map.focusPlace(activity.place);
+        map.setEvents(mapRecords, activity.placeId);
+        revealPlace(activity.place.ancientName, mapRecords.filter(item => item.placeId === activity.placeId));
         if (matchMedia('(max-width: 760px)').matches) byId('activity-title').scrollIntoView();
       };
       row.append(locate);

@@ -1,4 +1,5 @@
 import {catalogURL, readJSON} from './resources.js';
+import {resolveActivityPlace} from '../utils/activity-place.js';
 import {readRoute} from './route.js';
 import {installBattleDirectory, battlefields, warScenes} from '../map/registry.js';
 import {battleKey} from '../map/battle.js';
@@ -54,11 +55,18 @@ export async function loadWorld(options={}) {
       if(detail.profile)profilesByPerson.set(row.id,detail.profile);
       row.relationships=detail.relationships;
       for(const [id,attributes] of detail.activities){
-        Object.assign(eventIndex.get(id).participations.find(edge=>edge.personId===row.id),attributes);
+        const edge=eventIndex.get(id).participations.find(edge=>edge.personId===row.id);
+        Object.assign(edge,attributes);
+        if(edge.activityPlaceId||config.id==='shaosong')edge.activityPlace=resolveActivityPlace(
+          placeIndex.get(edge.activityPlaceId??eventIndex.get(id).placeId),placeIndex,config.id==='shaosong');
       }
     }else{
       Object.assign(row,detail);
-      if(kind==='event')for(const edge of row.participations)edge.person=personIndex.get(edge.personId);
+      if(kind==='event')for(const edge of row.participations){
+        edge.person=personIndex.get(edge.personId);
+        if(edge.activityPlaceId||config.id==='shaosong')edge.activityPlace=resolveActivityPlace(
+          placeIndex.get(edge.activityPlaceId??row.placeId),placeIndex,config.id==='shaosong');
+      }
     }
     ready.add(row);
   }
