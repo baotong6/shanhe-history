@@ -75,6 +75,8 @@ export async function startWorld(config,worlds) {
     state.routePerson=routePerson.id;
     byId('person-route-panel').hidden=false;
     byId('person-route-name').textContent=routePerson.name;
+    const routeOptions=byId('toggle-route-options');
+    routeOptions.onclick=()=>routeOptions.setAttribute('aria-expanded',String(routeOptions.getAttribute('aria-expanded')==='false'));
     byId('person-route-visible').onchange=()=>{
       state.routePerson=byId('person-route-visible').checked?routePerson.id:null;
       refreshMap();syncRoute();

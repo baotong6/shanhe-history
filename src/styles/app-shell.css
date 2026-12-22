@@ -32,7 +32,17 @@ body {
   .topbar:not(.profile-topbar) .top-actions { gap: 4px; }
   .topbar:not(.profile-topbar) .top-actions button:not(.app-action) span { display: none; }
 }
+#toggle-map-tools {display:none;}
 @media (max-width: 760px) {
+  #toggle-map-tools {display:block;min-height:44px;padding-inline:12px;background:var(--panel);}
+  #toggle-map-tools[aria-expanded="false"] ~ * {display:none;}
+  .map-tools:has(#toggle-map-tools) {display:grid;grid-template-columns:repeat(5,auto);gap:4px;}
+  #toggle-map-tools {grid-column:1/-1;justify-self:end;}
+  #map-zoom-tools {grid-column:span 2;display:flex;}
+  #map-zoom-tools .icon-button + .icon-button {border-top:0;border-left:1px solid var(--border);}
+  .map-tools:has(#toggle-map-tools) #layer-picker {top:100%;right:0;margin-top:4px;}
+  .atlas:has(> .person-route-panel:not([hidden])) {grid-template-rows:minmax(0,1fr) auto auto;}
+  .person-route-panel:not([hidden]) + .timeline {grid-row:3;}
   .topbar { grid-template-columns: minmax(0,1fr) max-content; }
   .top-actions { gap: 3px; }
   .top-actions .nav-button { min-height: 42px; }

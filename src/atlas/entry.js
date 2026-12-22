@@ -2,6 +2,27 @@ import {catalogURL,readJSON} from './resources.js';
 import {readRoute,worldHref} from './route.js';
 
 async function start(){
+  const tools=document.getElementById('toggle-map-tools');
+  const mobile=matchMedia('(max-width: 760px)');
+  function closeTools(){
+    tools.setAttribute('aria-expanded','false');
+    document.getElementById('layer-picker').hidden=true;
+    document.getElementById('toggle-layers').setAttribute('aria-expanded','false');
+  }
+  tools.onclick=()=>{
+    if(tools.getAttribute('aria-expanded')==='true')closeTools();
+    else tools.setAttribute('aria-expanded','true');
+  };
+  document.addEventListener('pointerdown',event=>{
+    if(tools.getAttribute('aria-expanded')==='true' && !tools.parentElement.contains(event.target))closeTools();
+  });
+  document.addEventListener('keydown',event=>{
+    if(event.key==='Escape' && tools.getAttribute('aria-expanded')==='true'){
+      closeTools();
+      tools.focus();
+    }
+  });
+  mobile.addEventListener('change',closeTools);
   const {worlds}=await readJSON(catalogURL);
   const config=readRoute(new URLSearchParams(location.search),worlds);
   if(!config){

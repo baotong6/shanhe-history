@@ -68,8 +68,10 @@
 .activity-route-actions {display:flex;gap:5px;flex-wrap:wrap;}
 .activity-route-actions .filter {min-height:32px;padding:4px 10px;}
 .activity-route-actions a.filter {display:inline-flex;align-items:center;text-decoration:none;}
-.person-route-panel {position:absolute;z-index:1000;top:108px;left:14px;max-width:calc(100% - 76px);display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 10px;border:1px solid var(--border);border-radius:var(--radius-panel);background:var(--panel);font-size:13px;box-shadow:var(--shadow);}
+.person-route-panel {grid-area:1 / 2;align-self:start;justify-self:start;margin:108px 0 0 14px;z-index:1;max-width:calc(100% - 76px);display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 10px;border:1px solid var(--border);border-radius:var(--radius-panel);background:var(--panel);font-size:13px;box-shadow:var(--shadow);}
 .person-route-panel label {display:flex;align-items:center;gap:4px;color:var(--green);font-weight:650;}
+#toggle-route-options {display:none;}
+#person-route-options {display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
 .person-route-panel input {accent-color:var(--green);}
 #person-route-count {color:var(--muted);font-size:12px;}
 .activity-route-actions [aria-pressed=true] {border-color:var(--border-active);background:var(--green-dark);color:var(--green);}
@@ -88,7 +90,12 @@
 .activity-route-popup .profile-muted {color:#465749;}
 .activity-key>span {display:inline;border:0;width:auto;margin:0;}
 @media(max-width:760px){
-  .person-route-panel {left:8px;gap:6px;}
+  .person-route-panel {grid-area:2 / 1;justify-self:stretch;margin:0;max-width:none;padding:0 12px;gap:0 8px;border:0;border-top:1px solid var(--border);border-radius:0;box-shadow:none;}
+  #toggle-route-options {display:flex;align-items:center;gap:8px;margin-left:auto;min-height:44px;}
+  #toggle-route-options::after {content:"";width:7px;height:7px;border-top:1.5px solid;border-left:1.5px solid;transform:rotate(45deg);}
+  #toggle-route-options[aria-expanded="true"]::after {transform:rotate(225deg);}
+  #toggle-route-options[aria-expanded="false"] + #person-route-options {display:none;}
+  #person-route-options {flex-basis:100%;justify-content:space-between;padding-bottom:4px;}
   .person-route-panel .filter,.person-route-panel label {min-height:40px;}
   .activity-route-controls {padding:8px;}
   #activity-route-progress {min-height:28px;}
