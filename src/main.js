@@ -157,7 +157,9 @@ export async function startWorld(config,worlds) {
   const corpusNav = byId('stage-source-nav');
   corpusNav.hidden = !activeStage?.source;
   if (activeStage?.source) {
-    corpusNav.textContent = activeStage.source.label;
+    corpusNav.querySelector('span').textContent = activeStage.source.label;
+    corpusNav.setAttribute('aria-label', activeStage.source.label);
+    corpusNav.title = activeStage.source.label;
     corpusNav.href = activeStage.source.href;
   }
   byId('atlas-years').textContent = `公元 ${catalog.periods[0].startYear}—${catalog.periods.at(-1).endYear} 年`;
