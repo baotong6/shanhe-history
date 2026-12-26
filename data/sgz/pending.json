@@ -1,142 +1,6 @@
 {
   "biographies": [
     {
-      "id": "sgz-b09-01",
-      "personId": "sgz-b09-01",
-      "name": "夏侯惇",
-      "volume": 9,
-      "sectionId": "sgz-v09-s01",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b09-02",
-      "personId": "sgz-b09-02",
-      "name": "韩浩",
-      "volume": 9,
-      "sectionId": "sgz-v09-s02",
-      "status": "待初提"
-    },
-    {
-      "id": "sgz-b09-03",
-      "personId": "sgz-b09-03",
-      "name": "史涣",
-      "volume": 9,
-      "sectionId": "sgz-v09-s02",
-      "status": "待初提"
-    },
-    {
-      "id": "sgz-b09-04",
-      "personId": "p-0104",
-      "name": "夏侯渊",
-      "volume": 9,
-      "sectionId": "sgz-v09-s03",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b09-05",
-      "personId": "sgz-b09-05",
-      "name": "夏侯霸",
-      "volume": 9,
-      "sectionId": "sgz-v09-s04",
-      "status": "待初提"
-    },
-    {
-      "id": "sgz-b09-06",
-      "personId": "p-0076",
-      "name": "曹仁",
-      "volume": 9,
-      "sectionId": "sgz-v09-s05",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b09-07",
-      "personId": "sgz-b09-07",
-      "name": "曹纯",
-      "volume": 9,
-      "sectionId": "sgz-v09-s06",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b09-08",
-      "personId": "p-0037",
-      "name": "曹洪",
-      "volume": 9,
-      "sectionId": "sgz-v09-s07",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b09-09",
-      "personId": "p-0118",
-      "name": "曹休",
-      "volume": 9,
-      "sectionId": "sgz-v09-s08",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b09-10",
-      "personId": "p-0116",
-      "name": "曹真",
-      "volume": 9,
-      "sectionId": "sgz-v09-s09",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b09-11",
-      "personId": "p-0141",
-      "name": "曹爽",
-      "volume": 9,
-      "sectionId": "sgz-v09-s10",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b09-12",
-      "personId": "sgz-b09-12",
-      "name": "邓飏",
-      "volume": 9,
-      "sectionId": "sgz-v09-s11",
-      "status": "待初提"
-    },
-    {
-      "id": "sgz-b09-13",
-      "personId": "sgz-b09-13",
-      "name": "何晏",
-      "volume": 9,
-      "sectionId": "sgz-v09-s12",
-      "status": "待初提"
-    },
-    {
-      "id": "sgz-b09-14",
-      "personId": "p-0117",
-      "name": "夏侯尚",
-      "volume": 9,
-      "sectionId": "sgz-v09-s13",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b09-15",
-      "personId": "p-0143",
-      "name": "夏侯玄",
-      "volume": 9,
-      "sectionId": "sgz-v09-s14",
-      "status": "待初提"
-    },
-    {
-      "id": "sgz-b09-16",
-      "personId": "sgz-b09-16",
-      "name": "许允",
-      "volume": 9,
-      "sectionId": "sgz-v09-s15",
-      "status": "待初提"
-    },
-    {
-      "id": "sgz-b09-17",
-      "personId": "p-0161",
-      "name": "王经",
-      "volume": 9,
-      "sectionId": "sgz-v09-s16",
-      "status": "待初提"
-    },
-    {
       "id": "sgz-b10-01",
       "personId": "sgz-b10-01",
       "name": "荀彧",
@@ -12125,6 +11989,1162 @@
           "precision": "unknown"
         }
       ]
+    },
+    {
+      "id": "sgz-v9-dun-teacher",
+      "title": "夏侯惇十四岁为师长受辱杀人",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-hao-dun",
+      "title": "韩浩稳住诸营，夏侯惇获释",
+      "locations": [
+        {
+          "name": "濮阳",
+          "role": "述及",
+          "placeId": "puyang",
+          "precision": "historical-region"
+        },
+        {
+          "name": "鄄城",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-hostage-law",
+      "title": "曹操因韩浩解救夏侯惇颁令处置劫质",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-dun-eye",
+      "title": "夏侯惇从征吕布时伤左目",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-dun-ye",
+      "title": "邺破后夏侯惇迁伏波将军，仍领河南尹",
+      "locations": [
+        {
+          "name": "河南尹",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "邺",
+          "role": "述及",
+          "placeId": "ye",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-dun-fief",
+      "title": "夏侯惇增封一千八百户",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-dun-shaoling",
+      "title": "夏侯惇自寿春移屯召陵",
+      "locations": [
+        {
+          "name": "寿春",
+          "role": "出发",
+          "placeId": "shouchun",
+          "precision": "historical-region"
+        },
+        {
+          "name": "召陵",
+          "role": "到达",
+          "placeId": "sgz-site-shaoling",
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-dun-general",
+      "title": "夏侯惇请受魏官，拜前将军",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-dun-heirs",
+      "title": "夏侯充嗣爵，夏侯惇七子二孙另获关内侯",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-mao-recall",
+      "title": "魏明帝召夏侯楙还朝任尚书",
+      "locations": [
+        {
+          "name": "关中",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-mao-case",
+      "title": "段默为夏侯楙申辩，魏明帝命查表章",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-zuo",
+      "title": "夏侯佐卒而无嗣",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-guards",
+      "title": "韩浩、史涣分掌禁兵",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-huan-dies",
+      "title": "史涣卒，子静嗣",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-yuan-grain",
+      "title": "袁绍败后夏侯渊督三州军粮",
+      "locations": [
+        {
+          "name": "兖州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "豫州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "徐州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-yuan-niece",
+      "title": "夏侯渊于饥乱中抚养亡弟之女",
+      "locations": [
+        {
+          "name": "兖州",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "豫州",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-yuan-hu",
+      "title": "夏侯渊在鄠围梁兴",
+      "locations": [
+        {
+          "name": "鄠",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-qishan-relief",
+      "title": "张郃援祁山至渭水，马超退走",
+      "locations": [
+        {
+          "name": "陈仓狭道",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "渭水",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-changli",
+      "title": "夏侯渊与韩遂军战于长离",
+      "locations": [
+        {
+          "name": "长离",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-heguan",
+      "title": "张郃等平河关，渡河入小湟中",
+      "locations": [
+        {
+          "name": "河关",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "小湟中",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-yuan-advice",
+      "title": "曹操告诫夏侯渊为将不可恃勇",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-ba-shu",
+      "title": "曹爽被诛后夏侯霸离魏入蜀",
+      "locations": [
+        {
+          "name": "蜀",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-ba-longxi",
+      "title": "夏侯霸为右将军屯陇西",
+      "locations": [
+        {
+          "name": "陇西",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-wei-inspect",
+      "title": "夏侯威先后任荆、兖二州刺史",
+      "locations": [
+        {
+          "name": "荆州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "兖州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-hui",
+      "title": "夏侯惠由侍郎迁燕相、乐安太守",
+      "locations": [
+        {
+          "name": "燕",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "乐安",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-ren-guangyang",
+      "title": "曹仁拜广阳太守，未赴郡任",
+      "locations": [
+        {
+          "name": "广阳",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-ren-jiluo",
+      "title": "曹仁在鸡洛山击败韩荀",
+      "locations": [
+        {
+          "name": "鸡洛山",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-chun-dies",
+      "title": "曹纯卒，曹丕即位后追谥威侯",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-chun-guard",
+      "title": "曹纯死后曹操不另选人接领虎豹骑",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-hong-grain",
+      "title": "曹洪在东平、范收集军粮",
+      "locations": [
+        {
+          "name": "东平",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "范",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-hong-qichun",
+      "title": "曹洪因伯父曹鼎任为蕲春长",
+      "locations": [
+        {
+          "name": "蕲春",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-hong-pardon",
+      "title": "卞太后与郭后为曹洪求情，曹洪免死削爵",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-hong-dies",
+      "title": "曹洪卒，子馥嗣爵",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-xiu-wu",
+      "title": "曹休携母渡江至吴，后经荆州北归",
+      "locations": [
+        {
+          "name": "吴",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "荆州",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-xiu-liyang",
+      "title": "曹休到历阳击破吴军",
+      "locations": [
+        {
+          "name": "历阳",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-zhao-home",
+      "title": "曹叡改变托孤安排，曹肇以侯归第",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-shu-jinshi",
+      "title": "晋齐王冏辅政时曹摅与左思同为记室督",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-zhen-father",
+      "title": "曹真父亲遇害，曹操收养曹真",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-yuezhi",
+      "title": "曹真围月支城，杨条出降",
+      "locations": [
+        {
+          "name": "月支城",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-zhen-grant",
+      "title": "曹真请分邑给曹遵、朱赞之子",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-yang-wei-remonstrance",
+      "title": "杨伟谏魏明帝营建侵及墓木",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-sheng-visit",
+      "title": "李胜出任荆州刺史前探视司马懿",
+      "locations": [
+        {
+          "name": "荆州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-fan-gate",
+      "title": "桓范出平昌门，南赴曹爽",
+      "locations": [
+        {
+          "name": "平昌门",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "许昌",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-shuang-yield",
+      "title": "曹爽遣许允、陈泰请罪，兄弟免官还第",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-yi-water",
+      "title": "车驾在伊水南过夜",
+      "locations": [
+        {
+          "name": "伊水南",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-shuang-home",
+      "title": "曹爽还第后受监视，向司马懿索粮",
+      "locations": [
+        {
+          "name": "洛阳曹爽第",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-shuang-execution",
+      "title": "曹爽、何晏等被收诛并夷三族",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-xi-fief",
+      "title": "魏封曹熙为新昌亭侯以奉曹真后",
+      "locations": [
+        {
+          "name": "新昌亭",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-yang-offices",
+      "title": "邓飏由颍川太守转大将军长史，迁侍中尚书",
+      "locations": [
+        {
+          "name": "颍川",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-zhi-office",
+      "title": "曹爽败后鲁芝受任，杨综获宥",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-yan-writing",
+      "title": "何晏撰《道德论》等文赋",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-shang-ill",
+      "title": "夏侯尚病重还京都，曹丕多次探视",
+      "locations": [
+        {
+          "name": "京都",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-shang-honor",
+      "title": "魏廷追赠夏侯尚征南大将军、昌陵侯印绶",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-xuan-demote",
+      "title": "夏侯玄因与毛曾并坐时失色，左迁羽林监",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-xuan-officers",
+      "title": "夏侯玄任中护军时选拔武官",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-xuan-policy",
+      "title": "夏侯玄答司马懿问，议选举、官制与服制",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-yi-reply",
+      "title": "司马懿答夏侯玄，谓三事难骤改",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-xuan-reply",
+      "title": "夏侯玄再致书司马懿，主张及时更定法度",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-feng-secretary",
+      "title": "李丰接任中书令",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-xuan-prison",
+      "title": "夏侯玄在廷尉狱受讯",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-yun-forgery",
+      "title": "许允收到伪诏后将其焚毁",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-yun-exile",
+      "title": "许允未赴镇北任，徙乐浪途中去世",
+      "locations": [
+        {
+          "name": "河北",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "乐浪郡",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-jing-execution",
+      "title": "王经因曹髦事被诛",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-jing-grandson",
+      "title": "晋武帝褒王经守志，赐其孙郎中",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-cui-hong",
+      "title": "崔赞子崔洪仕晋至吏部尚书、大司农",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-dun-commandery",
+      "title": "夏侯惇再领陈留、济阴，后转领河南尹",
+      "locations": [
+        {
+          "name": "陈留",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "济阴",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "河南尹",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-mao-marriage",
+      "title": "曹操以清河公主嫁夏侯楙",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-hao-hanzhong",
+      "title": "韩浩从征张鲁，曹操未允其留镇汉中",
+      "locations": [
+        {
+          "name": "汉中",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-yuan-changxi",
+      "title": "夏侯渊助于禁平昌豨，昌豨向于禁降",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-yuan-xuhe",
+      "title": "夏侯渊击破徐和等部，收粮给军",
+      "locations": [
+        {
+          "name": "济南",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "乐安",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-yuan-leixu",
+      "title": "夏侯渊督诸将击破庐江雷绪",
+      "locations": [
+        {
+          "name": "庐江",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-yuan-jicheng",
+      "title": "夏侯渊援韦康未至冀，遇马超退军",
+      "locations": [
+        {
+          "name": "冀",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "去冀二百余里",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-yuan-gaoping",
+      "title": "夏侯渊转击高平屠各，获授节",
+      "locations": [
+        {
+          "name": "高平",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-yuan-xiuting",
+      "title": "夏侯渊与凉州诸将在休亭会曹操",
+      "locations": [
+        {
+          "name": "休亭",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-ba-xingshi",
+      "title": "夏侯霸为子午之役前锋，至兴势围",
+      "locations": [
+        {
+          "name": "兴势围",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-wife-burial",
+      "title": "张飞妻请葬夏侯渊",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-ren-juyang",
+      "title": "曹仁攻句阳，获吕布将刘何",
+      "locations": [
+        {
+          "name": "句阳",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-ren-convoy",
+      "title": "曹仁与史涣等击袁绍运车",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-ren-tianyin",
+      "title": "曹仁行骁骑将军讨苏伯、田银",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-hong-danyang",
+      "title": "曹洪赴扬州募兵，东至丹杨",
+      "locations": [
+        {
+          "name": "丹杨",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "庐江",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-hong-restored",
+      "title": "曹叡即位后复用曹洪，封乐城侯",
+      "locations": [
+        {
+          "name": "乐城",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-xiu-xiabian",
+      "title": "曹休参曹洪军事，击破吴兰",
+      "locations": [
+        {
+          "name": "下辩",
+          "role": "述及",
+          "placeId": "sgz-v01-site-xiabian",
+          "precision": "unknown"
+        },
+        {
+          "name": "固山",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-xiu-wan",
+      "title": "曹休在皖击吴将审德",
+      "locations": [
+        {
+          "name": "皖",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-zhen-niuzhu",
+      "title": "曹真与夏侯尚征孙权，击牛渚屯",
+      "locations": [
+        {
+          "name": "牛渚屯",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-yan-selection",
+      "title": "何晏掌选举，曹爽任用邓飏、丁谧等",
+      "locations": [
+        {
+          "name": "河南尹",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-xi-letter",
+      "title": "曹羲作书三篇规谏曹爽",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-yi-ill",
+      "title": "司马懿避曹爽而称疾",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-bi-xianbei",
+      "title": "毕轨在并州出军击轲比能失利",
+      "locations": [
+        {
+          "name": "并州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-sheng-luoyang",
+      "title": "李胜在曹爽辅政后任洛阳令",
+      "locations": [
+        {
+          "name": "洛阳",
+          "role": "辖地",
+          "placeId": "luoyang",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-lingnv",
+      "title": "司马懿允许夏侯令女收养子嗣继曹氏",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-shang-west",
+      "title": "夏侯尚自上庸通道西行",
+      "locations": [
+        {
+          "name": "上庸",
+          "role": "出发",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-xuan-recall",
+      "title": "曹爽诛后夏侯玄被征为大鸿胪，后徙太常",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-yun-kan",
+      "title": "许允与袁侃同坐职事入狱",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-jing-jiangxia",
+      "title": "王经任江夏太守时弃官归家",
+      "locations": [
+        {
+          "name": "江夏",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "吴",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-dun-succession",
+      "title": "晋诏选夏侯劭续封高安乡侯",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-ren-chi",
+      "title": "曹仁父曹炽历侍中、长水校尉",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-ding-fei",
+      "title": "丁斐以私易官牛被免，后复官",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-yan-child",
+      "title": "何晏死后，其幼子获免",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-shi-guard",
+      "title": "司马师代夏侯玄为中护军",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-xuan-works",
+      "title": "夏侯玄著乐毅、张良及肉刑诸论",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-yun-sons",
+      "title": "许奇、许猛在晋元康中分任司隶校尉、幽州刺史",
+      "locations": [
+        {
+          "name": "幽州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-dun-encounter",
+      "title": "夏侯惇赴援鄄城途中与吕布交战",
+      "locations": [
+        {
+          "name": "鄄城",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "濮阳",
+          "role": "出发",
+          "placeId": "puyang",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-mao-guanzhong",
+      "title": "曹丕以夏侯楙为安西将军，都督关中",
+      "locations": [
+        {
+          "name": "关中",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-yuan-reprieve",
+      "title": "夏侯渊为曹操承担重罪，曹操营救使免",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-yuan-lueyang",
+      "title": "夏侯渊追韩遂至略阳城",
+      "locations": [
+        {
+          "name": "略阳城",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "显亲",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-hong-donge",
+      "title": "曹洪与吕布交战后据东阿",
+      "locations": [
+        {
+          "name": "东阿",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-hong-cavalry",
+      "title": "曹丕即位，曹洪拜卫将军后迁骠骑将军",
+      "locations": [
+        {
+          "name": "野王",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "都阳",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-xiu-dongpu",
+      "title": "曹休督张辽等与吕范军战于洞浦",
+      "locations": [
+        {
+          "name": "洞浦",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-zhen-lingqiu",
+      "title": "曹真攻克灵丘，封灵寿亭侯",
+      "locations": [
+        {
+          "name": "灵丘",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "灵寿亭",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-zhen-sons",
+      "title": "曹叡追思曹真功，封其五子列侯",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-fields",
+      "title": "何晏等分占洛阳、野王典农部桑田",
+      "locations": [
+        {
+          "name": "洛阳",
+          "role": "述及",
+          "placeId": "luoyang",
+          "precision": "historical-region"
+        },
+        {
+          "name": "野王",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-lu-yu",
+      "title": "卢毓因属吏事被先收印绶",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-fan-sinong",
+      "title": "桓范称疾未赴冀州，正始中拜大司农",
+      "locations": [
+        {
+          "name": "冀州",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-shang-concubine",
+      "title": "曹丕命人杀夏侯尚爱妾，夏侯尚悲痛成疾",
+      "locations": []
+    },
+    {
+      "id": "sgz-v9-xuan-execution",
+      "title": "夏侯玄在东市就刑，年四十六",
+      "locations": [
+        {
+          "name": "东市",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v9-shang-heir",
+      "title": "魏封夏侯本为昌陵亭侯以奉夏侯尚后",
+      "locations": [
+        {
+          "name": "昌陵亭",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
     }
   ],
   "unresolvedActors": [
@@ -12132,6 +13152,23 @@
       "name": "邢贞",
       "events": [
         "sgz-sun-quan-receives-wu"
+      ]
+    },
+    {
+      "name": "桓范",
+      "events": [
+        "sgz-cao-pi-huanglan",
+        "sgz-wei-04-17-1",
+        "sgz-v9-fan-gate",
+        "sgz-v9-shuang-execution",
+        "sgz-v9-fan-xiapi",
+        "sgz-v9-fan-sinong"
+      ]
+    },
+    {
+      "name": "王象",
+      "events": [
+        "sgz-cao-pi-huanglan"
       ]
     },
     {
@@ -12167,7 +13204,8 @@
       "events": [
         "sgz-liubei-yangping-218",
         "sgz-zhang-fei-xiabian-217",
-        "sgz-wu-lan-yinping-218"
+        "sgz-wu-lan-yinping-218",
+        "sgz-v9-xiu-xiabian"
       ]
     },
     {
@@ -12211,6 +13249,20 @@
     },
     {
       "name": "费曜",
+      "events": [
+        "sgz-zhuge-chencang",
+        "sgz-su-ze-zhangye-220"
+      ]
+    },
+    {
+      "name": "郝昭",
+      "events": [
+        "sgz-zhuge-chencang",
+        "sgz-qu-ying-xiping-227"
+      ]
+    },
+    {
+      "name": "王生",
       "events": [
         "sgz-zhuge-chencang"
       ]
@@ -12399,7 +13451,8 @@
       "name": "陈温",
       "events": [
         "sgz-cao-cao-yangzhou-recruit-190",
-        "sgz-v6-chen-wen"
+        "sgz-v6-chen-wen",
+        "sgz-v9-hong-danyang"
       ]
     },
     {
@@ -12563,7 +13616,8 @@
       "name": "李丰",
       "events": [
         "sgz-cao-cao-chen-197",
-        "sgz-wei-04-26-1"
+        "sgz-wei-04-26-1",
+        "sgz-v9-feng-secretary"
       ]
     },
     {
@@ -12607,7 +13661,8 @@
       "events": [
         "sgz-cao-cao-zang-ba-coastal",
         "sgz-wei-17-r2-04",
-        "sgz-wei-17-r2-05"
+        "sgz-wei-17-r2-05",
+        "sgz-v9-yuan-changxi"
       ]
     },
     {
@@ -12804,7 +13859,14 @@
       "name": "梁兴",
       "events": [
         "sgz-xiahou-yuan-lantian-212",
-        "sgz-wei-17-r2-35"
+        "sgz-wei-17-r2-35",
+        "sgz-v9-yuan-hu"
+      ]
+    },
+    {
+      "name": "千万",
+      "events": [
+        "sgz-xiahou-yuan-xingguo-214"
       ]
     },
     {
@@ -13093,12 +14155,6 @@
       ]
     },
     {
-      "name": "郝昭",
-      "events": [
-        "sgz-qu-ying-xiping-227"
-      ]
-    },
-    {
       "name": "鹿磐",
       "events": [
         "sgz-qu-ying-xiping-227"
@@ -13123,6 +14179,13 @@
       "events": [
         "sgz-cao-mu-fanyang-228",
         "sgz-cao-mu-dies-229"
+      ]
+    },
+    {
+      "name": "杨暨",
+      "events": [
+        "sgz-cao-xiu-dies-228",
+        "cao-cao-yangping"
       ]
     },
     {
@@ -13176,7 +14239,10 @@
     {
       "name": "毕轨",
       "events": [
-        "sgz-bi-gui-yinguan-233"
+        "sgz-bi-gui-yinguan-233",
+        "sgz-v9-shuang-execution",
+        "sgz-v9-yan-selection",
+        "sgz-v9-bi-xianbei"
       ]
     },
     {
@@ -13329,6 +14395,23 @@
       ]
     },
     {
+      "name": "曹羲",
+      "events": [
+        "sgz-wei-04-17-1",
+        "sgz-v9-shuang-execution",
+        "sgz-v9-xi-letter",
+        "sgz-v9-zhen-sons"
+      ]
+    },
+    {
+      "name": "曹训",
+      "events": [
+        "sgz-wei-04-17-1",
+        "sgz-v9-shuang-execution",
+        "sgz-v9-zhen-sons"
+      ]
+    },
+    {
       "name": "司马孚",
       "events": [
         "sgz-wei-04-20-1",
@@ -13365,6 +14448,12 @@
     },
     {
       "name": "张缉",
+      "events": [
+        "sgz-wei-04-26-1"
+      ]
+    },
+    {
+      "name": "李韬",
       "events": [
         "sgz-wei-04-26-1"
       ]
@@ -13540,6 +14629,15 @@
       "name": "留略",
       "events": [
         "sgz-zhuge-ke-dongxing-build-252"
+      ]
+    },
+    {
+      "name": "丁谧",
+      "events": [
+        "sgz-v4-sima-yi-taifu",
+        "sgz-v9-shuang-execution",
+        "sgz-v9-mi-ye",
+        "sgz-v9-yan-selection"
       ]
     },
     {
@@ -13962,7 +15060,8 @@
     {
       "name": "毛曾",
       "events": [
-        "sgz-v5-mao-zeng-offices"
+        "sgz-v5-mao-zeng-offices",
+        "sgz-v9-xuan-demote"
       ]
     },
     {
@@ -14059,6 +15158,7 @@
       "events": [
         "sgz-v6-heyang",
         "sgz-v6-humu-ban",
+        "sgz-v9-hao-mengjin",
         "guandong-coalition"
       ]
     },
@@ -15037,6 +16137,338 @@
       ]
     },
     {
+      "name": "夏侯充",
+      "events": [
+        "sgz-v9-dun-heirs"
+      ]
+    },
+    {
+      "name": "夏侯楙",
+      "events": [
+        "sgz-v9-mao-recall",
+        "sgz-v9-mao-case",
+        "sgz-v9-mao-marriage",
+        "sgz-v9-mao-guanzhong"
+      ]
+    },
+    {
+      "name": "段默",
+      "events": [
+        "sgz-v9-mao-case"
+      ]
+    },
+    {
+      "name": "夏侯佐",
+      "events": [
+        "sgz-v9-zuo",
+        "sgz-v9-dun-succession"
+      ]
+    },
+    {
+      "name": "史静",
+      "events": [
+        "sgz-v9-huan-dies"
+      ]
+    },
+    {
+      "name": "夏侯威",
+      "events": [
+        "sgz-v9-wei-inspect"
+      ]
+    },
+    {
+      "name": "夏侯荣",
+      "events": [
+        "sgz-v9-rong"
+      ]
+    },
+    {
+      "name": "韩荀",
+      "events": [
+        "sgz-v9-ren-jiluo"
+      ]
+    },
+    {
+      "name": "牛金",
+      "events": [
+        "sgz-v9-ren-niujin"
+      ]
+    },
+    {
+      "name": "曹鼎",
+      "events": [
+        "sgz-v9-hong-qichun"
+      ]
+    },
+    {
+      "name": "曹馥",
+      "events": [
+        "sgz-v9-hong-dies"
+      ]
+    },
+    {
+      "name": "薛乔",
+      "events": [
+        "sgz-v9-xiu-mother"
+      ]
+    },
+    {
+      "name": "曹肇",
+      "events": [
+        "sgz-v9-zhao-home"
+      ]
+    },
+    {
+      "name": "曹摅",
+      "events": [
+        "sgz-v9-shu-jinshi"
+      ]
+    },
+    {
+      "name": "左思",
+      "events": [
+        "sgz-v9-shu-jinshi"
+      ]
+    },
+    {
+      "name": "曹邵",
+      "events": [
+        "sgz-v9-zhen-father"
+      ]
+    },
+    {
+      "name": "杨条",
+      "events": [
+        "sgz-v9-yuezhi"
+      ]
+    },
+    {
+      "name": "杨伟",
+      "events": [
+        "sgz-v9-yang-wei-remonstrance",
+        "cao-shuang-xingshi"
+      ]
+    },
+    {
+      "name": "李胜",
+      "events": [
+        "sgz-v9-sheng-visit",
+        "sgz-v9-shuang-execution",
+        "sgz-v9-yan-selection",
+        "sgz-v9-sheng-luoyang"
+      ]
+    },
+    {
+      "name": "司蕃",
+      "events": [
+        "sgz-v9-fan-gate"
+      ]
+    },
+    {
+      "name": "尹大目",
+      "events": [
+        "sgz-v9-shuang-yield"
+      ]
+    },
+    {
+      "name": "张当",
+      "events": [
+        "sgz-v9-shuang-execution"
+      ]
+    },
+    {
+      "name": "曹熙",
+      "events": [
+        "sgz-v9-xi-fief"
+      ]
+    },
+    {
+      "name": "鲁芝",
+      "events": [
+        "sgz-v9-zhi-office"
+      ]
+    },
+    {
+      "name": "杨综",
+      "events": [
+        "sgz-v9-zhi-office"
+      ]
+    },
+    {
+      "name": "向雄",
+      "events": [
+        "sgz-v9-jing-execution"
+      ]
+    },
+    {
+      "name": "皇甫晏",
+      "events": [
+        "sgz-v9-jing-execution"
+      ]
+    },
+    {
+      "name": "崔洪",
+      "events": [
+        "sgz-v9-cui-hong"
+      ]
+    },
+    {
+      "name": "崔赞",
+      "events": [
+        "sgz-v9-cui-hong"
+      ]
+    },
+    {
+      "name": "清河公主",
+      "events": [
+        "sgz-v9-mao-marriage"
+      ]
+    },
+    {
+      "name": "徐和",
+      "events": [
+        "sgz-v9-yuan-xuhe"
+      ]
+    },
+    {
+      "name": "司马俱",
+      "events": [
+        "sgz-v9-yuan-xuhe"
+      ]
+    },
+    {
+      "name": "雷绪",
+      "events": [
+        "sgz-v9-yuan-leixu"
+      ]
+    },
+    {
+      "name": "韦康",
+      "events": [
+        "sgz-v9-yuan-jicheng"
+      ]
+    },
+    {
+      "name": "张飞妻夏侯氏",
+      "events": [
+        "sgz-v9-wife-burial"
+      ]
+    },
+    {
+      "name": "刘何",
+      "events": [
+        "sgz-v9-ren-juyang"
+      ]
+    },
+    {
+      "name": "苏伯",
+      "events": [
+        "sgz-v9-ren-tianyin"
+      ]
+    },
+    {
+      "name": "田银",
+      "events": [
+        "sgz-v9-ren-tianyin"
+      ]
+    },
+    {
+      "name": "审德",
+      "events": [
+        "sgz-v9-xiu-wan"
+      ]
+    },
+    {
+      "name": "郑岐",
+      "events": [
+        "sgz-v9-fan-xiapi"
+      ]
+    },
+    {
+      "name": "夏侯令女",
+      "events": [
+        "sgz-v9-lingnv"
+      ]
+    },
+    {
+      "name": "袁侃",
+      "events": [
+        "sgz-v9-yun-kan"
+      ]
+    },
+    {
+      "name": "夏侯劭",
+      "events": [
+        "sgz-v9-dun-succession"
+      ]
+    },
+    {
+      "name": "夏侯廙",
+      "events": [
+        "sgz-v9-dun-succession"
+      ]
+    },
+    {
+      "name": "曹炽",
+      "events": [
+        "sgz-v9-ren-chi"
+      ]
+    },
+    {
+      "name": "丁斐",
+      "events": [
+        "sgz-v9-ding-fei"
+      ]
+    },
+    {
+      "name": "李休",
+      "events": [
+        "sgz-v9-li-xiu"
+      ]
+    },
+    {
+      "name": "何晏母尹氏",
+      "events": [
+        "sgz-v9-yan-child"
+      ]
+    },
+    {
+      "name": "许奇",
+      "events": [
+        "sgz-v9-yun-sons"
+      ]
+    },
+    {
+      "name": "许猛",
+      "events": [
+        "sgz-v9-yun-sons"
+      ]
+    },
+    {
+      "name": "曹则",
+      "events": [
+        "sgz-v9-zhen-sons"
+      ]
+    },
+    {
+      "name": "曹彦",
+      "events": [
+        "sgz-v9-zhen-sons"
+      ]
+    },
+    {
+      "name": "曹皑",
+      "events": [
+        "sgz-v9-zhen-sons"
+      ]
+    },
+    {
+      "name": "夏侯本",
+      "events": [
+        "sgz-v9-shang-heir"
+      ]
+    },
+    {
       "name": "张音",
       "events": [
         "cao-pi-abdication"
@@ -15193,12 +16625,6 @@
       ]
     },
     {
-      "name": "杨暨",
-      "events": [
-        "cao-cao-yangping"
-      ]
-    },
-    {
       "name": "郭谌",
       "events": [
         "cao-cao-yangping"
@@ -15232,6 +16658,12 @@
       "name": "孙伦",
       "events": [
         "wu-invades-fan"
+      ]
+    },
+    {
+      "name": "孙谦",
+      "events": [
+        "gaopingling"
       ]
     },
     {
