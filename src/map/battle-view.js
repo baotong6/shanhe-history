@@ -263,7 +263,21 @@ export function mountBattlePlayer({map,L,people,archiveNavigation,chapterLabel,p
       }
       if(!missionLegend){
         missionLegend=L.control({position:'bottomright'});
-        missionLegend.onAdd=()=>{const panel=element('div','','');panel.style.cssText='background:#fffaf0ed;padding:9px 12px;border:1px solid #b9a98b;border-radius:5px;color:#f3e8cd;font-size:12px;line-height:1.6';panel.append(element('strong','',flight?'逃亡路线图例':'出使路线图例'));for(const route of g.geoRoutes){const line=element('div','','');const sw=element('span','','');sw.style.cssText=`display:inline-block;width:25px;margin-right:7px;vertical-align:middle;border-top:3px ${route.dash?'dashed':'solid'} ${route.color}`;line.append(sw,document.createTextNode(route.label));panel.append(line);}L.DomEvent.disableClickPropagation(panel);return panel;};missionLegend.addTo(map);
+        missionLegend.onAdd = () => {
+          const panel = element('div', 'mission-route-legend');
+          panel.append(element('strong', '', flight ? '逃亡路线图例' : '出使路线图例'));
+          for (const route of g.geoRoutes) {
+            const row = element('div', 'mission-route-legend-row');
+            const sample = element('span', 'mission-route-legend-sample');
+            sample.style.borderTopColor = route.color;
+            if (route.dash) sample.style.borderTopStyle = 'dashed';
+            row.append(sample, element('span', '', route.label));
+            panel.append(row);
+          }
+          L.DomEvent.disableClickPropagation(panel);
+          return panel;
+        };
+        missionLegend.addTo(map);
       }
       const routePlaceLabels=[];
       for(const node of g.nodes){

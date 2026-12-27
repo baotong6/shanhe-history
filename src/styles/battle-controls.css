@@ -6,6 +6,25 @@
 .battle-child-point:hover .battle-point-dot,.battle-child-point:focus .battle-point-dot {outline-color:var(--marker-scene);}
 .battle-place-popup {font-size:12px;line-height:1.6;}
 
+.mission-route-legend {
+  display:grid;
+  gap:3px;
+  box-sizing:border-box;
+  padding:8px 11px;
+  border:1px solid #ad9e84;
+  border-radius:5px;
+  background:#fffaf0;
+  color:#332b21;
+  font-size:14px;
+  line-height:1.4;
+}
+.mission-route-legend-row {display:grid;grid-template-columns:26px minmax(0,1fr);align-items:center;gap:7px;}
+.mission-route-legend-sample {border-top:3px solid;}
+@media (max-width:760px) {
+  .mission-route-legend {max-width:53vw;padding:6px 8px;gap:2px;font-size:13px;}
+  .mission-route-legend-row {grid-template-columns:22px minmax(0,1fr);gap:5px;}
+}
+
 /* Compact, movable shared battlefield navigator. */
 #battle-panel {width:min(210px,calc(100% - 24px));box-sizing:border-box;padding:8px 9px;max-height:calc(100% - 16px);overflow:auto;}
 #battle-panel[hidden] {display:none;}
