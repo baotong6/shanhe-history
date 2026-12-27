@@ -1,86 +1,6 @@
 {
   "biographies": [
     {
-      "id": "sgz-b12-01",
-      "personId": "sgz-b12-01",
-      "name": "崔琰",
-      "volume": 12,
-      "sectionId": "sgz-v12-s01",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b12-02",
-      "personId": "sgz-b12-02",
-      "name": "孔融",
-      "volume": 12,
-      "sectionId": "sgz-v12-s02",
-      "status": "待初提"
-    },
-    {
-      "id": "sgz-b12-03",
-      "personId": "sgz-b12-03",
-      "name": "毛玠",
-      "volume": 12,
-      "sectionId": "sgz-v12-s03",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b12-04",
-      "personId": "sgz-b12-04",
-      "name": "徐奕",
-      "volume": 12,
-      "sectionId": "sgz-v12-s04",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b12-05",
-      "personId": "sgz-b12-05",
-      "name": "何夔",
-      "volume": 12,
-      "sectionId": "sgz-v12-s05",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b12-06",
-      "personId": "sgz-b12-06",
-      "name": "何曾",
-      "volume": 12,
-      "sectionId": "sgz-v12-s06",
-      "status": "待初提"
-    },
-    {
-      "id": "sgz-b12-07",
-      "personId": "sgz-b12-07",
-      "name": "邢颙",
-      "volume": 12,
-      "sectionId": "sgz-v12-s07",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b12-08",
-      "personId": "sgz-b12-08",
-      "name": "鲍勋",
-      "volume": 12,
-      "sectionId": "sgz-v12-s08",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b12-09",
-      "personId": "sgz-b12-09",
-      "name": "司马芝",
-      "volume": 12,
-      "sectionId": "sgz-v12-s09",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b12-10",
-      "personId": "sgz-b12-10",
-      "name": "司马岐",
-      "volume": 12,
-      "sectionId": "sgz-v12-s10",
-      "status": "待初提"
-    },
-    {
       "id": "sgz-b13-01",
       "personId": "sgz-b13-01",
       "name": "钟繇",
@@ -15157,6 +15077,977 @@
       "id": "sgz-v11-shi-huai",
       "title": "郭淮赠石德林衣食，石德林辞衣、仅受少量脯糒",
       "locations": []
+    },
+    {
+      "id": "sgz-v12-school",
+      "title": "崔琰二十三岁任乡正，二十九岁从郑玄受学",
+      "locations": [
+        {
+          "name": "清河东武城",
+          "role": "籍贯",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-bury",
+      "title": "崔琰劝袁绍收埋道路遗骸，受任骑都尉",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-yanjin",
+      "title": "袁绍进驻延津，崔琰劝守境奉职",
+      "locations": [
+        {
+          "name": "黎阳",
+          "role": "出发",
+          "placeId": "liyang",
+          "precision": "historical-region"
+        },
+        {
+          "name": "延津",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-gaol",
+      "title": "崔琰辞袁氏二子之辟被囚，经阴夔、陈琳营救获免",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-ji",
+      "title": "曹操领冀州辟崔琰为别驾，崔琰劝先恤民",
+      "locations": [
+        {
+          "name": "冀州",
+          "role": "辖境",
+          "placeId": "eh-ji-zhou",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-east",
+      "title": "崔琰任东西曹掾属征事，魏国初建拜尚书",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-succession",
+      "title": "崔琰公开答复曹操，主张由年长的曹丕继嗣，后迁中尉",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-cui-wife",
+      "title": "《世语》记曹操见曹植妻着绣衣，以违制赐死",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-yang",
+      "title": "崔琰举荐杨训，曹操征辟",
+      "locations": [
+        {
+          "name": "钜鹿",
+          "role": "籍贯",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-cui-death",
+      "title": "崔琰致杨训书遭告发，服徒役后被曹操赐死",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-appraise",
+      "title": "崔琰向司马朗称许司马懿",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-orphans",
+      "title": "崔琰抚养亡友公孙育、宋阶的遗孤",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-cuilin",
+      "title": "崔琰认为从弟崔林大器晚成",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-sunlu",
+      "title": "孙礼、卢毓初入军府，崔琰品评二人皆为公才",
+      "locations": [
+        {
+          "name": "涿郡",
+          "role": "籍贯",
+          "placeId": "zhuojun",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-lin",
+      "title": "崔林与陈群论冀州人士，推崔琰为首",
+      "locations": [
+        {
+          "name": "冀州",
+          "role": "所论",
+          "placeId": "eh-ji-zhou",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-kong-death",
+      "title": "孔融被曹操所杀",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-xu-death",
+      "title": "许攸恃旧获罪被杀",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-lou-death",
+      "title": "娄圭被曹操收治杀害",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-liying",
+      "title": "孔融十余岁登李膺门，与陈炜应答",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-jian",
+      "title": "孔融藏匿张俭，兄弟争相认罪，诏令孔褒坐罪",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-beihai",
+      "title": "孔融为北海相，修城兴学，举贤葬亡",
+      "locations": [
+        {
+          "name": "北海国",
+          "role": "现场",
+          "placeId": "sgz-wei-geo-b1664af95a4e",
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-zheng",
+      "title": "孔融令高密为郑玄立郑公乡，令甄子然配食县社",
+      "locations": [
+        {
+          "name": "高密",
+          "role": "设乡",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-qing",
+      "title": "刘备表孔融领青州刺史",
+      "locations": [
+        {
+          "name": "青州",
+          "role": "辖境",
+          "placeId": "sgz-wei-geo-0e16543ac983",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-youbing",
+      "title": "孔融说服幽州兵后夜袭其军，所获兵众复叛亡",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-laishui",
+      "title": "孔融在涞水迎战黄巾，失城后转至南县",
+      "locations": [
+        {
+          "name": "涞水",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "南县",
+          "role": "后往",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-zuo",
+      "title": "左丞祖劝孔融依托强国，被孔融所杀，刘义逊离去",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-tan",
+      "title": "袁谭攻破孔融守城，孔融出奔，家属被俘",
+      "locations": [
+        {
+          "name": "山东",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-recalled",
+      "title": "孔融征还任将作大匠，迁少府",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-wangji",
+      "title": "献帝初都许，孔融率公卿上书请定王畿",
+      "locations": [
+        {
+          "name": "许县",
+          "role": "都城",
+          "placeId": "xu",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-wine",
+      "title": "孔融致书讥酒禁，后郗虑以法免其官，岁余复拜太中大夫",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-biao",
+      "title": "孔融为杨彪当面进言，曹操释放杨彪",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-daji",
+      "title": "孔融借武王、妲己之说致书曹操",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-children",
+      "title": "《魏氏春秋》记孔融二子弈棋不辍，同被杀害",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-duyou",
+      "title": "《九州春秋》称孔融以租赋稍迟一朝杀五部督邮",
+      "locations": [
+        {
+          "name": "北海国",
+          "role": "辖境",
+          "placeId": "sgz-wei-geo-b1664af95a4e",
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-lou-join",
+      "title": "娄圭在荆州北界聚众，后归曹操，任大将而不典兵",
+      "locations": [
+        {
+          "name": "荆州北界",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-lou-escape",
+      "title": "娄圭因藏匿亡命者下狱，越狱脱身",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-liang",
+      "title": "《世语》记崔琰兄孙崔谅仕晋，历尚书、大鸿胪",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-mao-policy",
+      "title": "毛玠为治中从事，劝曹操奉天子、修耕植、储军资",
+      "locations": [
+        {
+          "name": "兖州",
+          "role": "辖地",
+          "placeId": "eh-yan-zhou",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-select",
+      "title": "毛玠与崔琰同掌选举，以清正取士",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-favor",
+      "title": "毛玠拒绝五官将曹丕为亲眷求迁",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-screen",
+      "title": "平柳城后，曹操以素屏风、素凭几赐毛玠",
+      "locations": [
+        {
+          "name": "柳城",
+          "role": "所指战役",
+          "placeId": "sgz-v01-site-liucheng",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-mao-wei",
+      "title": "魏国初建，毛玠任尚书仆射，再掌选举",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-mao-heir",
+      "title": "毛玠以袁氏嫡庶不分为戒，密谏储位",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-mao-charity",
+      "title": "毛玠抚育兄长遗子，以赏赐接济贫族",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-mao-trial",
+      "title": "崔琰死后毛玠因议论黥面之诬下狱，钟繇讯问",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-mao-removed",
+      "title": "桓阶、和洽为毛玠进言，毛玠被免黜",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-mao-death",
+      "title": "毛玠卒于家，曹操赐葬具钱帛，拜毛机为郎中",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-xu-return",
+      "title": "徐奕避难江东，受孙策礼命，改名微服返东莞",
+      "locations": [
+        {
+          "name": "江东",
+          "role": "出发",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "东莞",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-xu-offices",
+      "title": "徐奕历雍州刺史、东曹属、魏郡太守，征孙权时掌留府",
+      "locations": [
+        {
+          "name": "魏郡",
+          "role": "辖境",
+          "placeId": "han-geo-c92877b5ae08",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-xu-shangshu",
+      "title": "魏国建立后徐奕任尚书、典选举，迁尚书令",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-ding",
+      "title": "徐奕拒向受宠的丁仪屈意求容",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-xu-zhongwei",
+      "title": "魏讽谋反后杨俊被贬，桓阶荐徐奕代任中尉",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-xu-death-person",
+      "title": "徐奕任中尉数月后病笃请退，拜谏议大夫而卒",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-xutong",
+      "title": "曹丕以徐奕无子，诏以族子徐统为郎奉后",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-qian",
+      "title": "何夔避乱淮南，被袁术挽留，为避劝降蕲阳之命匿灊山",
+      "locations": [
+        {
+          "name": "灊山",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "蕲阳",
+          "role": "所攻",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "淮南",
+          "role": "此前",
+          "placeId": "sgz-wei-geo-214f2de00ef9",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-hexi",
+      "title": "何熙以行车骑将军出征南单于与乌丸",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-heheng",
+      "title": "何衡直言入党禁，何夔诸父兄禁锢，何夔不应征命",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-chengfu",
+      "title": "何夔返乡后受曹操征辟，出任城父令",
+      "locations": [
+        {
+          "name": "城父",
+          "role": "辖境",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-he-cao",
+      "title": "何夔为司空掾属，应曹操询问论袁术众叛",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-guancheng",
+      "title": "何夔任长广太守，遣黄珍说管承归服",
+      "locations": [
+        {
+          "name": "长广郡",
+          "role": "辖境",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-congqian",
+      "title": "何夔率郡兵与张辽讨平从钱",
+      "locations": [
+        {
+          "name": "矣平",
+          "role": "籍属",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-changyang",
+      "title": "王营胁昌阳县作乱，何夔派王钦等离散其众",
+      "locations": [
+        {
+          "name": "昌阳县",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-tax",
+      "title": "长广新立，何夔上言请缓行新科",
+      "locations": [
+        {
+          "name": "长广郡",
+          "role": "辖境",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-lean",
+      "title": "郭祖侵乐安、济南界，何夔出任乐安太守，数月平定诸城",
+      "locations": [
+        {
+          "name": "乐安",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "乐安济南界",
+          "role": "侵扰",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-he-select",
+      "title": "何夔入为东曹掾，陈选举之法",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-he-taifu",
+      "title": "何夔继凉茂为太傅，迁太仆后据礼辞太子之请",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-he-dies",
+      "title": "曹丕即位封何夔成阳亭侯，何夔病中请退，卒谥靖",
+      "locations": [
+        {
+          "name": "成阳亭",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-he-pushe",
+      "title": "魏国建立，何夔拜尚书仆射",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-hexun",
+      "title": "傅巽劝何夔向丁仪退让，何夔拒绝",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-marriage-law",
+      "title": "毌丘俭孙女下狱，何曾使程咸议已嫁女连坐，朝廷据以定律",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-hezeng",
+      "title": "何曾位至太宰，八十余岁卒，子何邵嗣",
+      "locations": [
+        {
+          "name": "朗陵县",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-hesui",
+      "title": "何绥任尚书，为司马越所杀",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-heshao",
+      "title": "何邵嗣朗陵县公，历官至太宰，卒谥康公",
+      "locations": [
+        {
+          "name": "朗陵县",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-hezun",
+      "title": "何邵庶兄何遵少历清职，终于太仆",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-xing-home",
+      "title": "曹操定冀州，邢颙别田畴还乡",
+      "locations": [
+        {
+          "name": "右北平",
+          "role": "出发",
+          "placeId": "youbeiping",
+          "precision": "historical-region"
+        },
+        {
+          "name": "河间鄚",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-xing-office",
+      "title": "邢颙任广宗长，为故将之丧弃官，曹操免于追究",
+      "locations": [
+        {
+          "name": "广宗",
+          "role": "辖境",
+          "placeId": "guangzong",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-xingtang",
+      "title": "邢颙任行唐令劝农桑，后迁左冯翊，病去官",
+      "locations": [
+        {
+          "name": "行唐",
+          "role": "辖境",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "左冯翊",
+          "role": "辖境",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-xing-zhi",
+      "title": "邢颙任曹植家丞，以礼规约受疏，刘桢致书劝曹植礼贤",
+      "locations": [
+        {
+          "name": "平原",
+          "role": "封号",
+          "placeId": "pingyuan",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-xing-heir",
+      "title": "邢颙以庶代宗为戒，后为太子少傅、太傅",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-xing-death",
+      "title": "邢颙历侍中尚书仆射、司隶校尉、太常，黄初四年卒",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-xingqiao",
+      "title": "邢乔与刘涣同任尚书吏部郎，后迁司隶校尉",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-bao-enfeoff",
+      "title": "曹操追录鲍信功，表封鲍邵，辟鲍勋为丞相掾",
+      "locations": [
+        {
+          "name": "新都亭",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-bao-recruit",
+      "title": "何进遣鲍信还乡募兵，鲍信得千余人，回到成皋时何进已死",
+      "locations": [
+        {
+          "name": "成皋",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-bao-plan",
+      "title": "袁绍据冀州后，鲍信劝曹操经营大河南岸以待时变",
+      "locations": [
+        {
+          "name": "大河之南",
+          "role": "拟经营",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-bao-jibei",
+      "title": "曹操任东郡太守，表鲍信为济北相",
+      "locations": [
+        {
+          "name": "济北国",
+          "role": "辖地",
+          "placeId": "sgz-v01-site-jibei",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-baoshao",
+      "title": "鲍邵加拜骑都尉，使持节，卒后鲍融嗣",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-dismiss",
+      "title": "曹丕因休兵失期密令奏免鲍勋，鲍勋后拜侍御史",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-bao-shizhong",
+      "title": "曹丕继魏王位，鲍勋以驸马都尉兼侍中",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-hunt",
+      "title": "鲍勋谏曹丕居丧出猎，奏劾刘晔，出为右中郎将",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-bao-farm",
+      "title": "曹丕受禅后，鲍勋屡陈军农民生之急",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-bao-censor",
+      "title": "陈群、司马懿举鲍勋为宫正，曹丕任用",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-bao-wu",
+      "title": "鲍勋面谏曹丕停征吴，左迁治书执法",
+      "locations": [
+        {
+          "name": "吴",
+          "role": "目标",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-bao-death",
+      "title": "回军洛阳后刘曜告发鲍勋，钟繇、高柔等上表求免未果，鲍勋被诛",
+      "locations": [
+        {
+          "name": "洛阳",
+          "role": "回军",
+          "placeId": "luoyang",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-farm",
+      "title": "司马芝脱险后推车载母，在南方躬耕十余年",
+      "locations": [
+        {
+          "name": "南方",
+          "role": "居地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-jian-levy",
+      "title": "曹操平荆州后授司马芝菅长；司马芝追究刘节匿役，郝光令刘节代役",
+      "locations": [
+        {
+          "name": "菅",
+          "role": "辖境",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "济南国",
+          "role": "移檄",
+          "placeId": "han-geo-fc6bf2023a5e",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-guangping",
+      "title": "司马芝任广平令，拒理刘勋请托，依法办其宾客子弟",
+      "locations": [
+        {
+          "name": "广平县",
+          "role": "辖境",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-liuxun",
+      "title": "刘勋因不轨被诛，交结者获罪",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-xun-jianping",
+      "title": "刘勋在中平末任沛国建平长，与曹操有旧",
+      "locations": [
+        {
+          "name": "沛国建平",
+          "role": "辖境",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-silk",
+      "title": "官练被盗，司马芝反对以刑求女工口供，曹操采纳",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-prefects",
+      "title": "司马芝历任甘陵、沛、阳平太守",
+      "locations": [
+        {
+          "name": "甘陵",
+          "role": "辖境",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "沛",
+          "role": "辖境",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "阳平郡",
+          "role": "辖境",
+          "placeId": "sgz-wei-geo-72b22dba9719",
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-dongzhao",
+      "title": "司马芝任河南尹，内官试图通过董昭请托，董昭不传",
+      "locations": [
+        {
+          "name": "河南尹",
+          "role": "辖境",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-pin",
+      "title": "司马芝制止追究门干疑盗簪案",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-wujian",
+      "title": "司马芝拒通太后传令，命洛阳狱处置无涧神祠案",
+      "locations": [
+        {
+          "name": "洛阳",
+          "role": "办案",
+          "placeId": "luoyang",
+          "precision": "historical-region"
+        },
+        {
+          "name": "无涧",
+          "role": "神名",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-princes",
+      "title": "诸王来朝与京都人交通，司马芝坐免河南尹",
+      "locations": [
+        {
+          "name": "京都",
+          "role": "所述",
+          "placeId": "luoyang",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-grain",
+      "title": "司马芝任大司农，请典农专务农桑",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-zhi-death",
+      "title": "司马芝卒于官，家无余财",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-liang-prison",
+      "title": "司马岐任陈留相，一朝审结由梁郡移交的积狱，超迁廷尉",
+      "locations": [
+        {
+          "name": "陈留属县",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "梁郡",
+          "role": "案件移出",
+          "placeId": "han-geo-71d0a830121d",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-guitai",
+      "title": "司马岐责邓飏挟私欲重判圭泰，邓飏退去",
+      "locations": [
+        {
+          "name": "南阳郡",
+          "role": "籍贯",
+          "placeId": "han-geo-80078c9fadd6",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v12-qi-death",
+      "title": "司马岐因病去官，居家未满一年卒，年三十五",
+      "locations": []
+    },
+    {
+      "id": "sgz-v12-zhao",
+      "title": "司马肇在晋太康中任冀州刺史、尚书",
+      "locations": [
+        {
+          "name": "冀州",
+          "role": "辖地",
+          "placeId": "eh-ji-zhou",
+          "precision": "historical-region"
+        }
+      ]
     }
   ],
   "unresolvedActors": [
@@ -15389,6 +16280,13 @@
       ]
     },
     {
+      "name": "鲍韬",
+      "events": [
+        "sgz-cao-cao-jiwu-189",
+        "cao-cao-xingyang"
+      ]
+    },
+    {
       "name": "韩暹",
       "events": [
         "sgz-xian-di-anyi-195",
@@ -15405,6 +16303,7 @@
         "sgz-xian-di-anyi-195",
         "sgz-yang-biao-guanglu-221",
         "sgz-wei-06-11-1",
+        "sgz-v12-biao",
         "dong-zhuo-capital"
       ]
     },
@@ -15622,7 +16521,8 @@
     {
       "name": "桥蕤",
       "events": [
-        "sgz-cao-cao-chen-197"
+        "sgz-cao-cao-chen-197",
+        "sgz-v12-qian"
       ]
     },
     {
@@ -15827,7 +16727,8 @@
     {
       "name": "管承",
       "events": [
-        "sgz-cao-cao-chunyu-206"
+        "sgz-cao-cao-chunyu-206",
+        "sgz-v12-guancheng"
       ]
     },
     {
@@ -16507,7 +17408,8 @@
         "sgz-v4-wang-salute",
         "sgz-v10-yi-appointments",
         "sgz-v10-east-palace",
-        "sgz-v11-hu-nom"
+        "sgz-v11-hu-nom",
+        "sgz-v12-marriage-law"
       ]
     },
     {
@@ -17620,7 +18522,10 @@
       "events": [
         "sgz-v6-shao-zheng-xuan",
         "sgz-v11-yuan-zheng",
-        "sgz-v11-bing-jizuo"
+        "sgz-v11-bing-jizuo",
+        "sgz-v12-school",
+        "sgz-v12-wander",
+        "sgz-v12-zheng"
       ]
     },
     {
@@ -17652,6 +18557,7 @@
       "name": "傅巽",
       "events": [
         "sgz-v6-fu-xun-dies",
+        "sgz-v12-hexun",
         "liu-cong-surrenders"
       ]
     },
@@ -19147,7 +20053,8 @@
     {
       "name": "彭璆",
       "events": [
-        "sgz-v11-bing-jizuo"
+        "sgz-v11-bing-jizuo",
+        "sgz-v12-beihai"
       ]
     },
     {
@@ -19337,6 +20244,321 @@
       ]
     },
     {
+      "name": "公孙方",
+      "events": [
+        "sgz-v12-school"
+      ]
+    },
+    {
+      "name": "阴夔",
+      "events": [
+        "sgz-v12-gaol"
+      ]
+    },
+    {
+      "name": "曹植妻崔氏",
+      "events": [
+        "sgz-v12-cui-wife"
+      ]
+    },
+    {
+      "name": "杨训",
+      "events": [
+        "sgz-v12-yang",
+        "sgz-v12-cui-death"
+      ]
+    },
+    {
+      "name": "公孙育",
+      "events": [
+        "sgz-v12-orphans"
+      ]
+    },
+    {
+      "name": "宋阶",
+      "events": [
+        "sgz-v12-orphans"
+      ]
+    },
+    {
+      "name": "娄圭",
+      "events": [
+        "sgz-v12-lou-death",
+        "sgz-v12-lou-join",
+        "sgz-v12-lou-escape",
+        "liu-cong-surrenders",
+        "cao-cao-tongguan"
+      ]
+    },
+    {
+      "name": "习授",
+      "events": [
+        "sgz-v12-lou-death"
+      ]
+    },
+    {
+      "name": "李膺",
+      "events": [
+        "sgz-v12-liying"
+      ]
+    },
+    {
+      "name": "陈炜",
+      "events": [
+        "sgz-v12-liying"
+      ]
+    },
+    {
+      "name": "张俭",
+      "events": [
+        "sgz-v12-jian"
+      ]
+    },
+    {
+      "name": "孔褒",
+      "events": [
+        "sgz-v12-jian"
+      ]
+    },
+    {
+      "name": "甄子然",
+      "events": [
+        "sgz-v12-zheng"
+      ]
+    },
+    {
+      "name": "左丞祖",
+      "events": [
+        "sgz-v12-zuo"
+      ]
+    },
+    {
+      "name": "刘义逊",
+      "events": [
+        "sgz-v12-zuo"
+      ]
+    },
+    {
+      "name": "郗虑",
+      "events": [
+        "sgz-v12-wine",
+        "cao-cao-duke-wei"
+      ]
+    },
+    {
+      "name": "孔融二子",
+      "events": [
+        "sgz-v12-children"
+      ]
+    },
+    {
+      "name": "崔谅",
+      "events": [
+        "sgz-v12-liang"
+      ]
+    },
+    {
+      "name": "毛机",
+      "events": [
+        "sgz-v12-mao-death"
+      ]
+    },
+    {
+      "name": "徐统",
+      "events": [
+        "sgz-v12-xutong"
+      ]
+    },
+    {
+      "name": "何熙",
+      "events": [
+        "sgz-v12-hexi"
+      ]
+    },
+    {
+      "name": "何衡",
+      "events": [
+        "sgz-v12-heheng"
+      ]
+    },
+    {
+      "name": "黄珍",
+      "events": [
+        "sgz-v12-guancheng"
+      ]
+    },
+    {
+      "name": "从钱",
+      "events": [
+        "sgz-v12-congqian"
+      ]
+    },
+    {
+      "name": "王钦",
+      "events": [
+        "sgz-v12-changyang"
+      ]
+    },
+    {
+      "name": "王营",
+      "events": [
+        "sgz-v12-changyang"
+      ]
+    },
+    {
+      "name": "郭祖",
+      "events": [
+        "sgz-v12-lean"
+      ]
+    },
+    {
+      "name": "程咸",
+      "events": [
+        "sgz-v12-marriage-law"
+      ]
+    },
+    {
+      "name": "毌丘俭孙女",
+      "events": [
+        "sgz-v12-marriage-law"
+      ]
+    },
+    {
+      "name": "何邵",
+      "events": [
+        "sgz-v12-hezeng",
+        "sgz-v12-heshao"
+      ]
+    },
+    {
+      "name": "何绥",
+      "events": [
+        "sgz-v12-hesui"
+      ]
+    },
+    {
+      "name": "司马越",
+      "events": [
+        "sgz-v12-hesui"
+      ]
+    },
+    {
+      "name": "何蕤",
+      "events": [
+        "sgz-v12-heshao"
+      ]
+    },
+    {
+      "name": "何遵",
+      "events": [
+        "sgz-v12-hezun"
+      ]
+    },
+    {
+      "name": "邢友",
+      "events": [
+        "sgz-v12-xing-death"
+      ]
+    },
+    {
+      "name": "邢乔",
+      "events": [
+        "sgz-v12-xingqiao"
+      ]
+    },
+    {
+      "name": "刘涣",
+      "events": [
+        "sgz-v12-xingqiao"
+      ]
+    },
+    {
+      "name": "鲍邵",
+      "events": [
+        "sgz-v12-bao-enfeoff",
+        "sgz-v12-baoshao"
+      ]
+    },
+    {
+      "name": "鲍融",
+      "events": [
+        "sgz-v12-baoshao"
+      ]
+    },
+    {
+      "name": "郭夫人弟",
+      "events": [
+        "sgz-v12-cloth"
+      ]
+    },
+    {
+      "name": "刘曜（军营令史）",
+      "events": [
+        "sgz-v12-bao-death"
+      ]
+    },
+    {
+      "name": "刘节",
+      "events": [
+        "sgz-v12-jian-levy"
+      ]
+    },
+    {
+      "name": "王同",
+      "events": [
+        "sgz-v12-jian-levy"
+      ]
+    },
+    {
+      "name": "郝光",
+      "events": [
+        "sgz-v12-jian-levy"
+      ]
+    },
+    {
+      "name": "李申成",
+      "events": [
+        "sgz-v12-liuxun"
+      ]
+    },
+    {
+      "name": "刘威",
+      "events": [
+        "sgz-v12-liuxun"
+      ]
+    },
+    {
+      "name": "卞太后",
+      "events": [
+        "sgz-v12-wujian"
+      ]
+    },
+    {
+      "name": "吴达",
+      "events": [
+        "sgz-v12-wujian"
+      ]
+    },
+    {
+      "name": "曹洪乳母当",
+      "events": [
+        "sgz-v12-wujian"
+      ]
+    },
+    {
+      "name": "圭泰",
+      "events": [
+        "sgz-v12-guitai"
+      ]
+    },
+    {
+      "name": "司马肇",
+      "events": [
+        "sgz-v12-qi-death",
+        "sgz-v12-zhao"
+      ]
+    },
+    {
       "name": "张音",
       "events": [
         "cao-pi-abdication"
@@ -19472,12 +20694,6 @@
       "name": "公孙阳",
       "events": [
         "sunquan-ruxu"
-      ]
-    },
-    {
-      "name": "郗虑",
-      "events": [
-        "cao-cao-duke-wei"
       ]
     },
     {
