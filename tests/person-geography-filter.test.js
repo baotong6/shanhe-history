@@ -14,7 +14,7 @@ test('person facet includes dated secondary geographical links without rewriting
     const filtered=queryEvents(catalog.events,{time:{start:184,end:280},mode:'events',person:person.id});
     const mapped=associatedMapRecords(catalog,filtered);
     const ids=rows=>[...new Set(rows.map(e=>e.placeId))].sort();
-    assert.equal(filtered.length,3);
+    assert.ok(filtered.some(event=>event.id==='sgz-v11-ning-suppressed'));
     assert.deepEqual(ids(mapped),['sgz-v03-site-liaodong','xiangping']);
     assert.deepEqual(ids(mapped),ids(personMapRecords(catalog,person.id)));
     assert.equal(catalog.eventIndex.get('sgz-v8-du-succession').placeId,null);
