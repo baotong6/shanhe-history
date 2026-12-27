@@ -105,3 +105,15 @@ export function placeSubtitle(place) {
   if(place.administration)return `${place.administration.kind} · 郡国志基准`;
   return place.gazetteer?.kind ?? place.candidates?.[0]?.name ?? '位置待考';
 }
+
+export function nearbyPlaces(places,origin){
+  const ranked=places.filter(place=>Number.isFinite(place.anchor?.lat)&&Number.isFinite(place.anchor?.lon))
+    .map(place=>({place,distance:origin.distanceTo([place.anchor.lat,place.anchor.lon])}))
+    .sort((a,b)=>a.distance-b.distance);
+  const within=ranked.filter(item=>item.distance<=50000).map(item=>item.place);
+  const nearest=ranked[0];
+  const message=within.length?`当前位置 50 公里内有 ${within.length} 处地点。`:
+    nearest?`50 公里内没有符合筛选的地点。最近的是${nearest.place.ancientName}，约 ${Math.round(nearest.distance/1000)} 公里。`:
+    '当前筛选没有可定位的地点。';
+  return {within,nearest:nearest?.place,message};
+}

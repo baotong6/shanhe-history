@@ -41,9 +41,11 @@ export function archiveIndex(catalog) {
   const campaignIndex=byId(campaigns.map(rowFor));
   const warIndex=byId(wars.map(entry=>{
     const campaigns=entry.campaigns.map(id=>campaignIndex.get(id));
-    const events=saveEvents([...eventsFor(entry.eventIds),...mapEvents(entry.mapId),...campaigns.flatMap(c=>c.events)]);
+    const topics=(entry.topics??[]).map(key=>maps.get(key)).filter(Boolean);
+    const events=saveEvents([...eventsFor(entry.eventIds),...mapEvents(entry.mapId),
+      ...campaigns.flatMap(c=>c.events),...topics.flatMap(topic=>topic.events)]);
     const [start,end]=eventsFor(entry.bounds);
-    return {...entry,campaigns,events,start,end,topics:(entry.topics??[]).map(id=>maps.get(id)).filter(Boolean)};
+    return {...entry,campaigns,events,start,end,topics};
   }));
   function linksFor(entries, match) {
     return entries.flatMap(war=>{
@@ -113,10 +115,10 @@ export function mapArchiveNavigation(index,key,{warId,campaignId,limit,embed,wit
     for(const entry of war.campaigns){
       if(!entry.events.some(canRead))continue;
       const map=index.maps.get(entry.mapId);
-      const target=isAvailable(map)?map:entry.battlefields.find(isAvailable);
+      const target=entry.battlefields.find(isAvailable)??(isAvailable(map)?map:null);
       if(withinMap&&!target)continue;
       const anchor=index.place(entry.focusPlace)?.anchor;
-      targets.push({label:entry.name, href:href(entry), mapKey:target?.key, point:anchor?[anchor.lat,anchor.lon]:mapPoint(map),
+      targets.push({label:entry.name, href:target?warMapHref(target.key,{...options,campaign:entry.id}):href(entry), mapKey:target?.key, point:anchor?[anchor.lat,anchor.lon]:mapPoint(map),
         bounds: map?.events.length ? sharedGeometry(map.events[0])?.bounds : null});
     }
   }else if(campaign?.mapId===key){

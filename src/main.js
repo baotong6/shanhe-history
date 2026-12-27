@@ -20,7 +20,7 @@ import {mountTimeline} from './timeline/view.js';
 import {historyStages} from './timeline/stages.js';
 import {byId, element, icon} from './utils/dom.js';
 import {dateText, isLiterary} from './utils/date.js';
-import {importLocalPlaces, validPlaceAtTime} from './utils/local-places.js';
+import {importLocalPlaces, nearbyPlaces, validPlaceAtTime} from './utils/local-places.js';
 import {groupPlaceRows} from './search/index.js';
 import {renderPlaceList as renderPlaceRows} from './components/place-list.js';
 
@@ -90,7 +90,18 @@ export async function startWorld(config,worlds) {
   } else state.routePerson=null;
   const linkedPlace = catalog.gazetteer.places.get(params.get('place'));
   catalog.importedPlaces=[];
-  let matchedPlaces=[], placeLimit=48;
+  let matchedPlaces=[], placeLimit=48, nearbyOrigin=null, nearestPlace=null;
+  const nearbyControls=byId('nearby-controls'), nearbyResult=byId('nearby-result');
+  function clearNearby(){
+    nearbyOrigin=nearestPlace=null;
+    nearbyControls.hidden=true;
+    map.clearSelectionPoint();
+  }
+  byId('clear-nearby').onclick=()=>{clearNearby();applyFilters();};
+  byId('nearest-place').onclick=()=>{
+    const place=nearestPlace;
+    if(place){clearNearby();applyFilters();choosePlace(place);}
+  };
   const placeQuery=byId('place-query'), placeSource=byId('place-source'), placeLevel=byId('place-level'), placeStatus=byId('place-status');
   const placeParents = new Map(catalog.places.map(place=>[place.id,place]));
   const sceneGroups = new Map(groupPlaceRows(catalog.places).filter(group=>group.children.length).map(group=>[group.parent.id,group.children]));
@@ -195,6 +206,14 @@ export async function startWorld(config,worlds) {
       else select('ancient', place);
     },
     onCluster(groups) { select('cluster', groups.map(group => group.place)); },
+    onLocate(origin){
+      nearbyOrigin=origin;
+      placeQuery.value=placeSource.value=placeLevel.value=placeStatus.value='';
+      listExpanded.places=true;
+      setBrowseMode('places');
+      if(!mobile.matches)setExplore(true);
+      return nearbyResult.textContent;
+    },
     onEmpty({lat, lng}, name) {
       if (name) { select('point', {lat, lon:lng, name}); return; }
       select(null);
@@ -278,6 +297,7 @@ export async function startWorld(config,worlds) {
   }
 
   function choosePlace(place) {
+    if(nearbyOrigin&&!matchedPlaces.some(item=>item.id===place.id)){clearNearby();applyFilters();}
     if(state.mode!=='places')setBrowseMode('places');
     if(!validPlaceAtTime(place,state.time))timeline.reset();
     if(!matchedPlaces.some(item=>item.id===place.id)){
@@ -290,7 +310,7 @@ export async function startWorld(config,worlds) {
     else map.focusPlace(place);
   }
   function renderPlaceList(){
-    renderPlaceRows({matchedPlaces,catalog,novel,sceneGroups,mentionsIds,placeLimit,choosePlace,
+    renderPlaceRows({matchedPlaces,catalog,novel,sceneGroups,mentionsIds,placeLimit,choosePlace,nearby:Boolean(nearbyOrigin),
       onMore:()=>{placeLimit+=48;renderPlaceList();markSelected();}});
   }
   function syncTopic(){
@@ -306,6 +326,7 @@ export async function startWorld(config,worlds) {
     battleOnly.checked=mode==='wars';
   }
   function setBrowseMode(mode){
+    if(mode!=='places'&&nearbyOrigin)clearNearby();
     state.mode=mode;state.chapter=null;state.selection=null;
     map.clearBattle();page=1;placeLimit=pageSize;
     topicQuery.value='';syncTopic();applyFilters();syncRoute();
@@ -415,6 +436,16 @@ export async function startWorld(config,worlds) {
     if(state.mode==='places'){
       matchedPlaces=queryPlaces(catalog,{time:state.time,text:placeQuery.value,source:placeSource.value,
         level:placeLevel.value,status:placeStatus.value},placeParents,mentionsIds);
+      if(nearbyOrigin){
+        const result=nearbyPlaces(matchedPlaces,nearbyOrigin);
+        matchedPlaces=result.within;
+        const ids=new Set(matchedPlaces.map(place=>place.id));
+        shown=shown.filter(event=>ids.has(event.placeId));
+        nearestPlace=matchedPlaces.length?null:result.nearest;
+        nearbyControls.hidden=false;
+        byId('nearest-place').hidden=!nearestPlace;
+        nearbyResult.textContent=result.message;
+      }
       if(!eventList.hidden)renderPlaceList();
       return;
     }

@@ -152,9 +152,10 @@ function archives(index, catalog, war, campaign) {
       directory.append(row);
     }
     root.append(directory);
-    if(war.topics.length&&!limit){
+    const availableTopics=war.topics.filter(topic=>visible(topic.events).length);
+    if(availableTopics.length){
       const topics=section('相关战略专题');
-      for(const topic of war.topics){
+      for(const topic of availableTopics){
         const row=element('p');
         row.append(link(topic.name,warMapHref(topic.key,{war:war.id,limit})));
         topics.append(row);
@@ -168,11 +169,14 @@ function archives(index, catalog, war, campaign) {
   const events=visible(campaign.events);
   root.append(element('p','archive-line',[dateRange(events),coverageText(catalog,events)].filter(Boolean).join(' · ')));
   if(!limit||events.length===campaign.events.length)root.append(element('p','',campaign.summary));
-  const map=section('区域战役地图');
-  appendMap(map,index,campaign.mapId,war,campaign,campaign.name);
+  const fields=campaign.battlefields.filter(field=>visible(field.events).length);
+  const first=fields[0];
+  const map=section(first?first.name:'区域战役地图');
+  appendMap(map,index,first?.key??campaign.mapId,war,campaign,first?.name??campaign.name);
+  if(first&&visible(index.maps.get(campaign.mapId)?.events??[]).length)
+    map.append(link('查看区域战役地图',warMapHref(campaign.mapId,{war:war.id,campaign:campaign.id,limit})));
   root.append(map);
   const local=section('局部战场');
-  const fields=campaign.battlefields.filter(field=>visible(field.events).length);
   for(const field of fields){
     const row=element('div','archive-row');
     row.append(link(field.name,warMapHref(field.key,{war:war.id,campaign:campaign.id,limit})),

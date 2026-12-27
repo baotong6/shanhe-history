@@ -21,7 +21,7 @@ const FEATURES = [
   {name:'南 海', lat:19.2, lon:115.1, min:3, max:8, water:true},
 ];
 
-export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces = [], onPlace, onCluster, onEmpty, boundaryProvider, prepareBattle, onMapState=()=>{}, archiveNavigation, chapterLabel=event=>`第${event.chapter??'—'}章`}) {
+export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces = [], onPlace, onCluster, onEmpty, onLocate, boundaryProvider, prepareBattle, onMapState=()=>{}, archiveNavigation, chapterLabel=event=>`第${event.chapter??'—'}章`}) {
   const L = globalThis.L;
   const sceneIndex = new Map(scenePlaces.map(place=>[place.id,place]));
   const map = L.map('map', {
@@ -277,7 +277,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
     }
     // At regional scale combine literary scenes into their explicit main place.
     // Zooming in (or selecting a scene) retains each original coordinate.
-    collapseSceneGroups(byPlace,sceneIndex,map.getZoom(),selected);
+    collapseSceneGroups(byPlace,sceneIndex,map.getZoom(),selected,independentPlaces);
     const paddedBounds = map.getBounds().pad(.17);
     const points = [...byPlace.values()].filter(group => paddedBounds.contains([group.place.anchor.lat, group.place.anchor.lon]))
       .map(group => {
@@ -401,11 +401,22 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
       if (onEmpty(latlng) !== false) showPoint(latlng);
     }
   });
-  map.on('locationfound', event => {
-    onEmpty(event.latlng, '当前位置');
-    showPoint(event.latlng);
-    focusPoint(event.latlng, 13);
-    flash('已定位到当前位置。');
+  let locateRequest=0;
+  map.on('locationfound', async event => {
+    const request=++locateRequest;
+    if(onLocate){
+      let message;
+      try{message=await onLocate(event.latlng);}catch{message='已定位，地点数据暂时无法读取。';}
+      if(request!==locateRequest||!message)return;
+      showPoint(event.latlng);
+      fit(event.latlng.toBounds(100000));
+      flash(message);
+    }else{
+      onEmpty(event.latlng, '当前位置');
+      showPoint(event.latlng);
+      focusPoint(event.latlng, 13);
+      flash('已定位到当前位置。');
+    }
   });
   map.on('locationerror', () => flash('无法获取当前位置，请检查浏览器定位权限。'));
 
@@ -413,7 +424,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
   byId('zoom-out').onclick = () => map.zoomOut();
   byId('home-map').onclick = () => {clearBattle();fit(NATIONAL, true);};
   const locate = byId('locate-map');
-  if (locate) locate.onclick = () => map.locate({timeout:8000, maximumAge:60000});
+  if (locate) locate.onclick = () => map.locate({timeout:8000, maximumAge:0});
   byId('toggle-layers').onclick = () => {
     const picker = byId('layer-picker');
     picker.hidden = !picker.hidden;

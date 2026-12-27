@@ -35,11 +35,11 @@ export function clusterPoints(items, radius) {
 
 // Collapse just literary scene groups at overview scale; keep the exact scene
 // when selected. The input map is freshly built from current filters.
-export function collapseSceneGroups(byPlace, sceneIndex, zoom, selected) {
+export function collapseSceneGroups(byPlace, sceneIndex, zoom, selected, matchedOnly=false) {
   if(zoom>=10)return byPlace;
   for(const [id,entry] of [...byPlace]) {
     const parent=sceneIndex.get(entry.place.parentPlaceId);
-    if(!parent?.anchor || id===selected)continue;
+    if(!parent?.anchor || id===selected || (matchedOnly&&!byPlace.has(parent.id)))continue;
     if(!byPlace.has(parent.id))byPlace.set(parent.id,{place:parent,events:[]});
     byPlace.get(parent.id).events.push(...entry.events);
     byPlace.delete(id);

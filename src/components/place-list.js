@@ -2,13 +2,13 @@ import {byId,element,icon} from '../utils/dom.js';
 import {groupPlaceRows,placeTitle} from '../search/index.js';
 import {placeSubtitle} from '../utils/local-places.js';
 
-export function renderPlaceList({matchedPlaces,catalog,novel,sceneGroups,mentionsIds,placeLimit,choosePlace,onMore}) {
+export function renderPlaceList({matchedPlaces,catalog,novel,sceneGroups,mentionsIds,placeLimit,choosePlace,onMore,nearby=false}) {
     const list=byId('event-list');
     list.replaceChildren();
     const count=matchedPlaces.filter(place=>place.anchor).length;
     byId('event-count').textContent=novel?`${matchedPlaces.length} 处`:`${matchedPlaces.length} 条 · ${count} 有候选点`;
     if(!matchedPlaces.length)list.append(element('p','empty','当前筛选暂无地名。'));
-    const groups=groupPlaceRows(matchedPlaces,catalog.places.concat(catalog.gazetteer.indexedNames,catalog.importedPlaces));
+    const groups=groupPlaceRows(matchedPlaces,nearby?matchedPlaces:catalog.places.concat(catalog.gazetteer.indexedNames,catalog.importedPlaces));
     const visibleGroups=groups.slice(0,placeLimit);
     const rows=visibleGroups.flatMap(({parent,children})=>[parent,...children]);
     for(const place of rows) {

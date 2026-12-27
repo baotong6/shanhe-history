@@ -55,6 +55,22 @@ test('Xia overview, campaigns and all five original local maps retain their read
   assert.ok(SHELL.includes('data/novels/shaosong/wars.js'));
 });
 
+test('灭夏专题独立归档，战役编号优先打开当前可读的局部地图',()=>{
+  const war=index.wars.get('western-xia-war');
+  assert.deepEqual(war.topics.map(topic=>topic.key),['yudu-flight','hongxiu-mission']);
+  for(const topic of war.topics)assert.equal(index.mapContext(topic.key,'guanxi-war').war.id,war.id);
+  const {targets}=mapArchiveNavigation(index,war.mapId,{warId:war.id});
+  assert.equal(targets[0].mapKey,'xia-river');
+  assert.equal(targets[0].href,warMapHref('xia-river',{war:war.id,campaign:'xingling'}));
+  assert.ok(targets.some(target=>target.mapKey==='xia-hexi'));
+  const region=index.maps.get('xia-xingling');
+  const localIds=new Set(index.campaigns.get('xingling').battlefields.flatMap(f=>f.events.map(e=>e.id)));
+  const early=region.events.find(e=>!localIds.has(e.id));
+  assert.ok(early);
+  const filtered=mapArchiveNavigation(index,war.mapId,{warId:war.id,withinMap:true,visibleIds:new Set([early.id])});
+  assert.ok(filtered.targets.some(target=>target.mapKey===region.key));
+});
+
 test('all seven wars and all indexed campaigns have playable maps tied to existing records',()=>{
   for(const entry of [...index.wars.values(),...index.campaigns.values()]){
     const map=index.maps.get(entry.mapId);

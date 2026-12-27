@@ -5,6 +5,7 @@ import {createCatalog, dateText, isLiterary} from '../src/utils/catalog.js';
 import {getActivities, getTrajectory} from '../src/utils/activities.js';
 import {searchCatalog} from '../src/search/index.js';
 import {matchesTime, nearestHandle, nextPlaybackYear} from '../src/timeline/model.js';
+import {nearbyPlaces} from '../src/utils/local-places.js';
 import {clusterPoints} from '../src/map/clustering.js';
 
 const files = await readDatasets();
@@ -115,4 +116,15 @@ test('map clusters separate with zoom and include neighboring screen bins', () =
   const points = [{x:-1,y:4},{x:1,y:5},{x:49,y:4},{x:2,y:41}];
   assert.deepEqual(clusterPoints(points,20).map(group => group.items.length),[2,1,1]);
   assert.equal(clusterPoints(points.map(p => ({x:p.x*16,y:p.y*16})),20).length,points.length);
+});
+
+test('附近地点包含 50 公里边界，范围外只提示最近的可定位地点',()=>{
+  const point=lon=>({ancientName:String(lon),anchor:{lat:0,lon}});
+  const origin={distanceTo:([,lon])=>lon*1000};
+  const far=point(61), edge=point(50), close=point(1), outside=point(50.001);
+  assert.deepEqual(nearbyPlaces([far,edge,outside,close],origin).within,[close,edge]);
+  const empty=nearbyPlaces([{anchor:null},far,outside],origin);
+  assert.deepEqual(empty.within,[]);
+  assert.equal(empty.nearest,outside);
+  assert.equal(nearbyPlaces([{anchor:null}],origin).nearest,undefined);
 });

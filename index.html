@@ -68,6 +68,11 @@
         </details>
         </details>
         <div id="place-controls" hidden>
+          <div id="nearby-controls" hidden>
+            <p id="nearby-result" role="status"></p>
+            <button type="button" id="nearest-place" class="text-button" hidden>查看最近地点</button>
+            <button type="button" id="clear-nearby" class="text-button">清除距离筛选</button>
+          </div>
           <label class="category-label" for="place-query">检索地名</label>
           <input id="place-query" type="search" placeholder="名称、别名或今址" autocomplete="off">
           <label class="category-label" for="place-source">来源<select id="place-source"><option value="">全部地名</option><option value="public">公开档案</option><option value="mentions">原文线索</option><option value="localPlace">本地导入</option></select></label>

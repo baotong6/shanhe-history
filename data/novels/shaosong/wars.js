@@ -36,7 +36,6 @@ export const wars = [
     outcome:'尧山战后宋军收复失地，至长陵军议，战略重心转向灭夏。',
     significance:'关西抗金与陕北局势为此后西北用兵提供了背景。',
     factions:['song','jin'], commanderIds:['shaosong-person-159','shaosong-person-384','shaosong-person-99'], campaigns:['shanzhou-defense','yanfu-fighting','fangzhou-fighting','yaoshan-battle'],
-    topics:['yudu-flight','hongxiu-mission'],
   },
   {
     id:'western-xia-war', stageLabel:'灭夏', name:'灭夏战争', strategicRole:'拓局',
@@ -46,7 +45,7 @@ export const wars = [
     outcome:'宋军取得兴庆府、灵州，西夏政权覆亡；战后诸方重议边境与关系。',
     significance:'西北防务与诸方关系重新安排，为日后北伐腾出战略空间。',
     factions:['song','xia','jin','liao','mongol'], commanderIds:['shaosong-person-13','shaosong-person-04','shaosong-person-159','shaosong-person-283','shaosong-person-379'],
-    mapId:'xia-war', campaigns:['xingling','hengshan','hexi','hetao'], topics:['hongxiu-mission'],
+    mapId:'xia-war', campaigns:['xingling','hengshan','hexi','hetao'], topics:['yudu-flight','hongxiu-mission'],
   },
   {
     id:'northern-expedition', stageLabel:'北伐', name:'北伐战争', strategicRole:'一统',
