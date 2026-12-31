@@ -8,7 +8,6 @@
 #battle-select {width:100%;margin:5px 0;}
 .battle-nav {display:flex;align-items:center;justify-content:space-between;gap:5px;}
 .battle-tag {color:#bfa46d!important;font-weight:600;}
-.marker-body.has-battle {outline:2px dashed #c3a05d;outline-offset:4px;}
 .battle-arrow {display:block;color:#a35a26;font-size:20px;line-height:20px;text-align:center;}
 
 #battle-panel {width:min(310px,calc(100% - 85px));max-height:70%;padding:12px;}

@@ -347,12 +347,13 @@ export function mountMap({modern, selectionPanel, people=[], historicalPlaces = 
       const child = Boolean(anchor.place.parentPlaceId);
       const mainPlace = Boolean(anchor.place.groupName) && !child;
       const name = placeTitle(anchor.place);
-      const title = gazetteer ? `${name}，历史地名` : `${name}，${anchor.events.length} 条记录`;
+      const description = gazetteer ? '历史地名' : `${anchor.events.length} 条记录`;
+      const title = `${name}，${description}${battlePlaces.has(anchor.place.id) ? '，有关联战场' : ''}`;
       const label = zoom >= 8 && anchor.events.length > 1 ? `${name} · ${anchor.events.length}` : name;
       const marker = L.marker(point, {
         icon:L.divIcon({
           className:`marker${overview ? ' overview-dot' : ''}${gazetteer ? ' gazetteer' : literary ? ' literary' : ''}${anchor.place.localPlace ? ' localPlace-marker' : ''}${child ? ' scene-marker' : mainPlace ? ' main-place-marker' : ''}${picked ? ' selected' : ''}`,
-          html:element('span',`marker-body${battlePlaces.has(anchor.place.id)?' has-battle':''}`), iconSize:[26,26],
+          html:element('span','marker-body'), iconSize:[26,26],
         }),
         title, alt:title, zIndexOffset:picked ? 1000 : 0,
       }).addTo(markers);

@@ -124,9 +124,9 @@ select { min-width: 0; background: #1c2b27; border: 1px solid var(--border); bor
 .geo-label.water { color: #95bbc0; font-style: italic; }
 .marker { --pin: var(--marker-history); }
 .marker.literary { --pin: var(--marker-literature); }
-.marker-body { display: grid; width: 26px; height: 26px; place-items: center; border-radius: 50%; border: 1px dashed #bfd7b9a3; }
-.marker-body::after { content: ''; width: 10px; height: 10px; border: 2px solid #192920; border-radius: 50%; background: var(--pin); box-shadow: 0 0 0 1px var(--pin); }
-.marker:hover .marker-body, .marker.selected .marker-body { border: 1px solid var(--pin); background: #9ed69b35; box-shadow: 0 0 0 5px #9ed69b1a; }
+.marker-body { display: grid; width: 26px; height: 26px; place-items: center; border-radius: 50%; }
+.marker-body::after { content: ''; width: 10px; height: 10px; border: 1px solid #192920; border-radius: 50%; background: var(--pin); }
+.marker:is(:hover,:focus-visible,.selected) .marker-body::after { box-shadow: 0 0 0 1px #fff1c9; }
 .marker.selected .marker-body::after { width: 12px; height: 12px; }
 .leaflet-tooltip.history-label {
   padding: 1px 5px; color: #eef2df; background: #142720ec; border: 1px solid #76927d; box-shadow: none;
