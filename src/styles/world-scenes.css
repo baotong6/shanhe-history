@@ -37,5 +37,14 @@
 .marker.scene-marker .marker-body::after { width: 8px; height: 8px; border: 1.5px solid #203b3d; border-radius: 1px; transform: rotate(45deg); background: var(--pin); box-shadow: 0 0 0 1px #e2ffff; }
 .marker.scene-marker:hover .marker-body,.marker.scene-marker.selected .marker-body,.marker.scene-marker:focus-visible .marker-body { border: 1px solid var(--pin); background: #73cfce30; box-shadow: 0 0 0 3px #73cfce20; }
 .marker.scene-marker.selected .marker-body::after { width: 10px; height: 10px; }
-.leaflet-tooltip.history-label.scene-label { font-size: 10px; color: #b6e4e3; border-color: #599b9c; background: #173231ec; }
-.leaflet-tooltip.history-label.scene-label::before { border-right-color: #599b9c; }
+.leaflet-tooltip.map-place-label {
+  margin:0; padding:0 2px; border:0; background:transparent; box-shadow:none;
+  font:400 12px/20px var(--sans); color:#fff9e9;
+  text-shadow:-1px -1px 1px #192720,1px -1px 1px #192720,-1px 1px 1px #192720,1px 1px 1px #192720;
+}
+.leaflet-tooltip.map-place-label::before {display:none;}
+.leaflet-tooltip.map-place-label.picked-label {
+  padding:0 5px; border:1px solid #b9c9ac; background:#182a24;
+  color:#fff9e9; font-size:14px; line-height:22px; font-weight:600; text-shadow:none;
+  z-index:1;
+}

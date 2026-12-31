@@ -1,3 +1,4 @@
+import {createLabelLayout} from './label-layout.js';
 import {createOverviewDots} from './overview-dots.js';
 import {situationPalette} from './palette.js';
 import {battleDirectory,battleBackground,sharedGeometry} from './battle.js';
@@ -47,7 +48,8 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
   });
   const labels = L.layerGroup().addTo(map);
   const markers = L.layerGroup().addTo(map);
-  let overviewDots;
+  let overviewDots, labelMeasure;
+  let placeLabelBoxes = [];
   let player;
   let openRequest=0;
   function clearBattle(){openRequest++;player?.clearBattle();}
@@ -241,7 +243,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
       ...FEATURES.filter(item => zoom >= item.min && zoom < item.max),
       ...modern.filter(item => zoom >= item.labelZoom).sort((a, b) => a.labelZoom - b.labelZoom),
     ].filter(item => bounds.contains([item.lat, item.lon]));
-    const reserved = [];
+    const reserved = [...placeLabelBoxes];
     if (overviewDots?.groups.length) {
       const origin = map.containerPointToLayerPoint([0,0]);
       for (const [point] of overviewDots.groups) {
@@ -252,7 +254,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
     for (const marker of markers.getLayers()) {
       const point = map.latLngToContainerPoint(marker.getLatLng());
       if (zoom < 7) reserved.push({x1:point.x-5, x2:point.x+5, y1:point.y-5, y2:point.y+5});
-      else reserved.push({x1:point.x-19, x2:point.x+39, y1:point.y-14, y2:point.y+14});
+      else reserved.push({x1:point.x-19, x2:point.x+19, y1:point.y-14, y2:point.y+14});
     }
     for (const item of candidates) {
       const point = map.latLngToContainerPoint([item.lat, item.lon]);
@@ -270,6 +272,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
 
   function drawMarkers() {
     markers.clearLayers();
+    placeLabelBoxes = [];
     const zoom = map.getZoom();
     const overview = zoom < 7 && !player?.event;
     if (!overview) overviewDots?.clear();
@@ -306,10 +309,6 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
       activeGroup=byPlace;return;
     }
     const groups = groupByAnchor(points);
-    const usedLabels = [];
-    const overlaps = (a,b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
-    groups.sort((a,b) => Number(b.some(item => item.place.id === selected)) -
-      Number(a.some(item => item.place.id === selected)) || b[0].events.length-a[0].events.length);
     let markerGroups = groups;
     if (overview) {
       if (groups.length) {
@@ -317,6 +316,27 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
         overviewDots.draw(groups);
       } else overviewDots?.clear();
       markerGroups = selected ? groups.filter(group => group.some(item => item.place.id === selected)) : [];
+    }
+    // Place names compete only after zooming in (or when a place is selected).
+    let layout, origin, fontFamily;
+    if (markerGroups.length) {
+      const priority = group => {
+        if (group.some(item => item.place.id === selected)) return 4;
+        const {place,events} = group[0];
+        if (place.groupName && !place.parentPlaceId) return 3;
+        if (place.parentPlaceId) return 0;
+        return events.length ? 2 : 1;
+      };
+      markerGroups.sort((a,b) => priority(b)-priority(a) || b[0].events.length-a[0].events.length);
+      origin = map.containerPointToLayerPoint([0,0]);
+      layout = createLabelLayout(map.getSize());
+      for (const [point] of groups) {
+        const x = point.x-origin.x, y = point.y-origin.y;
+        const radius = overview ? 5 : 13;
+        layout.reserve({x1:x-radius,x2:x+radius,y1:y-radius,y2:y+radius});
+      }
+      labelMeasure ??= document.createElement('canvas').getContext('2d');
+      fontFamily = getComputedStyle(map.getContainer()).getPropertyValue('--sans');
     }
     for (const places of markerGroups) {
       const picked = places.find(item => item.place.id === selected);
@@ -336,13 +356,14 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
         }),
         title, alt:title, zIndexOffset:picked ? 1000 : 0,
       }).addTo(markers);
-      const labelBox = {left:anchor.x+19, right:anchor.x+33+label.length*11, top:anchor.y-12, bottom:anchor.y+12};
-      const permanent = !!picked || (!overview &&
-        !groups.some(other => other !== places && overlaps(labelBox, {
-          left:other[0].x-9, right:other[0].x+9, top:other[0].y-9, bottom:other[0].y+9,
-        })) && !usedLabels.some(box => overlaps(box,labelBox)));
-      if (permanent) usedLabels.push(labelBox);
-      marker.bindTooltip(element('span','',label), {permanent, direction:'right', offset:[12,0], className:child?'history-label scene-label':'history-label'});
+      const fontSize = picked ? 14 : 12;
+      labelMeasure.font = (picked ? '600 ' : '400 ')+fontSize+'px '+fontFamily;
+      const width = Math.ceil(labelMeasure.measureText(label).width)+(picked ? 14 : 6);
+      const placement = layout.place({x:anchor.x-origin.x,y:anchor.y-origin.y},width,picked ? 24 : 20,!!picked);
+      if (placement) placeLabelBoxes.push(placement.box);
+      const className = 'history-label map-place-label'+(picked ? ' picked-label' : '');
+      marker.bindTooltip(element('span','',label), {permanent:!!placement, direction:placement?.direction ?? 'auto',
+        offset:placement?.offset ?? [16,0], className, opacity:1});
       marker.on('click', event => {
         // Tap targets are larger than the dots. Prefer the nearest visible dot.
         if (event.originalEvent?.detail && Number.isFinite(event.originalEvent.clientX)) {

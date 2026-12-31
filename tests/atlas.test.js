@@ -6,6 +6,7 @@ import {getActivities, getTrajectory} from '../src/utils/activities.js';
 import {searchCatalog} from '../src/search/index.js';
 import {matchesTime, nearestHandle, nextPlaybackYear} from '../src/timeline/model.js';
 import {nearbyPlaces} from '../src/utils/local-places.js';
+import {createLabelLayout} from '../src/map/label-layout.js';
 import {groupByAnchor} from '../src/map/clustering.js';
 
 const files = await readDatasets();
@@ -110,6 +111,21 @@ test('search covers historic and modern places, aliases, event text and literatu
   assert.equal(searchCatalog(catalog,'草船借箭')[0].data.id,'borrow-arrows');
   assert.ok(searchCatalog(catalog,'南阳').some(item => item.data.id === 'longzhong'));
   assert.deepEqual(searchCatalog(catalog,'不存在的测试地名'),[]);
+});
+
+test('地名向图内排布，避开点位及已有标签，密集处保留选中地点', () => {
+  const layout = createLabelLayout({x:200,y:100});
+  const atEdge = layout.place({x:198,y:4},48,20,false);
+  assert.equal(atEdge.direction,'left');
+  assert.ok(atEdge.box.y1 >= 0);
+  layout.reserve({x1:115,y1:43,x2:180,y2:62});
+  layout.reserve({x1:18,y1:43,x2:86,y2:62});
+  const center = {x:100,y:52};
+  assert.equal(layout.place(center,60,20,false).direction,'top');
+  assert.equal(layout.place(center,60,20,false).direction,'bottom');
+  assert.equal(layout.place(center,60,20,false),undefined);
+  assert.equal(layout.place(center,60,20,true).direction,'right');
+  assert.equal(layout.place({x:-2,y:52},60,20,true),undefined);
 });
 
 test('地图保留邻近点，仅完全同坐标的地点共用点击入口', () => {
