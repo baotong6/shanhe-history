@@ -35,7 +35,7 @@ export const PRECACHE = [
   'src/atlas/entry.js','src/atlas/home.js','src/atlas/resources.js','src/atlas/route.js','src/atlas/search.js',
   'src/utils/dom.js','src/utils/links.js','src/utils/local-places.js','src/utils/date.js','src/utils/activity-place.js','data/novels/shaosong/archive-maps.js',
   'src/search/index.js','src/search/view.js','src/map/view.js','src/map/battle.js',
-  'src/map/registry.js','src/map/palette.js','src/map/clustering.js','src/timeline/stages.js',
+  'src/map/overview-dots.js','src/map/registry.js','src/map/palette.js','src/map/clustering.js','src/timeline/stages.js',
 ];
 const allowlist = new Set([...SHELL,...PRECACHE,'src/components/detail-controller.js','src/components/place-list.js','src/components/event-row.js','src/components/sidebar-resize.js','src/atlas/query.js','src/map/battle-view.js','src/atlas/state.js','src/atlas/world.js','src/utils/novel-format.js','data/atlas/search.json']);
 const readerFile=/^data\/atlas\/[a-z0-9-]+\/(?:manifest|context|search-text|index-(?:battles|events|people|places)|(?:events|people|places|volume)-\d+|battle-[a-z0-9-]+)\.json$/;

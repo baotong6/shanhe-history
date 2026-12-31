@@ -1,3 +1,4 @@
+import {createOverviewDots} from './overview-dots.js';
 import {situationPalette} from './palette.js';
 import {battleDirectory,battleBackground,sharedGeometry} from './battle.js';
 import {battlefields} from './registry.js';
@@ -46,6 +47,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
   });
   const labels = L.layerGroup().addTo(map);
   const markers = L.layerGroup().addTo(map);
+  let overviewDots;
   let player;
   let openRequest=0;
   function clearBattle(){openRequest++;player?.clearBattle();}
@@ -240,6 +242,13 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
       ...modern.filter(item => zoom >= item.labelZoom).sort((a, b) => a.labelZoom - b.labelZoom),
     ].filter(item => bounds.contains([item.lat, item.lon]));
     const reserved = [];
+    if (overviewDots?.groups.length) {
+      const origin = map.containerPointToLayerPoint([0,0]);
+      for (const [point] of overviewDots.groups) {
+        const x = point.x-origin.x, y = point.y-origin.y;
+        reserved.push({x1:x-5, x2:x+5, y1:y-5, y2:y+5});
+      }
+    }
     for (const marker of markers.getLayers()) {
       const point = map.latLngToContainerPoint(marker.getLatLng());
       if (zoom < 7) reserved.push({x1:point.x-5, x2:point.x+5, y1:point.y-5, y2:point.y+5});
@@ -261,6 +270,9 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
 
   function drawMarkers() {
     markers.clearLayers();
+    const zoom = map.getZoom();
+    const overview = zoom < 7 && !player?.event;
+    if (!overview) overviewDots?.clear();
     // These boards use their own fixed, click-only nodes; national anchors are not duplicated on the inset.
     if(player?.event && (battleBackground(player?.event)||sharedGeometry(player?.event)?.geographic)){activeGroup=new Map();return;}
     const byPlace = new Map();
@@ -293,14 +305,20 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
       }
       activeGroup=byPlace;return;
     }
-    const zoom = map.getZoom();
-    const overview = zoom < 7;
     const groups = groupByAnchor(points);
     const usedLabels = [];
     const overlaps = (a,b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
     groups.sort((a,b) => Number(b.some(item => item.place.id === selected)) -
       Number(a.some(item => item.place.id === selected)) || b[0].events.length-a[0].events.length);
-    for (const places of groups) {
+    let markerGroups = groups;
+    if (overview) {
+      if (groups.length) {
+        overviewDots ??= createOverviewDots(L, map, openPlaces);
+        overviewDots.draw(groups);
+      } else overviewDots?.clear();
+      markerGroups = selected ? groups.filter(group => group.some(item => item.place.id === selected)) : [];
+    }
+    for (const places of markerGroups) {
       const picked = places.find(item => item.place.id === selected);
       const anchor = picked ?? places[0];
       const point = [anchor.place.anchor.lat, anchor.place.anchor.lon];
@@ -339,28 +357,6 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
         } else openPlaces(places);
       });
     }
-    function openPlaces(items) {
-      if (items.length > 1) {
-        if (onCluster) onCluster(items);
-        else {
-          const list = element('div','coincident-places');
-          for (const item of items) {
-            const button = element('button','filter',placeTitle(item.place));
-            button.type = 'button';
-            button.onclick = () => onPlace(item.place,item.events);
-            list.append(button);
-          }
-          const {lat,lon} = items[0].place.anchor;
-          L.popup({maxHeight:180}).setLatLng([lat,lon]).setContent(list).openOn(map);
-        }
-        return;
-      }
-      const anchor = items[0];
-      onPlace(anchor.place, anchor.events);
-      if (anchor.place.groupName && !anchor.place.parentPlaceId && zoom < 10) {
-        focusPoint([anchor.place.anchor.lat,anchor.place.anchor.lon],10);
-      }
-    }
     activeGroup = byPlace;
   }
 
@@ -368,6 +364,29 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
     syncBasemap();
     drawMarkers();
     drawLabels();
+  }
+
+  function openPlaces(items) {
+    if (items.length > 1) {
+      if (onCluster) onCluster(items);
+      else {
+        const list = element('div','coincident-places');
+        for (const item of items) {
+          const button = element('button','filter',placeTitle(item.place));
+          button.type = 'button';
+          button.onclick = () => onPlace(item.place,item.events);
+          list.append(button);
+        }
+        const {lat,lon} = items[0].place.anchor;
+        L.popup({maxHeight:180}).setLatLng([lat,lon]).setContent(list).openOn(map);
+      }
+      return;
+    }
+    const anchor = items[0];
+    onPlace(anchor.place, anchor.events);
+    if (anchor.place.groupName && !anchor.place.parentPlaceId && map.getZoom() < 10) {
+      focusPoint([anchor.place.anchor.lat,anchor.place.anchor.lon],10);
+    }
   }
 
   function focusPoint(latlng, zoom) {
@@ -407,7 +426,9 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
   }
 
   map.on('moveend',()=>{onMapState({view:{center:map.getCenter(),zoom:map.getZoom()}});updateView();});
-  map.on('click', ({latlng, containerPoint}) => {
+  map.on('click', ({latlng, containerPoint, layerPoint}) => {
+    const dot = overviewDots?.nearest(layerPoint,13);
+    if (dot) { openPlaces(dot); return; }
     const nearby = [...activeGroup.values()].map(group => {
       const {lat, lon} = group.place.anchor;
       const position = [lat, lon];
