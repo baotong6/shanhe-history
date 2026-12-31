@@ -12,7 +12,6 @@ export function mountHome(worlds) {
   const placeWorld=new Map();
   const openPlace=place=>location.assign(worldHref(placeWorld.get(place.id),'place',place.id));
   const map=mountMap({modern:[],onEmpty:()=>false,onPlace:openPlace,
-    onCluster:groups=>map.fitPlaces(groups.map(group=>group.place)),
     async onLocate(origin){
       const ticket=++locationTicket;
       const lists=await Promise.all(worlds.filter(w=>w.group===group&&w.manifest).map(async world=>{

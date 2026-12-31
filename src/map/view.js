@@ -3,7 +3,7 @@ import {battleDirectory,battleBackground,sharedGeometry} from './battle.js';
 import {battlefields} from './registry.js';
 import {byId,element} from '../utils/dom.js';
 import {isLiterary} from '../utils/date.js';
-import {clusterPoints, collapseSceneGroups} from './clustering.js';
+import {groupByAnchor, collapseSceneGroups} from './clustering.js';
 import {placeTitle} from '../search/index.js';
 import {validPlaceAtTime} from '../utils/local-places.js';
 
@@ -242,7 +242,8 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
     const reserved = [];
     for (const marker of markers.getLayers()) {
       const point = map.latLngToContainerPoint(marker.getLatLng());
-      reserved.push({x1:point.x-19, x2:point.x+39, y1:point.y-14, y2:point.y+14});
+      if (zoom < 7) reserved.push({x1:point.x-5, x2:point.x+5, y1:point.y-5, y2:point.y+5});
+      else reserved.push({x1:point.x-19, x2:point.x+39, y1:point.y-14, y2:point.y+14});
     }
     for (const item of candidates) {
       const point = map.latLngToContainerPoint([item.lat, item.lon]);
@@ -275,9 +276,7 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
       const inTime = validPlaceAtTime(place,activeTime);
       if (place.id === selected || (showHistory||independentPlaces)&&inTime) byPlace.set(place.id, {place, events:[]});
     }
-    // At regional scale combine literary scenes into their explicit main place.
-    // Zooming in (or selecting a scene) retains each original coordinate.
-    collapseSceneGroups(byPlace,sceneIndex,map.getZoom(),selected,independentPlaces);
+    if (player?.event) collapseSceneGroups(byPlace,sceneIndex,map.getZoom(),selected,independentPlaces);
     const paddedBounds = map.getBounds().pad(.17);
     const points = [...byPlace.values()].filter(group => paddedBounds.contains([group.place.anchor.lat, group.place.anchor.lon]))
       .map(group => {
@@ -294,55 +293,73 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
       }
       activeGroup=byPlace;return;
     }
-    const groups = clusterPoints(points, map.getZoom() < 7 ? 47 : 32);
+    const zoom = map.getZoom();
+    const overview = zoom < 7;
+    const groups = groupByAnchor(points);
     const usedLabels = [];
     const overlaps = (a,b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
-    groups.sort((a,b) => Number(b.items.some(item => item.place.id === selected)) -
-      Number(a.items.some(item => item.place.id === selected)));
-    for (const group of groups) {
-      const places = group.items;
+    groups.sort((a,b) => Number(b.some(item => item.place.id === selected)) -
+      Number(a.some(item => item.place.id === selected)) || b[0].events.length-a[0].events.length);
+    for (const places of groups) {
       const picked = places.find(item => item.place.id === selected);
       const anchor = picked ?? places[0];
       const point = [anchor.place.anchor.lat, anchor.place.anchor.lon];
-      if (places.length > 1) {
-        const title = `${places.length} 处历史地点，${places.reduce((n,item) => n + item.events.length, 0)} 条记录`;
-        const marker = L.marker(point, {
-          icon:L.divIcon({className:picked?'cluster selected':'cluster', html:element('span','cluster-body',places.length), iconSize:[32,32]}),
-          title, alt:title, zIndexOffset:picked ? 100 : 0,
-        }).addTo(markers);
-        const zoom = map.getZoom();
-        marker.on('click', () => {
-          onCluster(places);
-          if (zoom < 14) focusPoint(point, Math.min(14, zoom + 1.5));
-        });
-        if (picked) marker.bindTooltip(element('span','',anchor.place.ancientName), {permanent:true, direction:'right', offset:[15,0], className:'history-label'});
-        continue;
-      }
       const gazetteer = !anchor.events.length;
       const literary = !gazetteer && anchor.events.every(isLiterary);
       const child = Boolean(anchor.place.parentPlaceId);
       const mainPlace = Boolean(anchor.place.groupName) && !child;
       const name = placeTitle(anchor.place);
       const title = gazetteer ? `${name}，历史地名` : `${name}，${anchor.events.length} 条记录`;
-      const zoom = map.getZoom();
       const label = zoom >= 8 && anchor.events.length > 1 ? `${name} · ${anchor.events.length}` : name;
       const marker = L.marker(point, {
         icon:L.divIcon({
-          className:`marker${gazetteer ? ' gazetteer' : literary ? ' literary' : ''}${anchor.place.localPlace ? ' localPlace-marker' : ''}${child ? ' scene-marker' : mainPlace ? ' main-place-marker' : ''}${picked ? ' selected' : ''}`,
+          className:`marker${overview ? ' overview-dot' : ''}${gazetteer ? ' gazetteer' : literary ? ' literary' : ''}${anchor.place.localPlace ? ' localPlace-marker' : ''}${child ? ' scene-marker' : mainPlace ? ' main-place-marker' : ''}${picked ? ' selected' : ''}`,
           html:element('span',`marker-body${battlePlaces.has(anchor.place.id)?' has-battle':''}`), iconSize:[26,26],
         }),
         title, alt:title, zIndexOffset:picked ? 1000 : 0,
       }).addTo(markers);
       const labelBox = {left:anchor.x+19, right:anchor.x+33+label.length*11, top:anchor.y-12, bottom:anchor.y+12};
-      const coversMarker = groups.some(other => other !== group && other.items.some(item =>
-        overlaps(labelBox, {left:item.x-10,right:item.x+10,top:item.y-10,bottom:item.y+10})));
-      const permanent = !!picked || (zoom >= 6 && !coversMarker && !usedLabels.some(box => overlaps(box,labelBox)));
+      const permanent = !!picked || (!overview &&
+        !groups.some(other => other !== places && overlaps(labelBox, {
+          left:other[0].x-9, right:other[0].x+9, top:other[0].y-9, bottom:other[0].y+9,
+        })) && !usedLabels.some(box => overlaps(box,labelBox)));
       if (permanent) usedLabels.push(labelBox);
       marker.bindTooltip(element('span','',label), {permanent, direction:'right', offset:[12,0], className:child?'history-label scene-label':'history-label'});
-      marker.on('click', () => {
-        onPlace(anchor.place, anchor.events);
-        if(mainPlace && map.getZoom()<10) focusPoint(point,10);
+      marker.on('click', event => {
+        // Tap targets are larger than the dots. Prefer the nearest visible dot.
+        if (event.originalEvent?.detail && Number.isFinite(event.originalEvent.clientX)) {
+          const tap = map.mouseEventToLayerPoint(event.originalEvent);
+          let closest = places;
+          let distance = Math.hypot(anchor.x-tap.x, anchor.y-tap.y);
+          for (const other of groups) {
+            const gap = Math.hypot(other[0].x-tap.x, other[0].y-tap.y);
+            if (gap < distance) { closest = other; distance = gap; }
+          }
+          openPlaces(closest);
+        } else openPlaces(places);
       });
+    }
+    function openPlaces(items) {
+      if (items.length > 1) {
+        if (onCluster) onCluster(items);
+        else {
+          const list = element('div','coincident-places');
+          for (const item of items) {
+            const button = element('button','filter',placeTitle(item.place));
+            button.type = 'button';
+            button.onclick = () => onPlace(item.place,item.events);
+            list.append(button);
+          }
+          const {lat,lon} = items[0].place.anchor;
+          L.popup({maxHeight:180}).setLatLng([lat,lon]).setContent(list).openOn(map);
+        }
+        return;
+      }
+      const anchor = items[0];
+      onPlace(anchor.place, anchor.events);
+      if (anchor.place.groupName && !anchor.place.parentPlaceId && zoom < 10) {
+        focusPoint([anchor.place.anchor.lat,anchor.place.anchor.lon],10);
+      }
     }
     activeGroup = byPlace;
   }

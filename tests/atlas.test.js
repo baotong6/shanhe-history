@@ -6,7 +6,7 @@ import {getActivities, getTrajectory} from '../src/utils/activities.js';
 import {searchCatalog} from '../src/search/index.js';
 import {matchesTime, nearestHandle, nextPlaybackYear} from '../src/timeline/model.js';
 import {nearbyPlaces} from '../src/utils/local-places.js';
-import {clusterPoints} from '../src/map/clustering.js';
+import {groupByAnchor} from '../src/map/clustering.js';
 
 const files = await readDatasets();
 const catalog = createCatalog(files);
@@ -112,10 +112,10 @@ test('search covers historic and modern places, aliases, event text and literatu
   assert.deepEqual(searchCatalog(catalog,'不存在的测试地名'),[]);
 });
 
-test('map clusters separate with zoom and include neighboring screen bins', () => {
-  const points = [{x:-1,y:4},{x:1,y:5},{x:49,y:4},{x:2,y:41}];
-  assert.deepEqual(clusterPoints(points,20).map(group => group.items.length),[2,1,1]);
-  assert.equal(clusterPoints(points.map(p => ({x:p.x*16,y:p.y*16})),20).length,points.length);
+test('地图保留邻近点，仅完全同坐标的地点共用点击入口', () => {
+  const point = lon => ({place:{anchor:{lat:31,lon}},x:10,y:10});
+  const a=point(116), b=point(116.001), c=point(116);
+  assert.deepEqual(groupByAnchor([a,b,c]), [[a,c],[b]]);
 });
 
 test('附近地点包含 50 公里边界，范围外只提示最近的可定位地点',()=>{

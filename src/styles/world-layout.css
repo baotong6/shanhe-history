@@ -60,7 +60,11 @@
 #event-controls .filters {margin-top:8px}
 #world-switch {max-width:100px}
 .list-more {margin:10px}
-.cluster.selected .cluster-body {outline:2px solid var(--gold)}
+/* Keep a full tap target around each small overview dot. */
+.marker.overview-dot .marker-body {border:0;outline:0;background:transparent;box-shadow:none;}
+.marker.overview-dot .marker-body::after {width:7px;height:7px;box-sizing:border-box;border:1px solid #26382e;border-radius:50%;transform:none;box-shadow:0 0 0 1px #fff8;}
+.marker.overview-dot:is(:hover,:focus-visible,.selected) .marker-body::after {box-shadow:0 0 0 2px #fff1c9;}
+.coincident-places {display:grid;gap:4px;}
 @media(max-width:760px){
   #world-switch {max-width:84px;font-size:12px}
   #atlas-topic,#topic-query{min-height:40px}
