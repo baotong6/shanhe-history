@@ -39,7 +39,7 @@ export async function startWorld(config,worlds) {
   const detail=byId('detail');
   const detailBody=byId('detail-content');
   const floatingDetail=mountFloatingPanel({panel:detail,body:detailBody,handle:byId('detail-drag'),
-    toggle:byId('toggle-detail'),collapsed:mobile.matches,onExpand:open=>{state.panels.detailExpanded=open;}});
+    toggle:byId('toggle-detail'),collapsed:mobile.matches,onDragEnd:()=>map.revealSelection(),onExpand:open=>{state.panels.detailExpanded=open;}});
   const novel=catalog.world==='shaosong';
   document.body.classList.toggle('novel-world',novel);
   const listToggle=byId('toggle-event-list'), eventList=byId('event-list');
@@ -186,7 +186,7 @@ export async function startWorld(config,worlds) {
     : state.mode==='overview';
   territoryToggle.onchange=()=>map.setTerritoryVisible(showTerritories()&&!state.battle);
   const map = mountMap({
-    modern:catalog.modern,
+    modern:catalog.modern,selectionPanel:detail,
     boundaryProvider,
     people:catalog.people,
     historicalPlaces:catalog.gazetteer.reviewed,
@@ -293,7 +293,7 @@ export async function startWorld(config,worlds) {
     if(!['events','overview','chapters'].includes(state.mode))setBrowseMode('events');
     if (mobile.matches) setExplore(false);
     select('event', event);
-    if (focus) map.focusPlace(event.place);
+    if (focus) map.focusPlace(event.place,true);
   }
 
   function choosePlace(place) {
@@ -307,7 +307,7 @@ export async function startWorld(config,worlds) {
     if(mobile.matches)setExplore(false);
     select('ancient',place);
     if(sceneGroups.has(place.id)) map.fitPlaces([place,...sceneGroups.get(place.id)]);
-    else map.focusPlace(place);
+    else map.focusPlace(place,true);
   }
   function renderPlaceList(){
     renderPlaceRows({matchedPlaces,catalog,novel,sceneGroups,mentionsIds,placeLimit,choosePlace,nearby:Boolean(nearbyOrigin),

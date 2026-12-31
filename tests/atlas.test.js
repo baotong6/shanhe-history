@@ -6,7 +6,7 @@ import {getActivities, getTrajectory} from '../src/utils/activities.js';
 import {searchCatalog} from '../src/search/index.js';
 import {matchesTime, nearestHandle, nextPlaybackYear} from '../src/timeline/model.js';
 import {nearbyPlaces} from '../src/utils/local-places.js';
-import {createLabelLayout} from '../src/map/label-layout.js';
+import {createLabelLayout, nearestVisibleOffset} from '../src/map/label-layout.js';
 import {groupByAnchor} from '../src/map/clustering.js';
 
 const files = await readDatasets();
@@ -111,6 +111,17 @@ test('search covers historic and modern places, aliases, event text and literatu
   assert.equal(searchCatalog(catalog,'草船借箭')[0].data.id,'borrow-arrows');
   assert.ok(searchCatalog(catalog,'南阳').some(item => item.data.id === 'longzhong'));
   assert.deepEqual(searchCatalog(catalog,'不存在的测试地名'),[]);
+});
+
+test('手机面板只移动被挡的选中区域，按最近可见空位处理边角', () => {
+  const view = {left:0,right:390,top:0,bottom:600};
+  const selected = {left:100,right:180,top:350,bottom:380};
+  const bottom = {left:8,right:368,top:360,bottom:580};
+  assert.deepEqual(nearestVisibleOffset(selected,view,[]),{x:0,y:0});
+  assert.deepEqual(nearestVisibleOffset(selected,view,[bottom]),{x:0,y:-20});
+  const left = {left:0,right:120,top:0,bottom:360};
+  assert.deepEqual(nearestVisibleOffset(selected,view,[bottom,left]),{x:20,y:-20});
+  assert.equal(nearestVisibleOffset(selected,view,[view]),null);
 });
 
 test('地名向图内排布，避开点位及已有标签，密集处保留选中地点', () => {

@@ -1,4 +1,4 @@
-import {createLabelLayout} from './label-layout.js';
+import {createLabelLayout, nearestVisibleOffset} from './label-layout.js';
 import {createOverviewDots} from './overview-dots.js';
 import {situationPalette} from './palette.js';
 import {battleDirectory,battleBackground,sharedGeometry} from './battle.js';
@@ -23,7 +23,7 @@ const FEATURES = [
   {name:'南 海', lat:19.2, lon:115.1, min:3, max:8, water:true},
 ];
 
-export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces = [], onPlace, onCluster, onEmpty, onLocate, boundaryProvider, prepareBattle, onMapState=()=>{}, archiveNavigation, chapterLabel=event=>`第${event.chapter??'—'}章`}) {
+export function mountMap({modern, selectionPanel, people=[], historicalPlaces = [], scenePlaces = [], onPlace, onCluster, onEmpty, onLocate, boundaryProvider, prepareBattle, onMapState=()=>{}, archiveNavigation, chapterLabel=event=>`第${event.chapter??'—'}章`}) {
   const L = globalThis.L;
   const sceneIndex = new Map(scenePlaces.map(place=>[place.id,place]));
   const map = L.map('map', {
@@ -410,6 +410,49 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
     }
   }
 
+  const mobileView = matchMedia('(max-width: 760px)');
+  const mapElement = byId('map');
+  const panelElements = selectionPanel ? [selectionPanel, ...document.querySelectorAll(
+    '.timeline, #person-route-panel, .map-tools, #reopen-explore, .map-caption')] : [];
+  let revealFrame, revealPasses = 0, moving = false;
+  function mobileSelection() {
+    return selectionPanel && !selectionPanel.hidden && selected && mobileView.matches && !player?.event;
+  }
+  function queueReveal() {
+    if (revealFrame || moving || !revealPasses || !mobileSelection()) return;
+    revealFrame = requestAnimationFrame(() => {
+      revealFrame = 0;
+      if (moving || !revealPasses || !mobileSelection()) return;
+      const anchor = activeGroup.get(selected)?.place.anchor;
+      if (!anchor) { revealPasses = 0; return; }
+      const frame = mapElement.getBoundingClientRect();
+      const position = map.latLngToContainerPoint([anchor.lat,anchor.lon]);
+      const x = frame.left+position.x, y = frame.top+position.y;
+      const dot = {left:x-15,right:x+15,top:y-15,bottom:y+15};
+      const label = mapElement.querySelector('.picked-label')?.getBoundingClientRect();
+      const target = label ? {left:Math.min(dot.left,label.left-3),right:Math.max(dot.right,label.right+3),
+        top:Math.min(dot.top,label.top-3),bottom:Math.max(dot.bottom,label.bottom+3)} : dot;
+      const panels = panelElements.map(el => el.getBoundingClientRect()).filter(r =>
+        r.width && r.height && r.left<frame.right && r.right>frame.left && r.top<frame.bottom && r.bottom>frame.top);
+      const delta = nearestVisibleOffset(target,frame,panels) ?? nearestVisibleOffset(dot,frame,panels);
+      if (!delta || (!delta.x && !delta.y)) { revealPasses = 0; return; }
+      // Recheck after the pan, since the label can switch sides near an edge.
+      revealPasses--;
+      const pixels = n => Math.sign(n)*Math.ceil(Math.abs(n));
+      map.panBy([-pixels(delta.x),-pixels(delta.y)],{animate:!reduced,duration:.18});
+    });
+  }
+  function revealSelection() {
+    revealPasses = mobileSelection() ? 3 : 0;
+    queueReveal();
+  }
+  if (selectionPanel) {
+    map.on('movestart',()=>{moving=true;});
+    map.on('moveend',()=>{moving=false;queueReveal();});
+    map.on('dragstart',()=>{revealPasses=0;});
+    new ResizeObserver(revealSelection).observe(selectionPanel);
+  }
+
   function focusPoint(latlng, zoom) {
     const size = map.getSize();
     const detail = byId('detail');
@@ -503,11 +546,15 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
     byId('toggle-layers').setAttribute('aria-expanded', 'false');
     byId('toggle-layers').focus();
   };
-  new ResizeObserver(() => map.invalidateSize({pan:false, debounceMoveend:true})).observe(byId('map'));
+  new ResizeObserver(() => {
+    map.invalidateSize({pan:false, debounceMoveend:true});
+    revealSelection();
+  }).observe(mapElement);
   fit(FOCUS);
   return {
     clearBattle,
     showBattle,
+    revealSelection,
     setHistoricalPlaces(places,independent=false) {
       historicalPlaces=places;
       independentPlaces=independent;
@@ -530,8 +577,10 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
         }
       }
       visible = events;
+      const selectionChanged = selected !== activePlaceId;
       selected = activePlaceId;
       updateView();
+      if (selectionChanged) revealSelection();
     },
     setTerritoryVisible,
     setImperialPosition(event){
@@ -571,9 +620,14 @@ export function mountMap({modern, people=[], historicalPlaces = [], scenePlaces 
         }
       }
     },
-    focusPlace(place) {
+    focusPlace(place, keepVisible = false) {
       clearSelectionPoint();
       if (!place.anchor) return;
+      if (keepVisible && mobileSelection() && selected === place.id &&
+          map.getBounds().contains([place.anchor.lat,place.anchor.lon])) {
+        revealSelection();
+        return;
+      }
       focusPoint([place.anchor.lat, place.anchor.lon], Math.max(place.parentPlaceId?14:8, map.getZoom()));
     },
     focusModern(place) {

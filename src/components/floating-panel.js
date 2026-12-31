@@ -5,7 +5,7 @@ export function clampPanelPosition(x,y,parentWidth,parentHeight,width,height,ins
   const minX=Math.min(inset,maxX/2), minY=Math.min(inset,maxY/2);
   return [Math.max(minX,Math.min(x,maxX-minX)),Math.max(minY,Math.min(y,maxY-minY))];
 }
-export function mountFloatingPanel({panel,handle,body,toggle,collapsed=false,onExpand=()=>{}}) {
+export function mountFloatingPanel({panel,handle,body,toggle,collapsed=false,onExpand=()=>{},onDragEnd=()=>{}}) {
   let drag=null, moved=false;
   const parent=panel.parentElement;
   function clamp(x=panel.offsetLeft,y=panel.offsetTop) {
@@ -43,7 +43,10 @@ export function mountFloatingPanel({panel,handle,body,toggle,collapsed=false,onE
     event.preventDefault();
   });
   for(const name of ['pointerup','pointercancel','lostpointercapture'])handle.addEventListener(name,event=>{
-    if(drag?.id===event.pointerId)drag=null;
+    if(drag?.id!==event.pointerId)return;
+    const dragged=drag.started;
+    drag=null;
+    if(dragged)onDragEnd();
   });
   const observer=new ResizeObserver(()=>clamp());
   observer.observe(parent);

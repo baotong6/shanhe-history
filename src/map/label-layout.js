@@ -43,3 +43,26 @@ export function createLabelLayout(viewport) {
   }
   return {reserve,place};
 }
+
+// The nearest feasible translation touches a viewport edge or a panel edge
+// on each constrained axis. Check those offsets together for corner cases.
+export function nearestVisibleOffset(target, viewport, panels) {
+  const minX = viewport.left-target.left, maxX = viewport.right-target.right;
+  const minY = viewport.top-target.top, maxY = viewport.bottom-target.bottom;
+  if (minX>maxX || minY>maxY) return null;
+  const xs = [Math.max(minX,Math.min(0,maxX))], ys = [Math.max(minY,Math.min(0,maxY))];
+  for (const panel of panels) {
+    xs.push(panel.left-target.right,panel.right-target.left);
+    ys.push(panel.top-target.bottom,panel.bottom-target.top);
+  }
+  let best, distance = Infinity;
+  for (const x of xs) for (const y of ys) {
+    const squared = x*x+y*y;
+    if (squared>=distance || x<minX || x>maxX || y<minY || y>maxY) continue;
+    if (panels.some(p => target.left+x<p.right && target.right+x>p.left &&
+      target.top+y<p.bottom && target.bottom+y>p.top)) continue;
+    best = {x,y};
+    distance = squared;
+  }
+  return best ?? null;
+}
