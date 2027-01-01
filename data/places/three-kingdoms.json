@@ -10342,5 +10342,66 @@
     "region": "酒泉",
     "geographyStatus": "与沙头并举的酒泉属县，确址待考。",
     "evidence": []
+  },
+  {
+    "id": "sgz-v19-site-sanggan",
+    "ancientName": "桑乾",
+    "aliases": [
+      "桑干"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "代郡",
+    "geographyStatus": "据裴注为代郡属县，曹彰追击所至，县治与交战处待考。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-v19-site-linzi",
+    "ancientName": "临菑",
+    "aliases": [
+      "临淄",
+      "臨菑"
+    ],
+    "anchor": {
+      "lat": 36.89019,
+      "lon": 118.33789
+    },
+    "precision": "regional",
+    "candidates": [
+      {
+        "name": "临淄齐国故城",
+        "lat": 36.89019,
+        "lon": 118.33789,
+        "note": "区域参照，见地理核查记录"
+      }
+    ],
+    "region": "青州",
+    "geographyStatus": "临淄齐故城区域参照，曹植封邑。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-v19-site-yanling",
+    "ancientName": "鄢陵",
+    "aliases": [],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "颍川",
+    "geographyStatus": "曹彰封侯之地，侯国界址待考。",
+    "evidence": []
+  },
+  {
+    "id": "sgz-v19-site-yushan",
+    "ancientName": "鱼山",
+    "aliases": [
+      "魚山"
+    ],
+    "anchor": null,
+    "precision": "unknown",
+    "candidates": [],
+    "region": "东阿",
+    "geographyStatus": "曹植曾登临并营墓，山体与墓址分别待核。",
+    "evidence": []
   }
 ]

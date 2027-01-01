@@ -1,30 +1,6 @@
 {
   "biographies": [
     {
-      "id": "sgz-b19-01",
-      "personId": "sgz-b19-01",
-      "name": "曹彰",
-      "volume": 19,
-      "sectionId": "sgz-v19-s01",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b19-02",
-      "personId": "sgz-b19-02",
-      "name": "曹植",
-      "volume": 19,
-      "sectionId": "sgz-v19-s02",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b19-03",
-      "personId": "sgz-b19-03",
-      "name": "曹熊",
-      "volume": 19,
-      "sectionId": "sgz-v19-s03",
-      "status": "已有部分段落事件"
-    },
-    {
       "id": "sgz-b20-01",
       "personId": "p-0055",
       "name": "曹昂",
@@ -21183,9 +21159,563 @@
       "id": "sgz-v18-refuse",
       "title": "鲍出奉母还乡后辞郡辟召，青龙中母卒，行丧如礼",
       "locations": []
+    },
+    {
+      "id": "sgz-v19-ambition",
+      "title": "曹操课曹彰读诗书，问诸子志向，彰以愿为将作答",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-yanling",
+      "title": "建安二十一年曹彰封鄢陵侯",
+      "locations": [
+        {
+          "name": "鄢陵",
+          "role": "封邑",
+          "placeId": "sgz-v19-site-yanling",
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-sanggan",
+      "title": "曹彰自涿郡界追至桑乾，继而击破叛骑，倍常科赏将士",
+      "locations": [
+        {
+          "name": "桑乾",
+          "role": "现场",
+          "placeId": "sgz-v19-site-sanggan",
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-kebineng",
+      "title": "鲜卑大人轲比能观战后请服，未载会见地点",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-zhang-reward",
+      "title": "曹丕即魏王位，诏以北征之功增曹彰邑五千户",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-zhang-duke",
+      "title": "黄初二年曹彰进爵为公",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-succession",
+      "title": "魏略记曹彰向曹植推测召见意图，曹植以袁氏兄弟为戒",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-zhongmou",
+      "title": "魏略记曹彰因鄢陵地薄治中牟，又称受禅后封中牟王，与本传封爵次序有异",
+      "locations": [
+        {
+          "name": "中牟",
+          "role": "治所",
+          "placeId": "han-geo-78109e6303fc",
+          "precision": "historical-region"
+        },
+        {
+          "name": "鄢陵",
+          "role": "旧封",
+          "placeId": "sgz-v19-site-yanling",
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-kai-inherit",
+      "title": "曹楷继曹彰后徙封中牟",
+      "locations": [
+        {
+          "name": "中牟",
+          "role": "封邑",
+          "placeId": "han-geo-78109e6303fc",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-kai-county",
+      "title": "曹楷由中牟改封任城县",
+      "locations": [
+        {
+          "name": "任城县",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-kai-kingdom",
+      "title": "曹楷复封任城国，食五县二千五百户",
+      "locations": [
+        {
+          "name": "任城",
+          "role": "封国",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-kai-penalty",
+      "title": "曹楷私遣官属至中尚方作禁物，坐削县二千户",
+      "locations": [
+        {
+          "name": "中尚方",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-kai-jinan",
+      "title": "曹楷徙封济南三千户",
+      "locations": [
+        {
+          "name": "济南",
+          "role": "封国",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-kai-jin",
+      "title": "裴注据百官名称曹楷晋泰始初为崇化少府",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-childhood",
+      "title": "曹植十余岁善属文，请曹操当面试作",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-pingyuan",
+      "title": "建安十六年曹植封平原侯",
+      "locations": [
+        {
+          "name": "平原",
+          "role": "封邑",
+          "placeId": "pingyuan",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-linzi",
+      "title": "曹植由平原侯徙封临菑侯",
+      "locations": [
+        {
+          "name": "临菑",
+          "role": "封邑",
+          "placeId": "sgz-v19-site-linzi",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-increase",
+      "title": "曹植增邑五千，并前万户",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-simamen",
+      "title": "曹植私开司马门行驰道，公车令坐死，诸侯科禁加严",
+      "locations": [
+        {
+          "name": "司马门",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-yang-death",
+      "title": "曹操诛杨修，本传叙及其才策、袁氏甥亲及争嗣背景",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-yang-office",
+      "title": "杨修举孝廉除郎中，后由丞相署仓曹属主簿",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-correspondence",
+      "title": "曹植致书杨修并寄少作，论建安作者，追叙丁敬礼曾请其润文",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-reply",
+      "title": "杨修答曹植论辞赋与经国，称亲见植执笔作文",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-liuxiu",
+      "title": "文章志记刘季绪名脩，任东安太守，有诗赋颂六篇",
+      "locations": [
+        {
+          "name": "东安",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-wuzhi",
+      "title": "世语记曹丕与朝歌长吴质商议，杨修告发后曹操生疑",
+      "locations": [
+        {
+          "name": "朝歌",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-answers",
+      "title": "世语记杨修预拟答教，曹操追问后事泄",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-yang-xiao",
+      "title": "杨修子嚣为典军将军",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-yang-zhun",
+      "title": "成都王召杨准为军谋祭酒，后拟补三事未行而卒",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-rescue",
+      "title": "曹操欲遣曹植救曹仁，植醉不能受命，遂罢遣",
+      "locations": [
+        {
+          "name": "樊城",
+          "role": "意向",
+          "placeId": "fancheng",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-ding-death",
+      "title": "曹丕即魏王位，诛丁仪、丁廙及其男口",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-return",
+      "title": "曹植与诸侯就国，本段未载行程",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-dingchong",
+      "title": "丁冲随乘舆时致书曹操劝其匡佐，迎帝至许后受任司隶校尉",
+      "locations": [
+        {
+          "name": "许县",
+          "role": "意向",
+          "placeId": "xu",
+          "precision": "historical-region"
+        },
+        {
+          "name": "河内",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-ding-marriage",
+      "title": "曹操议以女妻丁仪，听曹丕言作罢，后辟仪为掾",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-dingyi",
+      "title": "文士传记黄门侍郎丁廙向曹操称曹植，议储嗣",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-guanjun",
+      "title": "灌均奏称曹植醉酒悖慢劫胁使者，曹丕贬植安乡侯，同年改封鄄城侯",
+      "locations": [
+        {
+          "name": "安乡",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "鄄城",
+          "role": "改封",
+          "placeId": "han-geo-9e4f88884a9b",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-yongqiu",
+      "title": "曹植由鄄城王徙封雍丘王",
+      "locations": [
+        {
+          "name": "雍丘",
+          "role": "封国",
+          "placeId": "han-geo-0d882087cfcd",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-biaopoem",
+      "title": "曹植曹彪还国欲同路，使者不许，植作告别诗追悼曹彰",
+      "locations": [
+        {
+          "name": "洛阳",
+          "role": "出发",
+          "placeId": "luoyang",
+          "precision": "historical-region"
+        },
+        {
+          "name": "首阳",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "伊洛",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-junyi",
+      "title": "曹植由雍丘徙封浚仪",
+      "locations": [
+        {
+          "name": "浚仪",
+          "role": "封邑",
+          "placeId": "han-geo-ed573e2e9f25",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-petition",
+      "title": "曹植还雍丘后上疏求自试，请从军任事",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-donga",
+      "title": "太和三年曹植徙封东阿",
+      "locations": [
+        {
+          "name": "东阿",
+          "role": "封邑",
+          "placeId": "han-geo-620d6073bef4",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-kin",
+      "title": "曹植上疏请诸国亲属通问、往来庆吊",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-recommend",
+      "title": "曹植再上疏陈选举、任贤与用宗亲之议",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-soldiers",
+      "title": "魏略录曹植请留藩国士息书，陈兵老弱及历次发遣，记所取者得还",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-chen",
+      "title": "曹植以陈四县封陈王，食邑三千五百户",
+      "locations": [
+        {
+          "name": "陈",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-yushan",
+      "title": "曹植登临东阿的鱼山，有终老之意，遂营墓",
+      "locations": [
+        {
+          "name": "鱼山",
+          "role": "现场",
+          "placeId": "sgz-v19-site-yushan",
+          "precision": "unknown"
+        },
+        {
+          "name": "东阿",
+          "role": "所临",
+          "placeId": "han-geo-620d6073bef4",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-song",
+      "title": "曹植以转蓬为歌咏流转之苦，歌中的五山、八泽为诗语",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-zhi-heir",
+      "title": "曹志继嗣，徙封济北王",
+      "locations": [
+        {
+          "name": "济北",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-writings",
+      "title": "曹叡诏除黄初时奏曹植罪状的文书，辑其赋颂诗铭杂论百余篇",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-zhi-jin",
+      "title": "曹志入晋改封鄄城公，历乐平、章武、赵郡，后任国子博士、博士祭酒",
+      "locations": [
+        {
+          "name": "鄄城",
+          "role": "封邑",
+          "placeId": "han-geo-9e4f88884a9b",
+          "precision": "historical-region"
+        },
+        {
+          "name": "乐平",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "章武",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "赵郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-zhi-removal",
+      "title": "曹志谏齐王攸远出，被免官，后复任散骑常侍",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-zhi-death",
+      "title": "曹志居母丧得疾，太康九年卒，谥定公",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-xiong-death",
+      "title": "曹熊早卒，卒年未详",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-bing",
+      "title": "曹炳继曹熊，食邑二千五百户",
+      "locations": [
+        {
+          "name": "萧",
+          "role": "封国",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-extinction",
+      "title": "曹炳卒无子，萧国除；传作六年，不径系为青龙六年",
+      "locations": [
+        {
+          "name": "萧",
+          "role": "封国",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-yang-ji",
+      "title": "杨准于晋惠帝末任冀州刺史",
+      "locations": [
+        {
+          "name": "冀州",
+          "role": "辖地",
+          "placeId": "eh-ji-zhou",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-sons",
+      "title": "杨准遣二子拜见裴頠与乐广，两人对杨峤、杨髦各有品评",
+      "locations": []
+    },
+    {
+      "id": "sgz-v19-kai-enlarge",
+      "title": "曹楷在正元、景元初接连增邑，总计四千四百户",
+      "locations": [
+        {
+          "name": "济南",
+          "role": "封国",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v19-chong-death",
+      "title": "魏略记丁冲与诸将饮酒后醉死",
+      "locations": []
     }
   ],
   "unresolvedActors": [
+    {
+      "name": "杨修",
+      "events": [
+        "sgz-cao-pi-crown-prince",
+        "sgz-v19-yang-death",
+        "sgz-v19-yang-office",
+        "sgz-v19-correspondence",
+        "sgz-v19-reply",
+        "sgz-v19-sword",
+        "sgz-v19-wuzhi",
+        "sgz-v19-answers",
+        "sgz-v19-gates"
+      ]
+    },
     {
       "name": "邢贞",
       "events": [
@@ -22419,6 +22949,17 @@
       ]
     },
     {
+      "name": "曹志",
+      "events": [
+        "sgz-cao-zhi-dies-232",
+        "sgz-v19-zhi-heir",
+        "sgz-v19-zhi-ye",
+        "sgz-v19-zhi-jin",
+        "sgz-v19-zhi-removal",
+        "sgz-v19-zhi-death"
+      ]
+    },
+    {
       "name": "毕轨",
       "events": [
         "sgz-bi-gui-yinguan-233",
@@ -23307,7 +23848,8 @@
     {
       "name": "司马攸",
       "events": [
-        "sgz-v5-zhen-de-remonstrance"
+        "sgz-v5-zhen-de-remonstrance",
+        "sgz-v19-zhi-removal"
       ]
     },
     {
@@ -24519,7 +25061,8 @@
         "sgz-v9-mao-recall",
         "sgz-v9-mao-case",
         "sgz-v9-mao-marriage",
-        "sgz-v9-mao-guanzhong"
+        "sgz-v9-mao-guanzhong",
+        "sgz-v19-ding-marriage"
       ]
     },
     {
@@ -27695,6 +28238,88 @@
       "name": "王览",
       "events": [
         "sgz-v18-wanglan"
+      ]
+    },
+    {
+      "name": "曹楷",
+      "events": [
+        "sgz-v19-kai-inherit",
+        "sgz-v19-kai-county",
+        "sgz-v19-kai-kingdom",
+        "sgz-v19-kai-penalty",
+        "sgz-v19-kai-jinan",
+        "sgz-v19-kai-jin",
+        "sgz-v19-kai-enlarge"
+      ]
+    },
+    {
+      "name": "王髦",
+      "events": [
+        "sgz-v19-sword"
+      ]
+    },
+    {
+      "name": "刘脩（刘表子）",
+      "events": [
+        "sgz-v19-liuxiu"
+      ]
+    },
+    {
+      "name": "杨嚣",
+      "events": [
+        "sgz-v19-yang-xiao"
+      ]
+    },
+    {
+      "name": "杨准",
+      "events": [
+        "sgz-v19-yang-zhun",
+        "sgz-v19-yang-ji",
+        "sgz-v19-sons"
+      ]
+    },
+    {
+      "name": "司马颖",
+      "events": [
+        "sgz-v19-yang-zhun"
+      ]
+    },
+    {
+      "name": "丁冲",
+      "events": [
+        "sgz-v19-dingchong",
+        "sgz-v19-chong-death"
+      ]
+    },
+    {
+      "name": "灌均",
+      "events": [
+        "sgz-v19-guanjun"
+      ]
+    },
+    {
+      "name": "清河长公主",
+      "events": [
+        "sgz-v19-plea"
+      ]
+    },
+    {
+      "name": "曹炳",
+      "events": [
+        "sgz-v19-bing",
+        "sgz-v19-extinction"
+      ]
+    },
+    {
+      "name": "裴頠",
+      "events": [
+        "sgz-v19-sons"
+      ]
+    },
+    {
+      "name": "乐广",
+      "events": [
+        "sgz-v19-sons"
       ]
     },
     {
