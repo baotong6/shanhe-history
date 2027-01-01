@@ -1270,7 +1270,59 @@
         "layer": "body",
         "quote": "使拒夏侯惇、于禁等於博望"
       },
-      "summary": "刘备在博望抵御夏侯惇、于禁等。传中记刘备先焚毁营地佯退，再以伏兵反击。"
+      "summary": "刘备在博望抵御夏侯惇、于禁等。传中记刘备先焚毁营地佯退，再以伏兵反击。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "本传叙于黎阳运输之后"
+          },
+          "participants": [
+            {
+              "name": "李典",
+              "personId": "p-0097",
+              "role": "赴救",
+              "presence": "attested"
+            },
+            {
+              "name": "夏侯惇",
+              "personId": "sgz-b09-01",
+              "role": "追敌",
+              "presence": "attested"
+            },
+            {
+              "name": "于禁",
+              "personId": "p-0105",
+              "role": "追敌",
+              "presence": "attested"
+            },
+            {
+              "name": "刘备",
+              "personId": "person-1",
+              "role": "退兵",
+              "presence": "attested"
+            }
+          ],
+          "locations": [
+            {
+              "name": "叶",
+              "role": "述及",
+              "placeId": null,
+              "precision": "unknown"
+            }
+          ],
+          "citation": {
+            "volume": 18,
+            "paragraphId": "sgz-v18-p0002",
+            "sectionId": "sgz-v18-s01",
+            "layer": "body",
+            "quote": "典往救，備望見救至"
+          },
+          "summary": "李典传记刘备北侵至叶，惇等追击失利，李典赴救。"
+        }
+      ]
     },
     {
       "id": "sgz-liu-bei-gong-an",
@@ -11365,7 +11417,49 @@
         "layer": "body",
         "quote": "布將薛蘭、李封屯鉅野，太祖攻之"
       },
-      "summary": "曹操进攻吕布部将薛兰、李封所屯巨野。"
+      "summary": "曹操进攻吕布部将薛兰、李封所屯巨野。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 195,
+            "endYear": 195,
+            "polityId": "han",
+            "era": "兴平",
+            "eraYear": 2,
+            "original": "兴平二年"
+          },
+          "participants": [
+            {
+              "name": "李整",
+              "personId": null,
+              "role": "领父兵参战",
+              "presence": "unspecified"
+            },
+            {
+              "name": "薛兰",
+              "personId": null,
+              "role": "被攻",
+              "presence": "unspecified"
+            },
+            {
+              "name": "李封",
+              "personId": null,
+              "role": "被攻",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 18,
+            "paragraphId": "sgz-v18-p0001",
+            "sectionId": "sgz-v18-s01",
+            "layer": "body",
+            "quote": "與諸將擊蘭、封"
+          },
+          "summary": "李整奉命领李乾旧部，与诸将击薛兰李封。"
+        }
+      ]
     },
     {
       "id": "sgz-lu-bu-dongmin-195",
@@ -16849,6 +16943,51 @@
             "quote": "會太祖自征之，乃拔"
           },
           "summary": "乐进与高干军连续交战，至曹操亲征方拔壶关。"
+        },
+        {
+          "time": {
+            "inferredWindow": true,
+            "precision": "range",
+            "startYear": 205,
+            "endYear": 206,
+            "original": "高干据壶关至败走"
+          },
+          "participants": [
+            {
+              "name": "李典",
+              "personId": "p-0097",
+              "role": "围攻",
+              "presence": "attested"
+            },
+            {
+              "name": "乐进",
+              "personId": "p-0098",
+              "role": "围攻",
+              "presence": "attested"
+            },
+            {
+              "name": "高干",
+              "personId": "p-0075",
+              "role": "被围",
+              "presence": "attested"
+            }
+          ],
+          "locations": [
+            {
+              "name": "壶关",
+              "role": "现场",
+              "placeId": "huguan",
+              "precision": "historical-region"
+            }
+          ],
+          "citation": {
+            "volume": 18,
+            "paragraphId": "sgz-v18-p0002",
+            "sectionId": "sgz-v18-s01",
+            "layer": "body",
+            "quote": "與樂進圍高幹於壺關"
+          },
+          "summary": "李典乐进围高干于壶关。"
         }
       ]
     },
@@ -20228,7 +20367,56 @@
         "layer": "body",
         "quote": "權在濡須口築城拒守"
       },
-      "summary": "建安二十二年的濡须口战事，与十八年那次分开。"
+      "summary": "建安二十二年的濡须口战事，与十八年那次分开。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 217,
+            "endYear": 217,
+            "polityId": "han",
+            "era": "建安",
+            "eraYear": 22,
+            "original": "建安二十二年"
+          },
+          "participants": [
+            {
+              "name": "臧霸",
+              "personId": "sgz-b18-03",
+              "role": "前锋",
+              "presence": "attested"
+            },
+            {
+              "name": "张辽",
+              "personId": "p-0066",
+              "role": "前锋",
+              "presence": "attested"
+            },
+            {
+              "name": "曹操",
+              "personId": "person-6",
+              "role": "主将",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [
+            {
+              "name": "濡须口",
+              "role": "现场",
+              "placeId": "ruxu",
+              "precision": "historical-region"
+            }
+          ],
+          "citation": {
+            "volume": 18,
+            "paragraphId": "sgz-v18-p0010",
+            "sectionId": "sgz-v18-s03",
+            "layer": "body",
+            "quote": "霸止之曰"
+          },
+          "summary": "濡须遇霖雨，臧霸劝张辽等候军令，后拜扬威将军。"
+        }
+      ]
     },
     {
       "id": "sgz-xiahou-dun-juchao-217",
@@ -22656,6 +22844,53 @@
             "quote": "超走漢中從張魯"
           },
           "summary": "马超受赵衢等进讨走汉中。"
+        },
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 214,
+            "endYear": 214,
+            "polityId": "han",
+            "era": "建安",
+            "eraYear": 19,
+            "original": "建安十九年"
+          },
+          "participants": [
+            {
+              "name": "庞德",
+              "personId": "p-0106",
+              "role": "随行",
+              "presence": "attested"
+            },
+            {
+              "name": "马超",
+              "personId": "p-0085",
+              "role": "投奔",
+              "presence": "attested"
+            },
+            {
+              "name": "张鲁",
+              "personId": "p-0095",
+              "role": "受投",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [
+            {
+              "name": "汉中",
+              "role": "到达",
+              "placeId": null,
+              "precision": "unknown"
+            }
+          ],
+          "citation": {
+            "volume": 18,
+            "paragraphId": "sgz-v18-p0024",
+            "sectionId": "sgz-v18-s10",
+            "layer": "body",
+            "quote": "後復隨超奔漢中，從張魯"
+          },
+          "summary": "此为保冀城之后的另一段行程。"
         }
       ]
     },
@@ -23622,6 +23857,53 @@
             "quote": "华惧，出所执乞降"
           },
           "summary": "黄华闻麹演兵败，释放所执而降，苏则还金城。"
+        },
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 220,
+            "endYear": 220,
+            "polityId": "wei",
+            "era": "黄初",
+            "eraYear": 1,
+            "original": "黄初元年"
+          },
+          "participants": [
+            {
+              "name": "黄华",
+              "personId": null,
+              "role": "归降",
+              "presence": "unspecified"
+            },
+            {
+              "name": "苏则",
+              "personId": "sgz-b16-02",
+              "role": "受降",
+              "presence": "unspecified"
+            },
+            {
+              "name": "张就",
+              "personId": null,
+              "role": "获释",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [
+            {
+              "name": "酒泉",
+              "role": "辖地",
+              "placeId": "han-geo-e867045f25c0",
+              "precision": "historical-region"
+            }
+          ],
+          "citation": {
+            "volume": 18,
+            "paragraphId": "sgz-v18-p0030",
+            "sectionId": "sgz-v18-s14",
+            "layer": "body",
+            "quote": "遂詣金城太守蘇則降"
+          },
+          "summary": "黄华顾虑西面张恭兵而降苏则，张就获全。"
         }
       ]
     },
@@ -27469,7 +27751,44 @@
         "layer": "body",
         "quote": "遣屯騎校尉任福、步兵校尉段昭與青州刺史討平之"
       },
-      "summary": "魏廷遣任福、段昭与青州刺史讨平事变并宽赦胁从者，行动在利成郡范围，具体地点待核。"
+      "summary": "魏廷遣任福、段昭与青州刺史讨平事变并宽赦胁从者，行动在利成郡范围，具体地点待核。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 225,
+            "endYear": 225,
+            "polityId": "wei",
+            "era": "黄初",
+            "eraYear": 6,
+            "original": "黄初六年"
+          },
+          "participants": [
+            {
+              "name": "吕虔",
+              "personId": "sgz-b18-06",
+              "role": "参讨",
+              "presence": "attested"
+            }
+          ],
+          "locations": [
+            {
+              "name": "利城",
+              "role": "现场",
+              "placeId": null,
+              "precision": "unknown"
+            }
+          ],
+          "citation": {
+            "volume": 18,
+            "paragraphId": "sgz-v18-p0018",
+            "sectionId": "sgz-v18-s07",
+            "layer": "body",
+            "quote": "討利城叛賊"
+          },
+          "summary": "吕虔讨利城叛众有功，明帝即位后徙封万年亭侯。"
+        }
+      ]
     },
     {
       "id": "sgz-cao-jian-dongwuyang-225",
@@ -28531,6 +28850,50 @@
             "quote": "封新野侯。孫權以五萬眾自圍聘於石陽，甚急，聘堅守不動，權住二十餘日乃解去。聘"
           },
           "summary": "孙权攻江夏，文聘坚守。"
+        },
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 226,
+            "endYear": 226,
+            "polityId": "wei",
+            "era": "黄初",
+            "eraYear": 7,
+            "original": "黄初七年"
+          },
+          "participants": [
+            {
+              "name": "文聘",
+              "personId": "sgz-b18-05",
+              "role": "守御",
+              "presence": "attested"
+            },
+            {
+              "name": "孙权",
+              "personId": "person-12",
+              "role": "临城",
+              "presence": "attested"
+            }
+          ],
+          "locations": [
+            {
+              "name": "石阳",
+              "role": "现场",
+              "placeId": null,
+              "precision": "unknown"
+            }
+          ],
+          "citation": {
+            "volume": 18,
+            "paragraphId": "sgz-v18-p0014",
+            "sectionId": "sgz-v18-s05",
+            "layer": "annotation",
+            "quote": "遂不敢攻而去",
+            "annotationId": "sgz-v18-p0014-n01",
+            "citedWork": "《魏略》"
+          },
+          "summary": "魏略记孙权疑有外救而去；正文记围二十余日解去、文聘追击，裴注明指相反。",
+          "variantAccount": true
         }
       ]
     },
@@ -47328,7 +47691,7 @@
       "id": "sgz-wei-18-9-1",
       "category": "战事",
       "title": "臧霸被推为首领，屯驻开阳",
-      "placeId": null,
+      "placeId": "sgz-v18-site-kaiyang",
       "sourceOrder": 18001830,
       "reviewStatus": "原文定位，待专题复核",
       "time": {
@@ -47350,8 +47713,8 @@
         {
           "name": "开阳",
           "role": "现场",
-          "placeId": null,
-          "precision": "unknown"
+          "placeId": "sgz-v18-site-kaiyang",
+          "precision": "historical-region"
         }
       ],
       "citation": {
@@ -47361,7 +47724,60 @@
         "layer": "body",
         "quote": "尹禮等並聚眾，霸為帥，屯於開陽。太祖之討呂布也，霸等將兵助布。既禽布，霸"
       },
-      "summary": "臧霸被推为首领，屯驻开阳。"
+      "summary": "臧霸被推为首领，屯驻开阳。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "inferredWindow": true,
+            "precision": "range",
+            "startYear": 184,
+            "endYear": 198,
+            "original": "陶谦讨黄巾后至下邳陷前"
+          },
+          "participants": [
+            {
+              "name": "孙观",
+              "personId": "sgz-b18-04",
+              "role": "聚众",
+              "presence": "attested"
+            },
+            {
+              "name": "尹礼",
+              "personId": null,
+              "role": "聚众",
+              "presence": "attested"
+            },
+            {
+              "name": "吴敦",
+              "personId": null,
+              "role": "聚众",
+              "presence": "attested"
+            },
+            {
+              "name": "臧霸",
+              "personId": "sgz-b18-03",
+              "role": "为帅",
+              "presence": "attested"
+            }
+          ],
+          "locations": [
+            {
+              "name": "开阳",
+              "role": "现场",
+              "placeId": "sgz-v18-site-kaiyang",
+              "precision": "historical-region"
+            }
+          ],
+          "citation": {
+            "volume": 18,
+            "paragraphId": "sgz-v18-p0009",
+            "sectionId": "sgz-v18-s03",
+            "layer": "body",
+            "quote": "與孫觀、吳敦、尹禮等並聚眾"
+          },
+          "summary": "臧霸与孙观吴敦尹礼等在徐州合众，屯开阳。"
+        }
+      ]
     },
     {
       "id": "sgz-wei-18-14-1",
@@ -53015,7 +53431,56 @@
         "layer": "body",
         "quote": "軍淳于，遣進與李典擊之"
       },
-      "summary": "乐进与李典击破管承。"
+      "summary": "乐进与李典击破管承。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 206,
+            "endYear": 206,
+            "polityId": "han",
+            "era": "建安",
+            "eraYear": 11,
+            "original": "建安十一年"
+          },
+          "participants": [
+            {
+              "name": "李典",
+              "personId": "p-0097",
+              "role": "参战",
+              "presence": "attested"
+            },
+            {
+              "name": "乐进",
+              "personId": "p-0098",
+              "role": "参战",
+              "presence": "attested"
+            },
+            {
+              "name": "管承",
+              "personId": null,
+              "role": "被击",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [
+            {
+              "name": "长广",
+              "role": "现场",
+              "placeId": null,
+              "precision": "unknown"
+            }
+          ],
+          "citation": {
+            "volume": 18,
+            "paragraphId": "sgz-v18-p0002",
+            "sectionId": "sgz-v18-s01",
+            "layer": "body",
+            "quote": "擊管承於長廣"
+          },
+          "summary": "本传记李典与乐进击管承于长广。"
+        }
+      ]
     },
     {
       "id": "sgz-wei-17-r2-19",
@@ -57807,6 +58272,39 @@
             "citedWork": "《汉晋春秋》"
           },
           "summary": "《汉晋春秋》记曹髦向三老王祥乞言。所引原文为「帝乞言於祥」。"
+        },
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "曹髦入学时"
+          },
+          "participants": [
+            {
+              "name": "王祥",
+              "personId": "sgz-b18-07",
+              "role": "任三老",
+              "presence": "unspecified"
+            },
+            {
+              "name": "曹髦",
+              "personId": "p-0155",
+              "role": "入学",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 18,
+            "paragraphId": "sgz-v18-p0018",
+            "sectionId": "sgz-v18-s07",
+            "layer": "annotation",
+            "quote": "以祥為三老",
+            "annotationId": "sgz-v18-p0018-n01",
+            "citedWork": "王隐《晋书》"
+          },
+          "summary": "王隐晋书补见曹髦入学以王祥为三老。"
         }
       ]
     },
@@ -58838,7 +59336,48 @@
         "annotationId": "sgz-v04-p0074-n01",
         "citedWork": "《汉晋春秋》"
       },
-      "summary": "王祥、何曾、荀顗拜会晋王，王祥长揖。所引原文为「顗遂拜，而祥獨長揖」。"
+      "summary": "王祥、何曾、荀顗拜会晋王，王祥长揖。所引原文为「顗遂拜，而祥獨長揖」。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "司马昭初为晋王时"
+          },
+          "participants": [
+            {
+              "name": "王祥",
+              "personId": "sgz-b18-07",
+              "role": "不从",
+              "presence": "unspecified"
+            },
+            {
+              "name": "荀顗",
+              "personId": null,
+              "role": "邀行礼",
+              "presence": "unspecified"
+            },
+            {
+              "name": "司马昭",
+              "personId": "p-0163",
+              "role": "受谒",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 18,
+            "paragraphId": "sgz-v18-p0018",
+            "sectionId": "sgz-v18-s07",
+            "layer": "annotation",
+            "quote": "祥不從",
+            "annotationId": "sgz-v18-p0018-n01",
+            "citedWork": "王隐《晋书》"
+          },
+          "summary": "王隐记王祥不从荀顗尽敬之议。"
+        }
+      ]
     },
     {
       "id": "sgz-v4-yongan",
@@ -86636,6 +87175,43 @@
             "quote": "詣禁降"
           },
           "summary": "昌豨再叛后向故交于禁投降，当时曹操驻淳于。"
+        },
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "与于禁讨昌豨时"
+          },
+          "participants": [
+            {
+              "name": "臧霸",
+              "personId": "sgz-b18-03",
+              "role": "参讨",
+              "presence": "unspecified"
+            },
+            {
+              "name": "于禁",
+              "personId": "p-0105",
+              "role": "参讨",
+              "presence": "unspecified"
+            },
+            {
+              "name": "昌豨",
+              "personId": null,
+              "role": "被讨",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 18,
+            "paragraphId": "sgz-v18-p0010",
+            "sectionId": "sgz-v18-s03",
+            "layer": "body",
+            "quote": "又與于禁討昌豨"
+          },
+          "summary": "臧霸传补见其与于禁讨昌豨。"
         }
       ],
       "primaryTime": {
@@ -86699,7 +87275,83 @@
         "layer": "body",
         "quote": "斬和，平諸縣"
       },
-      "summary": "济南、乐安黄巾起事，具体交战县未载。"
+      "summary": "济南、乐安黄巾起事，具体交战县未载。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "徐和起事时"
+          },
+          "participants": [
+            {
+              "name": "臧霸",
+              "personId": "sgz-b18-03",
+              "role": "参讨",
+              "presence": "unspecified"
+            },
+            {
+              "name": "夏侯渊",
+              "personId": "p-0104",
+              "role": "主将",
+              "presence": "unspecified"
+            },
+            {
+              "name": "徐和",
+              "personId": null,
+              "role": "被讨",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 18,
+            "paragraphId": "sgz-v18-p0010",
+            "sectionId": "sgz-v18-s03",
+            "layer": "body",
+            "quote": "與夏侯淵討黃巾餘賊徐和等"
+          },
+          "summary": "臧霸随夏侯渊讨徐和等，迁徐州刺史。"
+        },
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "夏侯渊击徐和时"
+          },
+          "participants": [
+            {
+              "name": "吕虔",
+              "personId": "sgz-b18-06",
+              "role": "会击",
+              "presence": "unspecified"
+            },
+            {
+              "name": "夏侯渊",
+              "personId": "p-0104",
+              "role": "领军",
+              "presence": "unspecified"
+            },
+            {
+              "name": "徐和",
+              "personId": null,
+              "role": "被攻",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 18,
+            "paragraphId": "sgz-v18-p0017",
+            "sectionId": "sgz-v18-s06",
+            "layer": "body",
+            "quote": "虔引兵與夏侯淵會擊之"
+          },
+          "summary": "吕虔传记与夏侯渊会击徐和。"
+        }
+      ]
     },
     {
       "id": "sgz-v9-yuan-leixu",
@@ -89049,6 +89701,51 @@
             "quote": "遼與諸將破權將呂範"
           },
           "summary": "张辽抱病与诸将破吕范军。"
+        },
+        {
+          "time": {
+            "inferredWindow": true,
+            "precision": "range",
+            "startYear": 222,
+            "endYear": 223,
+            "original": "魏吴洞口之战"
+          },
+          "participants": [
+            {
+              "name": "臧霸",
+              "personId": "sgz-b18-03",
+              "role": "参战",
+              "presence": "attested"
+            },
+            {
+              "name": "曹休",
+              "personId": "p-0118",
+              "role": "领军",
+              "presence": "unspecified"
+            },
+            {
+              "name": "吕范",
+              "personId": "sgz-b56-04",
+              "role": "敌将",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [
+            {
+              "name": "洞浦",
+              "role": "现场",
+              "placeId": null,
+              "precision": "unknown"
+            }
+          ],
+          "citation": {
+            "volume": 18,
+            "paragraphId": "sgz-v18-p0011",
+            "sectionId": "sgz-v18-s03",
+            "layer": "body",
+            "quote": "破呂範於洞浦"
+          },
+          "summary": "臧霸随曹休击吕范于洞浦，后征为执金吾。"
         }
       ]
     },
@@ -110826,6 +111523,45 @@
           },
           "summary": "《庞德传》记袁谭遣军，并称庞德为前锋、亲斩郭援。卷十三与卷十五将郭援系于袁尚。",
           "variantAccount": true
+        },
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "破郭援后"
+          },
+          "participants": [
+            {
+              "name": "庞德",
+              "personId": "p-0106",
+              "role": "示首",
+              "presence": "unspecified"
+            },
+            {
+              "name": "钟繇",
+              "personId": "sgz-b13-01",
+              "role": "识认",
+              "presence": "unspecified"
+            },
+            {
+              "name": "郭援",
+              "personId": null,
+              "role": "遇害",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 18,
+            "paragraphId": "sgz-v18-p0024",
+            "sectionId": "sgz-v18-s10",
+            "layer": "annotation",
+            "quote": "繇見之而哭",
+            "annotationId": "sgz-v18-p0024-n02",
+            "citedWork": "《魏略》"
+          },
+          "summary": "魏略记庞德战后示首，钟繇认出是其甥郭援。"
         }
       ]
     },
@@ -134164,7 +134900,56 @@
         "layer": "body",
         "quote": "其分遼典邑各百戸"
       },
-      "summary": "曹丕追念张辽、李典合肥功，各分百户、赐一子关内侯。"
+      "summary": "曹丕追念张辽、李典合肥功，各分百户、赐一子关内侯。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 220,
+            "endYear": 220,
+            "polityId": "wei",
+            "era": "黄初",
+            "eraYear": 1,
+            "original": "黄初元年"
+          },
+          "participants": [
+            {
+              "name": "李典",
+              "personId": "p-0097",
+              "role": "追谥",
+              "presence": "unspecified"
+            },
+            {
+              "name": "李祯",
+              "personId": null,
+              "role": "增邑",
+              "presence": "unspecified"
+            },
+            {
+              "name": "曹丕",
+              "personId": "p-0074",
+              "role": "追赏",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [
+            {
+              "name": "合肥",
+              "role": "述及",
+              "placeId": "hefei",
+              "precision": "historical-region"
+            }
+          ],
+          "citation": {
+            "volume": 18,
+            "paragraphId": "sgz-v18-p0003",
+            "sectionId": "sgz-v18-s01",
+            "layer": "body",
+            "quote": "謚典曰愍侯"
+          },
+          "summary": "文帝追念合肥之功，增李祯邑，封李典一子，谥典愍侯。"
+        }
+      ]
     },
     {
       "id": "sgz-v17-liao-gift",
@@ -136428,6 +137213,4840 @@
         "citedWork": "《魏书》"
       },
       "summary": "朱灵率冀州新兵赴许南，至阳翟平程昂等叛，曹操手书慰之。"
+    },
+    {
+      "id": "sgz-v18-li-qian",
+      "category": "人物活动",
+      "title": "李乾在乘氏聚宾客数千家",
+      "placeId": "han-geo-b7fbc22fdd9b",
+      "sourceOrder": 18003558,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "从曹操前"
+      },
+      "participants": [
+        {
+          "name": "李乾",
+          "personId": null,
+          "role": "聚众",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "乘氏",
+          "role": "现场",
+          "placeId": "han-geo-b7fbc22fdd9b",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0001",
+        "sectionId": "sgz-v18-s01",
+        "layer": "body",
+        "quote": "有雄氣，合賓客數千家在乘氏"
+      },
+      "summary": "李乾在乘氏聚宾客数千家。"
+    },
+    {
+      "id": "sgz-v18-shouzhang",
+      "category": "战事",
+      "title": "李乾随曹操在寿张击黄巾，继从击袁术、征徐州",
+      "placeId": "shouzhang",
+      "sourceOrder": 18003559,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 190,
+        "endYear": 193,
+        "original": "本传称初平中"
+      },
+      "participants": [
+        {
+          "name": "李乾",
+          "personId": null,
+          "role": "随征",
+          "presence": "attested"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "主将",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "寿张",
+          "role": "现场",
+          "placeId": "shouzhang",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0001",
+        "sectionId": "sgz-v18-s01",
+        "layer": "body",
+        "quote": "破黃巾於壽張"
+      },
+      "summary": "李乾随曹操在寿张击黄巾，继从击袁术、征徐州。"
+    },
+    {
+      "id": "sgz-v18-qian-death",
+      "category": "人物活动",
+      "title": "李乾奉命还乘氏慰劳诸县，拒薛兰李封招降遇害",
+      "placeId": "han-geo-b7fbc22fdd9b",
+      "sourceOrder": 18003560,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 194,
+        "endYear": 195,
+        "original": "吕布乱兖州至薛兰李封败亡"
+      },
+      "participants": [
+        {
+          "name": "李乾",
+          "personId": null,
+          "role": "遇害",
+          "presence": "attested"
+        },
+        {
+          "name": "薛兰",
+          "personId": null,
+          "role": "招降",
+          "presence": "unspecified"
+        },
+        {
+          "name": "李封",
+          "personId": null,
+          "role": "招降",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "乘氏",
+          "role": "现场",
+          "placeId": "han-geo-b7fbc22fdd9b",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0001",
+        "sectionId": "sgz-v18-s01",
+        "layer": "body",
+        "quote": "乾不聽，遂殺乾"
+      },
+      "summary": "李乾奉命还乘氏慰劳诸县，拒薛兰李封招降遇害。"
+    },
+    {
+      "id": "sgz-v18-zheng",
+      "category": "任官",
+      "title": "李整以功迁青州刺史，卒后李典领其军，历颍阴令、中郎将、离狐太守",
+      "placeId": null,
+      "sourceOrder": 18003562,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "平兖州诸县后"
+      },
+      "participants": [
+        {
+          "name": "李整",
+          "personId": null,
+          "role": "迁官",
+          "presence": "unspecified"
+        },
+        {
+          "name": "李典",
+          "personId": "p-0097",
+          "role": "继领",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "青州",
+          "role": "辖地",
+          "placeId": "sgz-wei-geo-0e16543ac983",
+          "precision": "historical-region"
+        },
+        {
+          "name": "颍阴",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "离狐",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0001",
+        "sectionId": "sgz-v18-s01",
+        "layer": "body",
+        "quote": "典徙潁陰令"
+      },
+      "summary": "李整以功迁青州刺史，卒后李典领其军，历颍阴令、中郎将、离狐太守。"
+    },
+    {
+      "id": "sgz-v18-study",
+      "category": "人物活动",
+      "title": "李典就师读左传，曹操以治民之政试其才",
+      "placeId": null,
+      "sourceOrder": 18003563,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "受试治民前"
+      },
+      "participants": [
+        {
+          "name": "李典",
+          "personId": "p-0097",
+          "role": "从学",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0001",
+        "sectionId": "sgz-v18-s01",
+        "layer": "annotation",
+        "quote": "乃就師讀《春秋左氏傳》",
+        "annotationId": "sgz-v18-p0001-n01",
+        "citedWork": "《魏书》"
+      },
+      "summary": "李典就师读左传，曹操以治民之政试其才。"
+    },
+    {
+      "id": "sgz-v18-anmin",
+      "category": "任官",
+      "title": "李典拜裨将军屯安民",
+      "placeId": null,
+      "sourceOrder": 18003664,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "官渡破绍后"
+      },
+      "participants": [
+        {
+          "name": "李典",
+          "personId": "p-0097",
+          "role": "屯驻",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "安民",
+          "role": "现场",
+          "placeId": "sgz-v18-site-anmin",
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0002",
+        "sectionId": "sgz-v18-s01",
+        "layer": "body",
+        "quote": "屯安民"
+      },
+      "summary": "李典拜裨将军屯安民。"
+    },
+    {
+      "id": "sgz-v18-gaofan",
+      "category": "战事",
+      "title": "李典等北渡击破高蕃，运粮水道复通",
+      "placeId": null,
+      "sourceOrder": 18003665,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 202,
+        "endYear": 203,
+        "original": "黎阳讨袁谭袁尚期间"
+      },
+      "participants": [
+        {
+          "name": "李典",
+          "personId": "p-0097",
+          "role": "渡河",
+          "presence": "attested"
+        },
+        {
+          "name": "程昱",
+          "personId": "sgz-b14-01",
+          "role": "同议",
+          "presence": "unspecified"
+        },
+        {
+          "name": "高蕃",
+          "personId": null,
+          "role": "断水道",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "河上",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "黎阳",
+          "role": "目的地",
+          "placeId": "liyang",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0002",
+        "sectionId": "sgz-v18-s01",
+        "layer": "body",
+        "quote": "水道得通"
+      },
+      "summary": "李典等北渡击破高蕃，运粮水道复通。"
+    },
+    {
+      "id": "sgz-v18-migration",
+      "category": "人物活动",
+      "title": "李典请迁宗族部曲，自乘氏徙一万三千余口居邺",
+      "placeId": "ye",
+      "sourceOrder": 18003669,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "迁捕虏将军后"
+      },
+      "participants": [
+        {
+          "name": "李典",
+          "personId": "p-0097",
+          "role": "请徙",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "许徙",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "乘氏",
+          "role": "出发",
+          "placeId": "han-geo-b7fbc22fdd9b",
+          "precision": "historical-region"
+        },
+        {
+          "name": "邺",
+          "role": "到达",
+          "placeId": "ye",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0002",
+        "sectionId": "sgz-v18-s01",
+        "layer": "body",
+        "quote": "遂徙部曲宗族萬三千餘口居鄴"
+      },
+      "summary": "李典请迁宗族部曲，自乘氏徙一万三千余口居邺。"
+    },
+    {
+      "id": "sgz-v18-dian-death",
+      "category": "人物活动",
+      "title": "李典卒年三十六，子李祯嗣爵",
+      "placeId": null,
+      "sourceOrder": 18003771,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "仅载享年"
+      },
+      "participants": [
+        {
+          "name": "李典",
+          "personId": "p-0097",
+          "role": "卒",
+          "presence": "unspecified"
+        },
+        {
+          "name": "李祯",
+          "personId": null,
+          "role": "嗣爵",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0003",
+        "sectionId": "sgz-v18-s01",
+        "layer": "body",
+        "quote": "年三十六薨"
+      },
+      "summary": "李典卒年三十六，子李祯嗣爵。"
+    },
+    {
+      "id": "sgz-v18-langling",
+      "category": "人物活动",
+      "title": "李通陈恭在朗陵起兵",
+      "placeId": "sgz-v18-site-langling",
+      "sourceOrder": 18003873,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "归曹操前"
+      },
+      "participants": [
+        {
+          "name": "李通",
+          "personId": "sgz-b18-02",
+          "role": "起兵",
+          "presence": "attested"
+        },
+        {
+          "name": "陈恭",
+          "personId": null,
+          "role": "起兵",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "朗陵",
+          "role": "现场",
+          "placeId": "sgz-v18-site-langling",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0004",
+        "sectionId": "sgz-v18-s02",
+        "layer": "body",
+        "quote": "共起兵於朗陵"
+      },
+      "summary": "李通陈恭在朗陵起兵。"
+    },
+    {
+      "id": "sgz-v18-zhouzhi",
+      "category": "人物活动",
+      "title": "李通杀周直，与陈恭合并其营众",
+      "placeId": null,
+      "sourceOrder": 18003874,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "朗陵起兵后"
+      },
+      "participants": [
+        {
+          "name": "李通",
+          "personId": "sgz-b18-02",
+          "role": "杀直",
+          "presence": "unspecified"
+        },
+        {
+          "name": "周直",
+          "personId": null,
+          "role": "遇害",
+          "presence": "unspecified"
+        },
+        {
+          "name": "陈恭",
+          "personId": null,
+          "role": "并营",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0004",
+        "sectionId": "sgz-v18-s02",
+        "layer": "body",
+        "quote": "盡並其營"
+      },
+      "summary": "李通杀周直，与陈恭合并其营众。"
+    },
+    {
+      "id": "sgz-v18-chenge",
+      "category": "人物活动",
+      "title": "陈郃杀陈恭据众，李通破陈郃并祭陈恭墓",
+      "placeId": null,
+      "sourceOrder": 18003875,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "陈恭遇害后"
+      },
+      "participants": [
+        {
+          "name": "李通",
+          "personId": "sgz-b18-02",
+          "role": "报仇",
+          "presence": "unspecified"
+        },
+        {
+          "name": "陈郃",
+          "personId": null,
+          "role": "遇害",
+          "presence": "unspecified"
+        },
+        {
+          "name": "陈恭",
+          "personId": null,
+          "role": "被祭",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0004",
+        "sectionId": "sgz-v18-s02",
+        "layer": "body",
+        "quote": "斬郃首以祭恭墓"
+      },
+      "summary": "陈郃杀陈恭据众，李通破陈郃并祭陈恭墓。"
+    },
+    {
+      "id": "sgz-v18-wuba",
+      "category": "人物活动",
+      "title": "李通生擒吴霸降其众，饥年散家资赈济",
+      "placeId": null,
+      "sourceOrder": 18003876,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "归曹操前"
+      },
+      "participants": [
+        {
+          "name": "李通",
+          "personId": "sgz-b18-02",
+          "role": "擒获",
+          "presence": "unspecified"
+        },
+        {
+          "name": "吴霸",
+          "personId": null,
+          "role": "被擒",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0004",
+        "sectionId": "sgz-v18-s02",
+        "layer": "body",
+        "quote": "生禽黃巾大帥吳霸"
+      },
+      "summary": "李通生擒吴霸降其众，饥年散家资赈济。"
+    },
+    {
+      "id": "sgz-v18-tong-reinforce",
+      "category": "任官",
+      "title": "李通率兵救曹操，破张绣军后拜裨将军封建功侯",
+      "placeId": null,
+      "sourceOrder": 18003977,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 197,
+        "endYear": 198,
+        "original": "曹操讨张绣期间"
+      },
+      "participants": [
+        {
+          "name": "李通",
+          "personId": "sgz-b18-02",
+          "role": "增援",
+          "presence": "attested"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "受援",
+          "presence": "unspecified"
+        },
+        {
+          "name": "张绣",
+          "personId": "p-0054",
+          "role": "被击",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0005",
+        "sectionId": "sgz-v18-s02",
+        "layer": "body",
+        "quote": "通將兵夜詣太祖"
+      },
+      "summary": "李通率兵救曹操，破张绣军后拜裨将军封建功侯。"
+    },
+    {
+      "id": "sgz-v18-law",
+      "category": "人物活动",
+      "title": "赵俨依法治李通妻伯父，李通拒绝为亲属说情",
+      "placeId": null,
+      "sourceOrder": 18003978,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "李通为阳安都尉时"
+      },
+      "participants": [
+        {
+          "name": "李通",
+          "personId": "sgz-b18-02",
+          "role": "拒私请",
+          "presence": "unspecified"
+        },
+        {
+          "name": "赵俨",
+          "personId": "sgz-b23-05",
+          "role": "治罪",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "朗陵",
+          "role": "辖地",
+          "placeId": "sgz-v18-site-langling",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0005",
+        "sectionId": "sgz-v18-s02",
+        "layer": "body",
+        "quote": "朗陵長趙儼收治"
+      },
+      "summary": "赵俨依法治李通妻伯父，李通拒绝为亲属说情。"
+    },
+    {
+      "id": "sgz-v18-seal",
+      "category": "人物活动",
+      "title": "官渡相持时李通拒袁绍、刘表招纳，斩绍使送印绶于曹操",
+      "placeId": null,
+      "sourceOrder": 18003979,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 200,
+        "endYear": 200,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 5,
+        "original": "建安五年"
+      },
+      "participants": [
+        {
+          "name": "李通",
+          "personId": "sgz-b18-02",
+          "role": "拒招",
+          "presence": "unspecified"
+        },
+        {
+          "name": "袁绍",
+          "personId": "p-0030",
+          "role": "遣使",
+          "presence": "unspecified"
+        },
+        {
+          "name": "刘表",
+          "personId": "p-0070",
+          "role": "招通",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "官渡",
+          "role": "述及",
+          "placeId": "guandu",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0005",
+        "sectionId": "sgz-v18-s02",
+        "layer": "body",
+        "quote": "即斬紹使，送印綬詣太祖"
+      },
+      "summary": "官渡相持时李通拒袁绍、刘表招纳，斩绍使送印绶于曹操。"
+    },
+    {
+      "id": "sgz-v18-taoshan",
+      "category": "人物活动",
+      "title": "李通破聚桃山的张赤部",
+      "placeId": null,
+      "sourceOrder": 18003980,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "任汝南太守后"
+      },
+      "participants": [
+        {
+          "name": "李通",
+          "personId": "sgz-b18-02",
+          "role": "攻破",
+          "presence": "attested"
+        },
+        {
+          "name": "张赤",
+          "personId": null,
+          "role": "聚众",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "桃山",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0005",
+        "sectionId": "sgz-v18-s02",
+        "layer": "body",
+        "quote": "聚桃山，通攻破之"
+      },
+      "summary": "李通破聚桃山的张赤部。"
+    },
+    {
+      "id": "sgz-v18-rescue",
+      "category": "战事",
+      "title": "李通迎曹仁军，与截断江陵北道的关羽交战",
+      "placeId": null,
+      "sourceOrder": 18004081,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 208,
+        "endYear": 209,
+        "original": "赤壁后江陵争夺期间"
+      },
+      "participants": [
+        {
+          "name": "李通",
+          "personId": "sgz-b18-02",
+          "role": "迎援",
+          "presence": "attested"
+        },
+        {
+          "name": "关羽",
+          "personId": "person-2",
+          "role": "绝道",
+          "presence": "attested"
+        },
+        {
+          "name": "曹仁",
+          "personId": "p-0076",
+          "role": "受援",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "江陵北道",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0006",
+        "sectionId": "sgz-v18-s02",
+        "layer": "body",
+        "quote": "通率眾擊之"
+      },
+      "summary": "李通迎曹仁军，与截断江陵北道的关羽交战。"
+    },
+    {
+      "id": "sgz-v18-tong-death",
+      "category": "人物活动",
+      "title": "李通途中病卒，年四十二，追增食邑",
+      "placeId": null,
+      "sourceOrder": 18004082,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "迎曹仁军途中"
+      },
+      "participants": [
+        {
+          "name": "李通",
+          "personId": "sgz-b18-02",
+          "role": "病卒",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0006",
+        "sectionId": "sgz-v18-s02",
+        "layer": "body",
+        "quote": "通道得病薨"
+      },
+      "summary": "李通途中病卒，年四十二，追增食邑。"
+    },
+    {
+      "id": "sgz-v18-tong-sons",
+      "category": "任官",
+      "title": "曹丕谥李通刚侯，以李基为奉义中郎将、李绪为平虏中郎将",
+      "placeId": null,
+      "sourceOrder": 18004083,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 1,
+        "original": "黄初元年"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "诏授",
+          "presence": "unspecified"
+        },
+        {
+          "name": "李基",
+          "personId": null,
+          "role": "受任",
+          "presence": "unspecified"
+        },
+        {
+          "name": "李绪",
+          "personId": null,
+          "role": "受任",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "樊城",
+          "role": "述及",
+          "placeId": "fancheng",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0006",
+        "sectionId": "sgz-v18-s02",
+        "layer": "body",
+        "quote": "緒平虜中郎將"
+      },
+      "summary": "曹丕谥李通刚侯，以李基为奉义中郎将、李绪为平虏中郎将。"
+    },
+    {
+      "id": "sgz-v18-libing",
+      "category": "任官",
+      "title": "李绪子李秉官至秦州刺史",
+      "placeId": null,
+      "sourceOrder": 18004084,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "未载确年"
+      },
+      "participants": [
+        {
+          "name": "李秉",
+          "personId": null,
+          "role": "任官",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "秦州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0006",
+        "sectionId": "sgz-v18-s02",
+        "layer": "annotation",
+        "quote": "官至秦州刺史",
+        "annotationId": "sgz-v18-p0006-n01",
+        "citedWork": "王隐《晋书》"
+      },
+      "summary": "李绪子李秉官至秦州刺史。"
+    },
+    {
+      "id": "sgz-v18-precepts",
+      "category": "人物活动",
+      "title": "李秉以昔日答问写成家诫，记司马昭称阮籍慎言",
+      "placeId": null,
+      "sourceOrder": 18004185,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "答司马昭问后"
+      },
+      "participants": [
+        {
+          "name": "李秉",
+          "personId": null,
+          "role": "追述",
+          "presence": "unspecified"
+        },
+        {
+          "name": "司马昭",
+          "personId": "p-0163",
+          "role": "问答",
+          "presence": "unspecified"
+        },
+        {
+          "name": "阮籍",
+          "personId": "sgz-b21-15",
+          "role": "举例",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0007",
+        "sectionId": "sgz-v18-s02",
+        "layer": "annotation",
+        "quote": "必不得已，慎乃為大",
+        "annotationId": "sgz-v18-p0007-n01",
+        "citedWork": "王隐《晋书》"
+      },
+      "summary": "李秉以昔日答问写成家诫，记司马昭称阮籍慎言。"
+    },
+    {
+      "id": "sgz-v18-lizhong",
+      "category": "任官",
+      "title": "李重辞赵王伦右司马，被迫受拜后数日卒",
+      "placeId": null,
+      "sourceOrder": 18004286,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "赵王伦将乱时"
+      },
+      "participants": [
+        {
+          "name": "李重",
+          "personId": null,
+          "role": "被迫受拜",
+          "presence": "unspecified"
+        },
+        {
+          "name": "司马伦",
+          "personId": null,
+          "role": "征用",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0008",
+        "sectionId": "sgz-v18-s02",
+        "layer": "annotation",
+        "quote": "扶曳受拜，數日卒",
+        "annotationId": "sgz-v18-p0008-n01",
+        "citedWork": "《晋诸公赞》"
+      },
+      "summary": "李重辞赵王伦右司马，被迫受拜后数日卒。"
+    },
+    {
+      "id": "sgz-v18-rescue-father",
+      "category": "人物活动",
+      "title": "臧霸在费西山救父臧戒，父子亡命东海",
+      "placeId": null,
+      "sourceOrder": 18004387,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "臧霸十八岁时"
+      },
+      "participants": [
+        {
+          "name": "臧霸",
+          "personId": "sgz-b18-03",
+          "role": "救父",
+          "presence": "attested"
+        },
+        {
+          "name": "臧戒",
+          "personId": null,
+          "role": "获救",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "费西山",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "东海",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0009",
+        "sectionId": "sgz-v18-s03",
+        "layer": "body",
+        "quote": "徑於費西山中要奪之"
+      },
+      "summary": "臧霸在费西山救父臧戒，父子亡命东海。"
+    },
+    {
+      "id": "sgz-v18-tao",
+      "category": "任官",
+      "title": "臧霸从陶谦击黄巾，拜骑都尉",
+      "placeId": null,
+      "sourceOrder": 18004388,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "黄巾起后"
+      },
+      "participants": [
+        {
+          "name": "臧霸",
+          "personId": "sgz-b18-03",
+          "role": "从征",
+          "presence": "unspecified"
+        },
+        {
+          "name": "陶谦",
+          "personId": "person-4",
+          "role": "领军",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0009",
+        "sectionId": "sgz-v18-s03",
+        "layer": "body",
+        "quote": "霸從陶謙擊破之"
+      },
+      "summary": "臧霸从陶谦击黄巾，拜骑都尉。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "从陶谦讨黄巾时"
+          },
+          "participants": [
+            {
+              "name": "孙观",
+              "personId": "sgz-b18-04",
+              "role": "从讨",
+              "presence": "unspecified"
+            },
+            {
+              "name": "臧霸",
+              "personId": "sgz-b18-03",
+              "role": "同起",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 18,
+            "paragraphId": "sgz-v18-p0012",
+            "sectionId": "sgz-v18-s04",
+            "layer": "annotation",
+            "quote": "與臧霸俱起，討黃巾",
+            "annotationId": "sgz-v18-p0012-n01",
+            "citedWork": "《魏书》"
+          },
+          "summary": "魏书记孙观与臧霸俱起，讨黄巾拜骑都尉。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v18-appointments",
+      "category": "人物活动",
+      "title": "曹操擒吕布后召得臧霸，霸招吴敦等归曹，分别领郡",
+      "placeId": null,
+      "sourceOrder": 18004389,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 198,
+        "endYear": 198,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 3,
+        "original": "建安三年"
+      },
+      "participants": [
+        {
+          "name": "臧霸",
+          "personId": "sgz-b18-03",
+          "role": "归曹",
+          "presence": "unspecified"
+        },
+        {
+          "name": "吴敦",
+          "personId": null,
+          "role": "归曹",
+          "presence": "unspecified"
+        },
+        {
+          "name": "尹礼",
+          "personId": null,
+          "role": "归曹",
+          "presence": "unspecified"
+        },
+        {
+          "name": "孙观",
+          "personId": "sgz-b18-04",
+          "role": "归曹",
+          "presence": "unspecified"
+        },
+        {
+          "name": "孙康",
+          "personId": null,
+          "role": "归曹",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "授官",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "琅邪",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "利城",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "东莞",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "北海",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "城阳",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0009",
+        "sectionId": "sgz-v18-s03",
+        "layer": "body",
+        "quote": "皆詣太祖"
+      },
+      "summary": "曹操擒吕布后召得臧霸，霸招吴敦等归曹，分别领郡。"
+    },
+    {
+      "id": "sgz-v18-protect",
+      "category": "人物活动",
+      "title": "臧霸为徐翕毛晖陈情，曹操授二人郡守",
+      "placeId": null,
+      "sourceOrder": 18004390,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "曹操得臧霸后"
+      },
+      "participants": [
+        {
+          "name": "臧霸",
+          "personId": "sgz-b18-03",
+          "role": "保全",
+          "presence": "unspecified"
+        },
+        {
+          "name": "徐翕",
+          "personId": null,
+          "role": "获免",
+          "presence": "unspecified"
+        },
+        {
+          "name": "毛晖",
+          "personId": null,
+          "role": "获免",
+          "presence": "unspecified"
+        },
+        {
+          "name": "刘备",
+          "personId": "person-1",
+          "role": "转告",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "授官",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0009",
+        "sectionId": "sgz-v18-s03",
+        "layer": "body",
+        "quote": "乃皆以翕、暉為郡守"
+      },
+      "summary": "臧霸为徐翕毛晖陈情，曹操授二人郡守。"
+    },
+    {
+      "id": "sgz-v18-qingzhou",
+      "category": "战事",
+      "title": "曹操与袁绍相持时臧霸数次进军青州",
+      "placeId": "sgz-wei-geo-0e16543ac983",
+      "sourceOrder": 18004491,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 200,
+        "endYear": 200,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 5,
+        "original": "建安五年"
+      },
+      "participants": [
+        {
+          "name": "臧霸",
+          "personId": "sgz-b18-03",
+          "role": "进兵",
+          "presence": "attested"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "与绍相拒",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "青州",
+          "role": "现场",
+          "placeId": "sgz-wei-geo-0e16543ac983",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0010",
+        "sectionId": "sgz-v18-s03",
+        "layer": "body",
+        "quote": "霸數以精兵入青州"
+      },
+      "summary": "曹操与袁绍相持时臧霸数次进军青州。"
+    },
+    {
+      "id": "sgz-v18-nanpi",
+      "category": "人物活动",
+      "title": "臧霸等到南皮会贺，请送家属至邺",
+      "placeId": "nanpi",
+      "sourceOrder": 18004492,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 205,
+        "endYear": 205,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 10,
+        "original": "建安十年"
+      },
+      "participants": [
+        {
+          "name": "臧霸",
+          "personId": "sgz-b18-03",
+          "role": "会贺",
+          "presence": "attested"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "受贺",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "南皮",
+          "role": "现场",
+          "placeId": "nanpi",
+          "precision": "historical-region"
+        },
+        {
+          "name": "邺",
+          "role": "目的地",
+          "placeId": "ye",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0010",
+        "sectionId": "sgz-v18-s03",
+        "layer": "body",
+        "quote": "霸等會賀"
+      },
+      "summary": "臧霸等到南皮会贺，请送家属至邺。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 205,
+            "endYear": 205,
+            "polityId": "han",
+            "era": "建安",
+            "eraYear": 10,
+            "original": "建安十年"
+          },
+          "participants": [
+            {
+              "name": "孙观",
+              "personId": "sgz-b18-04",
+              "role": "会贺",
+              "presence": "attested"
+            },
+            {
+              "name": "曹操",
+              "personId": "person-6",
+              "role": "受贺",
+              "presence": "attested"
+            }
+          ],
+          "locations": [
+            {
+              "name": "南皮",
+              "role": "现场",
+              "placeId": "nanpi",
+              "precision": "historical-region"
+            },
+            {
+              "name": "邺",
+              "role": "到达",
+              "placeId": "ye",
+              "precision": "historical-region"
+            }
+          ],
+          "citation": {
+            "volume": 18,
+            "paragraphId": "sgz-v18-p0012",
+            "sectionId": "sgz-v18-s04",
+            "layer": "annotation",
+            "quote": "與太祖會南皮",
+            "annotationId": "sgz-v18-p0012-n01",
+            "citedWork": "《魏书》"
+          },
+          "summary": "魏书记孙观会南皮，遣子弟居邺。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v18-wuzhou",
+      "category": "人物活动",
+      "title": "臧霸访问下邳令武周，武周治其部从事不法",
+      "placeId": "xiapi",
+      "sourceOrder": 18004495,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "臧霸为徐州刺史时"
+      },
+      "participants": [
+        {
+          "name": "臧霸",
+          "personId": "sgz-b18-03",
+          "role": "访令",
+          "presence": "attested"
+        },
+        {
+          "name": "武周",
+          "personId": null,
+          "role": "受访",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "下邳",
+          "role": "现场",
+          "placeId": "xiapi",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0010",
+        "sectionId": "sgz-v18-s03",
+        "layer": "body",
+        "quote": "身詣令捨"
+      },
+      "summary": "臧霸访问下邳令武周，武周治其部从事不法。"
+    },
+    {
+      "id": "sgz-v18-fenglong",
+      "category": "战事",
+      "title": "臧霸与韩当军战于逢龙、夹石，还屯舒，追击舒口救军",
+      "placeId": null,
+      "sourceOrder": 18004496,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "张辽讨陈兰时"
+      },
+      "participants": [
+        {
+          "name": "臧霸",
+          "personId": "sgz-b18-03",
+          "role": "交战",
+          "presence": "attested"
+        },
+        {
+          "name": "韩当",
+          "personId": "sgz-b55-03",
+          "role": "遣兵",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "逢龙",
+          "role": "现场",
+          "placeId": "sgz-v18-site-fenglong",
+          "precision": "unknown"
+        },
+        {
+          "name": "夹石",
+          "role": "现场",
+          "placeId": "sgz-v18-site-jiashi",
+          "precision": "unknown"
+        },
+        {
+          "name": "舒",
+          "role": "到达",
+          "placeId": "sgz-wei-geo-9ce2da63b240",
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0010",
+        "sectionId": "sgz-v18-s03",
+        "layer": "body",
+        "quote": "與戰於逢龍"
+      },
+      "summary": "臧霸与韩当军战于逢龙、夹石，还屯舒，追击舒口救军。"
+    },
+    {
+      "id": "sgz-v18-zang-heirs",
+      "category": "任官",
+      "title": "臧霸谥威侯，臧艾继嗣，历青州刺史、少府，艾后子权嗣",
+      "placeId": null,
+      "sourceOrder": 18004599,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "明帝即位增邑后"
+      },
+      "participants": [
+        {
+          "name": "臧霸",
+          "personId": "sgz-b18-03",
+          "role": "去世",
+          "presence": "unspecified"
+        },
+        {
+          "name": "臧艾",
+          "personId": null,
+          "role": "继嗣",
+          "presence": "unspecified"
+        },
+        {
+          "name": "臧权",
+          "personId": null,
+          "role": "继嗣",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0011",
+        "sectionId": "sgz-v18-s03",
+        "layer": "body",
+        "quote": "謚曰威侯"
+      },
+      "summary": "臧霸谥威侯，臧艾继嗣，历青州刺史、少府，艾后子权嗣。"
+    },
+    {
+      "id": "sgz-v18-zang-disarm",
+      "category": "人物活动",
+      "title": "魏略记青州兵擅去后，曹休转奏臧霸所言，曹丕东巡夺其兵",
+      "placeId": null,
+      "sourceOrder": 18004600,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "曹操死后曹丕东巡时"
+      },
+      "participants": [
+        {
+          "name": "臧霸",
+          "personId": "sgz-b18-03",
+          "role": "来朝",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹休",
+          "personId": "p-0118",
+          "role": "转奏",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "夺兵",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "洛阳",
+          "role": "述及",
+          "placeId": "luoyang",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0011",
+        "sectionId": "sgz-v18-s03",
+        "layer": "annotation",
+        "quote": "因霸來朝而奪其兵",
+        "annotationId": "sgz-v18-p0011-n01",
+        "citedWork": "《魏略》"
+      },
+      "summary": "魏略记青州兵擅去后，曹休转奏臧霸所言，曹丕东巡夺其兵。"
+    },
+    {
+      "id": "sgz-v18-zang-ai",
+      "category": "人物活动",
+      "title": "魏书记臧艾少以才理称，历黄门郎、郡守",
+      "placeId": null,
+      "sourceOrder": 18004601,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "历郡守前"
+      },
+      "participants": [
+        {
+          "name": "臧艾",
+          "personId": null,
+          "role": "任官",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0011",
+        "sectionId": "sgz-v18-s03",
+        "layer": "annotation",
+        "quote": "為黃門郎",
+        "annotationId": "sgz-v18-p0011-n02",
+        "citedWork": "《魏书》"
+      },
+      "summary": "魏书记臧艾少以才理称，历黄门郎、郡守。"
+    },
+    {
+      "id": "sgz-v18-zang-shun",
+      "category": "人物活动",
+      "title": "裴注据撰者未详的百官名称臧舜为晋散骑常侍",
+      "placeId": null,
+      "sourceOrder": 18004602,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "晋武帝时"
+      },
+      "participants": [
+        {
+          "name": "臧舜",
+          "personId": null,
+          "role": "任官",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0011",
+        "sectionId": "sgz-v18-s03",
+        "layer": "annotation",
+        "quote": "晉散騎常侍",
+        "annotationId": "sgz-v18-p0011-n03",
+        "citedWork": "晋武帝百官名"
+      },
+      "summary": "裴注据撰者未详的百官名称臧舜为晋散骑常侍。"
+    },
+    {
+      "id": "sgz-v18-sun-death",
+      "category": "任官",
+      "title": "孙观从征负伤卒，孙毓嗣，亦至青州刺史",
+      "placeId": null,
+      "sourceOrder": 18004703,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "攻孙权负伤后"
+      },
+      "participants": [
+        {
+          "name": "孙观",
+          "personId": "sgz-b18-04",
+          "role": "卒",
+          "presence": "unspecified"
+        },
+        {
+          "name": "孙毓",
+          "personId": null,
+          "role": "嗣爵",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0012",
+        "sectionId": "sgz-v18-s04",
+        "layer": "body",
+        "quote": "戰被創，薨"
+      },
+      "summary": "孙观从征负伤卒，孙毓嗣，亦至青州刺史。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "濡须口从征时"
+          },
+          "participants": [
+            {
+              "name": "孙观",
+              "personId": "sgz-b18-04",
+              "role": "负伤",
+              "presence": "attested"
+            },
+            {
+              "name": "曹操",
+              "personId": "person-6",
+              "role": "慰劳",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [
+            {
+              "name": "濡须口",
+              "role": "现场",
+              "placeId": "ruxu",
+              "precision": "historical-region"
+            }
+          ],
+          "citation": {
+            "volume": 18,
+            "paragraphId": "sgz-v18-p0012",
+            "sectionId": "sgz-v18-s04",
+            "layer": "annotation",
+            "quote": "傷左足",
+            "annotationId": "sgz-v18-p0012-n01",
+            "citedWork": "《魏书》"
+          },
+          "summary": "魏书具体记孙观伤左足，转振威将军后创重而卒。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v18-jiangxia",
+      "category": "任官",
+      "title": "曹操授文聘江夏太守，典北兵、委边事",
+      "placeId": null,
+      "sourceOrder": 18004807,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "曹操初定荆州后"
+      },
+      "participants": [
+        {
+          "name": "文聘",
+          "personId": "sgz-b18-05",
+          "role": "受任",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "授官",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "江夏",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0013",
+        "sectionId": "sgz-v18-s05",
+        "layer": "body",
+        "quote": "乃以聘為江夏太守"
+      },
+      "summary": "曹操授文聘江夏太守，典北兵、委边事。"
+    },
+    {
+      "id": "sgz-v18-xunkou",
+      "category": "战事",
+      "title": "文聘乐进讨关羽于寻口，聘加讨逆将军",
+      "placeId": null,
+      "sourceOrder": 18004808,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "任江夏太守后"
+      },
+      "participants": [
+        {
+          "name": "文聘",
+          "personId": "sgz-b18-05",
+          "role": "攻羽",
+          "presence": "attested"
+        },
+        {
+          "name": "乐进",
+          "personId": "p-0098",
+          "role": "参战",
+          "presence": "attested"
+        },
+        {
+          "name": "关羽",
+          "personId": "person-2",
+          "role": "被攻",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "寻口",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0013",
+        "sectionId": "sgz-v18-s05",
+        "layer": "body",
+        "quote": "與樂進討關羽於尋口"
+      },
+      "summary": "文聘乐进讨关羽于寻口，聘加讨逆将军。"
+    },
+    {
+      "id": "sgz-v18-hanjin",
+      "category": "战事",
+      "title": "文聘在汉津攻关羽辎重，在荆城烧其船",
+      "placeId": null,
+      "sourceOrder": 18004809,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "寻口交战后"
+      },
+      "participants": [
+        {
+          "name": "文聘",
+          "personId": "sgz-b18-05",
+          "role": "进攻",
+          "presence": "attested"
+        },
+        {
+          "name": "关羽",
+          "personId": "person-2",
+          "role": "受攻",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "汉津",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "荆城",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0013",
+        "sectionId": "sgz-v18-s05",
+        "layer": "body",
+        "quote": "又攻羽輜重於漢津"
+      },
+      "summary": "文聘在汉津攻关羽辎重，在荆城烧其船。"
+    },
+    {
+      "id": "sgz-v18-wen-heirs",
+      "category": "人物活动",
+      "title": "文聘谥壮侯，子岱先卒，养子休嗣，后传武",
+      "placeId": null,
+      "sourceOrder": 18005011,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "文聘卒后"
+      },
+      "participants": [
+        {
+          "name": "文聘",
+          "personId": "sgz-b18-05",
+          "role": "获谥",
+          "presence": "unspecified"
+        },
+        {
+          "name": "文岱",
+          "personId": null,
+          "role": "先卒",
+          "presence": "unspecified"
+        },
+        {
+          "name": "文休",
+          "personId": null,
+          "role": "嗣",
+          "presence": "unspecified"
+        },
+        {
+          "name": "文武",
+          "personId": null,
+          "role": "嗣",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0015",
+        "sectionId": "sgz-v18-s05",
+        "layer": "body",
+        "quote": "聘養子休嗣"
+      },
+      "summary": "文聘谥壮侯，子岱先卒，养子休嗣，后传武。"
+    },
+    {
+      "id": "sgz-v18-huan-yu",
+      "category": "任官",
+      "title": "嘉平中桓禺为江夏太守，以清俭威惠著称",
+      "placeId": null,
+      "sourceOrder": 18005112,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 249,
+        "endYear": 254,
+        "original": "魏嘉平中"
+      },
+      "participants": [
+        {
+          "name": "桓禺",
+          "personId": null,
+          "role": "任官",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "江夏",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0016",
+        "sectionId": "sgz-v18-s05",
+        "layer": "body",
+        "quote": "嘉平中，譙郡桓禺為江夏太守"
+      },
+      "summary": "嘉平中桓禺为江夏太守，以清俭威惠著称。"
+    },
+    {
+      "id": "sgz-v18-jiong",
+      "category": "人物活动",
+      "title": "吕虔代杜松处理炅母等叛乱，抚其余众",
+      "placeId": null,
+      "sourceOrder": 18005213,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "领泰山太守前"
+      },
+      "participants": [
+        {
+          "name": "吕虔",
+          "personId": "sgz-b18-06",
+          "role": "代任",
+          "presence": "unspecified"
+        },
+        {
+          "name": "杜松",
+          "personId": null,
+          "role": "被代",
+          "presence": "unspecified"
+        },
+        {
+          "name": "炅母",
+          "personId": null,
+          "role": "被讨",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "襄贲",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0017",
+        "sectionId": "sgz-v18-s06",
+        "layer": "body",
+        "quote": "太祖以虔代松"
+      },
+      "summary": "吕虔代杜松处理炅母等叛乱，抚其余众。"
+    },
+    {
+      "id": "sgz-v18-taishan",
+      "category": "人物活动",
+      "title": "吕虔抚泰山山中诸众，郭祖公孙犊党属归服",
+      "placeId": null,
+      "sourceOrder": 18005214,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "领泰山太守时"
+      },
+      "participants": [
+        {
+          "name": "吕虔",
+          "personId": "sgz-b18-06",
+          "role": "抚众",
+          "presence": "unspecified"
+        },
+        {
+          "name": "郭祖",
+          "personId": null,
+          "role": "党众归附",
+          "presence": "unspecified"
+        },
+        {
+          "name": "公孙犊",
+          "personId": null,
+          "role": "党众归附",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "泰山",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0017",
+        "sectionId": "sgz-v18-s06",
+        "layer": "body",
+        "quote": "祖等黨屬皆降服"
+      },
+      "summary": "吕虔抚泰山山中诸众，郭祖公孙犊党属归服。"
+    },
+    {
+      "id": "sgz-v18-litiao",
+      "category": "战事",
+      "title": "吕虔督青州诸郡兵讨东莱李条，后加骑都尉",
+      "placeId": null,
+      "sourceOrder": 18005216,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "镇泰山时"
+      },
+      "participants": [
+        {
+          "name": "吕虔",
+          "personId": "sgz-b18-06",
+          "role": "督讨",
+          "presence": "unspecified"
+        },
+        {
+          "name": "李条",
+          "personId": null,
+          "role": "被讨",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "青州",
+          "role": "辖地",
+          "placeId": "sgz-wei-geo-0e16543ac983",
+          "precision": "historical-region"
+        },
+        {
+          "name": "东莱",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0017",
+        "sectionId": "sgz-v18-s06",
+        "layer": "body",
+        "quote": "討東萊群賊李條等"
+      },
+      "summary": "吕虔督青州诸郡兵讨东莱李条，后加骑都尉。"
+    },
+    {
+      "id": "sgz-v18-wangxiang",
+      "category": "任官",
+      "title": "吕虔请王祥为别驾，委以民事",
+      "placeId": null,
+      "sourceOrder": 18005317,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "吕虔任徐州刺史后"
+      },
+      "participants": [
+        {
+          "name": "吕虔",
+          "personId": "sgz-b18-06",
+          "role": "辟请",
+          "presence": "unspecified"
+        },
+        {
+          "name": "王祥",
+          "personId": "sgz-b18-07",
+          "role": "别驾",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "徐州",
+          "role": "辖地",
+          "placeId": "xuzhou",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0018",
+        "sectionId": "sgz-v18-s07",
+        "layer": "body",
+        "quote": "請琅邪王祥為別駕"
+      },
+      "summary": "吕虔请王祥为别驾，委以民事。"
+    },
+    {
+      "id": "sgz-v18-fish",
+      "category": "人物活动",
+      "title": "杂语叙王祥为后母求鱼，冰解鱼出为时人孝感之说",
+      "placeId": null,
+      "sourceOrder": 18005319,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "引书仅称盛寒之月"
+      },
+      "participants": [
+        {
+          "name": "王祥",
+          "personId": "sgz-b18-07",
+          "role": "奉养",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0018",
+        "sectionId": "sgz-v18-s07",
+        "layer": "annotation",
+        "quote": "時人以為孝感之所致也",
+        "annotationId": "sgz-v18-p0018-n01",
+        "citedWork": "孙盛《杂语》"
+      },
+      "summary": "杂语叙王祥为后母求鱼，冰解鱼出为时人孝感之说。"
+    },
+    {
+      "id": "sgz-v18-wang-death",
+      "category": "任官",
+      "title": "王祥入晋拜太保，封雎陵公，泰始四年卒年八十九",
+      "placeId": null,
+      "sourceOrder": 18005321,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 268,
+        "endYear": 268,
+        "polityId": "jin",
+        "era": "泰始",
+        "eraYear": 4,
+        "original": "泰始四年"
+      },
+      "participants": [
+        {
+          "name": "王祥",
+          "personId": "sgz-b18-07",
+          "role": "卒",
+          "presence": "unspecified"
+        },
+        {
+          "name": "司马炎",
+          "personId": "p-0177",
+          "role": "授太保",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "雎陵",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0018",
+        "sectionId": "sgz-v18-s07",
+        "layer": "annotation",
+        "quote": "泰始四年，年八十九薨",
+        "annotationId": "sgz-v18-p0018-n01",
+        "citedWork": "王隐《晋书》"
+      },
+      "summary": "王祥入晋拜太保，封雎陵公，泰始四年卒年八十九。"
+    },
+    {
+      "id": "sgz-v18-refuge",
+      "category": "战事",
+      "title": "许褚与宗族聚众自守，遇汝南葛陂众来攻",
+      "placeId": null,
+      "sourceOrder": 18005422,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "归曹前"
+      },
+      "participants": [
+        {
+          "name": "许褚",
+          "personId": "sgz-b18-08",
+          "role": "聚宗族",
+          "presence": "unspecified"
+        },
+        {
+          "name": "葛陂众",
+          "personId": null,
+          "role": "攻壁",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "汝南葛陂",
+          "role": "来处",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0019",
+        "sectionId": "sgz-v18-s08",
+        "layer": "body",
+        "quote": "聚少年及宗族數千家"
+      },
+      "summary": "许褚与宗族聚众自守，遇汝南葛陂众来攻。"
+    },
+    {
+      "id": "sgz-v18-join",
+      "category": "任官",
+      "title": "许褚率众归曹，当日拜都尉入宿卫，从者号虎士",
+      "placeId": null,
+      "sourceOrder": 18005523,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "曹操徇淮汝时"
+      },
+      "participants": [
+        {
+          "name": "许褚",
+          "personId": "sgz-b18-08",
+          "role": "归附",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "授官",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "淮汝",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0020",
+        "sectionId": "sgz-v18-s08",
+        "layer": "body",
+        "quote": "即日拜都尉"
+      },
+      "summary": "许褚率众归曹，当日拜都尉入宿卫，从者号虎士。"
+    },
+    {
+      "id": "sgz-v18-xuta",
+      "category": "战事",
+      "title": "许褚还帐发觉徐他等谋逆，击杀之",
+      "placeId": "guandu",
+      "sourceOrder": 18005524,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 200,
+        "endYear": 200,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 5,
+        "original": "建安五年"
+      },
+      "participants": [
+        {
+          "name": "许褚",
+          "personId": "sgz-b18-08",
+          "role": "护卫",
+          "presence": "attested"
+        },
+        {
+          "name": "徐他",
+          "personId": null,
+          "role": "遇杀",
+          "presence": "attested"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "被护卫",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "官渡",
+          "role": "现场",
+          "placeId": "guandu",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0020",
+        "sectionId": "sgz-v18-s08",
+        "layer": "body",
+        "quote": "即擊殺他等"
+      },
+      "summary": "许褚还帐发觉徐他等谋逆，击杀之。"
+    },
+    {
+      "id": "sgz-v18-inner",
+      "category": "战事",
+      "title": "许褚拒与外藩曹仁私谈，曹操加以爱待，迁中坚将军",
+      "placeId": null,
+      "sourceOrder": 18005626,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "曹操称王后"
+      },
+      "participants": [
+        {
+          "name": "许褚",
+          "personId": "sgz-b18-08",
+          "role": "宿卫",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹仁",
+          "personId": "p-0076",
+          "role": "来谒",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "荆州",
+          "role": "出发",
+          "placeId": "sgz-wei-geo-a694ed2096d1",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0021",
+        "sectionId": "sgz-v18-s08",
+        "layer": "body",
+        "quote": "入室何私乎"
+      },
+      "summary": "许褚拒与外藩曹仁私谈，曹操加以爱待，迁中坚将军。"
+    },
+    {
+      "id": "sgz-v18-xu-office",
+      "category": "战事",
+      "title": "文帝即位后许褚督中军宿卫，明帝即位再进牟乡侯",
+      "placeId": null,
+      "sourceOrder": 18005627,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 1,
+        "original": "黄初元年"
+      },
+      "participants": [
+        {
+          "name": "许褚",
+          "personId": "sgz-b18-08",
+          "role": "任官",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "授官",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0021",
+        "sectionId": "sgz-v18-s08",
+        "layer": "body",
+        "quote": "都督中軍宿衛禁兵"
+      },
+      "summary": "文帝即位后许褚督中军宿卫，明帝即位再进牟乡侯。"
+    },
+    {
+      "id": "sgz-v18-xu-heirs",
+      "category": "人物活动",
+      "title": "许褚谥壮侯，许仪嗣后为钟会所杀，泰始初子综嗣",
+      "placeId": null,
+      "sourceOrder": 18005628,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "许褚卒后"
+      },
+      "participants": [
+        {
+          "name": "许褚",
+          "personId": "sgz-b18-08",
+          "role": "追谥",
+          "presence": "unspecified"
+        },
+        {
+          "name": "许仪",
+          "personId": null,
+          "role": "嗣爵",
+          "presence": "unspecified"
+        },
+        {
+          "name": "钟会",
+          "personId": "p-0170",
+          "role": "杀仪",
+          "presence": "unspecified"
+        },
+        {
+          "name": "许综",
+          "personId": null,
+          "role": "嗣爵",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0021",
+        "sectionId": "sgz-v18-s08",
+        "layer": "body",
+        "quote": "儀為鍾會所殺"
+      },
+      "summary": "许褚谥壮侯，许仪嗣后为钟会所杀，泰始初子综嗣。"
+    },
+    {
+      "id": "sgz-v18-liyong",
+      "category": "人物活动",
+      "title": "典韦为襄邑刘氏报仇，杀李永及其妻，原文未定行事地点",
+      "placeId": null,
+      "sourceOrder": 18005729,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "典韦从张邈前"
+      },
+      "participants": [
+        {
+          "name": "典韦",
+          "personId": "p-0056",
+          "role": "报仇",
+          "presence": "unspecified"
+        },
+        {
+          "name": "李永",
+          "personId": null,
+          "role": "被杀",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "襄邑",
+          "role": "述及",
+          "placeId": "han-geo-af6e77258a4c",
+          "precision": "historical-region"
+        },
+        {
+          "name": "睢阳",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "富春",
+          "role": "曾任",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0022",
+        "sectionId": "sgz-v18-s09",
+        "layer": "body",
+        "quote": "永故富春長"
+      },
+      "summary": "典韦为襄邑刘氏报仇，杀李永及其妻，原文未定行事地点。"
+    },
+    {
+      "id": "sgz-v18-zhaochong",
+      "category": "任官",
+      "title": "典韦初属张邈司马赵宠，后属夏侯惇，以功拜司马",
+      "placeId": null,
+      "sourceOrder": 18005730,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 190,
+        "endYear": 193,
+        "original": "初平中"
+      },
+      "participants": [
+        {
+          "name": "典韦",
+          "personId": "p-0056",
+          "role": "从军",
+          "presence": "unspecified"
+        },
+        {
+          "name": "张邈",
+          "personId": "p-0033",
+          "role": "举兵",
+          "presence": "unspecified"
+        },
+        {
+          "name": "赵宠",
+          "personId": null,
+          "role": "统领",
+          "presence": "unspecified"
+        },
+        {
+          "name": "夏侯惇",
+          "personId": "sgz-b09-01",
+          "role": "后任主将",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0022",
+        "sectionId": "sgz-v18-s09",
+        "layer": "body",
+        "quote": "屬司馬趙寵"
+      },
+      "summary": "典韦初属张邈司马赵宠，后属夏侯惇，以功拜司马。"
+    },
+    {
+      "id": "sgz-v18-burial",
+      "category": "任官",
+      "title": "曹操遣归葬典韦于襄邑，拜其子满为郎中",
+      "placeId": "han-geo-af6e77258a4c",
+      "sourceOrder": 18005831,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 197,
+        "endYear": 197,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 2,
+        "original": "建安二年"
+      },
+      "participants": [
+        {
+          "name": "典韦",
+          "personId": "p-0056",
+          "role": "归葬",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "哭祭",
+          "presence": "unspecified"
+        },
+        {
+          "name": "典满",
+          "personId": null,
+          "role": "任郎中",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "襄邑",
+          "role": "到达",
+          "placeId": "han-geo-af6e77258a4c",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0023",
+        "sectionId": "sgz-v18-s09",
+        "layer": "body",
+        "quote": "遣歸葬襄邑"
+      },
+      "summary": "曹操遣归葬典韦于襄邑，拜其子满为郎中。"
+    },
+    {
+      "id": "sgz-v18-qiang",
+      "category": "战事",
+      "title": "庞德从马腾击羌氐，以功迁校尉",
+      "placeId": null,
+      "sourceOrder": 18005932,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 190,
+        "endYear": 193,
+        "original": "初平中"
+      },
+      "participants": [
+        {
+          "name": "庞德",
+          "personId": "p-0106",
+          "role": "从征",
+          "presence": "unspecified"
+        },
+        {
+          "name": "马腾",
+          "personId": "p-0048",
+          "role": "领军",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0024",
+        "sectionId": "sgz-v18-s10",
+        "layer": "body",
+        "quote": "從馬騰擊反羌叛氐"
+      },
+      "summary": "庞德从马腾击羌氐，以功迁校尉。"
+    },
+    {
+      "id": "sgz-v18-xiao",
+      "category": "人物活动",
+      "title": "庞德从马腾在两殽间破张白骑",
+      "placeId": null,
+      "sourceOrder": 18005934,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "平阳破郭援后"
+      },
+      "participants": [
+        {
+          "name": "庞德",
+          "personId": "p-0106",
+          "role": "从征",
+          "presence": "attested"
+        },
+        {
+          "name": "马腾",
+          "personId": "p-0048",
+          "role": "领军",
+          "presence": "attested"
+        },
+        {
+          "name": "张白骑",
+          "personId": null,
+          "role": "被攻",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "两殽",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0024",
+        "sectionId": "sgz-v18-s10",
+        "layer": "body",
+        "quote": "破白騎於兩殽間"
+      },
+      "summary": "庞德从马腾在两殽间破张白骑。"
+    },
+    {
+      "id": "sgz-v18-flight",
+      "category": "人物活动",
+      "title": "渭南败后庞德随马超入汉阳保冀城",
+      "placeId": null,
+      "sourceOrder": 18005935,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "马超渭南败后"
+      },
+      "participants": [
+        {
+          "name": "庞德",
+          "personId": "p-0106",
+          "role": "随行",
+          "presence": "attested"
+        },
+        {
+          "name": "马超",
+          "personId": "p-0085",
+          "role": "败走",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "冀城",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "汉中",
+          "role": "到达",
+          "placeId": "hanzhong",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0024",
+        "sectionId": "sgz-v18-s10",
+        "layer": "body",
+        "quote": "德隨超亡入漢陽"
+      },
+      "summary": "渭南败后庞德随马超入汉阳保冀城。"
+    },
+    {
+      "id": "sgz-v18-surrender",
+      "category": "任官",
+      "title": "曹操定汉中，庞德随众降，拜立义将军",
+      "placeId": null,
+      "sourceOrder": 18005936,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 215,
+        "endYear": 215,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 20,
+        "original": "建安二十年"
+      },
+      "participants": [
+        {
+          "name": "庞德",
+          "personId": "p-0106",
+          "role": "降曹",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "授官",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "汉中",
+          "role": "辖地",
+          "placeId": "hanzhong",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0024",
+        "sectionId": "sgz-v18-s10",
+        "layer": "body",
+        "quote": "拜立義將軍"
+      },
+      "summary": "曹操定汉中，庞德随众降，拜立义将军。"
+    },
+    {
+      "id": "sgz-v18-arrow",
+      "category": "战事",
+      "title": "庞德与关羽交战，关羽额中箭",
+      "placeId": null,
+      "sourceOrder": 18006037,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 219,
+        "endYear": 219,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 24,
+        "original": "建安二十四年"
+      },
+      "participants": [
+        {
+          "name": "庞德",
+          "personId": "p-0106",
+          "role": "交战",
+          "presence": "attested"
+        },
+        {
+          "name": "关羽",
+          "personId": "person-2",
+          "role": "中箭",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "樊城附近",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0025",
+        "sectionId": "sgz-v18-s10",
+        "layer": "body",
+        "quote": "射羽中額"
+      },
+      "summary": "庞德与关羽交战，关羽额中箭。"
+    },
+    {
+      "id": "sgz-v18-pang-death",
+      "category": "人物活动",
+      "title": "汉水暴溢，庞德在樊北被关羽俘获，拒降遇杀",
+      "placeId": null,
+      "sourceOrder": 18006038,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 219,
+        "endYear": 219,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 24,
+        "original": "建安二十四年"
+      },
+      "participants": [
+        {
+          "name": "庞德",
+          "personId": "p-0106",
+          "role": "被杀",
+          "presence": "attested"
+        },
+        {
+          "name": "关羽",
+          "personId": "person-2",
+          "role": "执德",
+          "presence": "unspecified"
+        },
+        {
+          "name": "董衡",
+          "personId": null,
+          "role": "遇杀",
+          "presence": "unspecified"
+        },
+        {
+          "name": "董超",
+          "personId": null,
+          "role": "遇杀",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "樊北",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0025",
+        "sectionId": "sgz-v18-s10",
+        "layer": "body",
+        "quote": "遂為羽所殺"
+      },
+      "summary": "汉水暴溢，庞德在樊北被关羽俘获，拒降遇杀。"
+    },
+    {
+      "id": "sgz-v18-honour",
+      "category": "人物活动",
+      "title": "曹丕即魏王位，遣使至庞德墓追谥壮侯，四子受爵",
+      "placeId": null,
+      "sourceOrder": 18006139,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 1,
+        "original": "黄初元年"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "遣使",
+          "presence": "unspecified"
+        },
+        {
+          "name": "庞德",
+          "personId": "p-0106",
+          "role": "追谥",
+          "presence": "unspecified"
+        },
+        {
+          "name": "庞会",
+          "personId": null,
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0026",
+        "sectionId": "sgz-v18-s10",
+        "layer": "body",
+        "quote": "謚曰壯侯"
+      },
+      "summary": "曹丕即魏王位，遣使至庞德墓追谥壮侯，四子受爵。"
+    },
+    {
+      "id": "sgz-v18-reburial",
+      "category": "人物活动",
+      "title": "蜀记称迎庞德丧还葬邺，裴松之以德死于樊、文帝遣使至墓驳之",
+      "placeId": null,
+      "sourceOrder": 18006140,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "钟会平蜀后"
+      },
+      "participants": [
+        {
+          "name": "钟会",
+          "personId": "p-0170",
+          "role": "传称迎丧",
+          "presence": "unspecified"
+        },
+        {
+          "name": "庞德",
+          "personId": "p-0106",
+          "role": "被述及",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "邺",
+          "role": "意向",
+          "placeId": "ye",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0026",
+        "sectionId": "sgz-v18-s10",
+        "layer": "annotation",
+        "quote": "迎德屍喪還葬鄴",
+        "annotationId": "sgz-v18-p0026-n01",
+        "citedWork": "王隐《蜀记》"
+      },
+      "summary": "蜀记称迎庞德丧还葬邺，裴松之以德死于樊、文帝遣使至墓驳之。",
+      "variantAccount": true
+    },
+    {
+      "id": "sgz-v18-mourning",
+      "category": "人物活动",
+      "title": "庞淯弃破羌长，奔邯郸商丧，张猛纵免",
+      "placeId": null,
+      "sourceOrder": 18006241,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "邯郸商被杀后"
+      },
+      "participants": [
+        {
+          "name": "庞淯",
+          "personId": "sgz-b18-11",
+          "role": "弃官奔丧",
+          "presence": "unspecified"
+        },
+        {
+          "name": "张猛",
+          "personId": null,
+          "role": "纵免",
+          "presence": "unspecified"
+        },
+        {
+          "name": "邯郸商",
+          "personId": null,
+          "role": "受吊",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "破羌",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0027",
+        "sectionId": "sgz-v18-s11",
+        "layer": "body",
+        "quote": "號哭喪所訖"
+      },
+      "summary": "庞淯弃破羌长，奔邯郸商丧，张猛纵免。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "庞淯奔丧后"
+          },
+          "participants": [
+            {
+              "name": "庞淯",
+              "personId": "sgz-b18-11",
+              "role": "行服",
+              "presence": "unspecified"
+            },
+            {
+              "name": "张猛",
+              "personId": null,
+              "role": "纵免",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 18,
+            "paragraphId": "sgz-v18-p0027",
+            "sectionId": "sgz-v18-s11",
+            "layer": "annotation",
+            "quote": "遂使行服",
+            "annotationId": "sgz-v18-p0027-n01",
+            "citedWork": "《魏略》"
+          },
+          "summary": "魏略载张猛止部下拘庞淯，使其行服。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v18-xuyi",
+      "category": "人物活动",
+      "title": "庞淯求援未及，徐揖死，淯护丧还本郡行服三年",
+      "placeId": null,
+      "sourceOrder": 18006242,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "二郡援军未至时"
+      },
+      "participants": [
+        {
+          "name": "徐揖",
+          "personId": null,
+          "role": "遇害",
+          "presence": "unspecified"
+        },
+        {
+          "name": "庞淯",
+          "personId": "sgz-b18-11",
+          "role": "收殓",
+          "presence": "unspecified"
+        },
+        {
+          "name": "黄昂",
+          "personId": null,
+          "role": "反叛",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "酒泉",
+          "role": "辖地",
+          "placeId": "han-geo-e867045f25c0",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0027",
+        "sectionId": "sgz-v18-s11",
+        "layer": "body",
+        "quote": "揖死。淯乃收斂揖喪"
+      },
+      "summary": "庞淯求援未及，徐揖死，淯护丧还本郡行服三年。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "张掖亦反时"
+          },
+          "participants": [
+            {
+              "name": "徐揖",
+              "personId": null,
+              "role": "被杀",
+              "presence": "unspecified"
+            },
+            {
+              "name": "黄昂",
+              "personId": null,
+              "role": "陷城",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 18,
+            "paragraphId": "sgz-v18-p0032",
+            "sectionId": "sgz-v18-s14",
+            "layer": "annotation",
+            "quote": "昂亦陷城殺揖",
+            "annotationId": "sgz-v18-p0032-n01",
+            "citedWork": "《魏略勇侠传》"
+          },
+          "summary": "勇侠传补黄昂陷城杀徐揖，与郡城陷落本事相合。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v18-xihai",
+      "category": "任官",
+      "title": "庞淯拜驸马都尉，后迁西海太守、征拜中散大夫",
+      "placeId": null,
+      "sourceOrder": 18006243,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 1,
+        "original": "黄初元年"
+      },
+      "participants": [
+        {
+          "name": "庞淯",
+          "personId": "sgz-b18-11",
+          "role": "受官",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "授官",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "西海",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0027",
+        "sectionId": "sgz-v18-s11",
+        "layer": "body",
+        "quote": "拜駙馬都尉"
+      },
+      "summary": "庞淯拜驸马都尉，后迁西海太守、征拜中散大夫。"
+    },
+    {
+      "id": "sgz-v18-shang",
+      "category": "任官",
+      "title": "典略记邯郸商受命别典河西四郡，与武威太守张猛不和，被拘后遇害",
+      "placeId": null,
+      "sourceOrder": 18006245,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 209,
+        "endYear": 209,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 14,
+        "original": "建安十四年"
+      },
+      "participants": [
+        {
+          "name": "邯郸商",
+          "personId": null,
+          "role": "遇害",
+          "presence": "unspecified"
+        },
+        {
+          "name": "张猛",
+          "personId": null,
+          "role": "兴兵",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "武威",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "雍州",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0027",
+        "sectionId": "sgz-v18-s11",
+        "layer": "annotation",
+        "quote": "是歲建安十四年也",
+        "annotationId": "sgz-v18-p0027-n01",
+        "citedWork": "《典略》"
+      },
+      "summary": "典略记邯郸商受命别典河西四郡，与武威太守张猛不和，被拘后遇害。"
+    },
+    {
+      "id": "sgz-v18-meng-death",
+      "category": "战事",
+      "title": "韩遂讨张猛，吏民反攻，张猛自焚",
+      "placeId": null,
+      "sourceOrder": 18006246,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 210,
+        "endYear": 210,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 15,
+        "original": "建安十五年"
+      },
+      "participants": [
+        {
+          "name": "韩遂",
+          "personId": "p-0049",
+          "role": "讨猛",
+          "presence": "unspecified"
+        },
+        {
+          "name": "张猛",
+          "personId": null,
+          "role": "自焚",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "武威",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0027",
+        "sectionId": "sgz-v18-s11",
+        "layer": "annotation",
+        "quote": "乃登樓自燒而死",
+        "annotationId": "sgz-v18-p0027-n01",
+        "citedWork": "《典略》"
+      },
+      "summary": "韩遂讨张猛，吏民反攻，张猛自焚。"
+    },
+    {
+      "id": "sgz-v18-zhaoe",
+      "category": "人物活动",
+      "title": "赵娥在都亭前为父赵安报仇，诣县自陈，后遇赦；年月据裴注",
+      "placeId": null,
+      "sourceOrder": 18006347,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "month",
+        "startYear": 179,
+        "endYear": 179,
+        "polityId": "han",
+        "era": "光和",
+        "eraYear": 2,
+        "original": "光和二年二月上旬",
+        "month": "二月"
+      },
+      "participants": [
+        {
+          "name": "赵娥",
+          "personId": "sgz-b18-12",
+          "role": "报仇",
+          "presence": "attested"
+        },
+        {
+          "name": "李寿",
+          "personId": null,
+          "role": "遇害",
+          "presence": "attested"
+        },
+        {
+          "name": "尹嘉",
+          "personId": null,
+          "role": "释娥",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "禄福都亭",
+          "role": "现场",
+          "placeId": "sgz-v18-site-lufuting",
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0028",
+        "sectionId": "sgz-v18-s12",
+        "layer": "body",
+        "quote": "白日刺壽於都亭前"
+      },
+      "summary": "赵娥在都亭前为父赵安报仇，诣县自陈，后遇赦；年月据裴注。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "month",
+            "startYear": 179,
+            "endYear": 179,
+            "polityId": "han",
+            "era": "光和",
+            "eraYear": 2,
+            "original": "光和二年二月上旬",
+            "month": "二月"
+          },
+          "participants": [
+            {
+              "name": "赵娥",
+              "personId": "sgz-b18-12",
+              "role": "报仇",
+              "presence": "attested"
+            },
+            {
+              "name": "李寿",
+              "personId": null,
+              "role": "遇害",
+              "presence": "attested"
+            },
+            {
+              "name": "尹嘉",
+              "personId": null,
+              "role": "释娥",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [
+            {
+              "name": "禄福都亭",
+              "role": "现场",
+              "placeId": "sgz-v18-site-lufuting",
+              "precision": "unknown"
+            }
+          ],
+          "citation": {
+            "volume": 18,
+            "paragraphId": "sgz-v18-p0028",
+            "sectionId": "sgz-v18-s12",
+            "layer": "annotation",
+            "quote": "光和二年二月上旬",
+            "annotationId": "sgz-v18-p0028-n01",
+            "citedWork": "皇甫谧《列女传》"
+          },
+          "summary": "列女传称庞娥亲，系事于光和二年二月上旬，载尹嘉解印及守尉劝去。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v18-memorial",
+      "category": "人物活动",
+      "title": "周洪刘班表赵娥烈义，张奂致束帛，梁宽为作传",
+      "placeId": null,
+      "sourceOrder": 18006349,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "赵娥获免后"
+      },
+      "participants": [
+        {
+          "name": "周洪",
+          "personId": null,
+          "role": "上表",
+          "presence": "unspecified"
+        },
+        {
+          "name": "刘班",
+          "personId": null,
+          "role": "上表",
+          "presence": "unspecified"
+        },
+        {
+          "name": "张奂",
+          "personId": null,
+          "role": "致礼",
+          "presence": "unspecified"
+        },
+        {
+          "name": "赵娥",
+          "personId": "sgz-b18-12",
+          "role": "获表彰",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "酒泉",
+          "role": "辖地",
+          "placeId": "han-geo-e867045f25c0",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0028",
+        "sectionId": "sgz-v18-s12",
+        "layer": "annotation",
+        "quote": "刊石立碑，顯其門閭",
+        "annotationId": "sgz-v18-p0028-n01",
+        "citedWork": "皇甫谧《列女传》"
+      },
+      "summary": "周洪刘班表赵娥烈义，张奂致束帛，梁宽为作传。"
+    },
+    {
+      "id": "sgz-v18-shanggui",
+      "category": "人物活动",
+      "title": "阎温守上邽令，不能阻任养等迎马超，驰还州治",
+      "placeId": "sgz-wei-geo-b104452b230b",
+      "sourceOrder": 18006450,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "马超围冀前"
+      },
+      "participants": [
+        {
+          "name": "阎温",
+          "personId": "sgz-b18-13",
+          "role": "劝阻",
+          "presence": "attested"
+        },
+        {
+          "name": "任养",
+          "personId": null,
+          "role": "迎超",
+          "presence": "attested"
+        },
+        {
+          "name": "马超",
+          "personId": "p-0085",
+          "role": "来奔",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "上邽",
+          "role": "现场",
+          "placeId": "sgz-wei-geo-b104452b230b",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0029",
+        "sectionId": "sgz-v18-s13",
+        "layer": "body",
+        "quote": "溫止之，不能禁"
+      },
+      "summary": "阎温守上邽令，不能阻任养等迎马超，驰还州治。"
+    },
+    {
+      "id": "sgz-v18-yan-death",
+      "category": "战事",
+      "title": "阎温被执还冀城，向城中称援军将至，拒马超而遇害",
+      "placeId": null,
+      "sourceOrder": 18006451,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "显亲被获后"
+      },
+      "participants": [
+        {
+          "name": "阎温",
+          "personId": "sgz-b18-13",
+          "role": "遇害",
+          "presence": "attested"
+        },
+        {
+          "name": "马超",
+          "personId": "p-0085",
+          "role": "杀温",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "冀城",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0029",
+        "sectionId": "sgz-v18-s13",
+        "layer": "body",
+        "quote": "遂切責之"
+      },
+      "summary": "阎温被执还冀城，向城中称援军将至，拒马超而遇害。"
+    },
+    {
+      "id": "sgz-v18-zhangjiu",
+      "category": "任官",
+      "title": "张恭行长史事遣子张就东请太守，张就为黄华所拘",
+      "placeId": "han-geo-e867045f25c0",
+      "sourceOrder": 18006552,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "马艾卒后"
+      },
+      "participants": [
+        {
+          "name": "张恭",
+          "personId": "sgz-b18-14",
+          "role": "遣子",
+          "presence": "unspecified"
+        },
+        {
+          "name": "张就",
+          "personId": null,
+          "role": "被拘",
+          "presence": "attested"
+        },
+        {
+          "name": "黄华",
+          "personId": null,
+          "role": "拘就",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "酒泉",
+          "role": "现场",
+          "placeId": "han-geo-e867045f25c0",
+          "precision": "historical-region"
+        },
+        {
+          "name": "敦煌",
+          "role": "出发",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0030",
+        "sectionId": "sgz-v18-s14",
+        "layer": "body",
+        "quote": "就至酒泉，為華所拘執"
+      },
+      "summary": "张恭行长史事遣子张就东请太守，张就为黄华所拘。"
+    },
+    {
+      "id": "sgz-v18-shatou",
+      "category": "战事",
+      "title": "张恭遣从弟华攻酒泉沙头、乾齐，自率兵接应",
+      "placeId": null,
+      "sourceOrder": 18006553,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "张就被拘后"
+      },
+      "participants": [
+        {
+          "name": "张恭",
+          "personId": "sgz-b18-14",
+          "role": "遣军",
+          "presence": "unspecified"
+        },
+        {
+          "name": "张华（张恭从弟）",
+          "personId": null,
+          "role": "领兵",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "沙头",
+          "role": "现场",
+          "placeId": "sgz-v18-site-shatou",
+          "precision": "unknown"
+        },
+        {
+          "name": "乾齐",
+          "role": "现场",
+          "placeId": "sgz-v18-site-ganqi",
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0030",
+        "sectionId": "sgz-v18-s14",
+        "layer": "body",
+        "quote": "攻酒泉沙頭、乾齊二縣"
+      },
+      "summary": "张恭遣从弟华攻酒泉沙头、乾齐，自率兵接应。"
+    },
+    {
+      "id": "sgz-v18-yinfeng",
+      "category": "人物活动",
+      "title": "张恭遣骑沿北塞迎尹奉，尹奉得赴任",
+      "placeId": null,
+      "sourceOrder": 18006554,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "黄华降前"
+      },
+      "participants": [
+        {
+          "name": "张恭",
+          "personId": "sgz-b18-14",
+          "role": "遣迎",
+          "presence": "unspecified"
+        },
+        {
+          "name": "尹奉",
+          "personId": null,
+          "role": "赴任",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "酒泉北塞",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "张掖北河",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "敦煌",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0030",
+        "sectionId": "sgz-v18-s14",
+        "layer": "body",
+        "quote": "逢迎太守尹奉"
+      },
+      "summary": "张恭遣骑沿北塞迎尹奉，尹奉得赴任。"
+    },
+    {
+      "id": "sgz-v18-xiaowei",
+      "category": "任官",
+      "title": "魏赐张恭关内侯，拜西域戊己校尉，数岁后张就代任",
+      "placeId": null,
+      "sourceOrder": 18006656,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年"
+      },
+      "participants": [
+        {
+          "name": "张恭",
+          "personId": "sgz-b18-14",
+          "role": "受任",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "下诏",
+          "presence": "unspecified"
+        },
+        {
+          "name": "张就",
+          "personId": null,
+          "role": "后来继任",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "西域",
+          "role": "辖地",
+          "placeId": "sgz-wei-geo-3436d8ce4f5a",
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0031",
+        "sectionId": "sgz-v18-s14",
+        "layer": "body",
+        "quote": "拜西域戊己校尉"
+      },
+      "summary": "魏赐张恭关内侯，拜西域戊己校尉，数岁后张就代任。"
+    },
+    {
+      "id": "sgz-v18-gong-death",
+      "category": "任官",
+      "title": "张恭征还至敦煌辞疾，太和中卒，赠执金吾；张就后为金城太守",
+      "placeId": null,
+      "sourceOrder": 18006657,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 227,
+        "endYear": 233,
+        "original": "太和中"
+      },
+      "participants": [
+        {
+          "name": "张恭",
+          "personId": "sgz-b18-14",
+          "role": "卒",
+          "presence": "unspecified"
+        },
+        {
+          "name": "张就",
+          "personId": null,
+          "role": "为太守",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "金城",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "敦煌",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0031",
+        "sectionId": "sgz-v18-s14",
+        "layer": "body",
+        "quote": "太和中卒"
+      },
+      "summary": "张恭征还至敦煌辞疾，太和中卒，赠执金吾；张就后为金城太守。"
+    },
+    {
+      "id": "sgz-v18-zhang-xiao",
+      "category": "任官",
+      "title": "广汉太守张斅扣王濬从事奏报无虎符募兵事，世语记斅一作勃",
+      "placeId": null,
+      "sourceOrder": 18006658,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "晋武帝伐吴前"
+      },
+      "participants": [
+        {
+          "name": "张斅",
+          "personId": null,
+          "role": "奏报",
+          "presence": "unspecified"
+        },
+        {
+          "name": "王濬",
+          "personId": "person-18",
+          "role": "募兵",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "广汉",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "益州",
+          "role": "述及",
+          "placeId": "han-geo-beff5a2e0325",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0031",
+        "sectionId": "sgz-v18-s14",
+        "layer": "annotation",
+        "quote": "斅收濬從事列上",
+        "annotationId": "sgz-v18-p0031-n01",
+        "citedWork": "《世语》"
+      },
+      "summary": "广汉太守张斅扣王濬从事奏报无虎符募兵事，世语记斅一作勃。"
+    },
+    {
+      "id": "sgz-v18-zhaoqi-flight",
+      "category": "人物活动",
+      "title": "赵息触忤唐衡弟，赵氏受株连，赵岐逃经河间至北海",
+      "placeId": null,
+      "sourceOrder": 18006759,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 158,
+        "endYear": 167,
+        "original": "延熹中"
+      },
+      "participants": [
+        {
+          "name": "赵息",
+          "personId": null,
+          "role": "任功曹",
+          "presence": "unspecified"
+        },
+        {
+          "name": "唐衡",
+          "personId": null,
+          "role": "介入",
+          "presence": "unspecified"
+        },
+        {
+          "name": "赵岐",
+          "personId": null,
+          "role": "避祸",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "京兆",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "河间",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "北海",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0032",
+        "sectionId": "sgz-v18-s14",
+        "layer": "annotation",
+        "quote": "走之河間",
+        "annotationId": "sgz-v18-p0032-n01",
+        "citedWork": "《魏略勇侠传》"
+      },
+      "summary": "赵息触忤唐衡弟，赵氏受株连，赵岐逃经河间至北海。"
+    },
+    {
+      "id": "sgz-v18-sunbin",
+      "category": "人物活动",
+      "title": "孙宾硕在北海遇卖饼的赵岐，迎归并藏护数年",
+      "placeId": null,
+      "sourceOrder": 18006760,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "赵岐在北海避难时"
+      },
+      "participants": [
+        {
+          "name": "孙宾硕",
+          "personId": null,
+          "role": "藏护",
+          "presence": "attested"
+        },
+        {
+          "name": "赵岐",
+          "personId": null,
+          "role": "避难",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "北海",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0032",
+        "sectionId": "sgz-v18-s14",
+        "layer": "annotation",
+        "quote": "賓碩遂載岐驅歸",
+        "annotationId": "sgz-v18-p0032-n01",
+        "citedWork": "《魏略勇侠传》"
+      },
+      "summary": "孙宾硕在北海遇卖饼的赵岐，迎归并藏护数年。"
+    },
+    {
+      "id": "sgz-v18-reunion",
+      "category": "人物活动",
+      "title": "赵岐使荆州重遇孙宾硕，将旧事告刘表，后为宾硕行丧",
+      "placeId": "sgz-wei-geo-a694ed2096d1",
+      "sourceOrder": 18006761,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 194,
+        "endYear": 195,
+        "original": "兴平中"
+      },
+      "participants": [
+        {
+          "name": "孙宾硕",
+          "personId": null,
+          "role": "重逢",
+          "presence": "attested"
+        },
+        {
+          "name": "赵岐",
+          "personId": null,
+          "role": "奉使",
+          "presence": "attested"
+        },
+        {
+          "name": "刘表",
+          "personId": "p-0070",
+          "role": "礼遇",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "荆州",
+          "role": "现场",
+          "placeId": "sgz-wei-geo-a694ed2096d1",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0032",
+        "sectionId": "sgz-v18-s14",
+        "layer": "annotation",
+        "quote": "南詣荊州，乃復與賓碩相遇",
+        "annotationId": "sgz-v18-p0032-n01",
+        "citedWork": "《魏略勇侠传》"
+      },
+      "summary": "赵岐使荆州重遇孙宾硕，将旧事告刘表，后为宾硕行丧。"
+    },
+    {
+      "id": "sgz-v18-feng",
+      "category": "人物活动",
+      "title": "杨阿若后名丰，为徐揖赴张掖求救，与庞淯求援分记",
+      "placeId": null,
+      "sourceOrder": 18006762,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "徐揖被围时"
+      },
+      "participants": [
+        {
+          "name": "杨丰",
+          "personId": null,
+          "role": "求援",
+          "presence": "unspecified"
+        },
+        {
+          "name": "徐揖",
+          "personId": null,
+          "role": "被围",
+          "presence": "unspecified"
+        },
+        {
+          "name": "黄昂",
+          "personId": null,
+          "role": "起兵",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "张掖",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0032",
+        "sectionId": "sgz-v18-s14",
+        "layer": "annotation",
+        "quote": "捐妻子走詣張掖求救",
+        "annotationId": "sgz-v18-p0032-n01",
+        "citedWork": "《魏略勇侠传》"
+      },
+      "summary": "杨阿若后名丰，为徐揖赴张掖求救，与庞淯求援分记。"
+    },
+    {
+      "id": "sgz-v18-huangang",
+      "category": "人物活动",
+      "title": "张猛假杨丰都尉，杨丰自乐涫南山出，获黄昂杀之，后依敦煌",
+      "placeId": null,
+      "sourceOrder": 18006764,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "徐揖死后"
+      },
+      "participants": [
+        {
+          "name": "杨丰",
+          "personId": null,
+          "role": "报仇",
+          "presence": "unspecified"
+        },
+        {
+          "name": "黄昂",
+          "personId": null,
+          "role": "遇害",
+          "presence": "unspecified"
+        },
+        {
+          "name": "张猛",
+          "personId": null,
+          "role": "假官",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "乐涫南山",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0032",
+        "sectionId": "sgz-v18-s14",
+        "layer": "annotation",
+        "quote": "豐遂殺之",
+        "annotationId": "sgz-v18-p0032-n01",
+        "citedWork": "《魏略勇侠传》"
+      },
+      "summary": "张猛假杨丰都尉，杨丰自乐涫南山出，获黄昂杀之，后依敦煌。"
+    },
+    {
+      "id": "sgz-v18-feng-return",
+      "category": "任官",
+      "title": "黄华降后杨丰还酒泉，举孝廉，拜驸马都尉",
+      "placeId": "han-geo-e867045f25c0",
+      "sourceOrder": 18006765,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 220,
+        "endYear": 226,
+        "original": "黄初中"
+      },
+      "participants": [
+        {
+          "name": "杨丰",
+          "personId": null,
+          "role": "还郡",
+          "presence": "unspecified"
+        },
+        {
+          "name": "黄华",
+          "personId": null,
+          "role": "归降",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "授官",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "酒泉",
+          "role": "到达",
+          "placeId": "han-geo-e867045f25c0",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0032",
+        "sectionId": "sgz-v18-s14",
+        "layer": "annotation",
+        "quote": "豐乃還郡",
+        "annotationId": "sgz-v18-p0032-n01",
+        "citedWork": "《魏略勇侠传》"
+      },
+      "summary": "黄华降后杨丰还酒泉，举孝廉，拜驸马都尉。"
+    },
+    {
+      "id": "sgz-v18-baochu",
+      "category": "人物活动",
+      "title": "鲍出在新丰救还母亲及邻妇，后奉母客南阳",
+      "placeId": null,
+      "sourceOrder": 18006766,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 194,
+        "endYear": 195,
+        "original": "兴平中"
+      },
+      "participants": [
+        {
+          "name": "鲍出",
+          "personId": null,
+          "role": "救母",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "新丰",
+          "role": "现场",
+          "placeId": "sgz-wei-geo-59ac790cb8bc",
+          "precision": "unknown"
+        },
+        {
+          "name": "南阳",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0032",
+        "sectionId": "sgz-v18-s14",
+        "layer": "annotation",
+        "quote": "賊乃解還出母",
+        "annotationId": "sgz-v18-p0032-n01",
+        "citedWork": "《魏略勇侠传》"
+      },
+      "summary": "鲍出在新丰救还母亲及邻妇，后奉母客南阳。"
+    },
+    {
+      "id": "sgz-v18-carry",
+      "category": "人物活动",
+      "title": "关中始开，鲍出负母归新丰，后辞郡召",
+      "placeId": null,
+      "sourceOrder": 18006767,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 200,
+        "endYear": 200,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 5,
+        "original": "建安五年"
+      },
+      "participants": [
+        {
+          "name": "鲍出",
+          "personId": null,
+          "role": "奉母归乡",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "南阳",
+          "role": "出发",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "新丰",
+          "role": "到达",
+          "placeId": "sgz-wei-geo-59ac790cb8bc",
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0032",
+        "sectionId": "sgz-v18-s14",
+        "layer": "annotation",
+        "quote": "獨自負之，到鄉里",
+        "annotationId": "sgz-v18-p0032-n01",
+        "citedWork": "《魏略勇侠传》"
+      },
+      "summary": "关中始开，鲍出负母归新丰，后辞郡召。"
+    },
+    {
+      "id": "sgz-v18-huairu",
+      "category": "任官",
+      "title": "李通击瞿恭江宫沈成等，定淮汝，拜汝南太守",
+      "placeId": null,
+      "sourceOrder": 18004068,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "拒袁绍招纳后"
+      },
+      "participants": [
+        {
+          "name": "李通",
+          "personId": "sgz-b18-02",
+          "role": "讨平",
+          "presence": "unspecified"
+        },
+        {
+          "name": "瞿恭",
+          "personId": null,
+          "role": "被讨",
+          "presence": "unspecified"
+        },
+        {
+          "name": "江宫",
+          "personId": null,
+          "role": "被讨",
+          "presence": "unspecified"
+        },
+        {
+          "name": "沈成",
+          "personId": null,
+          "role": "被讨",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "汝南",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0005",
+        "sectionId": "sgz-v18-s02",
+        "layer": "body",
+        "quote": "遂定淮、汝之地"
+      },
+      "summary": "李通击瞿恭江宫沈成等，定淮汝，拜汝南太守。"
+    },
+    {
+      "id": "sgz-v18-juchao",
+      "category": "战事",
+      "title": "臧霸从讨孙权，再入巢湖攻破居巢",
+      "placeId": null,
+      "sourceOrder": 18004570,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "张辽讨陈兰前"
+      },
+      "participants": [
+        {
+          "name": "臧霸",
+          "personId": "sgz-b18-03",
+          "role": "攻城",
+          "presence": "attested"
+        },
+        {
+          "name": "孙权",
+          "personId": "person-12",
+          "role": "被讨",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "巢湖",
+          "role": "途经",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "居巢",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0010",
+        "sectionId": "sgz-v18-s03",
+        "layer": "body",
+        "quote": "再入巢湖，攻居巢，破之"
+      },
+      "summary": "臧霸从讨孙权，再入巢湖攻破居巢。"
+    },
+    {
+      "id": "sgz-v18-allegiance",
+      "category": "人物活动",
+      "title": "文聘未随刘琮同降，待曹操渡汉后亲诣曹操",
+      "placeId": null,
+      "sourceOrder": 18004872,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 208,
+        "endYear": 208,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 13,
+        "original": "建安十三年"
+      },
+      "participants": [
+        {
+          "name": "文聘",
+          "personId": "sgz-b18-05",
+          "role": "归附",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "受降",
+          "presence": "unspecified"
+        },
+        {
+          "name": "刘琮",
+          "personId": "p-0081",
+          "role": "降曹",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "汉水",
+          "role": "述及",
+          "placeId": "sgz-wei-geo-9050c4e0c61a",
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0013",
+        "sectionId": "sgz-v18-s05",
+        "layer": "body",
+        "quote": "太祖濟漢，聘乃詣太祖"
+      },
+      "summary": "文聘未随刘琮同降，待曹操渡汉后亲诣曹操。"
+    },
+    {
+      "id": "sgz-v18-honours",
+      "category": "人物活动",
+      "title": "分文聘户邑封文岱列侯，另赐其从子文厚关内侯",
+      "placeId": null,
+      "sourceOrder": 18005073,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "文聘在江夏任内"
+      },
+      "participants": [
+        {
+          "name": "文岱",
+          "personId": null,
+          "role": "受封",
+          "presence": "unspecified"
+        },
+        {
+          "name": "文厚",
+          "personId": null,
+          "role": "受封",
+          "presence": "unspecified"
+        },
+        {
+          "name": "文聘",
+          "personId": "sgz-b18-05",
+          "role": "分邑",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0015",
+        "sectionId": "sgz-v18-s05",
+        "layer": "body",
+        "quote": "又賜聘從子厚爵關內侯"
+      },
+      "summary": "分文聘户邑封文岱列侯，另赐其从子文厚关内侯。"
+    },
+    {
+      "id": "sgz-v18-wanglan",
+      "category": "人物活动",
+      "title": "晋诸公赞评王览素行，裴注记王览字玄通、官光禄大夫",
+      "placeId": null,
+      "sourceOrder": 18005375,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "晋时"
+      },
+      "participants": [
+        {
+          "name": "王览",
+          "personId": null,
+          "role": "受评",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0018",
+        "sectionId": "sgz-v18-s07",
+        "layer": "annotation",
+        "quote": "稱覽率素有至行",
+        "annotationId": "sgz-v18-p0018-n01",
+        "citedWork": "《晋诸公赞》"
+      },
+      "summary": "晋诸公赞评王览素行，裴注记王览字玄通、官光禄大夫。"
+    },
+    {
+      "id": "sgz-v18-meet",
+      "category": "人物活动",
+      "title": "曹操与韩遂马超会面，独许褚随行，马超问及虎侯",
+      "placeId": null,
+      "sourceOrder": 18005576,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 211,
+        "endYear": 211,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 16,
+        "original": "建安十六年"
+      },
+      "participants": [
+        {
+          "name": "许褚",
+          "personId": "sgz-b18-08",
+          "role": "陪会",
+          "presence": "attested"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "会谈",
+          "presence": "attested"
+        },
+        {
+          "name": "马超",
+          "personId": "p-0085",
+          "role": "与会",
+          "presence": "attested"
+        },
+        {
+          "name": "韩遂",
+          "personId": "p-0049",
+          "role": "与会",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "潼关一带",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0020",
+        "sectionId": "sgz-v18-s08",
+        "layer": "body",
+        "quote": "唯將褚"
+      },
+      "summary": "曹操与韩遂马超会面，独许褚随行，马超问及虎侯。"
+    },
+    {
+      "id": "sgz-v18-dianman",
+      "category": "人物活动",
+      "title": "曹操以典满为司马，曹丕即王位后授都尉、赐关内侯",
+      "placeId": null,
+      "sourceOrder": 18005877,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "曹丕即魏王位时"
+      },
+      "participants": [
+        {
+          "name": "典满",
+          "personId": null,
+          "role": "受官",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "授官",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0023",
+        "sectionId": "sgz-v18-s09",
+        "layer": "body",
+        "quote": "以滿為都尉"
+      },
+      "summary": "曹操以典满为司马，曹丕即王位后授都尉、赐关内侯。"
+    },
+    {
+      "id": "sgz-v18-appoint",
+      "category": "任官",
+      "title": "河西四郡请别置州，诏以邯郸商为雍州刺史，张猛补武威太守",
+      "placeId": null,
+      "sourceOrder": 18006278,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "建安初河西请别置州"
+      },
+      "participants": [
+        {
+          "name": "邯郸商",
+          "personId": null,
+          "role": "任官",
+          "presence": "unspecified"
+        },
+        {
+          "name": "张猛",
+          "personId": null,
+          "role": "受任",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "河西四郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "武威",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0027",
+        "sectionId": "sgz-v18-s11",
+        "layer": "annotation",
+        "quote": "河西四郡以去涼州治遠",
+        "annotationId": "sgz-v18-p0027-n01",
+        "citedWork": "《典略》"
+      },
+      "summary": "河西四郡请别置州，诏以邯郸商为雍州刺史，张猛补武威太守。"
+    },
+    {
+      "id": "sgz-v18-refuse",
+      "category": "人物活动",
+      "title": "鲍出奉母还乡后辞郡辟召，青龙中母卒，行丧如礼",
+      "placeId": null,
+      "sourceOrder": 18006779,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "鲍出建安五年归乡后"
+      },
+      "participants": [
+        {
+          "name": "鲍出",
+          "personId": null,
+          "role": "辞郡召",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 18,
+        "paragraphId": "sgz-v18-p0032",
+        "sectionId": "sgz-v18-s14",
+        "layer": "annotation",
+        "quote": "田民不堪冠帶",
+        "annotationId": "sgz-v18-p0032-n01",
+        "citedWork": "《魏略勇侠传》"
+      },
+      "summary": "鲍出奉母还乡后辞郡辟召，青龙中母卒，行丧如礼。"
     }
   ],
   "existingEvidence": {
@@ -137670,6 +143289,53 @@
           "quote": "追劉備於長坂，获其二女輜重"
         },
         "summary": "补虎豹骑主将所部行动及俘获。"
+      },
+      {
+        "time": {
+          "precision": "exact",
+          "startYear": 208,
+          "endYear": 208,
+          "polityId": "han",
+          "era": "建安",
+          "eraYear": 13,
+          "original": "建安十三年"
+        },
+        "participants": [
+          {
+            "name": "文聘",
+            "personId": "sgz-b18-05",
+            "role": "追击",
+            "presence": "attested"
+          },
+          {
+            "name": "曹纯",
+            "personId": "sgz-b09-07",
+            "role": "追击",
+            "presence": "attested"
+          },
+          {
+            "name": "刘备",
+            "personId": "person-1",
+            "role": "被追",
+            "presence": "attested"
+          }
+        ],
+        "locations": [
+          {
+            "name": "长坂",
+            "role": "现场",
+            "placeId": "changban",
+            "precision": "historical-region"
+          }
+        ],
+        "citation": {
+          "volume": 18,
+          "paragraphId": "sgz-v18-p0013",
+          "sectionId": "sgz-v18-s05",
+          "layer": "body",
+          "quote": "與曹純追討劉備於長阪"
+        },
+        "summary": "文聘在曹操渡汉后归附，获授兵与曹纯追刘备于长坂。"
       }
     ],
     "battle-red-cliffs": [
@@ -146233,6 +151899,53 @@
           "quote": "遂破超等"
         },
         "summary": "徐晃从破马超等。"
+      },
+      {
+        "time": {
+          "precision": "exact",
+          "startYear": 211,
+          "endYear": 211,
+          "polityId": "han",
+          "era": "建安",
+          "eraYear": 16,
+          "original": "建安十六年"
+        },
+        "participants": [
+          {
+            "name": "许褚",
+            "personId": "sgz-b18-08",
+            "role": "护渡",
+            "presence": "attested"
+          },
+          {
+            "name": "曹操",
+            "personId": "person-6",
+            "role": "渡河",
+            "presence": "attested"
+          },
+          {
+            "name": "马超",
+            "personId": "p-0085",
+            "role": "来攻",
+            "presence": "attested"
+          }
+        ],
+        "locations": [
+          {
+            "name": "潼关一带",
+            "role": "现场",
+            "placeId": null,
+            "precision": "unknown"
+          }
+        ],
+        "citation": {
+          "volume": 18,
+          "paragraphId": "sgz-v18-p0020",
+          "sectionId": "sgz-v18-s08",
+          "layer": "body",
+          "quote": "乃扶太祖上船"
+        },
+        "summary": "许褚护曹操渡河，会后以战功迁武卫中郎将。"
       }
     ],
     "sunquan-ruxu": [
@@ -146867,6 +152580,53 @@
           "citedWork": "孙盛论"
         },
         "summary": "孙盛将合肥守御之效归于诸将分工与曹操留教。"
+      },
+      {
+        "time": {
+          "precision": "exact",
+          "startYear": 215,
+          "endYear": 215,
+          "polityId": "han",
+          "era": "建安",
+          "eraYear": 20,
+          "original": "建安二十年"
+        },
+        "participants": [
+          {
+            "name": "李典",
+            "personId": "p-0097",
+            "role": "参战",
+            "presence": "attested"
+          },
+          {
+            "name": "张辽",
+            "personId": "p-0066",
+            "role": "参战",
+            "presence": "attested"
+          },
+          {
+            "name": "孙权",
+            "personId": "person-12",
+            "role": "围城",
+            "presence": "attested"
+          }
+        ],
+        "locations": [
+          {
+            "name": "合肥",
+            "role": "现场",
+            "placeId": "hefei",
+            "precision": "historical-region"
+          }
+        ],
+        "citation": {
+          "volume": 18,
+          "paragraphId": "sgz-v18-p0002",
+          "sectionId": "sgz-v18-s01",
+          "layer": "body",
+          "quote": "乃率眾與遼破走權"
+        },
+        "summary": "李典捐弃与张辽的旧隙，共同击退孙权。"
       }
     ],
     "cao-cao-king-wei": [
