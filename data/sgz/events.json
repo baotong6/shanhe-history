@@ -52374,7 +52374,100 @@
         "layer": "body",
         "quote": "嘏表上，輒與衛將軍俱發，還到雒水南屯住。於是朝廷拜文王為大將軍、輔政，會遷"
       },
-      "summary": "钟会与傅嘏谋议后随司马昭还至雒水。"
+      "summary": "钟会与傅嘏谋议后随司马昭还至雒水。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 255,
+            "endYear": 255,
+            "polityId": "wei",
+            "era": "正元",
+            "eraYear": 2,
+            "original": "正元二年"
+          },
+          "participants": [
+            {
+              "name": "傅嘏",
+              "personId": "sgz-b21-27",
+              "role": "在场",
+              "presence": "attested"
+            },
+            {
+              "name": "司马昭",
+              "personId": "p-0163",
+              "role": "在场",
+              "presence": "attested"
+            }
+          ],
+          "locations": [
+            {
+              "name": "洛阳",
+              "role": "到达",
+              "placeId": "luoyang",
+              "precision": "historical-region"
+            }
+          ],
+          "citation": {
+            "volume": 21,
+            "paragraphId": "sgz-v21-p0040",
+            "sectionId": "sgz-v21-s17",
+            "layer": "body",
+            "quote": "徑還洛陽"
+          },
+          "summary": "司马师卒后傅嘏与司马昭还洛阳，司马昭辅政。"
+        },
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 255,
+            "endYear": 255,
+            "polityId": "wei",
+            "era": "正元",
+            "eraYear": 2,
+            "original": "正元二年"
+          },
+          "participants": [
+            {
+              "name": "傅嘏",
+              "personId": "sgz-b21-27",
+              "role": "相关人物",
+              "presence": "unspecified"
+            },
+            {
+              "name": "司马师",
+              "personId": "p-0156",
+              "role": "相关人物",
+              "presence": "unspecified"
+            },
+            {
+              "name": "司马昭",
+              "personId": "p-0163",
+              "role": "相关人物",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [
+            {
+              "name": "许昌",
+              "role": "述及",
+              "placeId": "xu",
+              "precision": "historical-region"
+            }
+          ],
+          "citation": {
+            "volume": 21,
+            "paragraphId": "sgz-v21-p0040",
+            "sectionId": "sgz-v21-s17",
+            "layer": "annotation",
+            "quote": "嘏不敢受",
+            "annotationId": "sgz-v21-p0040-n03",
+            "citedWork": "《世语》及孙盛评"
+          },
+          "summary": "世语载傅嘏辞受朝政、秘丧召司马昭，孙盛质疑授政之说。",
+          "variantAccount": true
+        }
+      ]
     },
     {
       "id": "sgz-wei-28-50-1",
@@ -106391,6 +106484,48 @@
             "citedWork": "《魏氏春秋》"
           },
           "summary": "《魏氏春秋》记孔融因与孙权使者言谈获罪，曹操下令宣示罪名。"
+        },
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 208,
+            "endYear": 208,
+            "polityId": "han",
+            "era": "建安",
+            "eraYear": 13,
+            "original": "建安十三年"
+          },
+          "participants": [
+            {
+              "name": "路粹",
+              "personId": "sgz-b21-09",
+              "role": "撰奏",
+              "presence": "unspecified"
+            },
+            {
+              "name": "孔融",
+              "personId": "sgz-b12-02",
+              "role": "被控",
+              "presence": "unspecified"
+            },
+            {
+              "name": "曹操",
+              "personId": "person-6",
+              "role": "命奏",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 21,
+            "paragraphId": "sgz-v21-p0009",
+            "sectionId": "sgz-v21-s06",
+            "layer": "annotation",
+            "quote": "太祖使粹爲奏",
+            "annotationId": "sgz-v21-p0009-n03",
+            "citedWork": "《典略》"
+          },
+          "summary": "曹操使路粹撰奏列孔融罪状，奏文为控辞。"
         }
       ]
     },
@@ -131631,10 +131766,11 @@
       "sourceOrder": 16004734,
       "reviewStatus": "原文定位，待专题复核",
       "time": {
-        "precision": "sequence",
-        "startYear": null,
-        "endYear": null,
-        "original": "司马昭执政时"
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 260,
+        "endYear": 264,
+        "original": "本传景元中"
       },
       "participants": [
         {
@@ -131666,7 +131802,82 @@
         "annotationId": "sgz-v16-p0015-n01",
         "citedWork": "《世语》"
       },
-      "summary": "《世语》记吕昭长子巽受司马昭宠任，次子安与嵇康同被诛。"
+      "summary": "《世语》记吕昭长子巽受司马昭宠任，次子安与嵇康同被诛。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "inferredWindow": true,
+            "precision": "range",
+            "startYear": 260,
+            "endYear": 264,
+            "original": "本传景元中"
+          },
+          "participants": [
+            {
+              "name": "嵇康",
+              "personId": "sgz-b21-16",
+              "role": "遇害",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 21,
+            "paragraphId": "sgz-v21-p0012",
+            "sectionId": "sgz-v21-s09",
+            "layer": "body",
+            "quote": "坐事誅"
+          },
+          "summary": "本传系嵇康被诛于景元中。"
+        },
+        {
+          "time": {
+            "inferredWindow": true,
+            "precision": "range",
+            "startYear": 260,
+            "endYear": 264,
+            "original": "本传景元中"
+          },
+          "participants": [
+            {
+              "name": "嵇康",
+              "personId": "sgz-b21-16",
+              "role": "相关人物",
+              "presence": "unspecified"
+            },
+            {
+              "name": "吕安",
+              "personId": null,
+              "role": "相关人物",
+              "presence": "unspecified"
+            },
+            {
+              "name": "山涛",
+              "personId": null,
+              "role": "相关人物",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 21,
+            "paragraphId": "sgz-v21-p0012",
+            "sectionId": "sgz-v21-s09",
+            "layer": "annotation",
+            "quote": "如本傳爲審",
+            "annotationId": "sgz-v21-p0012-n01",
+            "citedWork": "裴松之案"
+          },
+          "summary": "裴松之据山涛选官及钟会任职辨正元二年说，倾向本传景元中。",
+          "variantAccount": true
+        }
+      ],
+      "primaryTime": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "司马昭执政时"
+      }
     },
     {
       "id": "sgz-v16-kaoke",
@@ -153051,6 +153262,6121 @@
         "quote": "四年薨。無子。國除"
       },
       "summary": "曹俨黄初四年卒，无子，国除。"
+    },
+    {
+      "id": "sgz-v21-1-410a265",
+      "category": "人物活动",
+      "title": "王谦任何进长史，辞却婚议，后因病免官卒于家",
+      "placeId": null,
+      "sourceOrder": 21003952,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "王谦任何进长史"
+      },
+      "participants": [
+        {
+          "name": "王谦",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "何进",
+          "personId": "p-0028",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0001",
+        "sectionId": "sgz-v21-s01",
+        "layer": "body",
+        "quote": "欲與爲婚"
+      },
+      "summary": "王谦任何进长史，辞却婚议，后因病免官卒于家。"
+    },
+    {
+      "id": "sgz-v21-1n1-841caee",
+      "category": "人物活动",
+      "title": "王龚在汉顺帝时任太尉",
+      "placeId": null,
+      "sourceOrder": 21003953,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 125,
+        "endYear": 144,
+        "original": "顺帝时"
+      },
+      "participants": [
+        {
+          "name": "王龚",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0001",
+        "sectionId": "sgz-v21-s01",
+        "layer": "annotation",
+        "quote": "爲太尉",
+        "annotationId": "sgz-v21-p0001-n01",
+        "citedWork": "张璠《汉纪》"
+      },
+      "summary": "王龚在汉顺帝时任太尉。"
+    },
+    {
+      "id": "sgz-v21-1n1-1106704",
+      "category": "人物活动",
+      "title": "王畅任司空因水灾免官，李膺遇害后王畅被废，终于家",
+      "placeId": null,
+      "sourceOrder": 21003954,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "王畅任司空因水灾免官"
+      },
+      "participants": [
+        {
+          "name": "王畅",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "李膺",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0001",
+        "sectionId": "sgz-v21-s01",
+        "layer": "annotation",
+        "quote": "以水災免",
+        "annotationId": "sgz-v21-p0001-n01",
+        "citedWork": "张璠《汉纪》"
+      },
+      "summary": "王畅任司空因水灾免官，李膺遇害后王畅被废，终于家。"
+    },
+    {
+      "id": "sgz-v21-2-ab79a84",
+      "category": "人物活动",
+      "title": "蔡邕在长安倒屣迎接年少的王粲，许以家藏书籍",
+      "placeId": "changan",
+      "sourceOrder": 21004055,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 190,
+        "endYear": 192,
+        "original": "献帝西迁后至蔡邕卒前"
+      },
+      "participants": [
+        {
+          "name": "王粲",
+          "personId": "sgz-b21-01",
+          "role": "在场",
+          "presence": "attested"
+        },
+        {
+          "name": "蔡邕",
+          "personId": null,
+          "role": "在场",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "长安",
+          "role": "现场",
+          "placeId": "changan",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0002",
+        "sectionId": "sgz-v21-s01",
+        "layer": "body",
+        "quote": "倒屣迎之"
+      },
+      "summary": "蔡邕在长安倒屣迎接年少的王粲，许以家藏书籍。"
+    },
+    {
+      "id": "sgz-v21-2-98b9df5",
+      "category": "人物活动",
+      "title": "王粲十七岁辞黄门侍郎，因西京扰乱往荆州依刘表",
+      "placeId": "sgz-wei-geo-a694ed2096d1",
+      "sourceOrder": 21004056,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "approximate",
+        "startYear": 193,
+        "endYear": 193,
+        "original": "据卒年四十一逆推十七岁，采用虚岁"
+      },
+      "participants": [
+        {
+          "name": "王粲",
+          "personId": "sgz-b21-01",
+          "role": "在场",
+          "presence": "attested"
+        },
+        {
+          "name": "刘表",
+          "personId": "p-0070",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "长安",
+          "role": "出发",
+          "placeId": "changan",
+          "precision": "historical-region"
+        },
+        {
+          "name": "荆州",
+          "role": "到达",
+          "placeId": "sgz-wei-geo-a694ed2096d1",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0002",
+        "sectionId": "sgz-v21-s01",
+        "layer": "body",
+        "quote": "乃之荊州依劉表"
+      },
+      "summary": "王粲十七岁辞黄门侍郎，因西京扰乱往荆州依刘表。"
+    },
+    {
+      "id": "sgz-v21-2-5073228",
+      "category": "人物活动",
+      "title": "曹操辟王粲为丞相掾，赐爵关内侯",
+      "placeId": null,
+      "sourceOrder": 21004059,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 208,
+        "endYear": 208,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 13,
+        "original": "建安十三年"
+      },
+      "participants": [
+        {
+          "name": "王粲",
+          "personId": "sgz-b21-01",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0002",
+        "sectionId": "sgz-v21-s01",
+        "layer": "body",
+        "quote": "辟爲丞相掾"
+      },
+      "summary": "曹操辟王粲为丞相掾，赐爵关内侯。"
+    },
+    {
+      "id": "sgz-v21-2-d0da889",
+      "category": "人物活动",
+      "title": "曹操置酒汉水之滨，王粲举杯贺其收用荆州士人",
+      "placeId": null,
+      "sourceOrder": 21004060,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 208,
+        "endYear": 208,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 13,
+        "original": "建安十三年"
+      },
+      "participants": [
+        {
+          "name": "王粲",
+          "personId": "sgz-b21-01",
+          "role": "在场",
+          "presence": "attested"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "在场",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "汉滨",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0002",
+        "sectionId": "sgz-v21-s01",
+        "layer": "body",
+        "quote": "置酒漢濵"
+      },
+      "summary": "曹操置酒汉水之滨，王粲举杯贺其收用荆州士人。"
+    },
+    {
+      "id": "sgz-v21-rites",
+      "category": "人物活动",
+      "title": "魏国建立，王粲任侍中，参与兴定制度",
+      "placeId": null,
+      "sourceOrder": 21004061,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 213,
+        "endYear": 213,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 18,
+        "original": "建安十八年"
+      },
+      "participants": [
+        {
+          "name": "王粲",
+          "personId": "sgz-b21-01",
+          "role": "典制度",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0002",
+        "sectionId": "sgz-v21-s01",
+        "layer": "body",
+        "quote": "興造制度，粲恒典之"
+      },
+      "summary": "魏国建立，王粲任侍中，参与兴定制度。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 213,
+            "endYear": 213,
+            "polityId": "han",
+            "era": "建安",
+            "eraYear": 18,
+            "original": "建安十八年"
+          },
+          "participants": [
+            {
+              "name": "衞觊",
+              "personId": "sgz-b21-18",
+              "role": "相关人物",
+              "presence": "unspecified"
+            },
+            {
+              "name": "王粲",
+              "personId": "sgz-b21-01",
+              "role": "相关人物",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 21,
+            "paragraphId": "sgz-v21-p0016",
+            "sectionId": "sgz-v21-s11",
+            "layer": "body",
+            "quote": "與王粲並典制度"
+          },
+          "summary": "卫觊亦拜侍中，与王粲共典制度。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v21-2n3-75ffdc4",
+      "category": "人物活动",
+      "title": "王粲据旧式恢复制作玉佩",
+      "placeId": null,
+      "sourceOrder": 21004063,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "王粲据旧式恢复制作玉佩"
+      },
+      "participants": [
+        {
+          "name": "王粲",
+          "personId": "sgz-b21-01",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0002",
+        "sectionId": "sgz-v21-s01",
+        "layer": "annotation",
+        "quote": "始復作之",
+        "annotationId": "sgz-v21-p0002-n03",
+        "citedWork": "挚虞《决疑要注》"
+      },
+      "summary": "王粲据旧式恢复制作玉佩。"
+    },
+    {
+      "id": "sgz-v21-3-bf61ee1",
+      "category": "人物活动",
+      "title": "王粲过道边碑能背诵全文，又曾复原打乱的棋局",
+      "placeId": null,
+      "sourceOrder": 21004164,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "本段未系年"
+      },
+      "participants": [
+        {
+          "name": "王粲",
+          "personId": "sgz-b21-01",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0003",
+        "sectionId": "sgz-v21-s01",
+        "layer": "body",
+        "quote": "因使背而誦之"
+      },
+      "summary": "王粲过道边碑能背诵全文，又曾复原打乱的棋局。"
+    },
+    {
+      "id": "sgz-v21-3-ca76353",
+      "category": "人物活动",
+      "title": "王粲随曹操征吴，传未记其行程",
+      "placeId": null,
+      "sourceOrder": 21004165,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 216,
+        "endYear": 216,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 21,
+        "original": "建安二十一年"
+      },
+      "participants": [
+        {
+          "name": "王粲",
+          "personId": "sgz-b21-01",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0003",
+        "sectionId": "sgz-v21-s01",
+        "layer": "body",
+        "quote": "從征呉"
+      },
+      "summary": "王粲随曹操征吴，传未记其行程。"
+    },
+    {
+      "id": "sgz-v21-3-551721e",
+      "category": "人物活动",
+      "title": "王粲在征途病卒，年四十一",
+      "placeId": null,
+      "sourceOrder": 21004166,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 217,
+        "endYear": 217,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 22,
+        "original": "建安二十二年春"
+      },
+      "participants": [
+        {
+          "name": "王粲",
+          "personId": "sgz-b21-01",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0003",
+        "sectionId": "sgz-v21-s01",
+        "layer": "body",
+        "quote": "道病卒"
+      },
+      "summary": "王粲在征途病卒，年四十一。"
+    },
+    {
+      "id": "sgz-v21-sons",
+      "category": "人物活动",
+      "title": "王粲二子因魏讽案被诛，王粲绝后",
+      "placeId": null,
+      "sourceOrder": 21004167,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 219,
+        "endYear": 219,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 24,
+        "original": "建安二十四年"
+      },
+      "participants": [
+        {
+          "name": "王粲",
+          "personId": "sgz-b21-01",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "魏讽",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0003",
+        "sectionId": "sgz-v21-s01",
+        "layer": "body",
+        "quote": "爲魏諷所引，誅"
+      },
+      "summary": "王粲二子因魏讽案被诛，王粲绝后。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "approximate",
+            "startYear": 219,
+            "endYear": 219,
+            "original": "据魏讽案年，引书对曹操行在另有说法"
+          },
+          "participants": [
+            {
+              "name": "曹操",
+              "personId": "person-6",
+              "role": "相关人物",
+              "presence": "unspecified"
+            },
+            {
+              "name": "王粲",
+              "personId": "sgz-b21-01",
+              "role": "相关人物",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 21,
+            "paragraphId": "sgz-v21-p0003",
+            "sectionId": "sgz-v21-s01",
+            "layer": "annotation",
+            "quote": "聞粲子死",
+            "annotationId": "sgz-v21-p0003-n02",
+            "citedWork": "《文章志》"
+          },
+          "summary": "文章志记曹操闻讯叹惜王粲无后，引书称当时征汉中。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v21-4-4113ba0",
+      "category": "人物活动",
+      "title": "徐干历司空军谋祭酒掾属、五官将文学",
+      "placeId": null,
+      "sourceOrder": 21004269,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "徐干历司空军谋祭酒掾属、五官将文学"
+      },
+      "participants": [
+        {
+          "name": "徐干",
+          "personId": "sgz-b21-02",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0004",
+        "sectionId": "sgz-v21-s02",
+        "layer": "body",
+        "quote": "五官將文學"
+      },
+      "summary": "徐干历司空军谋祭酒掾属、五官将文学。"
+    },
+    {
+      "id": "sgz-v21-4n1-4cc7875",
+      "category": "人物活动",
+      "title": "徐干以病休息，后除上艾长亦未赴任",
+      "placeId": null,
+      "sourceOrder": 21004270,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "徐干以病休息"
+      },
+      "participants": [
+        {
+          "name": "徐干",
+          "personId": "sgz-b21-02",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "上艾",
+          "role": "拟任",
+          "placeId": "sgz-v21-site-shangai",
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0004",
+        "sectionId": "sgz-v21-s02",
+        "layer": "annotation",
+        "quote": "又以疾不行",
+        "annotationId": "sgz-v21-p0004-n01",
+        "citedWork": "《先贤行状》"
+      },
+      "summary": "徐干以病休息，后除上艾长亦未赴任。"
+    },
+    {
+      "id": "sgz-v21-5-7130fa5",
+      "category": "人物活动",
+      "title": "陈琳谏何进勿召外将向京，何进未纳",
+      "placeId": null,
+      "sourceOrder": 21004371,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "approximate",
+        "startYear": 189,
+        "endYear": 189,
+        "original": "据何进召外将时"
+      },
+      "participants": [
+        {
+          "name": "陈琳",
+          "personId": "sgz-b21-03",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "何进",
+          "personId": "p-0028",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "洛阳",
+          "role": "意向",
+          "placeId": "luoyang",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0005",
+        "sectionId": "sgz-v21-s03",
+        "layer": "body",
+        "quote": "並使引兵向京城"
+      },
+      "summary": "陈琳谏何进勿召外将向京，何进未纳。"
+    },
+    {
+      "id": "sgz-v21-5-eeb7560",
+      "category": "人物活动",
+      "title": "陈琳避难冀州，受袁绍命掌文章",
+      "placeId": "eh-ji-zhou",
+      "sourceOrder": 21004372,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 189,
+        "endYear": 204,
+        "original": "何进死后至袁氏失邺前"
+      },
+      "participants": [
+        {
+          "name": "陈琳",
+          "personId": "sgz-b21-03",
+          "role": "在场",
+          "presence": "attested"
+        },
+        {
+          "name": "袁绍",
+          "personId": "p-0030",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "冀州",
+          "role": "到达",
+          "placeId": "eh-ji-zhou",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0005",
+        "sectionId": "sgz-v21-s03",
+        "layer": "body",
+        "quote": "琳避難兾州"
+      },
+      "summary": "陈琳避难冀州，受袁绍命掌文章。"
+    },
+    {
+      "id": "sgz-v21-5-55590b5",
+      "category": "人物活动",
+      "title": "陈琳归曹操，就檄文及曹氏父祖谢罪，曹操爱才免咎",
+      "placeId": null,
+      "sourceOrder": 21004373,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 200,
+        "endYear": 207,
+        "original": "官渡后至袁氏势力覆亡"
+      },
+      "participants": [
+        {
+          "name": "陈琳",
+          "personId": "sgz-b21-03",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0005",
+        "sectionId": "sgz-v21-s03",
+        "layer": "body",
+        "quote": "琳謝罪"
+      },
+      "summary": "陈琳归曹操，就檄文及曹氏父祖谢罪，曹操爱才免咎。"
+    },
+    {
+      "id": "sgz-v21-6-bf46121",
+      "category": "人物活动",
+      "title": "阮瑀少从蔡邕受学",
+      "placeId": null,
+      "sourceOrder": 21004474,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "阮瑀少从蔡邕受学"
+      },
+      "participants": [
+        {
+          "name": "阮瑀",
+          "personId": "sgz-b21-04",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "蔡邕",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0006",
+        "sectionId": "sgz-v21-s04",
+        "layer": "body",
+        "quote": "少受學於蔡邕"
+      },
+      "summary": "阮瑀少从蔡邕受学。"
+    },
+    {
+      "id": "sgz-v21-ruanhong",
+      "category": "人物活动",
+      "title": "阮瑀辞曹洪掌书记之请",
+      "placeId": null,
+      "sourceOrder": 21004475,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "阮瑀辞曹洪掌书记之请"
+      },
+      "participants": [
+        {
+          "name": "阮瑀",
+          "personId": "sgz-b21-04",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹洪",
+          "personId": "p-0037",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0006",
+        "sectionId": "sgz-v21-s04",
+        "layer": "body",
+        "quote": "瑀終不爲屈"
+      },
+      "summary": "阮瑀辞曹洪掌书记之请。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "裴引二书记阮瑀应曹操之召"
+          },
+          "participants": [
+            {
+              "name": "阮瑀",
+              "personId": "sgz-b21-04",
+              "role": "相关人物",
+              "presence": "unspecified"
+            },
+            {
+              "name": "曹洪",
+              "personId": "p-0037",
+              "role": "相关人物",
+              "presence": "unspecified"
+            },
+            {
+              "name": "曹操",
+              "personId": "person-6",
+              "role": "相关人物",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 21,
+            "paragraphId": "sgz-v21-p0006",
+            "sectionId": "sgz-v21-s04",
+            "layer": "annotation",
+            "quote": "即投杖而起",
+            "annotationId": "sgz-v21-p0006-n01",
+            "citedWork": "《典略》《文章志》及裴松之案"
+          },
+          "summary": "裴引二书记阮瑀应曹操之召，驳文士传焚山、长安鼓琴之说。",
+          "variantAccount": true
+        }
+      ]
+    },
+    {
+      "id": "sgz-v21-6-6da4747",
+      "category": "人物活动",
+      "title": "曹操任陈琳、阮瑀为军谋祭酒，掌军国书檄",
+      "placeId": null,
+      "sourceOrder": 21004476,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "曹操任陈琳、阮瑀为军谋祭酒"
+      },
+      "participants": [
+        {
+          "name": "陈琳",
+          "personId": "sgz-b21-03",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "阮瑀",
+          "personId": "sgz-b21-04",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0006",
+        "sectionId": "sgz-v21-s04",
+        "layer": "body",
+        "quote": "管記室"
+      },
+      "summary": "曹操任陈琳、阮瑀为军谋祭酒，掌军国书檄。"
+    },
+    {
+      "id": "sgz-v21-6n1-ba2d478",
+      "category": "人物活动",
+      "title": "曹操初征荆州时命阮瑀致书刘备",
+      "placeId": null,
+      "sourceOrder": 21004478,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 208,
+        "endYear": 208,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 13,
+        "original": "建安十三年"
+      },
+      "participants": [
+        {
+          "name": "阮瑀",
+          "personId": "sgz-b21-04",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "刘备",
+          "personId": "person-1",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0006",
+        "sectionId": "sgz-v21-s04",
+        "layer": "annotation",
+        "quote": "使瑀作書與劉備",
+        "annotationId": "sgz-v21-p0006-n01",
+        "citedWork": "《典略》"
+      },
+      "summary": "曹操初征荆州时命阮瑀致书刘备。"
+    },
+    {
+      "id": "sgz-v21-6n2-08a0179",
+      "category": "人物活动",
+      "title": "阮瑀随行马上草致韩遂书，曹操阅后未加改动",
+      "placeId": null,
+      "sourceOrder": 21004479,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 211,
+        "endYear": 211,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 16,
+        "original": "建安十六年"
+      },
+      "participants": [
+        {
+          "name": "阮瑀",
+          "personId": "sgz-b21-04",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "韩遂",
+          "personId": "p-0049",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0006",
+        "sectionId": "sgz-v21-s04",
+        "layer": "annotation",
+        "quote": "因於馬上具草",
+        "annotationId": "sgz-v21-p0006-n02",
+        "citedWork": "《典略》"
+      },
+      "summary": "阮瑀随行马上草致韩遂书，曹操阅后未加改动。"
+    },
+    {
+      "id": "sgz-v21-6n2-51dd551",
+      "category": "人物活动",
+      "title": "曹操头风发作卧读陈琳书檄，称其愈病，数次厚赐",
+      "placeId": null,
+      "sourceOrder": 21004480,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "曹操头风发作卧读陈琳书檄"
+      },
+      "participants": [
+        {
+          "name": "陈琳",
+          "personId": "sgz-b21-03",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0006",
+        "sectionId": "sgz-v21-s04",
+        "layer": "annotation",
+        "quote": "卧讀琳所作",
+        "annotationId": "sgz-v21-p0006-n02",
+        "citedWork": "《典略》"
+      },
+      "summary": "曹操头风发作卧读陈琳书檄，称其愈病，数次厚赐。"
+    },
+    {
+      "id": "sgz-v21-7-03ebc1d",
+      "category": "人物活动",
+      "title": "曹操辟应玚、刘桢为丞相掾属，应玚后任平原侯庶子、五官将文学",
+      "placeId": null,
+      "sourceOrder": 21004581,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "曹操辟应玚、刘桢为丞相掾属"
+      },
+      "participants": [
+        {
+          "name": "应玚",
+          "personId": "sgz-b21-05",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "刘桢",
+          "personId": "sgz-b21-06",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0007",
+        "sectionId": "sgz-v21-s05",
+        "layer": "body",
+        "quote": "各被太祖辟"
+      },
+      "summary": "曹操辟应玚、刘桢为丞相掾属，应玚后任平原侯庶子、五官将文学。"
+    },
+    {
+      "id": "sgz-v21-zhen",
+      "category": "人物活动",
+      "title": "刘桢因不敬受刑，刑毕署吏",
+      "placeId": null,
+      "sourceOrder": 21004582,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "刘桢因不敬受刑"
+      },
+      "participants": [
+        {
+          "name": "刘桢",
+          "personId": "sgz-b21-06",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0007",
+        "sectionId": "sgz-v21-s05",
+        "layer": "body",
+        "quote": "楨以不敬被刑"
+      },
+      "summary": "刘桢因不敬受刑，刑毕署吏。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "典略记宴中刘桢平视甄氏"
+          },
+          "participants": [
+            {
+              "name": "刘桢",
+              "personId": "sgz-b21-06",
+              "role": "相关人物",
+              "presence": "unspecified"
+            },
+            {
+              "name": "曹丕",
+              "personId": "p-0074",
+              "role": "相关人物",
+              "presence": "unspecified"
+            },
+            {
+              "name": "甄氏",
+              "personId": null,
+              "role": "相关人物",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 21,
+            "paragraphId": "sgz-v21-p0007",
+            "sectionId": "sgz-v21-s05",
+            "layer": "annotation",
+            "quote": "減死輸作",
+            "annotationId": "sgz-v21-p0007-n02",
+            "citedWork": "《典略》"
+          },
+          "summary": "典略记宴中刘桢平视甄氏，为曹操收治，减死输作。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v21-7n1-1683ab3",
+      "category": "人物活动",
+      "title": "应劭官至泰山太守，撰风俗通、汉官仪等",
+      "placeId": null,
+      "sourceOrder": 21004584,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "应劭官至泰山太守"
+      },
+      "participants": [
+        {
+          "name": "应劭",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "泰山",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0007",
+        "sectionId": "sgz-v21-s05",
+        "layer": "annotation",
+        "quote": "官至泰山太守",
+        "annotationId": "sgz-v21-p0007-n01",
+        "citedWork": "华峤《汉书》及《续汉书》"
+      },
+      "summary": "应劭官至泰山太守，撰风俗通、汉官仪等。"
+    },
+    {
+      "id": "sgz-v21-7n2-3830f12",
+      "category": "人物活动",
+      "title": "曹丕欲借回赐带，刘桢作书应答",
+      "placeId": null,
+      "sourceOrder": 21004585,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "本段未系年"
+      },
+      "participants": [
+        {
+          "name": "刘桢",
+          "personId": "sgz-b21-06",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0007",
+        "sectionId": "sgz-v21-s05",
+        "layer": "annotation",
+        "quote": "文帝嘗賜楨廓落帶",
+        "annotationId": "sgz-v21-p0007-n02",
+        "citedWork": "《典略》"
+      },
+      "summary": "曹丕欲借回赐带，刘桢作书应答。"
+    },
+    {
+      "id": "sgz-v21-8-a29f45b",
+      "category": "人物活动",
+      "title": "阮瑀卒于建安十七年",
+      "placeId": null,
+      "sourceOrder": 21004686,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 212,
+        "endYear": 212,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 17,
+        "original": "建安十七年"
+      },
+      "participants": [
+        {
+          "name": "阮瑀",
+          "personId": "sgz-b21-04",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0008",
+        "sectionId": "sgz-v21-s05",
+        "layer": "body",
+        "quote": "瑀以十七年卒"
+      },
+      "summary": "阮瑀卒于建安十七年。"
+    },
+    {
+      "id": "sgz-v21-8-354113a",
+      "category": "人物活动",
+      "title": "徐干、陈琳、应玚、刘桢同年去世，曹丕追述当年疾疫",
+      "placeId": null,
+      "sourceOrder": 21004687,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 217,
+        "endYear": 217,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 22,
+        "original": "建安二十二年"
+      },
+      "participants": [
+        {
+          "name": "徐干",
+          "personId": "sgz-b21-02",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "陈琳",
+          "personId": "sgz-b21-03",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "应玚",
+          "personId": "sgz-b21-05",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "刘桢",
+          "personId": "sgz-b21-06",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0008",
+        "sectionId": "sgz-v21-s05",
+        "layer": "body",
+        "quote": "幹、琳、瑒、楨二十二年卒"
+      },
+      "summary": "徐干、陈琳、应玚、刘桢同年去世，曹丕追述当年疾疫。"
+    },
+    {
+      "id": "sgz-v21-letter",
+      "category": "人物活动",
+      "title": "曹丕致元城令吴质书追念亡友、评论文章",
+      "placeId": null,
+      "sourceOrder": 21004688,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 218,
+        "endYear": 218,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 23,
+        "original": "建安二十三年"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "吴质",
+          "personId": "sgz-b21-17",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "元城",
+          "role": "辖地",
+          "placeId": "han-geo-4427d0391f60",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0008",
+        "sectionId": "sgz-v21-s05",
+        "layer": "body",
+        "quote": "文帝書與元城令呉質"
+      },
+      "summary": "曹丕致元城令吴质书追念亡友、评论文章。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 218,
+            "endYear": 218,
+            "polityId": "han",
+            "era": "建安",
+            "eraYear": 23,
+            "original": "建安二十三年"
+          },
+          "participants": [
+            {
+              "name": "曹丕",
+              "personId": "p-0074",
+              "role": "相关人物",
+              "presence": "unspecified"
+            },
+            {
+              "name": "吴质",
+              "personId": "sgz-b21-17",
+              "role": "相关人物",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 21,
+            "paragraphId": "sgz-v21-p0014",
+            "sectionId": "sgz-v21-s10",
+            "layer": "annotation",
+            "quote": "頃撰其遺文",
+            "annotationId": "sgz-v21-p0014-n01",
+            "citedWork": "《魏略》"
+          },
+          "summary": "魏略系书于建安二十三年，并记曹丕辑亡友遗文为一集。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v21-8n1-b29de81",
+      "category": "人物活动",
+      "title": "曹丕典论并评七子，区别辞赋、章表与论辩所长",
+      "placeId": null,
+      "sourceOrder": 21004690,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "本段未系年"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "孔融",
+          "personId": "sgz-b12-02",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "王粲",
+          "personId": "sgz-b21-01",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "徐干",
+          "personId": "sgz-b21-02",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "陈琳",
+          "personId": "sgz-b21-03",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "阮瑀",
+          "personId": "sgz-b21-04",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "应玚",
+          "personId": "sgz-b21-05",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "刘桢",
+          "personId": "sgz-b21-06",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0008",
+        "sectionId": "sgz-v21-s05",
+        "layer": "annotation",
+        "quote": "斯七子者",
+        "annotationId": "sgz-v21-p0008-n01",
+        "citedWork": "《典论》"
+      },
+      "summary": "曹丕典论并评七子，区别辞赋、章表与论辩所长。"
+    },
+    {
+      "id": "sgz-v21-9n1-14e02b3",
+      "category": "人物活动",
+      "title": "邯郸淳从三辅避乱客居荆州",
+      "placeId": "sgz-wei-geo-a694ed2096d1",
+      "sourceOrder": 21004791,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 190,
+        "endYear": 193,
+        "original": "初平中"
+      },
+      "participants": [
+        {
+          "name": "邯郸淳",
+          "personId": "sgz-b21-07",
+          "role": "在场",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "三辅",
+          "role": "出发",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "荆州",
+          "role": "到达",
+          "placeId": "sgz-wei-geo-a694ed2096d1",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0009",
+        "sectionId": "sgz-v21-s06",
+        "layer": "annotation",
+        "quote": "從三輔客荊州",
+        "annotationId": "sgz-v21-p0009-n01",
+        "citedWork": "《魏略》"
+      },
+      "summary": "邯郸淳从三辅避乱客居荆州。"
+    },
+    {
+      "id": "sgz-v21-9n1-d5c12a5",
+      "category": "人物活动",
+      "title": "曹丕曹植皆求邯郸淳，曹操遣淳诣植，淳归后称植为天人",
+      "placeId": null,
+      "sourceOrder": 21004792,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "曹丕曹植皆求邯郸淳"
+      },
+      "participants": [
+        {
+          "name": "邯郸淳",
+          "personId": "sgz-b21-07",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹植",
+          "personId": "sgz-b19-02",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0009",
+        "sectionId": "sgz-v21-s06",
+        "layer": "annotation",
+        "quote": "太祖遣淳詣植",
+        "annotationId": "sgz-v21-p0009-n01",
+        "citedWork": "《魏略》"
+      },
+      "summary": "曹丕曹植皆求邯郸淳，曹操遣淳诣植，淳归后称植为天人。"
+    },
+    {
+      "id": "sgz-v21-9n1-04b5c09",
+      "category": "人物活动",
+      "title": "黄初初邯郸淳任博士给事中，奏投壶赋获赐帛",
+      "placeId": null,
+      "sourceOrder": 21004793,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "黄初初邯郸淳任博士给事中"
+      },
+      "participants": [
+        {
+          "name": "邯郸淳",
+          "personId": "sgz-b21-07",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0009",
+        "sectionId": "sgz-v21-s06",
+        "layer": "annotation",
+        "quote": "賜帛千匹",
+        "annotationId": "sgz-v21-p0009-n01",
+        "citedWork": "《魏略》"
+      },
+      "summary": "黄初初邯郸淳任博士给事中，奏投壶赋获赐帛。"
+    },
+    {
+      "id": "sgz-v21-9n2-e89c62e",
+      "category": "人物活动",
+      "title": "繁钦任丞相主簿，建安二十三年卒",
+      "placeId": null,
+      "sourceOrder": 21004794,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 218,
+        "endYear": 218,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 23,
+        "original": "建安二十三年"
+      },
+      "participants": [
+        {
+          "name": "繁钦",
+          "personId": "sgz-b21-08",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0009",
+        "sectionId": "sgz-v21-s06",
+        "layer": "annotation",
+        "quote": "爲丞相主簿",
+        "annotationId": "sgz-v21-p0009-n02",
+        "citedWork": "《典略》"
+      },
+      "summary": "繁钦任丞相主簿，建安二十三年卒。"
+    },
+    {
+      "id": "sgz-v21-9n3-9fb03d1",
+      "category": "人物活动",
+      "title": "路粹少学蔡邕，初平中随车驾至三辅",
+      "placeId": null,
+      "sourceOrder": 21004795,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 190,
+        "endYear": 193,
+        "original": "初平中"
+      },
+      "participants": [
+        {
+          "name": "路粹",
+          "personId": "sgz-b21-09",
+          "role": "在场",
+          "presence": "attested"
+        },
+        {
+          "name": "蔡邕",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "三辅",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0009",
+        "sectionId": "sgz-v21-s06",
+        "layer": "annotation",
+        "quote": "隨車駕至三輔",
+        "annotationId": "sgz-v21-p0009-n03",
+        "citedWork": "《典略》"
+      },
+      "summary": "路粹少学蔡邕，初平中随车驾至三辅。"
+    },
+    {
+      "id": "sgz-v21-9n3-3cfc685",
+      "category": "人物活动",
+      "title": "路粹建安十九年转秘书令，后随军至汉中，因违禁贱请驴伏法",
+      "placeId": "hanzhong",
+      "sourceOrder": 21004797,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 214,
+        "endYear": 220,
+        "original": "建安十九年转秘书令后至曹丕称帝前"
+      },
+      "participants": [
+        {
+          "name": "路粹",
+          "personId": "sgz-b21-09",
+          "role": "在场",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "汉中",
+          "role": "到达",
+          "placeId": "hanzhong",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0009",
+        "sectionId": "sgz-v21-s06",
+        "layer": "annotation",
+        "quote": "從大軍至漢中",
+        "annotationId": "sgz-v21-p0009-n03",
+        "citedWork": "《典略》"
+      },
+      "summary": "路粹建安十九年转秘书令，后随军至汉中，因违禁贱请驴伏法。"
+    },
+    {
+      "id": "sgz-v21-9n4-676f351",
+      "category": "人物活动",
+      "title": "荀纬历太子庶子、散骑常侍、越骑校尉，黄初四年卒年四十二",
+      "placeId": null,
+      "sourceOrder": 21004798,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 223,
+        "endYear": 223,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 4,
+        "original": "黄初四年"
+      },
+      "participants": [
+        {
+          "name": "荀纬",
+          "personId": "sgz-b21-13",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0009",
+        "sectionId": "sgz-v21-s06",
+        "layer": "annotation",
+        "quote": "黃初四年卒",
+        "annotationId": "sgz-v21-p0009-n04",
+        "citedWork": "荀勗《文章叙录》"
+      },
+      "summary": "荀纬历太子庶子、散骑常侍、越骑校尉，黄初四年卒年四十二。"
+    },
+    {
+      "id": "sgz-v21-10-6a92933",
+      "category": "人物活动",
+      "title": "应贞参相国军事",
+      "placeId": null,
+      "sourceOrder": 21004899,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 264,
+        "endYear": 265,
+        "original": "咸熙中"
+      },
+      "participants": [
+        {
+          "name": "应贞",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0010",
+        "sectionId": "sgz-v21-s07",
+        "layer": "body",
+        "quote": "參相國軍事"
+      },
+      "summary": "应贞参相国军事。"
+    },
+    {
+      "id": "sgz-v21-10n1-4dda53e",
+      "category": "人物活动",
+      "title": "应璩作诗讽曹爽违制，后复任侍中典著作",
+      "placeId": null,
+      "sourceOrder": 21004900,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 239,
+        "endYear": 249,
+        "original": "曹爽秉政时"
+      },
+      "participants": [
+        {
+          "name": "应璩",
+          "personId": "sgz-b21-14",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹爽",
+          "personId": "p-0141",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0010",
+        "sectionId": "sgz-v21-s07",
+        "layer": "annotation",
+        "quote": "璩爲詩以諷焉",
+        "annotationId": "sgz-v21-p0010-n01",
+        "citedWork": "《文章叙录》"
+      },
+      "summary": "应璩作诗讽曹爽违制，后复任侍中典著作。"
+    },
+    {
+      "id": "sgz-v21-10n1-4e61a19",
+      "category": "人物活动",
+      "title": "应璩卒，追赠卫尉",
+      "placeId": null,
+      "sourceOrder": 21004901,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 252,
+        "endYear": 252,
+        "polityId": "wei",
+        "era": "嘉平",
+        "eraYear": 4,
+        "original": "嘉平四年"
+      },
+      "participants": [
+        {
+          "name": "应璩",
+          "personId": "sgz-b21-14",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0010",
+        "sectionId": "sgz-v21-s07",
+        "layer": "annotation",
+        "quote": "追贈衞尉",
+        "annotationId": "sgz-v21-p0010-n01",
+        "citedWork": "《文章叙录》"
+      },
+      "summary": "应璩卒，追赠卫尉。"
+    },
+    {
+      "id": "sgz-v21-10n1-0b92b3a",
+      "category": "人物活动",
+      "title": "应贞入晋与荀顗撰定新礼，未施行，泰始五年卒",
+      "placeId": null,
+      "sourceOrder": 21004902,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 269,
+        "endYear": 269,
+        "polityId": "jin",
+        "era": "泰始",
+        "eraYear": 5,
+        "original": "泰始五年"
+      },
+      "participants": [
+        {
+          "name": "应贞",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "荀顗",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0010",
+        "sectionId": "sgz-v21-s07",
+        "layer": "annotation",
+        "quote": "泰始五年卒",
+        "annotationId": "sgz-v21-p0010-n01",
+        "citedWork": "《文章叙录》"
+      },
+      "summary": "应贞入晋与荀顗撰定新礼，未施行，泰始五年卒。"
+    },
+    {
+      "id": "sgz-v21-11-7fd3a7f",
+      "category": "人物活动",
+      "title": "阮籍官至步兵校尉",
+      "placeId": null,
+      "sourceOrder": 21005003,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "阮籍官至步兵校尉"
+      },
+      "participants": [
+        {
+          "name": "阮籍",
+          "personId": "sgz-b21-15",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0011",
+        "sectionId": "sgz-v21-s08",
+        "layer": "body",
+        "quote": "官至步兵校尉"
+      },
+      "summary": "阮籍官至步兵校尉。"
+    },
+    {
+      "id": "sgz-v21-11n1-327d0df",
+      "category": "人物活动",
+      "title": "阮籍历尚书郎、曹爽参军，称疾归里",
+      "placeId": null,
+      "sourceOrder": 21005004,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 239,
+        "endYear": 249,
+        "original": "曹爽秉政至被诛前"
+      },
+      "participants": [
+        {
+          "name": "阮籍",
+          "personId": "sgz-b21-15",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹爽",
+          "personId": "p-0141",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0011",
+        "sectionId": "sgz-v21-s08",
+        "layer": "annotation",
+        "quote": "以疾歸田里",
+        "annotationId": "sgz-v21-p0011-n01",
+        "citedWork": "《魏氏春秋》"
+      },
+      "summary": "阮籍历尚书郎、曹爽参军，称疾归里。"
+    },
+    {
+      "id": "sgz-v21-11n1-0c4e430",
+      "category": "人物活动",
+      "title": "阮籍登广武观楚汉战处",
+      "placeId": null,
+      "sourceOrder": 21005005,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "本段未系年"
+      },
+      "participants": [
+        {
+          "name": "阮籍",
+          "personId": "sgz-b21-15",
+          "role": "在场",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "广武",
+          "role": "现场",
+          "placeId": "sgz-v21-site-guangwu",
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0011",
+        "sectionId": "sgz-v21-s08",
+        "layer": "annotation",
+        "quote": "嘗登廣武",
+        "annotationId": "sgz-v21-p0011-n01",
+        "citedWork": "《魏氏春秋》"
+      },
+      "summary": "阮籍登广武观楚汉战处。"
+    },
+    {
+      "id": "sgz-v21-11n1-7a9daee",
+      "category": "人物活动",
+      "title": "阮籍少游苏门山，与隐者长啸相应",
+      "placeId": null,
+      "sourceOrder": 21005006,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "阮籍少游苏门山"
+      },
+      "participants": [
+        {
+          "name": "阮籍",
+          "personId": "sgz-b21-15",
+          "role": "在场",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "苏门山",
+          "role": "现场",
+          "placeId": "sgz-v21-site-sumen",
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0011",
+        "sectionId": "sgz-v21-s08",
+        "layer": "annotation",
+        "quote": "少時嘗遊蘇門山",
+        "annotationId": "sgz-v21-p0011-n01",
+        "citedWork": "《魏氏春秋》"
+      },
+      "summary": "阮籍少游苏门山，与隐者长啸相应。"
+    },
+    {
+      "id": "sgz-v21-12n1-61ae3d4",
+      "category": "人物活动",
+      "title": "嵇康寓居河内山阳县，与阮籍等游竹林",
+      "placeId": "sgz-v02-site-shanyang-henei",
+      "sourceOrder": 21005108,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "嵇康寓居河内山阳县"
+      },
+      "participants": [
+        {
+          "name": "嵇康",
+          "personId": "sgz-b21-16",
+          "role": "在场",
+          "presence": "attested"
+        },
+        {
+          "name": "阮籍",
+          "personId": "sgz-b21-15",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "山涛",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "向秀",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "阮咸",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "王戎",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "刘伶",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "山阳（河内）",
+          "role": "现场",
+          "placeId": "sgz-v02-site-shanyang-henei",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0012",
+        "sectionId": "sgz-v21-s09",
+        "layer": "annotation",
+        "quote": "康寓居河內之山陽縣",
+        "annotationId": "sgz-v21-p0012-n01",
+        "citedWork": "《魏氏春秋》"
+      },
+      "summary": "嵇康寓居河内山阳县，与阮籍等游竹林。"
+    },
+    {
+      "id": "sgz-v21-12n1-671c0f7",
+      "category": "人物活动",
+      "title": "嵇康避至河东，引书兼存避世之说",
+      "placeId": null,
+      "sourceOrder": 21005109,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "嵇康避至河东"
+      },
+      "participants": [
+        {
+          "name": "嵇康",
+          "personId": "sgz-b21-16",
+          "role": "在场",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "河东",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0012",
+        "sectionId": "sgz-v21-s09",
+        "layer": "annotation",
+        "quote": "避之河東",
+        "annotationId": "sgz-v21-p0012-n01",
+        "citedWork": "《魏氏春秋》"
+      },
+      "summary": "嵇康避至河东，引书兼存避世之说。"
+    },
+    {
+      "id": "sgz-v21-12n1-989c37f",
+      "category": "人物活动",
+      "title": "山涛举嵇康自代，嵇康作书辞绝",
+      "placeId": null,
+      "sourceOrder": 21005110,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "山涛举嵇康自代"
+      },
+      "participants": [
+        {
+          "name": "嵇康",
+          "personId": "sgz-b21-16",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "山涛",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0012",
+        "sectionId": "sgz-v21-s09",
+        "layer": "annotation",
+        "quote": "康荅書拒絶",
+        "annotationId": "sgz-v21-p0012-n01",
+        "citedWork": "《魏氏春秋》"
+      },
+      "summary": "山涛举嵇康自代，嵇康作书辞绝。"
+    },
+    {
+      "id": "sgz-v21-12n1-3d654e7",
+      "category": "人物活动",
+      "title": "嵇康在共北山采药访孙登，别传所记赠言有异",
+      "placeId": null,
+      "sourceOrder": 21005111,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "本段未系年"
+      },
+      "participants": [
+        {
+          "name": "嵇康",
+          "personId": "sgz-b21-16",
+          "role": "在场",
+          "presence": "attested"
+        },
+        {
+          "name": "孙登",
+          "personId": "sgz-b59-01",
+          "role": "在场",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "共北山",
+          "role": "现场",
+          "placeId": "sgz-v21-site-gongbei",
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0012",
+        "sectionId": "sgz-v21-s09",
+        "layer": "annotation",
+        "quote": "採藥於汲郡共北山中",
+        "annotationId": "sgz-v21-p0012-n01",
+        "citedWork": "《魏氏春秋》"
+      },
+      "summary": "嵇康在共北山采药访孙登，别传所记赠言有异。"
+    },
+    {
+      "id": "sgz-v21-12n1-32f7656",
+      "category": "人物活动",
+      "title": "嵇绍以侍中从惠帝北伐，兵败护帝而死",
+      "placeId": null,
+      "sourceOrder": 21005113,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "嵇绍以侍中从惠帝北伐"
+      },
+      "participants": [
+        {
+          "name": "嵇绍",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "司马衷",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0012",
+        "sectionId": "sgz-v21-s09",
+        "layer": "annotation",
+        "quote": "遂死於帝側",
+        "annotationId": "sgz-v21-p0012-n01",
+        "citedWork": "《晋诸公赞》"
+      },
+      "summary": "嵇绍以侍中从惠帝北伐，兵败护帝而死。"
+    },
+    {
+      "id": "sgz-v21-13-97b4567",
+      "category": "人物活动",
+      "title": "下邳人桓威十八岁著浑舆经，后历书佐、署吏、安成令",
+      "placeId": null,
+      "sourceOrder": 21005214,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 237,
+        "endYear": 239,
+        "original": "景初中"
+      },
+      "participants": [
+        {
+          "name": "桓威",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "下邳",
+          "role": "籍贯",
+          "placeId": "xiapi",
+          "precision": "historical-region"
+        },
+        {
+          "name": "安成",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0013",
+        "sectionId": "sgz-v21-s09",
+        "layer": "body",
+        "quote": "著渾輿經"
+      },
+      "summary": "下邳人桓威十八岁著浑舆经，后历书佐、署吏、安成令。"
+    },
+    {
+      "id": "sgz-v21-14-d7743c5",
+      "category": "人物活动",
+      "title": "吴质官至振威将军，持节督河北诸军事",
+      "placeId": null,
+      "sourceOrder": 21005315,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "吴质官至振威将军"
+      },
+      "participants": [
+        {
+          "name": "吴质",
+          "personId": "sgz-b21-17",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0014",
+        "sectionId": "sgz-v21-s10",
+        "layer": "body",
+        "quote": "封列侯"
+      },
+      "summary": "吴质官至振威将军，持节督河北诸军事。"
+    },
+    {
+      "id": "sgz-v21-14n1-e719305",
+      "category": "人物活动",
+      "title": "吴质出任朝歌长，后迁元城令",
+      "placeId": null,
+      "sourceOrder": 21005316,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "吴质出任朝歌长"
+      },
+      "participants": [
+        {
+          "name": "吴质",
+          "personId": "sgz-b21-17",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "朝歌",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "元城",
+          "role": "辖地",
+          "placeId": "han-geo-4427d0391f60",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0014",
+        "sectionId": "sgz-v21-s10",
+        "layer": "annotation",
+        "quote": "質出爲朝歌長",
+        "annotationId": "sgz-v21-p0014-n01",
+        "citedWork": "《魏略》"
+      },
+      "summary": "吴质出任朝歌长，后迁元城令。"
+    },
+    {
+      "id": "sgz-v21-14n1-d8b958f",
+      "category": "人物活动",
+      "title": "曹丕在孟津小城致书吴质，追念南皮旧游",
+      "placeId": "sgz-wei-geo-a68b3db8bafa",
+      "sourceOrder": 21005317,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "曹丕在孟津小城致书吴质"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "在场",
+          "presence": "attested"
+        },
+        {
+          "name": "吴质",
+          "personId": "sgz-b21-17",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "孟津",
+          "role": "现场",
+          "placeId": "sgz-wei-geo-a68b3db8bafa",
+          "precision": "historical-region"
+        },
+        {
+          "name": "南皮",
+          "role": "追忆",
+          "placeId": "nanpi",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0014",
+        "sectionId": "sgz-v21-s10",
+        "layer": "annotation",
+        "quote": "太子南在孟津小城",
+        "annotationId": "sgz-v21-p0014-n01",
+        "citedWork": "《魏略》"
+      },
+      "summary": "曹丕在孟津小城致书吴质，追念南皮旧游。"
+    },
+    {
+      "id": "sgz-v21-14n1-d66bf4c",
+      "category": "人物活动",
+      "title": "吴质会车驾于洛阳，拜北中郎将，督幽并诸军，治信都",
+      "placeId": "luoyang",
+      "sourceOrder": 21005318,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 220,
+        "endYear": 226,
+        "original": "魏受禅后至文帝卒前"
+      },
+      "participants": [
+        {
+          "name": "吴质",
+          "personId": "sgz-b21-17",
+          "role": "在场",
+          "presence": "attested"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "在场",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "洛阳",
+          "role": "现场",
+          "placeId": "luoyang",
+          "precision": "historical-region"
+        },
+        {
+          "name": "信都",
+          "role": "治所",
+          "placeId": "sgz-v21-site-xindu",
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0014",
+        "sectionId": "sgz-v21-s10",
+        "layer": "annotation",
+        "quote": "與車駕會洛陽",
+        "annotationId": "sgz-v21-p0014-n01",
+        "citedWork": "《魏略》"
+      },
+      "summary": "吴质会车驾于洛阳，拜北中郎将，督幽并诸军，治信都。"
+    },
+    {
+      "id": "sgz-v21-14n1-cf82232",
+      "category": "人物活动",
+      "title": "吴质入朝宴诸将，以肥瘦戏曹真、朱铄，引起争执",
+      "placeId": "luoyang",
+      "sourceOrder": 21005319,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 224,
+        "endYear": 224,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 5,
+        "original": "黄初五年"
+      },
+      "participants": [
+        {
+          "name": "吴质",
+          "personId": "sgz-b21-17",
+          "role": "在场",
+          "presence": "attested"
+        },
+        {
+          "name": "曹真",
+          "personId": "p-0116",
+          "role": "在场",
+          "presence": "attested"
+        },
+        {
+          "name": "朱铄",
+          "personId": null,
+          "role": "在场",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "洛阳",
+          "role": "现场",
+          "placeId": "luoyang",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0014",
+        "sectionId": "sgz-v21-s10",
+        "layer": "annotation",
+        "quote": "質黃初五年朝京師",
+        "annotationId": "sgz-v21-p0014-n01",
+        "citedWork": "《质别传》"
+      },
+      "summary": "吴质入朝宴诸将，以肥瘦戏曹真、朱铄，引起争执。"
+    },
+    {
+      "id": "sgz-v21-14n1-5afb96f",
+      "category": "人物活动",
+      "title": "吴质入任侍中，向明帝称司马懿而贬陈群，是年夏卒",
+      "placeId": null,
+      "sourceOrder": 21005320,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 230,
+        "endYear": 230,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 4,
+        "original": "太和四年"
+      },
+      "participants": [
+        {
+          "name": "吴质",
+          "personId": "sgz-b21-17",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "陈群",
+          "personId": "p-0125",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "司马懿",
+          "personId": "p-0126",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0014",
+        "sectionId": "sgz-v21-s10",
+        "layer": "annotation",
+        "quote": "入爲侍中",
+        "annotationId": "sgz-v21-p0014-n01",
+        "citedWork": "《质别传》"
+      },
+      "summary": "吴质入任侍中，向明帝称司马懿而贬陈群，是年夏卒。"
+    },
+    {
+      "id": "sgz-v21-14n1-44a4195",
+      "category": "人物活动",
+      "title": "吴应屡上书为父申辩，吴质由丑侯改谥威侯",
+      "placeId": null,
+      "sourceOrder": 21005321,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 254,
+        "endYear": 256,
+        "original": "正元中"
+      },
+      "participants": [
+        {
+          "name": "吴质",
+          "personId": "sgz-b21-17",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "吴应",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0014",
+        "sectionId": "sgz-v21-s10",
+        "layer": "annotation",
+        "quote": "乃改謚威侯",
+        "annotationId": "sgz-v21-p0014-n01",
+        "citedWork": "《质别传》"
+      },
+      "summary": "吴应屡上书为父申辩，吴质由丑侯改谥威侯。"
+    },
+    {
+      "id": "sgz-v21-15-97064d9",
+      "category": "人物活动",
+      "title": "卫觊请用监卖盐利资助归民耕作，荀彧转奏，曹操遣使监盐、令司隶校尉治弘农",
+      "placeId": null,
+      "sourceOrder": 21005422,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 199,
+        "endYear": 202,
+        "original": "与袁绍交兵时"
+      },
+      "participants": [
+        {
+          "name": "衞觊",
+          "personId": "sgz-b21-18",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "荀彧",
+          "personId": "sgz-b10-01",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "弘农",
+          "role": "治所",
+          "placeId": "sgz-wei-geo-7499b9e7cef7",
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0015",
+        "sectionId": "sgz-v21-s11",
+        "layer": "body",
+        "quote": "司隷校尉治弘農"
+      },
+      "summary": "卫觊请用监卖盐利资助归民耕作，荀彧转奏，曹操遣使监盐、令司隶校尉治弘农。"
+    },
+    {
+      "id": "sgz-v21-16-0d42e62",
+      "category": "人物活动",
+      "title": "卫觊还汉朝为侍郎，撰禅代文诰，曹丕称帝后复任尚书",
+      "placeId": null,
+      "sourceOrder": 21005523,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 25,
+        "original": "建安二十五年"
+      },
+      "participants": [
+        {
+          "name": "衞觊",
+          "personId": "sgz-b21-18",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0016",
+        "sectionId": "sgz-v21-s11",
+        "layer": "body",
+        "quote": "爲文誥之詔"
+      },
+      "summary": "卫觊还汉朝为侍郎，撰禅代文诰，曹丕称帝后复任尚书。"
+    },
+    {
+      "id": "sgz-v21-16n1-5ff2885",
+      "category": "人物活动",
+      "title": "卫觊反对借讨张鲁之名遣兵入关，荀彧转呈，曹操最终从钟繇议",
+      "placeId": null,
+      "sourceOrder": 21005524,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 211,
+        "endYear": 211,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 16,
+        "original": "建安十六年"
+      },
+      "participants": [
+        {
+          "name": "衞觊",
+          "personId": "sgz-b21-18",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "荀彧",
+          "personId": "sgz-b10-01",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "钟繇",
+          "personId": "sgz-b13-01",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "关中",
+          "role": "意向",
+          "placeId": "sgz-wei-geo-2308af5a22cb",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0016",
+        "sectionId": "sgz-v21-s11",
+        "layer": "annotation",
+        "quote": "彧以覬議呈太祖",
+        "annotationId": "sgz-v21-p0016-n01",
+        "citedWork": "《魏书》"
+      },
+      "summary": "卫觊反对借讨张鲁之名遣兵入关，荀彧转呈，曹操最终从钟繇议。"
+    },
+    {
+      "id": "sgz-v21-17-3d2674b",
+      "category": "人物活动",
+      "title": "卫觊奏请置律博士教授长吏，获准施行",
+      "placeId": null,
+      "sourceOrder": 21005625,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 226,
+        "endYear": 239,
+        "original": "明帝在位，未详确年"
+      },
+      "participants": [
+        {
+          "name": "衞觊",
+          "personId": "sgz-b21-18",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹叡",
+          "personId": "p-0124",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0017",
+        "sectionId": "sgz-v21-s11",
+        "layer": "body",
+        "quote": "請置律博士"
+      },
+      "summary": "卫觊奏请置律博士教授长吏，获准施行。"
+    },
+    {
+      "id": "sgz-v21-18-d06339b",
+      "category": "人物活动",
+      "title": "卫觊疏陈民困，请按国用裁减尚方造作及徒费工役的陈设",
+      "placeId": null,
+      "sourceOrder": 21005726,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 226,
+        "endYear": 239,
+        "original": "明帝在位时上疏"
+      },
+      "participants": [
+        {
+          "name": "衞觊",
+          "personId": "sgz-b21-18",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹叡",
+          "personId": "p-0124",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0018",
+        "sectionId": "sgz-v21-s11",
+        "layer": "body",
+        "quote": "量入爲出"
+      },
+      "summary": "卫觊疏陈民困，请按国用裁减尚方造作及徒费工役的陈设。"
+    },
+    {
+      "id": "sgz-v21-20-9b2b997",
+      "category": "人物活动",
+      "title": "卫觊奉诏典著作，撰魏官仪",
+      "placeId": null,
+      "sourceOrder": 21005927,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "卫觊奉诏典著作"
+      },
+      "participants": [
+        {
+          "name": "衞觊",
+          "personId": "sgz-b21-18",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0020",
+        "sectionId": "sgz-v21-s11",
+        "layer": "body",
+        "quote": "受詔典著作"
+      },
+      "summary": "卫觊奉诏典著作，撰魏官仪。"
+    },
+    {
+      "id": "sgz-v21-20-9214194",
+      "category": "人物活动",
+      "title": "卫瓘嗣卫觊爵，咸熙中为镇西将军",
+      "placeId": null,
+      "sourceOrder": 21005928,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 264,
+        "endYear": 265,
+        "original": "咸熙中"
+      },
+      "participants": [
+        {
+          "name": "卫瓘",
+          "personId": "p-0175",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0020",
+        "sectionId": "sgz-v21-s11",
+        "layer": "body",
+        "quote": "瓘咸熈中爲鎮西將軍"
+      },
+      "summary": "卫瓘嗣卫觊爵，咸熙中为镇西将军。"
+    },
+    {
+      "id": "sgz-v21-20n1-c7e764c",
+      "category": "人物活动",
+      "title": "潘勗迁东海相未行，留拜尚书左丞，当年病卒",
+      "placeId": null,
+      "sourceOrder": 21005929,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 215,
+        "endYear": 215,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 20,
+        "original": "建安二十年"
+      },
+      "participants": [
+        {
+          "name": "潘勗",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "东海",
+          "role": "拟任",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0020",
+        "sectionId": "sgz-v21-s11",
+        "layer": "annotation",
+        "quote": "未發，留拜尚書左丞",
+        "annotationId": "sgz-v21-p0020-n01",
+        "citedWork": "《文章志》"
+      },
+      "summary": "潘勗迁东海相未行，留拜尚书左丞，当年病卒。"
+    },
+    {
+      "id": "sgz-v21-20n1-e523ebd",
+      "category": "人物活动",
+      "title": "潘勗撰魏公九锡策命",
+      "placeId": null,
+      "sourceOrder": 21005930,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 213,
+        "endYear": 213,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 18,
+        "original": "建安十八年"
+      },
+      "participants": [
+        {
+          "name": "潘勗",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0020",
+        "sectionId": "sgz-v21-s11",
+        "layer": "annotation",
+        "quote": "魏公九錫策命",
+        "annotationId": "sgz-v21-p0020-n01",
+        "citedWork": "《文章志》"
+      },
+      "summary": "潘勗撰魏公九锡策命。"
+    },
+    {
+      "id": "sgz-v21-20n3-5948135",
+      "category": "人物活动",
+      "title": "卫瓘晋惠帝初辅政，为楚王玮所害",
+      "placeId": null,
+      "sourceOrder": 21005931,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "卫瓘晋惠帝初辅政"
+      },
+      "participants": [
+        {
+          "name": "卫瓘",
+          "personId": "p-0175",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "司马玮",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0020",
+        "sectionId": "sgz-v21-s11",
+        "layer": "annotation",
+        "quote": "爲楚王瑋所害",
+        "annotationId": "sgz-v21-p0020-n03",
+        "citedWork": "《晋阳秋》"
+      },
+      "summary": "卫瓘晋惠帝初辅政，为楚王玮所害。"
+    },
+    {
+      "id": "sgz-v21-21-f8864fd",
+      "category": "人物活动",
+      "title": "刘望之遇害，刘廙避难奔扬州，后归曹操",
+      "placeId": "sgz-wei-geo-85d19bf766e7",
+      "sourceOrder": 21006032,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "刘望之遇害"
+      },
+      "participants": [
+        {
+          "name": "刘廙",
+          "personId": "sgz-b21-19",
+          "role": "在场",
+          "presence": "attested"
+        },
+        {
+          "name": "刘望之",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "扬州",
+          "role": "到达",
+          "placeId": "sgz-wei-geo-85d19bf766e7",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0021",
+        "sectionId": "sgz-v21-s12",
+        "layer": "body",
+        "quote": "望之不從，尋復見害"
+      },
+      "summary": "刘望之遇害，刘廙避难奔扬州，后归曹操。"
+    },
+    {
+      "id": "sgz-v21-21n2-48d3f19",
+      "category": "人物活动",
+      "title": "刘廙逃亡途中致笺刘表，自述已到庐江寻阳",
+      "placeId": "han-geo-8f0f644773f2",
+      "sourceOrder": 21006033,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "刘廙逃亡途中致笺刘表"
+      },
+      "participants": [
+        {
+          "name": "刘廙",
+          "personId": "sgz-b21-19",
+          "role": "在场",
+          "presence": "attested"
+        },
+        {
+          "name": "刘表",
+          "personId": "p-0070",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "寻阳县",
+          "role": "到达",
+          "placeId": "han-geo-8f0f644773f2",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0021",
+        "sectionId": "sgz-v21-s12",
+        "layer": "annotation",
+        "quote": "即日到廬江尋陽",
+        "annotationId": "sgz-v21-p0021-n02",
+        "citedWork": "《廙别传》"
+      },
+      "summary": "刘廙逃亡途中致笺刘表，自述已到庐江寻阳。"
+    },
+    {
+      "id": "sgz-v21-21-f137b18",
+      "category": "人物活动",
+      "title": "魏国初建，刘廙任黄门侍郎",
+      "placeId": null,
+      "sourceOrder": 21006034,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 213,
+        "endYear": 213,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 18,
+        "original": "建安十八年"
+      },
+      "participants": [
+        {
+          "name": "刘廙",
+          "personId": "sgz-b21-19",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0021",
+        "sectionId": "sgz-v21-s12",
+        "layer": "body",
+        "quote": "爲黃門侍郎"
+      },
+      "summary": "魏国初建，刘廙任黄门侍郎。"
+    },
+    {
+      "id": "sgz-v21-shu",
+      "category": "人物活动",
+      "title": "曹操驻长安欲亲征蜀，刘廙上疏进谏",
+      "placeId": "changan",
+      "sourceOrder": 21006135,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 218,
+        "endYear": 219,
+        "original": "建安末西征刘备驻长安期间推定"
+      },
+      "participants": [
+        {
+          "name": "刘廙",
+          "personId": "sgz-b21-19",
+          "role": "上疏",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "驻长安",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "长安",
+          "role": "现场",
+          "placeId": "changan",
+          "precision": "historical-region"
+        },
+        {
+          "name": "蜀",
+          "role": "意向",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0022",
+        "sectionId": "sgz-v21-s12",
+        "layer": "body",
+        "quote": "太祖在長安"
+      },
+      "summary": "曹操驻长安欲亲征蜀，刘廙上疏进谏。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "inferredWindow": true,
+            "precision": "range",
+            "startYear": 218,
+            "endYear": 219,
+            "original": "建安末西征刘备驻长安期间推定"
+          },
+          "participants": [
+            {
+              "name": "刘廙",
+              "personId": "sgz-b21-19",
+              "role": "相关人物",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 21,
+            "paragraphId": "sgz-v21-p0023",
+            "sectionId": "sgz-v21-s12",
+            "layer": "body",
+            "quote": "擇要害之處而守之"
+          },
+          "summary": "刘廙陈守险、更戍、兴农及节用之议。"
+        },
+        {
+          "time": {
+            "inferredWindow": true,
+            "precision": "range",
+            "startYear": 218,
+            "endYear": 219,
+            "original": "建安末西征刘备驻长安期间推定"
+          },
+          "participants": [
+            {
+              "name": "曹操",
+              "personId": "person-6",
+              "role": "相关人物",
+              "presence": "unspecified"
+            },
+            {
+              "name": "刘廙",
+              "personId": "sgz-b21-19",
+              "role": "相关人物",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 21,
+            "paragraphId": "sgz-v21-p0024",
+            "sectionId": "sgz-v21-s12",
+            "layer": "body",
+            "quote": "恐非其人也"
+          },
+          "summary": "曹操答刘廙，仍向前进军。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v21-25-db454d7",
+      "category": "人物活动",
+      "title": "刘廙弟刘伟牵涉魏讽案，曹操特赦刘廙连坐，改署仓曹属",
+      "placeId": null,
+      "sourceOrder": 21006438,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 219,
+        "endYear": 219,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 24,
+        "original": "建安二十四年"
+      },
+      "participants": [
+        {
+          "name": "刘廙",
+          "personId": "sgz-b21-19",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "刘伟（刘廙弟）",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "魏讽",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0025",
+        "sectionId": "sgz-v21-s12",
+        "layer": "body",
+        "quote": "特原不問"
+      },
+      "summary": "刘廙弟刘伟牵涉魏讽案，曹操特赦刘廙连坐，改署仓曹属。"
+    },
+    {
+      "id": "sgz-v21-25n1-2aa4e59",
+      "category": "人物活动",
+      "title": "刘廙曾告诫弟刘伟勿与魏讽交往",
+      "placeId": null,
+      "sourceOrder": 21006439,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "刘廙曾告诫弟刘伟勿与魏讽交往"
+      },
+      "participants": [
+        {
+          "name": "刘廙",
+          "personId": "sgz-b21-19",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "刘伟（刘廙弟）",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "魏讽",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0025",
+        "sectionId": "sgz-v21-s12",
+        "layer": "annotation",
+        "quote": "勿復與通",
+        "annotationId": "sgz-v21-p0025-n01",
+        "citedWork": "《廙别传》"
+      },
+      "summary": "刘廙曾告诫弟刘伟勿与魏讽交往。"
+    },
+    {
+      "id": "sgz-v21-25n2-0f39d28",
+      "category": "人物活动",
+      "title": "刘廙上论治道，请以垦田、盗贼和逃亡实绩考课长吏，曹操称善",
+      "placeId": null,
+      "sourceOrder": 21006440,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "刘廙上论治道"
+      },
+      "participants": [
+        {
+          "name": "刘廙",
+          "personId": "sgz-b21-19",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0025",
+        "sectionId": "sgz-v21-s12",
+        "layer": "annotation",
+        "quote": "三年總計",
+        "annotationId": "sgz-v21-p0025-n02",
+        "citedWork": "《廙别传》"
+      },
+      "summary": "刘廙上论治道，请以垦田、盗贼和逃亡实绩考课长吏，曹操称善。"
+    },
+    {
+      "id": "sgz-v21-26-fb77ed0",
+      "category": "人物活动",
+      "title": "曹丕即魏王位，刘廙任侍中，赐关内侯",
+      "placeId": null,
+      "sourceOrder": 21006541,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 25,
+        "original": "建安二十五年"
+      },
+      "participants": [
+        {
+          "name": "刘廙",
+          "personId": "sgz-b21-19",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0026",
+        "sectionId": "sgz-v21-s12",
+        "layer": "body",
+        "quote": "爲侍中，賜爵關內侯"
+      },
+      "summary": "曹丕即魏王位，刘廙任侍中，赐关内侯。"
+    },
+    {
+      "id": "sgz-v21-yi-death",
+      "category": "人物活动",
+      "title": "刘廙卒无子，以侄刘阜嗣",
+      "placeId": null,
+      "sourceOrder": 21006542,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年"
+      },
+      "participants": [
+        {
+          "name": "刘廙",
+          "personId": "sgz-b21-19",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "刘阜",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0026",
+        "sectionId": "sgz-v21-s12",
+        "layer": "body",
+        "quote": "帝以弟子阜嗣"
+      },
+      "summary": "刘廙卒无子，以侄刘阜嗣。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 221,
+            "endYear": 221,
+            "polityId": "wei",
+            "era": "黄初",
+            "eraYear": 2,
+            "original": "黄初二年"
+          },
+          "participants": [
+            {
+              "name": "刘廙",
+              "personId": "sgz-b21-19",
+              "role": "相关人物",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 21,
+            "paragraphId": "sgz-v21-p0026",
+            "sectionId": "sgz-v21-s12",
+            "layer": "annotation",
+            "quote": "時年四十二",
+            "annotationId": "sgz-v21-p0026-n01",
+            "citedWork": "《廙别传》"
+          },
+          "summary": "别传补刘廙卒年四十二。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v21-26n2-c1bfe34",
+      "category": "人物活动",
+      "title": "刘氏谱记刘阜字伯陵，任陈留太守",
+      "placeId": null,
+      "sourceOrder": 21006544,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "本段未系年"
+      },
+      "participants": [
+        {
+          "name": "刘阜",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "陈留",
+          "role": "辖地",
+          "placeId": "eh-chenliu-01",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0026",
+        "sectionId": "sgz-v21-s12",
+        "layer": "annotation",
+        "quote": "陳留太守",
+        "annotationId": "sgz-v21-p0026-n02",
+        "citedWork": "《刘氏谱》"
+      },
+      "summary": "刘氏谱记刘阜字伯陵，任陈留太守。"
+    },
+    {
+      "id": "sgz-v21-27-04ea24e",
+      "category": "人物活动",
+      "title": "刘劭以计吏至许，在荀彧座中主张不因预报日食而罢元会",
+      "placeId": "xu",
+      "sourceOrder": 21006645,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 196,
+        "endYear": 212,
+        "original": "建安中，荀彧尚在时"
+      },
+      "participants": [
+        {
+          "name": "刘劭",
+          "personId": "sgz-b21-20",
+          "role": "在场",
+          "presence": "attested"
+        },
+        {
+          "name": "荀彧",
+          "personId": "sgz-b10-01",
+          "role": "在场",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "许县",
+          "role": "现场",
+          "placeId": "xu",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0027",
+        "sectionId": "sgz-v21-s13",
+        "layer": "body",
+        "quote": "爲計吏，詣許"
+      },
+      "summary": "刘劭以计吏至许，在荀彧座中主张不因预报日食而罢元会。"
+    },
+    {
+      "id": "sgz-v21-28n1-1fbd7e9",
+      "category": "人物活动",
+      "title": "王彪之致书殷浩辨刘劭旧议，主张元日合朔推迟元会，殷浩采纳",
+      "placeId": null,
+      "sourceOrder": 21006746,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 345,
+        "endYear": 356,
+        "original": "晋永和中"
+      },
+      "participants": [
+        {
+          "name": "王彪之",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "殷浩",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0028",
+        "sectionId": "sgz-v21-s13",
+        "layer": "annotation",
+        "quote": "浩從之，竟却會",
+        "annotationId": "sgz-v21-p0028-n01",
+        "citedWork": "王彪之致殷浩书"
+      },
+      "summary": "王彪之致书殷浩辨刘劭旧议，主张元日合朔推迟元会，殷浩采纳。"
+    },
+    {
+      "id": "sgz-v21-29-46727e5",
+      "category": "人物活动",
+      "title": "刘劭受诏分类经书撰皇览",
+      "placeId": null,
+      "sourceOrder": 21006847,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 220,
+        "endYear": 226,
+        "original": "黄初中"
+      },
+      "participants": [
+        {
+          "name": "刘劭",
+          "personId": "sgz-b21-20",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0029",
+        "sectionId": "sgz-v21-s13",
+        "layer": "body",
+        "quote": "作《皇覽》"
+      },
+      "summary": "刘劭受诏分类经书撰皇览。"
+    },
+    {
+      "id": "sgz-v21-29-7ece3da",
+      "category": "人物活动",
+      "title": "刘劭由陈留太守征拜骑都尉，与庾嶷、荀诜等定新律十八篇",
+      "placeId": null,
+      "sourceOrder": 21006848,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "刘劭由陈留太守征拜骑都尉"
+      },
+      "participants": [
+        {
+          "name": "刘劭",
+          "personId": "sgz-b21-20",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "庾嶷",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "荀诜",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "陈留",
+          "role": "辖地",
+          "placeId": "eh-chenliu-01",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0029",
+        "sectionId": "sgz-v21-s13",
+        "layer": "body",
+        "quote": "作《新律》十八篇"
+      },
+      "summary": "刘劭由陈留太守征拜骑都尉，与庾嶷、荀诜等定新律十八篇。"
+    },
+    {
+      "id": "sgz-v21-29-4294b24",
+      "category": "人物活动",
+      "title": "刘劭建议暂缓以兵讨公孙渊，容其自新",
+      "placeId": null,
+      "sourceOrder": 21006849,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 233,
+        "endYear": 233,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 1,
+        "original": "青龙元年"
+      },
+      "participants": [
+        {
+          "name": "刘劭",
+          "personId": "sgz-b21-20",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "公孙渊",
+          "personId": "p-0139",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0029",
+        "sectionId": "sgz-v21-s13",
+        "layer": "body",
+        "quote": "宜加寬貸"
+      },
+      "summary": "刘劭建议暂缓以兵讨公孙渊，容其自新。"
+    },
+    {
+      "id": "sgz-v21-29-65f2748",
+      "category": "人物活动",
+      "title": "刘劭奉诏作许都、洛都赋，寓讽谏于赋中",
+      "placeId": null,
+      "sourceOrder": 21006850,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 226,
+        "endYear": 239,
+        "original": "明帝在位时"
+      },
+      "participants": [
+        {
+          "name": "刘劭",
+          "personId": "sgz-b21-20",
+          "role": "作赋",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹叡",
+          "personId": "p-0124",
+          "role": "命作",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "许县",
+          "role": "赋题",
+          "placeId": "xu",
+          "precision": "historical-region"
+        },
+        {
+          "name": "洛阳",
+          "role": "赋题",
+          "placeId": "luoyang",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0029",
+        "sectionId": "sgz-v21-s13",
+        "layer": "body",
+        "quote": "詔劭作許都、洛都賦"
+      },
+      "summary": "刘劭奉诏作许都、洛都赋，寓讽谏于赋中。"
+    },
+    {
+      "id": "sgz-v21-31-21cb33a",
+      "category": "人物活动",
+      "title": "夏侯惠上表荐刘劭参与机要",
+      "placeId": null,
+      "sourceOrder": 21007051,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 226,
+        "endYear": 239,
+        "original": "明帝时求贤诏后"
+      },
+      "participants": [
+        {
+          "name": "夏侯惠",
+          "personId": "sgz-b21-24",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "刘劭",
+          "personId": "sgz-b21-20",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0031",
+        "sectionId": "sgz-v21-s13",
+        "layer": "body",
+        "quote": "宜輔翼機事"
+      },
+      "summary": "夏侯惠上表荐刘劭参与机要。"
+    },
+    {
+      "id": "sgz-v21-32-3bd0612",
+      "category": "人物活动",
+      "title": "刘劭奉诏作都官考课七十二条及说略一篇",
+      "placeId": null,
+      "sourceOrder": 21007152,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 237,
+        "endYear": 239,
+        "original": "景初中"
+      },
+      "participants": [
+        {
+          "name": "刘劭",
+          "personId": "sgz-b21-20",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0032",
+        "sectionId": "sgz-v21-s13",
+        "layer": "body",
+        "quote": "作《都官考課》七十二條"
+      },
+      "summary": "刘劭奉诏作都官考课七十二条及说略一篇。"
+    },
+    {
+      "id": "sgz-v21-32-a5dfc89",
+      "category": "人物活动",
+      "title": "刘劭著乐论十四篇，因明帝卒未及上呈施行",
+      "placeId": null,
+      "sourceOrder": 21007153,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 226,
+        "endYear": 239,
+        "original": "明帝时，未上而帝崩"
+      },
+      "participants": [
+        {
+          "name": "刘劭",
+          "personId": "sgz-b21-20",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0032",
+        "sectionId": "sgz-v21-s13",
+        "layer": "body",
+        "quote": "著《樂論》十四篇"
+      },
+      "summary": "刘劭著乐论十四篇，因明帝卒未及上呈施行。"
+    },
+    {
+      "id": "sgz-v21-32-d927379",
+      "category": "人物活动",
+      "title": "劉劭执经讲学，赐爵关内侯",
+      "placeId": null,
+      "sourceOrder": 21007154,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 240,
+        "endYear": 249,
+        "original": "正始中"
+      },
+      "participants": [
+        {
+          "name": "刘劭",
+          "personId": "sgz-b21-20",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0032",
+        "sectionId": "sgz-v21-s13",
+        "layer": "body",
+        "quote": "執經講學"
+      },
+      "summary": "劉劭执经讲学，赐爵关内侯。"
+    },
+    {
+      "id": "sgz-v21-33-11bf0ed",
+      "category": "人物活动",
+      "title": "缪袭官至尚书、光禄勋，著述甚多",
+      "placeId": null,
+      "sourceOrder": 21007255,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "缪袭官至尚书、光禄勋"
+      },
+      "participants": [
+        {
+          "name": "缪袭",
+          "personId": "sgz-b21-21",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0033",
+        "sectionId": "sgz-v21-s14",
+        "layer": "body",
+        "quote": "官至尚書、光祿勳"
+      },
+      "summary": "缪袭官至尚书、光禄勋，著述甚多。"
+    },
+    {
+      "id": "sgz-v21-33n1-5785002",
+      "category": "人物活动",
+      "title": "献帝在长安时公卿举缪斐为侍中，斐辞不就",
+      "placeId": null,
+      "sourceOrder": 21007256,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "献帝在长安时公卿举缪斐为侍中"
+      },
+      "participants": [
+        {
+          "name": "缪斐",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "长安",
+          "role": "述及",
+          "placeId": "changan",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0033",
+        "sectionId": "sgz-v21-s14",
+        "layer": "annotation",
+        "quote": "時舉斐任侍中",
+        "annotationId": "sgz-v21-p0033-n01",
+        "citedWork": "《先贤行状》"
+      },
+      "summary": "献帝在长安时公卿举缪斐为侍中，斐辞不就。"
+    },
+    {
+      "id": "sgz-v21-33n1-bb6dbf0",
+      "category": "人物活动",
+      "title": "缪袭历仕魏四世，正始六年卒，年六十",
+      "placeId": null,
+      "sourceOrder": 21007257,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 245,
+        "endYear": 245,
+        "polityId": "wei",
+        "era": "正始",
+        "eraYear": 6,
+        "original": "正始六年"
+      },
+      "participants": [
+        {
+          "name": "缪袭",
+          "personId": "sgz-b21-21",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0033",
+        "sectionId": "sgz-v21-s14",
+        "layer": "annotation",
+        "quote": "正始六年，年六十卒",
+        "annotationId": "sgz-v21-p0033-n01",
+        "citedWork": "《文章志》"
+      },
+      "summary": "缪袭历仕魏四世，正始六年卒，年六十。"
+    },
+    {
+      "id": "sgz-v21-34-e54c610",
+      "category": "人物活动",
+      "title": "仲长统撰昌言",
+      "placeId": null,
+      "sourceOrder": 21007358,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "仲长统撰昌言"
+      },
+      "participants": [
+        {
+          "name": "仲长统",
+          "personId": "sgz-b21-22",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0034",
+        "sectionId": "sgz-v21-s15",
+        "layer": "body",
+        "quote": "著昌言"
+      },
+      "summary": "仲长统撰昌言。"
+    },
+    {
+      "id": "sgz-v21-34n1-17d24c3",
+      "category": "人物活动",
+      "title": "仲长统游学青徐并冀，过高干处论其不善择人",
+      "placeId": null,
+      "sourceOrder": 21007359,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "仲长统游学青徐并冀"
+      },
+      "participants": [
+        {
+          "name": "仲长统",
+          "personId": "sgz-b21-22",
+          "role": "在场",
+          "presence": "attested"
+        },
+        {
+          "name": "高干",
+          "personId": "p-0075",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "青州",
+          "role": "游学",
+          "placeId": "sgz-wei-geo-0e16543ac983",
+          "precision": "historical-region"
+        },
+        {
+          "name": "徐州",
+          "role": "游学",
+          "placeId": "xuzhou",
+          "precision": "historical-region"
+        },
+        {
+          "name": "并州",
+          "role": "游学",
+          "placeId": "han-geo-12b6ce6c15e1",
+          "precision": "historical-region"
+        },
+        {
+          "name": "冀州",
+          "role": "游学",
+          "placeId": "eh-ji-zhou",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0034",
+        "sectionId": "sgz-v21-s15",
+        "layer": "annotation",
+        "quote": "統過幹",
+        "annotationId": "sgz-v21-p0034-n01",
+        "citedWork": "缪袭《昌言表》"
+      },
+      "summary": "仲长统游学青徐并冀，过高干处论其不善择人。"
+    },
+    {
+      "id": "sgz-v21-34n1-484b17b",
+      "category": "人物活动",
+      "title": "常林与仲长统同在上党，向缪袭述其为人",
+      "placeId": "han-geo-54d005fdb812",
+      "sourceOrder": 21007360,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "本段未系年"
+      },
+      "participants": [
+        {
+          "name": "仲长统",
+          "personId": "sgz-b21-22",
+          "role": "在场",
+          "presence": "attested"
+        },
+        {
+          "name": "常林",
+          "personId": "sgz-b23-02",
+          "role": "在场",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "上党郡",
+          "role": "现场",
+          "placeId": "han-geo-54d005fdb812",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0034",
+        "sectionId": "sgz-v21-s15",
+        "layer": "annotation",
+        "quote": "共在上黨",
+        "annotationId": "sgz-v21-p0034-n01",
+        "citedWork": "缪袭《昌言表》"
+      },
+      "summary": "常林与仲长统同在上党，向缪袭述其为人。"
+    },
+    {
+      "id": "sgz-v21-34n1-ddf1067",
+      "category": "人物活动",
+      "title": "仲长统经荀彧启召为尚书郎，后参曹操军事，复为郎，延康元年卒",
+      "placeId": null,
+      "sourceOrder": 21007361,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "han",
+        "era": "延康",
+        "eraYear": 1,
+        "original": "延康元年"
+      },
+      "participants": [
+        {
+          "name": "仲长统",
+          "personId": "sgz-b21-22",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "荀彧",
+          "personId": "sgz-b10-01",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0034",
+        "sectionId": "sgz-v21-s15",
+        "layer": "annotation",
+        "quote": "延康元年卒",
+        "annotationId": "sgz-v21-p0034-n01",
+        "citedWork": "缪袭《昌言表》"
+      },
+      "summary": "仲长统经荀彧启召为尚书郎，后参曹操军事，复为郎，延康元年卒。"
+    },
+    {
+      "id": "sgz-v21-35n1-0db8dc7",
+      "category": "人物活动",
+      "title": "苏林黄初中任博士给事中，年老归第后朝廷屡遣人问学",
+      "placeId": null,
+      "sourceOrder": 21007462,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "苏林黄初中任博士给事中"
+      },
+      "participants": [
+        {
+          "name": "苏林",
+          "personId": "sgz-b21-23",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0035",
+        "sectionId": "sgz-v21-s16",
+        "layer": "annotation",
+        "quote": "以老歸第",
+        "annotationId": "sgz-v21-p0035-n01",
+        "citedWork": "《魏略》"
+      },
+      "summary": "苏林黄初中任博士给事中，年老归第后朝廷屡遣人问学。"
+    },
+    {
+      "id": "sgz-v21-35n2-80dcde8",
+      "category": "人物活动",
+      "title": "韦诞除武都太守，因善书留补侍中，书魏宝器铭题",
+      "placeId": null,
+      "sourceOrder": 21007463,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 227,
+        "endYear": 233,
+        "original": "太和中"
+      },
+      "participants": [
+        {
+          "name": "韦诞",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "武都",
+          "role": "拟任",
+          "placeId": "sgz-wei-geo-e7196c14e1f0",
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0035",
+        "sectionId": "sgz-v21-s16",
+        "layer": "annotation",
+        "quote": "以能書留補侍中",
+        "annotationId": "sgz-v21-p0035-n02",
+        "citedWork": "卫恒《四体书势》"
+      },
+      "summary": "韦诞除武都太守，因善书留补侍中，书魏宝器铭题。"
+    },
+    {
+      "id": "sgz-v21-35n2-2c2f52b",
+      "category": "人物活动",
+      "title": "卫恒记汲县民发冢得策书，以其字形比卫觊古文，墓主依引书所称",
+      "placeId": null,
+      "sourceOrder": 21007464,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 280,
+        "endYear": 280,
+        "polityId": "jin",
+        "era": "太康",
+        "eraYear": 1,
+        "original": "太康元年"
+      },
+      "participants": [
+        {
+          "name": "卫恒",
+          "personId": null,
+          "role": "记述",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "汲县",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0035",
+        "sectionId": "sgz-v21-s16",
+        "layer": "annotation",
+        "quote": "汲縣民盜發魏襄王冢",
+        "annotationId": "sgz-v21-p0035-n02",
+        "citedWork": "卫恒《四体书势》"
+      },
+      "summary": "卫恒记汲县民发冢得策书，以其字形比卫觊古文，墓主依引书所称。"
+    },
+    {
+      "id": "sgz-v21-35n4-700069a",
+      "category": "人物活动",
+      "title": "孙该著魏书，历博士、司徒右长史，复入著作，景元二年卒官",
+      "placeId": null,
+      "sourceOrder": 21007465,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 261,
+        "endYear": 261,
+        "polityId": "wei",
+        "era": "景元",
+        "eraYear": 2,
+        "original": "景元二年"
+      },
+      "participants": [
+        {
+          "name": "孙该",
+          "personId": "sgz-b21-25",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0035",
+        "sectionId": "sgz-v21-s16",
+        "layer": "annotation",
+        "quote": "景元二年卒官",
+        "annotationId": "sgz-v21-p0035-n04",
+        "citedWork": "《文章叙录》"
+      },
+      "summary": "孙该著魏书，历博士、司徒右长史，复入著作，景元二年卒官。"
+    },
+    {
+      "id": "sgz-v21-35n5-1223f92",
+      "category": "人物活动",
+      "title": "杜挚致诗毌丘俭借求仙药寄意求助，得答诗，终未获迁",
+      "placeId": null,
+      "sourceOrder": 21007466,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "杜挚致诗毌丘俭借求仙药寄意求助"
+      },
+      "participants": [
+        {
+          "name": "杜挚",
+          "personId": "sgz-b21-26",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "毌丘俭",
+          "personId": "p-0158",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0035",
+        "sectionId": "sgz-v21-s16",
+        "layer": "annotation",
+        "quote": "故爲詩與儉",
+        "annotationId": "sgz-v21-p0035-n05",
+        "citedWork": "《文章叙录》"
+      },
+      "summary": "杜挚致诗毌丘俭借求仙药寄意求助，得答诗，终未获迁。"
+    },
+    {
+      "id": "sgz-v21-35n5-3b34db1",
+      "category": "人物活动",
+      "title": "胡康陈损益求试剧县，获召见付秘书读书，裴松之疑诗中所指或为孟康",
+      "placeId": null,
+      "sourceOrder": 21007467,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "胡康陈损益求试剧县"
+      },
+      "participants": [
+        {
+          "name": "胡康",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "何祯",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0035",
+        "sectionId": "sgz-v21-s16",
+        "layer": "annotation",
+        "quote": "詔付祕書",
+        "annotationId": "sgz-v21-p0035-n05",
+        "citedWork": "庐江何氏《家传》"
+      },
+      "summary": "胡康陈损益求试剧县，获召见付秘书读书，裴松之疑诗中所指或为孟康。"
+    },
+    {
+      "id": "sgz-v21-36n2-c496def",
+      "category": "人物活动",
+      "title": "夏侯玄求交傅嘏未获接纳，傅嘏向荀粲解释所虑",
+      "placeId": null,
+      "sourceOrder": 21007568,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "夏侯玄求交傅嘏未获接纳"
+      },
+      "participants": [
+        {
+          "name": "傅嘏",
+          "personId": "sgz-b21-27",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "荀粲",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "夏侯玄",
+          "personId": "p-0143",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0036",
+        "sectionId": "sgz-v21-s17",
+        "layer": "annotation",
+        "quote": "求交於嘏而不納",
+        "annotationId": "sgz-v21-p0036-n02",
+        "citedWork": "《傅子》"
+      },
+      "summary": "夏侯玄求交傅嘏未获接纳，傅嘏向荀粲解释所虑。"
+    },
+    {
+      "id": "sgz-v21-37-17bc95a",
+      "category": "人物活动",
+      "title": "傅嘏驳刘劭考课论，主张先定官职、举贤能，再议考绩",
+      "placeId": null,
+      "sourceOrder": 21007669,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 237,
+        "endYear": 239,
+        "original": "刘劭景初考课法下三府"
+      },
+      "participants": [
+        {
+          "name": "傅嘏",
+          "personId": "sgz-b21-27",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "刘劭",
+          "personId": "sgz-b21-20",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0037",
+        "sectionId": "sgz-v21-s17",
+        "layer": "body",
+        "quote": "嘏難劭論"
+      },
+      "summary": "傅嘏驳刘劭考课论，主张先定官职、举贤能，再议考绩。"
+    },
+    {
+      "id": "sgz-v21-38-6210725",
+      "category": "人物活动",
+      "title": "傅嘏告诫曹羲慎待何晏，后免官，起拜荥阳太守未赴",
+      "placeId": null,
+      "sourceOrder": 21007770,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "傅嘏告诫曹羲慎待何晏"
+      },
+      "participants": [
+        {
+          "name": "傅嘏",
+          "personId": "sgz-b21-27",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "何晏",
+          "personId": "sgz-b09-13",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹羲",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "荥阳",
+          "role": "拟任",
+          "placeId": "han-geo-4c89b3062058",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0038",
+        "sectionId": "sgz-v21-s17",
+        "layer": "body",
+        "quote": "因微事以免嘏官"
+      },
+      "summary": "傅嘏告诫曹羲慎待何晏，后免官，起拜荥阳太守未赴。"
+    },
+    {
+      "id": "sgz-v21-henan",
+      "category": "人物活动",
+      "title": "曹爽被诛后傅嘏任河南尹，后迁尚书",
+      "placeId": null,
+      "sourceOrder": 21007771,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 249,
+        "endYear": 255,
+        "original": "曹爽诛后至傅嘏卒前"
+      },
+      "participants": [
+        {
+          "name": "傅嘏",
+          "personId": "sgz-b21-27",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "司马懿",
+          "personId": "p-0126",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "河南",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0038",
+        "sectionId": "sgz-v21-s17",
+        "layer": "body",
+        "quote": "爲河南尹"
+      },
+      "summary": "曹爽被诛后傅嘏任河南尹，后迁尚书。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "inferredWindow": true,
+            "precision": "range",
+            "startYear": 249,
+            "endYear": 255,
+            "original": "在河南尹任内"
+          },
+          "participants": [
+            {
+              "name": "傅嘏",
+              "personId": "sgz-b21-27",
+              "role": "相关人物",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 21,
+            "paragraphId": "sgz-v21-p0038",
+            "sectionId": "sgz-v21-s17",
+            "layer": "annotation",
+            "quote": "各舉其良而對用之",
+            "annotationId": "sgz-v21-p0038-n01",
+            "citedWork": "《傅子》"
+          },
+          "summary": "傅嘏任河南尹兼取前任治理得失，分职考核，选用郡中良吏。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v21-farms",
+      "category": "人物活动",
+      "title": "傅嘏应诏议伐吴，主张边地屯田，未被采纳",
+      "placeId": null,
+      "sourceOrder": 21007873,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 252,
+        "endYear": 252,
+        "polityId": "wei",
+        "era": "嘉平",
+        "eraYear": 4,
+        "original": "嘉平四年"
+      },
+      "participants": [
+        {
+          "name": "傅嘏",
+          "personId": "sgz-b21-27",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "王昶",
+          "personId": "sgz-b27-03",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "胡遵",
+          "personId": "p-0152",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "毌丘俭",
+          "personId": "p-0158",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0039",
+        "sectionId": "sgz-v21-s17",
+        "layer": "body",
+        "quote": "惟進軍大佃"
+      },
+      "summary": "傅嘏应诏议伐吴，主张边地屯田，未被采纳。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 252,
+            "endYear": 252,
+            "polityId": "wei",
+            "era": "嘉平",
+            "eraYear": 4,
+            "original": "嘉平四年"
+          },
+          "participants": [
+            {
+              "name": "傅嘏",
+              "personId": "sgz-b21-27",
+              "role": "相关人物",
+              "presence": "unspecified"
+            },
+            {
+              "name": "王昶",
+              "personId": "sgz-b27-03",
+              "role": "相关人物",
+              "presence": "unspecified"
+            },
+            {
+              "name": "胡遵",
+              "personId": "p-0152",
+              "role": "相关人物",
+              "presence": "unspecified"
+            },
+            {
+              "name": "毌丘俭",
+              "personId": "p-0158",
+              "role": "相关人物",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 21,
+            "paragraphId": "sgz-v21-p0039",
+            "sectionId": "sgz-v21-s17",
+            "layer": "annotation",
+            "quote": "時不從嘏言",
+            "annotationId": "sgz-v21-p0039-n01",
+            "citedWork": "司马彪《战略》"
+          },
+          "summary": "战略列三将姓名，续记朝廷十一月下诏征吴。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v21-39-d5f1402",
+      "category": "人物活动",
+      "title": "傅嘏判断诸葛恪声言向青徐而实图淮南，后恪攻新城未克",
+      "placeId": null,
+      "sourceOrder": 21007875,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 253,
+        "endYear": 253,
+        "polityId": "wei",
+        "era": "嘉平",
+        "eraYear": 5,
+        "original": "嘉平五年"
+      },
+      "participants": [
+        {
+          "name": "傅嘏",
+          "personId": "sgz-b21-27",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "诸葛恪",
+          "personId": "p-0149",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "合肥新城",
+          "role": "目标",
+          "placeId": "hefei-new",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0039",
+        "sectionId": "sgz-v21-s17",
+        "layer": "body",
+        "quote": "恪果圖新城"
+      },
+      "summary": "傅嘏判断诸葛恪声言向青徐而实图淮南，后恪攻新城未克。"
+    },
+    {
+      "id": "sgz-v21-east",
+      "category": "人物活动",
+      "title": "傅嘏与王肃劝司马师亲征，傅嘏守尚书仆射随军东行",
+      "placeId": null,
+      "sourceOrder": 21007976,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 255,
+        "endYear": 255,
+        "polityId": "wei",
+        "era": "正元",
+        "eraYear": 2,
+        "original": "正元二年"
+      },
+      "participants": [
+        {
+          "name": "傅嘏",
+          "personId": "sgz-b21-27",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "王肃",
+          "personId": "sgz-b13-05",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "司马师",
+          "personId": "p-0156",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0040",
+        "sectionId": "sgz-v21-s17",
+        "layer": "body",
+        "quote": "惟嘏及王肅勸之"
+      },
+      "summary": "傅嘏与王肃劝司马师亲征，傅嘏守尚书仆射随军东行。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 255,
+            "endYear": 255,
+            "polityId": "wei",
+            "era": "正元",
+            "eraYear": 2,
+            "original": "正元二年"
+          },
+          "participants": [
+            {
+              "name": "傅嘏",
+              "personId": "sgz-b21-27",
+              "role": "相关人物",
+              "presence": "unspecified"
+            },
+            {
+              "name": "司马师",
+              "personId": "p-0156",
+              "role": "相关人物",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 21,
+            "paragraphId": "sgz-v21-p0040",
+            "sectionId": "sgz-v21-s17",
+            "layer": "annotation",
+            "quote": "我請輿疾而東",
+            "annotationId": "sgz-v21-p0040-n02",
+            "citedWork": "《汉晋春秋》"
+          },
+          "summary": "引书记司马师目疾创重，傅嘏再劝后决定舆疾东行。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v21-40-c4aa6f5",
+      "category": "人物活动",
+      "title": "傅嘏以功进阳乡侯，是岁卒，追赠太常，子傅祗嗣",
+      "placeId": null,
+      "sourceOrder": 21007980,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 255,
+        "endYear": 255,
+        "polityId": "wei",
+        "era": "正元",
+        "eraYear": 2,
+        "original": "正元二年"
+      },
+      "participants": [
+        {
+          "name": "傅嘏",
+          "personId": "sgz-b21-27",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "傅祗",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0040",
+        "sectionId": "sgz-v21-s17",
+        "layer": "body",
+        "quote": "是歳薨，時年四十七"
+      },
+      "summary": "傅嘏以功进阳乡侯，是岁卒，追赠太常，子傅祗嗣。"
+    },
+    {
+      "id": "sgz-v21-40-5e7e105",
+      "category": "人物活动",
+      "title": "五等爵建，傅祗以父勋改封泾原子",
+      "placeId": null,
+      "sourceOrder": 21007981,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 264,
+        "endYear": 265,
+        "original": "咸熙中"
+      },
+      "participants": [
+        {
+          "name": "傅祗",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "泾原",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0040",
+        "sectionId": "sgz-v21-s17",
+        "layer": "body",
+        "quote": "改封祗涇原子"
+      },
+      "summary": "五等爵建，傅祗以父勋改封泾原子。"
+    },
+    {
+      "id": "sgz-v21-40n5-046a9cf",
+      "category": "人物活动",
+      "title": "傅祗在晋永嘉中官至司空",
+      "placeId": null,
+      "sourceOrder": 21007982,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 307,
+        "endYear": 313,
+        "original": "晋永嘉中"
+      },
+      "participants": [
+        {
+          "name": "傅祗",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0040",
+        "sectionId": "sgz-v21-s17",
+        "layer": "annotation",
+        "quote": "晉永嘉中至司空",
+        "annotationId": "sgz-v21-p0040-n05",
+        "citedWork": "《晋诸公赞》"
+      },
+      "summary": "傅祗在晋永嘉中官至司空。"
+    },
+    {
+      "id": "sgz-v21-1-15d915c",
+      "category": "人物活动",
+      "title": "王粲籍贯为山阳郡高平县，家世汉臣",
+      "placeId": null,
+      "sourceOrder": 21004083,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "本段未系年"
+      },
+      "participants": [
+        {
+          "name": "王粲",
+          "personId": "sgz-b21-01",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "山阳高平",
+          "role": "籍贯",
+          "placeId": "sgz-v21-site-gaoping",
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0001",
+        "sectionId": "sgz-v21-s01",
+        "layer": "body",
+        "quote": "山陽高平人也"
+      },
+      "summary": "王粲籍贯为山阳郡高平县，家世汉臣。"
+    },
+    {
+      "id": "sgz-v21-15-1e28035",
+      "category": "人物活动",
+      "title": "卫觊籍河东安邑，早年以才学见称",
+      "placeId": null,
+      "sourceOrder": 21005484,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "本段未系年"
+      },
+      "participants": [
+        {
+          "name": "衞觊",
+          "personId": "sgz-b21-18",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "安邑",
+          "role": "籍贯",
+          "placeId": "han-geo-a694e85d5479",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0015",
+        "sectionId": "sgz-v21-s11",
+        "layer": "body",
+        "quote": "河東安邑人也"
+      },
+      "summary": "卫觊籍河东安邑，早年以才学见称。"
+    },
+    {
+      "id": "sgz-v21-21-078df49",
+      "category": "人物活动",
+      "title": "刘廙十岁在讲堂嬉戏，司马徽抚顶称许，传称其为南阳安众人",
+      "placeId": null,
+      "sourceOrder": 21006085,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "刘廙十岁在讲堂嬉戏"
+      },
+      "participants": [
+        {
+          "name": "刘廙",
+          "personId": "sgz-b21-19",
+          "role": "在场",
+          "presence": "attested"
+        },
+        {
+          "name": "司马徽",
+          "personId": null,
+          "role": "在场",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "安众",
+          "role": "籍贯",
+          "placeId": "sgz-v01-site-anzhong",
+          "precision": "unknown"
+        },
+        {
+          "name": "讲堂",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0021",
+        "sectionId": "sgz-v21-s12",
+        "layer": "body",
+        "quote": "戲於講堂上"
+      },
+      "summary": "刘廙十岁在讲堂嬉戏，司马徽抚顶称许，传称其为南阳安众人。"
+    },
+    {
+      "id": "sgz-v21-27-bed12db",
+      "category": "人物活动",
+      "title": "刘劭籍广平邯郸",
+      "placeId": null,
+      "sourceOrder": 21006686,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "本段未系年"
+      },
+      "participants": [
+        {
+          "name": "刘劭",
+          "personId": "sgz-b21-20",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "邯郸",
+          "role": "籍贯",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0027",
+        "sectionId": "sgz-v21-s13",
+        "layer": "body",
+        "quote": "廣平邯鄲人也"
+      },
+      "summary": "刘劭籍广平邯郸。"
+    },
+    {
+      "id": "sgz-v21-36-d11c445",
+      "category": "人物活动",
+      "title": "傅嘏籍北地泥阳，为傅介子之后",
+      "placeId": null,
+      "sourceOrder": 21007587,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "本段未系年"
+      },
+      "participants": [
+        {
+          "name": "傅嘏",
+          "personId": "sgz-b21-27",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "泥阳",
+          "role": "籍贯",
+          "placeId": "sgz-v21-site-niyang",
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0036",
+        "sectionId": "sgz-v21-s17",
+        "layer": "body",
+        "quote": "北地泥陽人"
+      },
+      "summary": "傅嘏籍北地泥阳，为傅介子之后。"
+    },
+    {
+      "id": "sgz-v21-3n1-a69419e",
+      "category": "人物活动",
+      "title": "典略记王粲应机善辩，钟繇、王朗与议时亦曾阁笔",
+      "placeId": null,
+      "sourceOrder": 21004288,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "本段未系年"
+      },
+      "participants": [
+        {
+          "name": "王粲",
+          "personId": "sgz-b21-01",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "钟繇",
+          "personId": "sgz-b13-01",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "王朗",
+          "personId": "sgz-b13-04",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0003",
+        "sectionId": "sgz-v21-s01",
+        "layer": "annotation",
+        "quote": "朝廷奏議",
+        "annotationId": "sgz-v21-p0003-n01",
+        "citedWork": "《典略》"
+      },
+      "summary": "典略记王粲应机善辩，钟繇、王朗与议时亦曾阁笔。"
+    },
+    {
+      "id": "sgz-v21-7n1-70802c7",
+      "category": "人物活动",
+      "title": "应玚祖父应奉延熹中官至司隶校尉",
+      "placeId": null,
+      "sourceOrder": 21004689,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 158,
+        "endYear": 167,
+        "original": "延熹中"
+      },
+      "participants": [
+        {
+          "name": "应奉",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0007",
+        "sectionId": "sgz-v21-s05",
+        "layer": "annotation",
+        "quote": "至司隷校尉",
+        "annotationId": "sgz-v21-p0007-n01",
+        "citedWork": "华峤《汉书》"
+      },
+      "summary": "应玚祖父应奉延熹中官至司隶校尉。"
+    },
+    {
+      "id": "sgz-v21-9n3-53c8c0a",
+      "category": "人物活动",
+      "title": "路粹与京兆严象以才擢尚书郎，严象后出刺扬州",
+      "placeId": null,
+      "sourceOrder": 21004890,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "路粹与京兆严象以才擢尚书郎"
+      },
+      "participants": [
+        {
+          "name": "路粹",
+          "personId": "sgz-b21-09",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "严象",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "扬州",
+          "role": "辖地",
+          "placeId": "sgz-wei-geo-85d19bf766e7",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0009",
+        "sectionId": "sgz-v21-s06",
+        "layer": "annotation",
+        "quote": "擢拜尚書郎",
+        "annotationId": "sgz-v21-p0009-n03",
+        "citedWork": "《典略》"
+      },
+      "summary": "路粹与京兆严象以才擢尚书郎，严象后出刺扬州。"
+    },
+    {
+      "id": "sgz-v21-10n1-1def381",
+      "category": "人物活动",
+      "title": "应贞在夏侯玄座中作五言诗，夏侯玄嘉赏",
+      "placeId": null,
+      "sourceOrder": 21004991,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 240,
+        "endYear": 249,
+        "original": "正始中"
+      },
+      "participants": [
+        {
+          "name": "应贞",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "夏侯玄",
+          "personId": "p-0143",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0010",
+        "sectionId": "sgz-v21-s07",
+        "layer": "annotation",
+        "quote": "在玄坐作五言詩",
+        "annotationId": "sgz-v21-p0010-n01",
+        "citedWork": "《文章叙录》"
+      },
+      "summary": "应贞在夏侯玄座中作五言诗，夏侯玄嘉赏。"
+    },
+    {
+      "id": "sgz-v21-11n1-6bd8c05",
+      "category": "人物活动",
+      "title": "王昶求见阮籍，终日未得与谈",
+      "placeId": null,
+      "sourceOrder": 21005092,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "王昶求见阮籍"
+      },
+      "participants": [
+        {
+          "name": "阮籍",
+          "personId": "sgz-b21-15",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "王昶",
+          "personId": "sgz-b27-03",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0011",
+        "sectionId": "sgz-v21-s08",
+        "layer": "annotation",
+        "quote": "王昶請與相見",
+        "annotationId": "sgz-v21-p0011-n01",
+        "citedWork": "《魏氏春秋》"
+      },
+      "summary": "王昶求见阮籍，终日未得与谈。"
+    },
+    {
+      "id": "sgz-v21-12n1-7ed3f69",
+      "category": "人物活动",
+      "title": "虞预记嵇康先世自会稽迁铚县，兼载改姓缘由二说",
+      "placeId": null,
+      "sourceOrder": 21005193,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "虞预记嵇康先世自会稽迁铚县"
+      },
+      "participants": [
+        {
+          "name": "嵇康",
+          "personId": "sgz-b21-16",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "会稽",
+          "role": "祖籍",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "铚县",
+          "role": "先世迁入",
+          "placeId": "han-geo-f0874f5df46d",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0012",
+        "sectionId": "sgz-v21-s09",
+        "layer": "annotation",
+        "quote": "先自會稽遷于譙之銍縣",
+        "annotationId": "sgz-v21-p0012-n01",
+        "citedWork": "虞预《晋书》"
+      },
+      "summary": "虞预记嵇康先世自会稽迁铚县，兼载改姓缘由二说。"
+    },
+    {
+      "id": "sgz-v21-12n1-6f11385",
+      "category": "人物活动",
+      "title": "世语称嵇康欲应毌丘俭而问山涛，山涛劝止，未载举兵",
+      "placeId": null,
+      "sourceOrder": 21005194,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 255,
+        "endYear": 255,
+        "polityId": "wei",
+        "era": "正元",
+        "eraYear": 2,
+        "original": "正元二年"
+      },
+      "participants": [
+        {
+          "name": "嵇康",
+          "personId": "sgz-b21-16",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "山涛",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0012",
+        "sectionId": "sgz-v21-s09",
+        "layer": "annotation",
+        "quote": "以問山濤",
+        "annotationId": "sgz-v21-p0012-n01",
+        "citedWork": "《世语》"
+      },
+      "summary": "世语称嵇康欲应毌丘俭而问山涛，山涛劝止，未载举兵。"
+    },
+    {
+      "id": "sgz-v21-14n1-1b8b6a3",
+      "category": "人物活动",
+      "title": "吴质与曹丕、曹休、曹真同游渤海，曹丕追忆南皮之游",
+      "placeId": "nanpi",
+      "sourceOrder": 21005395,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "本段未系年"
+      },
+      "participants": [
+        {
+          "name": "吴质",
+          "personId": "sgz-b21-17",
+          "role": "在场",
+          "presence": "attested"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "在场",
+          "presence": "attested"
+        },
+        {
+          "name": "曹休",
+          "personId": "p-0118",
+          "role": "在场",
+          "presence": "attested"
+        },
+        {
+          "name": "曹真",
+          "personId": "p-0116",
+          "role": "在场",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "南皮",
+          "role": "现场",
+          "placeId": "nanpi",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0014",
+        "sectionId": "sgz-v21-s10",
+        "layer": "annotation",
+        "quote": "俱在渤海游處",
+        "annotationId": "sgz-v21-p0014-n01",
+        "citedWork": "《魏略》"
+      },
+      "summary": "吴质与曹丕、曹休、曹真同游渤海，曹丕追忆南皮之游。"
+    },
+    {
+      "id": "sgz-v21-14n1-6b3215c",
+      "category": "人物活动",
+      "title": "世语载曹操出征时吴质教曹丕泣拜送行",
+      "placeId": null,
+      "sourceOrder": 21005396,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "世语载曹操出征时吴质教曹丕泣拜送行"
+      },
+      "participants": [
+        {
+          "name": "吴质",
+          "personId": "sgz-b21-17",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹植",
+          "personId": "sgz-b19-02",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0014",
+        "sectionId": "sgz-v21-s10",
+        "layer": "annotation",
+        "quote": "王當行，流涕可也",
+        "annotationId": "sgz-v21-p0014-n01",
+        "citedWork": "《世语》"
+      },
+      "summary": "世语载曹操出征时吴质教曹丕泣拜送行。"
+    },
+    {
+      "id": "sgz-v21-17-dd8c406",
+      "category": "人物活动",
+      "title": "明帝即位后卫觊进封閺乡侯三百户",
+      "placeId": null,
+      "sourceOrder": 21005697,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "明帝即位后卫觊进封閺乡侯三百户"
+      },
+      "participants": [
+        {
+          "name": "衞觊",
+          "personId": "sgz-b21-18",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹叡",
+          "personId": "p-0124",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "閺乡",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0017",
+        "sectionId": "sgz-v21-s11",
+        "layer": "body",
+        "quote": "進封閺鄕侯"
+      },
+      "summary": "明帝即位后卫觊进封閺乡侯三百户。"
+    },
+    {
+      "id": "sgz-v21-20n1-764fa64",
+      "category": "人物活动",
+      "title": "潘尼因父老归养，后出仕，曾与陆机赠答",
+      "placeId": null,
+      "sourceOrder": 21005998,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "潘尼因父老归养"
+      },
+      "participants": [
+        {
+          "name": "潘尼",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "陆机",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0020",
+        "sectionId": "sgz-v21-s11",
+        "layer": "annotation",
+        "quote": "尼嘗贈陸機詩",
+        "annotationId": "sgz-v21-p0020-n01",
+        "citedWork": "潘尼别传"
+      },
+      "summary": "潘尼因父老归养，后出仕，曾与陆机赠答。"
+    },
+    {
+      "id": "sgz-v21-20n1-89a7682",
+      "category": "人物活动",
+      "title": "潘岳为黄门侍郎，为孙秀所杀",
+      "placeId": null,
+      "sourceOrder": 21005999,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "潘岳为黄门侍郎"
+      },
+      "participants": [
+        {
+          "name": "潘岳",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "孙秀",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0020",
+        "sectionId": "sgz-v21-s11",
+        "layer": "annotation",
+        "quote": "爲孫秀所殺",
+        "annotationId": "sgz-v21-p0020-n01",
+        "citedWork": "岳别传"
+      },
+      "summary": "潘岳为黄门侍郎，为孙秀所杀。"
+    },
+    {
+      "id": "sgz-v21-20n3-195e578",
+      "category": "人物活动",
+      "title": "卫瓘与索靖以草书并称",
+      "placeId": null,
+      "sourceOrder": 21006000,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "本段未系年"
+      },
+      "participants": [
+        {
+          "name": "卫瓘",
+          "personId": "p-0175",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "索靖",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0020",
+        "sectionId": "sgz-v21-s11",
+        "layer": "annotation",
+        "quote": "並善草書",
+        "annotationId": "sgz-v21-p0020-n03",
+        "citedWork": "《世语》"
+      },
+      "summary": "卫瓘与索靖以草书并称。"
+    },
+    {
+      "id": "sgz-v21-25-18ed3c9",
+      "category": "人物活动",
+      "title": "刘廙与丁仪共论刑礼，其文流传",
+      "placeId": null,
+      "sourceOrder": 21006501,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "本段未系年"
+      },
+      "participants": [
+        {
+          "name": "刘廙",
+          "personId": "sgz-b21-19",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "丁仪",
+          "personId": "sgz-b21-10",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0025",
+        "sectionId": "sgz-v21-s12",
+        "layer": "body",
+        "quote": "共論刑禮"
+      },
+      "summary": "刘廙与丁仪共论刑礼，其文流传。"
+    },
+    {
+      "id": "sgz-v21-29-2514fe8",
+      "category": "人物活动",
+      "title": "曹叡即位，刘劭出任陈留太守",
+      "placeId": null,
+      "sourceOrder": 21006902,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "approximate",
+        "startYear": 226,
+        "endYear": 226,
+        "original": "据明帝即位"
+      },
+      "participants": [
+        {
+          "name": "刘劭",
+          "personId": "sgz-b21-20",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "陈留",
+          "role": "辖地",
+          "placeId": "eh-chenliu-01",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0029",
+        "sectionId": "sgz-v21-s13",
+        "layer": "body",
+        "quote": "出爲陳留太守"
+      },
+      "summary": "曹叡即位，刘劭出任陈留太守。"
+    },
+    {
+      "id": "sgz-v21-35-51a231f",
+      "category": "人物活动",
+      "title": "夏侯惠任乐安太守、孙该任陈郡太守、杜挚任郎中令，均有文赋传世",
+      "placeId": null,
+      "sourceOrder": 21007503,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "本段未系年"
+      },
+      "participants": [
+        {
+          "name": "夏侯惠",
+          "personId": "sgz-b21-24",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "孙该",
+          "personId": "sgz-b21-25",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "杜挚",
+          "personId": "sgz-b21-26",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "乐安",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "陈郡",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0035",
+        "sectionId": "sgz-v21-s16",
+        "layer": "body",
+        "quote": "等亦著文賦"
+      },
+      "summary": "夏侯惠任乐安太守、孙该任陈郡太守、杜挚任郎中令，均有文赋传世。"
+    },
+    {
+      "id": "sgz-v21-35n2-2fb7e9b",
+      "category": "人物活动",
+      "title": "卫觊摹写邯郸淳古文尚书，出示时淳亦未能辨认",
+      "placeId": null,
+      "sourceOrder": 21007504,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "卫觊摹写邯郸淳古文尚书"
+      },
+      "participants": [
+        {
+          "name": "衞觊",
+          "personId": "sgz-b21-18",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "邯郸淳",
+          "personId": "sgz-b21-07",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0035",
+        "sectionId": "sgz-v21-s16",
+        "layer": "annotation",
+        "quote": "敬侯寫淳《尚書》",
+        "annotationId": "sgz-v21-p0035-n02",
+        "citedWork": "卫恒《四体书势》"
+      },
+      "summary": "卫觊摹写邯郸淳古文尚书，出示时淳亦未能辨认。"
+    },
+    {
+      "id": "sgz-v21-36n1-e16da3d",
+      "category": "人物活动",
+      "title": "傅嘏祖傅睿为代郡太守，父傅充任黄门侍郎",
+      "placeId": null,
+      "sourceOrder": 21007605,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "本段未系年"
+      },
+      "participants": [
+        {
+          "name": "傅充",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "傅睿",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "代郡",
+          "role": "辖地",
+          "placeId": "han-geo-1747ed6a8dda",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0036",
+        "sectionId": "sgz-v21-s17",
+        "layer": "annotation",
+        "quote": "父充，黃門侍郎",
+        "annotationId": "sgz-v21-p0036-n01",
+        "citedWork": "《傅子》"
+      },
+      "summary": "傅嘏祖傅睿为代郡太守，父傅充任黄门侍郎。"
+    },
+    {
+      "id": "sgz-v21-40n4-395fa02",
+      "category": "人物活动",
+      "title": "傅嘏向友人评论李丰不宜任机事",
+      "placeId": null,
+      "sourceOrder": 21008006,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "傅嘏向友人评论李丰不宜任机事"
+      },
+      "participants": [
+        {
+          "name": "傅嘏",
+          "personId": "sgz-b21-27",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "李丰",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 21,
+        "paragraphId": "sgz-v21-p0040",
+        "sectionId": "sgz-v21-s17",
+        "layer": "annotation",
+        "quote": "豐飾偽而多疑",
+        "annotationId": "sgz-v21-p0040-n04",
+        "citedWork": "《傅子》"
+      },
+      "summary": "傅嘏向友人评论李丰不宜任机事。"
     }
   ],
   "existingEvidence": {
@@ -162503,6 +168829,77 @@
           "citedWork": "《吴书》"
         },
         "summary": "娄圭以持节为据判断刘琮真降，曹操进兵。"
+      },
+      {
+        "time": {
+          "precision": "exact",
+          "startYear": 208,
+          "endYear": 208,
+          "polityId": "han",
+          "era": "建安",
+          "eraYear": 13,
+          "original": "建安十三年"
+        },
+        "participants": [
+          {
+            "name": "王粲",
+            "personId": "sgz-b21-01",
+            "role": "相关人物",
+            "presence": "unspecified"
+          },
+          {
+            "name": "刘琮",
+            "personId": "p-0081",
+            "role": "相关人物",
+            "presence": "unspecified"
+          }
+        ],
+        "locations": [],
+        "citation": {
+          "volume": 21,
+          "paragraphId": "sgz-v21-p0002",
+          "sectionId": "sgz-v21-s01",
+          "layer": "body",
+          "quote": "粲勸表子琮"
+        },
+        "summary": "王粲劝刘琮归曹操。"
+      },
+      {
+        "time": {
+          "precision": "exact",
+          "startYear": 208,
+          "endYear": 208,
+          "polityId": "han",
+          "era": "建安",
+          "eraYear": 13,
+          "original": "建安十三年"
+        },
+        "participants": [
+          {
+            "name": "王粲",
+            "personId": "sgz-b21-01",
+            "role": "相关人物",
+            "presence": "unspecified"
+          },
+          {
+            "name": "刘琮",
+            "personId": "p-0081",
+            "role": "相关人物",
+            "presence": "unspecified"
+          }
+        ],
+        "locations": [],
+        "citation": {
+          "volume": 21,
+          "paragraphId": "sgz-v21-p0002",
+          "sectionId": "sgz-v21-s01",
+          "layer": "annotation",
+          "quote": "琮納其言",
+          "annotationId": "sgz-v21-p0002-n02",
+          "citedWork": "《文士传》及裴松之案"
+        },
+        "summary": "文士传载劝降说辞，裴松之据孙权、刘备行迹及白登地望质疑说辞真伪。",
+        "variantAccount": true
       }
     ],
     "cao-cao-tongguan": [
