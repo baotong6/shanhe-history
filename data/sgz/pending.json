@@ -1,54 +1,6 @@
 {
   "biographies": [
     {
-      "id": "sgz-b17-01",
-      "personId": "p-0066",
-      "name": "张辽",
-      "volume": 17,
-      "sectionId": "sgz-v17-s01",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b17-02",
-      "personId": "p-0098",
-      "name": "乐进",
-      "volume": 17,
-      "sectionId": "sgz-v17-s02",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b17-03",
-      "personId": "p-0105",
-      "name": "于禁",
-      "volume": 17,
-      "sectionId": "sgz-v17-s03",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b17-04",
-      "personId": "p-0069",
-      "name": "张郃",
-      "volume": 17,
-      "sectionId": "sgz-v17-s04",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b17-05",
-      "personId": "sgz-b17-05",
-      "name": "徐晃",
-      "volume": 17,
-      "sectionId": "sgz-v17-s05",
-      "status": "已有部分段落事件"
-    },
-    {
-      "id": "sgz-b17-06",
-      "personId": "sgz-b17-06",
-      "name": "朱灵",
-      "volume": 17,
-      "sectionId": "sgz-v17-s06",
-      "status": "待初提"
-    },
-    {
       "id": "sgz-b18-01",
       "personId": "p-0097",
       "name": "李典",
@@ -19911,6 +19863,474 @@
       "id": "sgz-v16-kongyi",
       "title": "《孔氏谱》称孔乂以散骑常侍上疏，官至大鸿胪，子孔恂仕晋",
       "locations": []
+    },
+    {
+      "id": "sgz-v17-liao-dong",
+      "title": "张辽募兵归来时何进已死，先以兵属董卓，卓败后属吕布，迁骑都尉",
+      "locations": []
+    },
+    {
+      "id": "sgz-v17-liao-lu",
+      "title": "曹操破袁绍后，遣张辽平鲁国诸县",
+      "locations": [
+        {
+          "name": "鲁国",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-liao-camp",
+      "title": "张辽临发往长社时军营夜乱，乱定后处死首谋者",
+      "locations": [
+        {
+          "name": "长社",
+          "role": "拟往",
+          "placeId": "changshe",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-meicheng",
+      "title": "梅成向于禁诈降，后合陈兰，转入灊山",
+      "locations": [
+        {
+          "name": "灊山",
+          "role": "后入",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-liao-front",
+      "title": "曹丕即魏王位，迁张辽前将军，分封其兄张汎及一子",
+      "locations": []
+    },
+    {
+      "id": "sgz-v17-liao-jinyang",
+      "title": "曹丕称帝，张辽进封晋阳侯",
+      "locations": [
+        {
+          "name": "晋阳",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-hefei-award",
+      "title": "曹丕追念张辽、李典合肥功，各分百户、赐一子关内侯",
+      "locations": []
+    },
+    {
+      "id": "sgz-v17-liao-gift",
+      "title": "《魏书》载魏王赐张辽帛千匹、谷万斛",
+      "locations": []
+    },
+    {
+      "id": "sgz-v17-jin-recruit",
+      "title": "乐进自帐下吏遣还本郡，募得千余人，还任军假司马、陷陈都尉",
+      "locations": [
+        {
+          "name": "阳平本郡",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-lean",
+      "title": "乐进别击黄巾，平定乐安郡",
+      "locations": [
+        {
+          "name": "乐安郡",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-three-generals",
+      "title": "曹操上表称乐进、于禁、张辽之功，三人获显宠",
+      "locations": []
+    },
+    {
+      "id": "sgz-v17-jin-dupu",
+      "title": "乐进击败刘备所任县长杜普、梁大",
+      "locations": [
+        {
+          "name": "临沮",
+          "role": "杜普所辖",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "旌阳",
+          "role": "梁大所辖",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-jin-end",
+      "title": "乐进迁右将军，建安二十三年卒，谥威侯，子乐綝嗣",
+      "locations": []
+    },
+    {
+      "id": "sgz-v17-yu-early",
+      "title": "于禁先附鲍信，曹操领兖州后任都伯，受将军王朗推荐而拜军司马",
+      "locations": []
+    },
+    {
+      "id": "sgz-v17-yu-discipline",
+      "title": "宛败退军途中，于禁制止青州兵劫掠，至营后向曹操陈明经过，受封益寿亭侯",
+      "locations": [
+        {
+          "name": "舞阴",
+          "role": "行军方向",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-changxi-end",
+      "title": "昌豨降后，于禁援引围后降者不赦的军令将其斩杀",
+      "locations": [
+        {
+          "name": "东海",
+          "role": "事涉",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-zhu-command",
+      "title": "曹操命于禁接管朱灵部众，朱灵改任于禁部下督",
+      "locations": []
+    },
+    {
+      "id": "sgz-v17-yu-left",
+      "title": "于禁迁左将军、假节钺，分邑封一子列侯",
+      "locations": []
+    },
+    {
+      "id": "sgz-v17-yu-dies",
+      "title": "于禁见陵屋所画降服之状，惭恚病卒，谥厉侯",
+      "locations": [
+        {
+          "name": "高陵",
+          "role": "前往",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-he-early",
+      "title": "张郃应募讨黄巾，隶韩馥为军司马，韩馥败后率兵归袁绍",
+      "locations": []
+    },
+    {
+      "id": "sgz-v17-he-gongsun",
+      "title": "袁绍任张郃校尉抵御公孙瓒，战后以功迁宁国中郎将",
+      "locations": []
+    },
+    {
+      "id": "sgz-v17-he-advice",
+      "title": "《汉晋春秋》记张郃先劝袁绍避免与曹操直接交战，未获听从",
+      "locations": []
+    },
+    {
+      "id": "sgz-v17-he-title",
+      "title": "曹操接纳张郃，拜偏将军、封都亭侯，授以兵众",
+      "locations": []
+    },
+    {
+      "id": "sgz-v17-he-yongnu",
+      "title": "张郃分兵围雍奴",
+      "locations": [
+        {
+          "name": "雍奴",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-he-donglai",
+      "title": "张郃别征东莱讨管承，本传叙次与乐进、李典建安十一年击管承未尽相合",
+      "locations": [
+        {
+          "name": "东莱郡",
+          "role": "现场",
+          "placeId": "sgz-wei-geo-bb0f17cc52cd",
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-he-mao",
+      "title": "曹丕继魏王位，以张郃为左将军、都乡侯，称帝后封鄚侯",
+      "locations": [
+        {
+          "name": "鄚",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-he-qiang",
+      "title": "张郃与曹真奉诏讨安定卢水胡及东羌，后并朝许宫",
+      "locations": [
+        {
+          "name": "安定郡",
+          "role": "讨伐地域",
+          "placeId": "han-geo-654300b6da20",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-he-island",
+      "title": "张郃随夏侯尚征江陵，别督诸军渡江取洲上屯坞",
+      "locations": [
+        {
+          "name": "江陵江中洲屯",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-qikou",
+      "title": "张郃与司马懿击吴将刘阿等，追至祁口获胜",
+      "locations": [
+        {
+          "name": "祁口",
+          "role": "现场",
+          "placeId": "sgz-v17-site-qikou",
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-henan",
+      "title": "曹叡召张郃到京都，在河南城置酒送其援陈仓",
+      "locations": [
+        {
+          "name": "河南城",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "陈仓",
+          "role": "目标",
+          "placeId": "sgz-v01-site-chencang",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-he-west",
+      "title": "诸葛亮退兵后张郃奉诏还京都，拜征西车骑将军",
+      "locations": [
+        {
+          "name": "京都",
+          "role": "到达",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-beizhan",
+      "title": "张郃举同乡卑湛经明行修，朝廷擢为博士",
+      "locations": []
+    },
+    {
+      "id": "sgz-v17-he-sons",
+      "title": "张雄嗣爵，明帝分张郃户邑，封四子列侯，幼子关内侯",
+      "locations": []
+    },
+    {
+      "id": "sgz-v17-huang-early",
+      "title": "徐晃由郡吏从杨奉征讨有功，拜骑都尉，后劝杨奉护天子还洛阳",
+      "locations": [
+        {
+          "name": "河东杨县",
+          "role": "籍贯",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-juan",
+      "title": "徐晃受曹操所授兵讨卷、原武两地，拜裨将军",
+      "locations": [
+        {
+          "name": "卷县",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "原武",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-zhubi",
+      "title": "徐晃与曹洪在㶏强击破祝臂",
+      "locations": [
+        {
+          "name": "㶏强",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-pingyuan",
+      "title": "徐晃在平原讨平叛者",
+      "locations": [
+        {
+          "name": "平原",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-hanjin",
+      "title": "徐晃与满宠在汉津讨关羽",
+      "locations": [
+        {
+          "name": "汉津",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-fenyin",
+      "title": "韩遂、马超反时徐晃奉命屯汾阴，获准上先人墓",
+      "locations": [
+        {
+          "name": "汾阴",
+          "role": "现场",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-shandi",
+      "title": "徐晃受遣讨诸山氐，诸部皆降，迁平寇将军",
+      "locations": [
+        {
+          "name": "討攻櫝",
+          "role": "原文地名待断",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "仇夷",
+          "role": "现场",
+          "placeId": "sgz-v17-site-chouyi",
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-zhangshun",
+      "title": "徐晃解张顺之围，又击破陈福等部三十余屯",
+      "locations": []
+    },
+    {
+      "id": "sgz-v17-huang-right",
+      "title": "曹丕继王位，以徐晃为右将军，进封逯乡侯，践阼后进封杨侯",
+      "locations": [
+        {
+          "name": "逯乡",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "杨",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-huang-will",
+      "title": "徐晃病重时遗命以平时衣服收殓",
+      "locations": []
+    },
+    {
+      "id": "sgz-v17-huang-end",
+      "title": "徐晃卒，谥壮侯，子徐盖嗣，后由徐霸袭爵",
+      "locations": []
+    },
+    {
+      "id": "sgz-v17-ling-stays",
+      "title": "朱灵率袁绍所遣三营助曹操征陶谦，事后与所部一同留属曹操",
+      "locations": [
+        {
+          "name": "徐州",
+          "role": "征讨地域",
+          "placeId": "xuzhou",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-ling-marquis",
+      "title": "朱灵官至后将军，受封高唐侯，正文亭字有校记",
+      "locations": [
+        {
+          "name": "高唐",
+          "role": "封邑",
+          "placeId": "gaotang-han",
+          "precision": "historical-region"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v17-shu-county",
+      "title": "季雍以鄃降公孙瓒，朱灵奉袁绍命攻取其城，生擒季雍，在城家人皆死",
+      "locations": [
+        {
+          "name": "鄃",
+          "role": "现场",
+          "placeId": "sgz-v17-site-shu",
+          "precision": "unknown"
+        }
+      ]
     }
   ],
   "unresolvedActors": [
@@ -20428,6 +20848,12 @@
       ]
     },
     {
+      "name": "桥曨",
+      "events": [
+        "sgz-cao-cao-chen-197"
+      ]
+    },
+    {
       "name": "邓济",
       "events": [
         "sgz-cao-cao-huyang-197"
@@ -20457,7 +20883,8 @@
         "sgz-cao-cao-zang-ba-coastal",
         "sgz-wei-17-r2-04",
         "sgz-wei-17-r2-05",
-        "sgz-v9-yuan-changxi"
+        "sgz-v9-yuan-changxi",
+        "sgz-v17-changxi-end"
       ]
     },
     {
@@ -20519,6 +20946,8 @@
         "sgz-v6-ye-capital",
         "sgz-v6-south-army",
         "sgz-v6-shen-letter",
+        "sgz-v6-wuchao",
+        "sgz-v6-gaolan-zhanghe",
         "sgz-v13-yin",
         "sgz-v14-leave-shao",
         "yuan-tan-nanpi"
@@ -20613,7 +21042,8 @@
       "name": "管承",
       "events": [
         "sgz-cao-cao-chunyu-206",
-        "sgz-v12-guancheng"
+        "sgz-v12-guancheng",
+        "sgz-v17-he-donglai"
       ]
     },
     {
@@ -20649,18 +21079,19 @@
       ]
     },
     {
-      "name": "杨秋",
-      "events": [
-        "sgz-cao-cao-anyang-anding-211"
-      ]
-    },
-    {
       "name": "梁兴",
       "events": [
+        "sgz-xu-huang-pubanjin-211",
         "sgz-xiahou-yuan-lantian-212",
         "sgz-wei-17-r2-35",
         "sgz-v9-yuan-hu",
         "sgz-v16-liang-prep"
+      ]
+    },
+    {
+      "name": "杨秋",
+      "events": [
+        "sgz-cao-cao-anyang-anding-211"
       ]
     },
     {
@@ -20780,6 +21211,30 @@
         "sgz-v8-quan",
         "sgz-v14-fuwei",
         "sgz-v14-foresee"
+      ]
+    },
+    {
+      "name": "徐商",
+      "events": [
+        "sgz-xu-huang-relieves-fan-219"
+      ]
+    },
+    {
+      "name": "吕建",
+      "events": [
+        "sgz-xu-huang-relieves-fan-219"
+      ]
+    },
+    {
+      "name": "殷署",
+      "events": [
+        "sgz-xu-huang-relieves-fan-219"
+      ]
+    },
+    {
+      "name": "朱盖",
+      "events": [
+        "sgz-xu-huang-relieves-fan-219"
       ]
     },
     {
@@ -21499,6 +21954,12 @@
       ]
     },
     {
+      "name": "苏非",
+      "events": [
+        "sgz-wei-17-6-1"
+      ]
+    },
+    {
       "name": "阎志",
       "events": [
         "sgz-wei-26-12-1"
@@ -21563,13 +22024,33 @@
     {
       "name": "陈兰",
       "events": [
-        "sgz-wei-17-r2-12"
+        "sgz-wei-17-r2-12",
+        "sgz-v17-meicheng"
       ]
     },
     {
       "name": "梅成",
       "events": [
+        "sgz-wei-17-r2-12",
+        "sgz-v17-meicheng"
+      ]
+    },
+    {
+      "name": "牛盖",
+      "events": [
         "sgz-wei-17-r2-12"
+      ]
+    },
+    {
+      "name": "何茂",
+      "events": [
+        "sgz-wei-17-r2-24"
+      ]
+    },
+    {
+      "name": "王摩",
+      "events": [
+        "sgz-wei-17-r2-24"
       ]
     },
     {
@@ -24919,7 +25400,8 @@
       "name": "薛悌",
       "events": [
         "sgz-v14-zao",
-        "sgz-v15-si-reward"
+        "sgz-v15-si-reward",
+        "zhang-liao-hefei"
       ]
     },
     {
@@ -25849,6 +26331,115 @@
       ]
     },
     {
+      "name": "张汎",
+      "events": [
+        "sgz-v17-liao-front"
+      ]
+    },
+    {
+      "name": "张辽母",
+      "events": [
+        "sgz-v17-liao-family"
+      ]
+    },
+    {
+      "name": "杜普",
+      "events": [
+        "sgz-v17-jin-dupu"
+      ]
+    },
+    {
+      "name": "梁大",
+      "events": [
+        "sgz-v17-jin-dupu"
+      ]
+    },
+    {
+      "name": "乐綝",
+      "events": [
+        "sgz-v17-jin-end",
+        "zhuge-dan-rises"
+      ]
+    },
+    {
+      "name": "王朗（于禁所属将军）",
+      "events": [
+        "sgz-v17-yu-early"
+      ]
+    },
+    {
+      "name": "于圭",
+      "events": [
+        "sgz-v17-yu-dies"
+      ]
+    },
+    {
+      "name": "刘阿",
+      "events": [
+        "sgz-v17-qikou"
+      ]
+    },
+    {
+      "name": "卑湛",
+      "events": [
+        "sgz-v17-beizhan"
+      ]
+    },
+    {
+      "name": "张雄",
+      "events": [
+        "sgz-v17-he-sons"
+      ]
+    },
+    {
+      "name": "祝臂",
+      "events": [
+        "sgz-v17-zhubi"
+      ]
+    },
+    {
+      "name": "张顺",
+      "events": [
+        "sgz-v17-zhangshun"
+      ]
+    },
+    {
+      "name": "陈福",
+      "events": [
+        "sgz-v17-zhangshun"
+      ]
+    },
+    {
+      "name": "吕常",
+      "events": [
+        "sgz-v17-xiangyang"
+      ]
+    },
+    {
+      "name": "徐盖",
+      "events": [
+        "sgz-v17-huang-end"
+      ]
+    },
+    {
+      "name": "徐霸",
+      "events": [
+        "sgz-v17-huang-end"
+      ]
+    },
+    {
+      "name": "季雍",
+      "events": [
+        "sgz-v17-shu-county"
+      ]
+    },
+    {
+      "name": "程昂",
+      "events": [
+        "sgz-v17-yangdi"
+      ]
+    },
+    {
       "name": "张音",
       "events": [
         "cao-pi-abdication"
@@ -25856,6 +26447,18 @@
     },
     {
       "name": "宋宪",
+      "events": [
+        "battle-xiapi"
+      ]
+    },
+    {
+      "name": "赵庶",
+      "events": [
+        "battle-xiapi"
+      ]
+    },
+    {
+      "name": "李邹",
       "events": [
         "battle-xiapi"
       ]
@@ -26023,6 +26626,12 @@
       ]
     },
     {
+      "name": "孙盛",
+      "events": [
+        "zhang-liao-hefei"
+      ]
+    },
+    {
       "name": "吉本",
       "events": [
         "geng-ji-xu"
@@ -26062,6 +26671,12 @@
       "name": "令狐华",
       "events": [
         "wang-ling"
+      ]
+    },
+    {
+      "name": "乐肇",
+      "events": [
+        "zhuge-dan-rises"
       ]
     },
     {
