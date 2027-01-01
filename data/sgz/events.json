@@ -32801,7 +32801,50 @@
         "layer": "body",
         "quote": "其改封諸侯王，皆以郡爲國"
       },
-      "summary": "魏廷制定宗室封国制度，非个别诸侯王到封地的记录。"
+      "summary": "魏廷制定宗室封国制度，非个别诸侯王到封地的记录。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 232,
+            "endYear": 232,
+            "polityId": "wei",
+            "era": "太和",
+            "eraYear": 6,
+            "original": "太和六年"
+          },
+          "participants": [
+            {
+              "name": "曹据",
+              "personId": "sgz-b20-04",
+              "role": "传主",
+              "presence": "unspecified"
+            },
+            {
+              "name": "曹叡",
+              "personId": "p-0124",
+              "role": "相关人物",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [
+            {
+              "name": "彭城",
+              "role": "封邑",
+              "placeId": "sgz-v01-site-pengcheng",
+              "precision": "historical-region"
+            }
+          ],
+          "citation": {
+            "volume": 20,
+            "paragraphId": "sgz-v20-p0006",
+            "sectionId": "sgz-v20-s05",
+            "layer": "body",
+            "quote": "據復封彭城"
+          },
+          "summary": "改以郡为国，曹据复封彭城。"
+        }
+      ]
     },
     {
       "id": "sgz-cao-rui-east-tour-232",
@@ -38061,6 +38104,41 @@
             "quote": "曹爽可代宇不"
           },
           "summary": "明帝问曹爽能否代曹宇，刘放、孙资赞成，并请速召司马懿。"
+        },
+        {
+          "time": {
+            "precision": "month",
+            "startYear": 238,
+            "endYear": 238,
+            "polityId": "wei",
+            "era": "景初",
+            "eraYear": 2,
+            "original": "景初二年十二月",
+            "month": "十二月"
+          },
+          "participants": [
+            {
+              "name": "曹宇",
+              "personId": "sgz-b20-05",
+              "role": "传主",
+              "presence": "unspecified"
+            },
+            {
+              "name": "曹叡",
+              "personId": "p-0124",
+              "role": "相关人物",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 20,
+            "paragraphId": "sgz-v20-p0007",
+            "sectionId": "sgz-v20-s06",
+            "layer": "body",
+            "quote": "受署四日"
+          },
+          "summary": "曹叡病重托后事，曹宇受署四日固辞，遂免官。"
         }
       ]
     },
@@ -39217,7 +39295,86 @@
         "layer": "body",
         "quote": "五月甲寅，淩自殺。六月，彪賜死。秋七月壬戌，皇后甄氏崩。辛未，以司空司馬"
       },
-      "summary": "楚王曹彪因王凌案被赐死。"
+      "summary": "楚王曹彪因王凌案被赐死。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 251,
+            "endYear": 251,
+            "polityId": "wei",
+            "era": "嘉平",
+            "eraYear": 3,
+            "original": "嘉平三年"
+          },
+          "participants": [
+            {
+              "name": "曹彪",
+              "personId": "p-0146",
+              "role": "传主",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [
+            {
+              "name": "平原",
+              "role": "家属迁往",
+              "placeId": "pingyuan",
+              "precision": "historical-region"
+            }
+          ],
+          "citation": {
+            "volume": 20,
+            "paragraphId": "sgz-v20-p0018",
+            "sectionId": "sgz-v20-s14",
+            "layer": "body",
+            "quote": "彪乃自殺"
+          },
+          "summary": "曹彪接使者责书自杀，王妃及诸子徙平原，国除为淮南郡。"
+        },
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 251,
+            "endYear": 251,
+            "polityId": "wei",
+            "era": "嘉平",
+            "eraYear": 3,
+            "original": "嘉平三年"
+          },
+          "participants": [
+            {
+              "name": "曹彪",
+              "personId": "p-0146",
+              "role": "传主",
+              "presence": "unspecified"
+            },
+            {
+              "name": "王凌",
+              "personId": "p-0145",
+              "role": "相关人物",
+              "presence": "unspecified"
+            },
+            {
+              "name": "令狐愚",
+              "personId": "p-0147",
+              "role": "相关人物",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 20,
+            "paragraphId": "sgz-v20-p0018",
+            "sectionId": "sgz-v20-s14",
+            "layer": "annotation",
+            "quote": "故遣使者賜書",
+            "annotationId": "sgz-v20-p0018-n01",
+            "citedWork": "孔衍《汉魏春秋》"
+          },
+          "summary": "孔衍录责书，称有司请就大理，朝廷遣使命曹彪自图。"
+        }
+      ]
     },
     {
       "id": "sgz-wei-04-20-4",
@@ -40737,7 +40894,43 @@
         "layer": "body",
         "quote": "公卿議迎立公。六月甲寅，入于洛陽，見皇太后，是日即皇帝位於太極前殿，大赦"
       },
-      "summary": "曹奂入洛阳，拜见皇太后后即位于太极前殿。"
+      "summary": "曹奂入洛阳，拜见皇太后后即位于太极前殿。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 260,
+            "endYear": 260,
+            "polityId": "wei",
+            "era": "甘露",
+            "eraYear": 5,
+            "original": "甘露五年"
+          },
+          "participants": [
+            {
+              "name": "曹奂",
+              "personId": "p-0178",
+              "role": "传主",
+              "presence": "unspecified"
+            },
+            {
+              "name": "曹宇",
+              "personId": "sgz-b20-05",
+              "role": "相关人物",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 20,
+            "paragraphId": "sgz-v20-p0007",
+            "sectionId": "sgz-v20-s06",
+            "layer": "body",
+            "quote": "奐，宇之子，入繼大宗"
+          },
+          "summary": "曹奂以曹宇之子入继大宗。"
+        }
+      ]
     },
     {
       "id": "sgz-wei-04-67-1",
@@ -49949,7 +50142,7 @@
     {
       "id": "sgz-wei-20-37-1",
       "category": "封爵",
-      "title": "曹贡受封，次年去世",
+      "title": "曹贡受封清河王",
       "placeId": null,
       "sourceOrder": 20004686,
       "reviewStatus": "原文定位，待专题复核",
@@ -49978,12 +50171,12 @@
         "layer": "body",
         "quote": "淸河悼王貢，黃初三年封。四年薨。無子。國除"
       },
-      "summary": "曹贡受封，次年去世。封爵或奉嗣记录，不据此判断本人到过封地。"
+      "summary": "曹贡受封清河王。"
     },
     {
       "id": "sgz-wei-20-38-1",
       "category": "封爵",
-      "title": "曹俨受封，次年去世",
+      "title": "曹俨受封广平王",
       "placeId": null,
       "sourceOrder": 20004787,
       "reviewStatus": "原文定位，待专题复核",
@@ -50012,7 +50205,7 @@
         "layer": "body",
         "quote": "廣平哀王儼，黃初三年封。四年薨。無子。國除"
       },
-      "summary": "曹俨受封，次年去世。封爵或奉嗣记录，不据此判断本人到过封地。"
+      "summary": "曹俨受封广平王。"
     },
     {
       "id": "sgz-wei-21-2-1",
@@ -145957,6 +146150,6907 @@
         "citedWork": "《魏略》"
       },
       "summary": "魏略记丁冲与诸将饮酒后醉死。"
+    },
+    {
+      "id": "sgz-v20-2-ddb2459e",
+      "category": "人物活动",
+      "title": "曹昂弱冠举孝廉",
+      "placeId": null,
+      "sourceOrder": 20003871,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "弱冠时"
+      },
+      "participants": [
+        {
+          "name": "曹昂",
+          "personId": "p-0055",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0002",
+        "sectionId": "sgz-v20-s02",
+        "layer": "body",
+        "quote": "弱冠舉孝廉"
+      },
+      "summary": "曹昂弱冠举孝廉。"
+    },
+    {
+      "id": "sgz-v20-2-92914d77",
+      "category": "封爵",
+      "title": "曹均子曹琬奉曹昂后，封中都公，同年徙长子公",
+      "placeId": null,
+      "sourceOrder": 20003873,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年"
+      },
+      "participants": [
+        {
+          "name": "曹琬",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹昂",
+          "personId": "p-0055",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹均",
+          "personId": "sgz-b20-18",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "中都",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "长子",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0002",
+        "sectionId": "sgz-v20-s02",
+        "layer": "body",
+        "quote": "封中都公"
+      },
+      "summary": "曹均子曹琬奉曹昂后，封中都公，同年徙长子公。"
+    },
+    {
+      "id": "sgz-v20-2-8b9fc4a4",
+      "category": "人物活动",
+      "title": "追进曹昂为丰悼王",
+      "placeId": null,
+      "sourceOrder": 20003874,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 224,
+        "endYear": 224,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 5,
+        "original": "黄初五年"
+      },
+      "participants": [
+        {
+          "name": "曹昂",
+          "personId": "p-0055",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "丰",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0002",
+        "sectionId": "sgz-v20-s02",
+        "layer": "body",
+        "quote": "追加昂號曰豐悼王"
+      },
+      "summary": "追进曹昂为丰悼王。"
+    },
+    {
+      "id": "sgz-v20-2-7534e245",
+      "category": "人物活动",
+      "title": "改曹昂谥号为愍王",
+      "placeId": null,
+      "sourceOrder": 20003875,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 229,
+        "endYear": 229,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 3,
+        "original": "太和三年"
+      },
+      "participants": [
+        {
+          "name": "曹昂",
+          "personId": "p-0055",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0002",
+        "sectionId": "sgz-v20-s02",
+        "layer": "body",
+        "quote": "改昂諡曰愍王"
+      },
+      "summary": "改曹昂谥号为愍王。"
+    },
+    {
+      "id": "sgz-v20-2-ad7fb0c7",
+      "category": "封爵",
+      "title": "曹琬袭曹昂爵为丰王",
+      "placeId": null,
+      "sourceOrder": 20003876,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 254,
+        "endYear": 254,
+        "polityId": "wei",
+        "era": "嘉平",
+        "eraYear": 6,
+        "original": "嘉平六年"
+      },
+      "participants": [
+        {
+          "name": "曹琬",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹昂",
+          "personId": "p-0055",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "丰",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0002",
+        "sectionId": "sgz-v20-s02",
+        "layer": "body",
+        "quote": "以琬襲昂爵"
+      },
+      "summary": "曹琬袭曹昂爵为丰王。"
+    },
+    {
+      "id": "sgz-v20-2-8ab8d703",
+      "category": "封爵",
+      "title": "曹琬卒谥恭，子曹廉继嗣",
+      "placeId": null,
+      "sourceOrder": 20003877,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "曹琬卒后"
+      },
+      "participants": [
+        {
+          "name": "曹廉",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹琬",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0002",
+        "sectionId": "sgz-v20-s02",
+        "layer": "body",
+        "quote": "子廉嗣"
+      },
+      "summary": "曹琬卒谥恭，子曹廉继嗣。"
+    },
+    {
+      "id": "sgz-v20-3-cdb7ae02",
+      "category": "人物活动",
+      "title": "曹铄早卒",
+      "placeId": null,
+      "sourceOrder": 20003978,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "早薨，未记年"
+      },
+      "participants": [
+        {
+          "name": "曹铄",
+          "personId": "sgz-b20-02",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0003",
+        "sectionId": "sgz-v20-s03",
+        "layer": "body",
+        "quote": "鑠，早薨"
+      },
+      "summary": "曹铄早卒。"
+    },
+    {
+      "id": "sgz-v20-3-aac3d45e",
+      "category": "人物活动",
+      "title": "曹潜嗣相王，当年卒",
+      "placeId": null,
+      "sourceOrder": 20003979,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 233,
+        "endYear": 233,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 1,
+        "original": "青龙元年"
+      },
+      "participants": [
+        {
+          "name": "曹潜",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "相",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0003",
+        "sectionId": "sgz-v20-s03",
+        "layer": "body",
+        "quote": "子愍王潛嗣，其年薨"
+      },
+      "summary": "曹潜嗣相王，当年卒。"
+    },
+    {
+      "id": "sgz-v20-3-8bcfb270",
+      "category": "人物活动",
+      "title": "曹偃继曹潜，食邑二千五百户",
+      "placeId": null,
+      "sourceOrder": 20003980,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 234,
+        "endYear": 234,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 2,
+        "original": "青龙二年"
+      },
+      "participants": [
+        {
+          "name": "曹偃",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0003",
+        "sectionId": "sgz-v20-s03",
+        "layer": "body",
+        "quote": "子懷王偃嗣"
+      },
+      "summary": "曹偃继曹潜，食邑二千五百户。"
+    },
+    {
+      "id": "sgz-v20-3-90c43341",
+      "category": "人物活动",
+      "title": "曹偃卒无子，相国除",
+      "placeId": null,
+      "sourceOrder": 20003981,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 236,
+        "endYear": 236,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 4,
+        "original": "青龙四年"
+      },
+      "participants": [
+        {
+          "name": "曹偃",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0003",
+        "sectionId": "sgz-v20-s03",
+        "layer": "body",
+        "quote": "四年薨。無子，國除"
+      },
+      "summary": "曹偃卒无子，相国除。"
+    },
+    {
+      "id": "sgz-v20-3-0d157b3a",
+      "category": "人物活动",
+      "title": "改以曹茂子阳都乡公曹竦继曹铄后",
+      "placeId": null,
+      "sourceOrder": 20003982,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 255,
+        "endYear": 255,
+        "polityId": "wei",
+        "era": "正元",
+        "eraYear": 2,
+        "original": "正元二年"
+      },
+      "participants": [
+        {
+          "name": "曹竦",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹铄",
+          "personId": "sgz-b20-02",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹茂",
+          "personId": "sgz-b20-21",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0003",
+        "sectionId": "sgz-v20-s03",
+        "layer": "body",
+        "quote": "陽都鄕公竦繼鑠後"
+      },
+      "summary": "改以曹茂子阳都乡公曹竦继曹铄后。"
+    },
+    {
+      "id": "sgz-v20-4-aa0326c4",
+      "category": "人物活动",
+      "title": "曹冲以破衣为喻解库吏之惧，曹操未究鼠啮鞍之责",
+      "placeId": null,
+      "sourceOrder": 20004083,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "曹冲少时"
+      },
+      "participants": [
+        {
+          "name": "曹冲",
+          "personId": "sgz-b20-03",
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0004",
+        "sectionId": "sgz-v20-s04",
+        "layer": "body",
+        "quote": "一無所問"
+      },
+      "summary": "曹冲以破衣为喻解库吏之惧，曹操未究鼠啮鞍之责。"
+    },
+    {
+      "id": "sgz-v20-4-pardon",
+      "category": "人物活动",
+      "title": "曹冲为应刑者辨理，先后数十人获宽宥",
+      "placeId": null,
+      "sourceOrder": 20004084,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "曹冲生前"
+      },
+      "participants": [
+        {
+          "name": "曹冲",
+          "personId": "sgz-b20-03",
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0004",
+        "sectionId": "sgz-v20-s04",
+        "layer": "body",
+        "quote": "賴以濟宥者，前後數十"
+      },
+      "summary": "曹冲为应刑者辨理，先后数十人获宽宥。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "曹冲生前"
+          },
+          "participants": [
+            {
+              "name": "曹冲",
+              "personId": "sgz-b20-03",
+              "role": "传主",
+              "presence": "unspecified"
+            },
+            {
+              "name": "曹操",
+              "personId": "person-6",
+              "role": "相关人物",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 20,
+            "paragraphId": "sgz-v20-p0004",
+            "sectionId": "sgz-v20-s04",
+            "layer": "annotation",
+            "quote": "宜寛宥之",
+            "annotationId": "sgz-v20-p0004-n01",
+            "citedWork": "《魏书》"
+          },
+          "summary": "魏书补述曹冲为遭冤与误触刑律的勤吏请宥。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v20-4-0c5d9afb",
+      "category": "封爵",
+      "title": "曹操为曹冲聘甄氏亡女合葬，命曹据子曹琮奉后",
+      "placeId": null,
+      "sourceOrder": 20004086,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 208,
+        "endYear": 208,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 13,
+        "original": "建安十三年"
+      },
+      "participants": [
+        {
+          "name": "曹冲",
+          "personId": "sgz-b20-03",
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹琮",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹据",
+          "personId": "sgz-b20-04",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0004",
+        "sectionId": "sgz-v20-s04",
+        "layer": "body",
+        "quote": "爲聘甄氏亡女與合葬"
+      },
+      "summary": "曹操为曹冲聘甄氏亡女合葬，命曹据子曹琮奉后。"
+    },
+    {
+      "id": "sgz-v20-4-58b6c213",
+      "category": "封爵",
+      "title": "曹琮封邓侯",
+      "placeId": null,
+      "sourceOrder": 20004087,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 217,
+        "endYear": 217,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 22,
+        "original": "建安二十二年"
+      },
+      "participants": [
+        {
+          "name": "曹琮",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "邓",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0004",
+        "sectionId": "sgz-v20-s04",
+        "layer": "body",
+        "quote": "封琮爲鄧侯"
+      },
+      "summary": "曹琮封邓侯。"
+    },
+    {
+      "id": "sgz-v20-5-5a5e1dfe",
+      "category": "人物活动",
+      "title": "曹冲追谥邓哀侯，又追加公号",
+      "placeId": null,
+      "sourceOrder": 20004188,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年"
+      },
+      "participants": [
+        {
+          "name": "曹冲",
+          "personId": "sgz-b20-03",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0005",
+        "sectionId": "sgz-v20-s04",
+        "layer": "body",
+        "quote": "又追加號爲公"
+      },
+      "summary": "曹冲追谥邓哀侯，又追加公号。"
+    },
+    {
+      "id": "sgz-v20-5-3404a9ba",
+      "category": "人物活动",
+      "title": "魏书策载曹冲迁葬高陵，遣陈承持节追赐公号",
+      "placeId": null,
+      "sourceOrder": 20004189,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "day",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年八月丙午",
+        "month": "八月",
+        "day": "丙午"
+      },
+      "participants": [
+        {
+          "name": "曹冲",
+          "personId": "sgz-b20-03",
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "陈承",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "高陵",
+          "role": "葬所",
+          "placeId": "sgz-v01-site-gaoling",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0005",
+        "sectionId": "sgz-v20-s04",
+        "layer": "annotation",
+        "quote": "今遷葬於髙陵",
+        "annotationId": "sgz-v20-p0005-n01",
+        "citedWork": "《魏书》"
+      },
+      "summary": "魏书策载曹冲迁葬高陵，遣陈承持节追赐公号。"
+    },
+    {
+      "id": "sgz-v20-5-ce3ce7be",
+      "category": "人物活动",
+      "title": "魏略载曹丕称若曹冲尚在，自己难以得天下",
+      "placeId": null,
+      "sourceOrder": 20004190,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "引书未系年"
+      },
+      "participants": [
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹冲",
+          "personId": "sgz-b20-03",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0005",
+        "sectionId": "sgz-v20-s04",
+        "layer": "annotation",
+        "quote": "若使倉舒在",
+        "annotationId": "sgz-v20-p0005-n01",
+        "citedWork": "《魏略》"
+      },
+      "summary": "魏略载曹丕称若曹冲尚在，自己难以得天下。"
+    },
+    {
+      "id": "sgz-v20-5-2217a06a",
+      "category": "人物活动",
+      "title": "曹琮进为冠军公",
+      "placeId": null,
+      "sourceOrder": 20004191,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年"
+      },
+      "participants": [
+        {
+          "name": "曹琮",
+          "personId": null,
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "冠军",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0005",
+        "sectionId": "sgz-v20-s04",
+        "layer": "body",
+        "quote": "徙封冠軍公"
+      },
+      "summary": "曹琮进为冠军公。"
+    },
+    {
+      "id": "sgz-v20-5-bbdd1cdb",
+      "category": "封爵",
+      "title": "曹琮徙封己氏公",
+      "placeId": null,
+      "sourceOrder": 20004192,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 223,
+        "endYear": 223,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 4,
+        "original": "黄初四年"
+      },
+      "participants": [
+        {
+          "name": "曹琮",
+          "personId": null,
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "己氏",
+          "role": "封邑",
+          "placeId": "sgz-v20-site-jishi",
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0005",
+        "sectionId": "sgz-v20-s04",
+        "layer": "body",
+        "quote": "徙封己氏公"
+      },
+      "summary": "曹琮徙封己氏公。"
+    },
+    {
+      "id": "sgz-v20-5-fb6318b3",
+      "category": "人物活动",
+      "title": "追进曹冲为邓哀王",
+      "placeId": null,
+      "sourceOrder": 20004193,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 231,
+        "endYear": 231,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 5,
+        "original": "太和五年"
+      },
+      "participants": [
+        {
+          "name": "曹冲",
+          "personId": "sgz-b20-03",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0005",
+        "sectionId": "sgz-v20-s04",
+        "layer": "body",
+        "quote": "加沖號曰鄧哀王"
+      },
+      "summary": "追进曹冲为邓哀王。"
+    },
+    {
+      "id": "sgz-v20-5-a9e34c9e",
+      "category": "人物活动",
+      "title": "曹琮因在中尚方作禁物，削三百户，贬都乡侯",
+      "placeId": null,
+      "sourceOrder": 20004194,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 237,
+        "endYear": 237,
+        "polityId": "wei",
+        "era": "景初",
+        "eraYear": 1,
+        "original": "景初元年"
+      },
+      "participants": [
+        {
+          "name": "曹琮",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "中尚方",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0005",
+        "sectionId": "sgz-v20-s04",
+        "layer": "body",
+        "quote": "貶爵爲都鄕侯"
+      },
+      "summary": "曹琮因在中尚方作禁物，削三百户，贬都乡侯。"
+    },
+    {
+      "id": "sgz-v20-5-d39d7f8b",
+      "category": "封爵",
+      "title": "曹琮恢复己氏公爵",
+      "placeId": null,
+      "sourceOrder": 20004195,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 239,
+        "endYear": 239,
+        "polityId": "wei",
+        "era": "景初",
+        "eraYear": 3,
+        "original": "景初三年"
+      },
+      "participants": [
+        {
+          "name": "曹琮",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "己氏",
+          "role": "封邑",
+          "placeId": "sgz-v20-site-jishi",
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0005",
+        "sectionId": "sgz-v20-s04",
+        "layer": "body",
+        "quote": "復爲己氏公"
+      },
+      "summary": "曹琮恢复己氏公爵。"
+    },
+    {
+      "id": "sgz-v20-5-b500b119",
+      "category": "封爵",
+      "title": "曹琮转封平阳公",
+      "placeId": null,
+      "sourceOrder": 20004196,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 246,
+        "endYear": 246,
+        "polityId": "wei",
+        "era": "正始",
+        "eraYear": 7,
+        "original": "正始七年"
+      },
+      "participants": [
+        {
+          "name": "曹琮",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "平阳",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0005",
+        "sectionId": "sgz-v20-s04",
+        "layer": "body",
+        "quote": "轉封平陽公"
+      },
+      "summary": "曹琮转封平阳公。"
+    },
+    {
+      "id": "sgz-v20-6-3d707c0b",
+      "category": "封爵",
+      "title": "曹据徙封宛侯",
+      "placeId": null,
+      "sourceOrder": 20004297,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 217,
+        "endYear": 217,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 22,
+        "original": "建安二十二年"
+      },
+      "participants": [
+        {
+          "name": "曹据",
+          "personId": "sgz-b20-04",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "宛",
+          "role": "封邑",
+          "placeId": "wan",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0006",
+        "sectionId": "sgz-v20-s05",
+        "layer": "body",
+        "quote": "徙封宛侯"
+      },
+      "summary": "曹据徙封宛侯。"
+    },
+    {
+      "id": "sgz-v20-6-3a13d60a",
+      "category": "封爵",
+      "title": "曹据进公爵",
+      "placeId": null,
+      "sourceOrder": 20004298,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年"
+      },
+      "participants": [
+        {
+          "name": "曹据",
+          "personId": "sgz-b20-04",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0006",
+        "sectionId": "sgz-v20-s05",
+        "layer": "body",
+        "quote": "進爵爲公"
+      },
+      "summary": "曹据进公爵。"
+    },
+    {
+      "id": "sgz-v20-6-3be58a43",
+      "category": "人物活动",
+      "title": "曹据为章陵王，当年徙义阳",
+      "placeId": null,
+      "sourceOrder": 20004299,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年"
+      },
+      "participants": [
+        {
+          "name": "曹据",
+          "personId": "sgz-b20-04",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "章陵",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "义阳",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0006",
+        "sectionId": "sgz-v20-s05",
+        "layer": "body",
+        "quote": "其年徙封義陽"
+      },
+      "summary": "曹据为章陵王，当年徙义阳。"
+    },
+    {
+      "id": "sgz-v20-6-08d99e34",
+      "category": "封爵",
+      "title": "曹丕因南方湿热、环太妃籍贯而徙曹据封彭城，后改济阴",
+      "placeId": null,
+      "sourceOrder": 20004300,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "徙义阳后至改封定陶前"
+      },
+      "participants": [
+        {
+          "name": "曹据",
+          "personId": "sgz-b20-04",
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "彭城",
+          "role": "封邑",
+          "placeId": "sgz-v01-site-pengcheng",
+          "precision": "historical-region"
+        },
+        {
+          "name": "济阴",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0006",
+        "sectionId": "sgz-v20-s05",
+        "layer": "body",
+        "quote": "又以環太妃彭城人"
+      },
+      "summary": "曹丕因南方湿热、环太妃籍贯而徙曹据封彭城，后改济阴。"
+    },
+    {
+      "id": "sgz-v20-6-6bfc7dc5",
+      "category": "封爵",
+      "title": "诏令诸王改为县王，曹据改封定陶县",
+      "placeId": null,
+      "sourceOrder": 20004301,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 224,
+        "endYear": 224,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 5,
+        "original": "黄初五年"
+      },
+      "participants": [
+        {
+          "name": "曹据",
+          "personId": "sgz-b20-04",
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "定陶",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0006",
+        "sectionId": "sgz-v20-s05",
+        "layer": "body",
+        "quote": "據改封定陶縣"
+      },
+      "summary": "诏令诸王改为县王，曹据改封定陶县。"
+    },
+    {
+      "id": "sgz-v20-6-workshop",
+      "category": "人物活动",
+      "title": "曹据私遣人到中尚方作禁物，削二千户",
+      "placeId": null,
+      "sourceOrder": 20004303,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 237,
+        "endYear": 237,
+        "polityId": "wei",
+        "era": "景初",
+        "eraYear": 1,
+        "original": "景初元年"
+      },
+      "participants": [
+        {
+          "name": "曹据",
+          "personId": "sgz-b20-04",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "中尚方",
+          "role": "述及",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0006",
+        "sectionId": "sgz-v20-s05",
+        "layer": "body",
+        "quote": "私遣人詣中尙方作禁物"
+      },
+      "summary": "曹据私遣人到中尚方作禁物，削二千户。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 237,
+            "endYear": 237,
+            "polityId": "wei",
+            "era": "景初",
+            "eraYear": 1,
+            "original": "景初元年"
+          },
+          "participants": [
+            {
+              "name": "曹据",
+              "personId": "sgz-b20-04",
+              "role": "传主",
+              "presence": "unspecified"
+            },
+            {
+              "name": "董和（曹据司马）",
+              "personId": null,
+              "role": "相关人物",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [
+            {
+              "name": "中尚方",
+              "role": "到达",
+              "placeId": null,
+              "precision": "unknown"
+            }
+          ],
+          "citation": {
+            "volume": 20,
+            "paragraphId": "sgz-v20-p0006",
+            "sectionId": "sgz-v20-s05",
+            "layer": "annotation",
+            "quote": "王遣司馬董和",
+            "annotationId": "sgz-v20-p0006-n01",
+            "citedWork": "《魏书》"
+          },
+          "summary": "魏书璽书指明使者为曹据司马董和，携珠玉到京师中尚方。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v20-6-6a577aae",
+      "category": "人物活动",
+      "title": "曹据恢复先前所削户邑",
+      "placeId": null,
+      "sourceOrder": 20004305,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 239,
+        "endYear": 239,
+        "polityId": "wei",
+        "era": "景初",
+        "eraYear": 3,
+        "original": "景初三年"
+      },
+      "participants": [
+        {
+          "name": "曹据",
+          "personId": "sgz-b20-04",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0006",
+        "sectionId": "sgz-v20-s05",
+        "layer": "body",
+        "quote": "復所削戸邑"
+      },
+      "summary": "曹据恢复先前所削户邑。"
+    },
+    {
+      "id": "sgz-v20-7-47a1f14f",
+      "category": "封爵",
+      "title": "曹宇改封鲁阳侯",
+      "placeId": null,
+      "sourceOrder": 20004406,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 217,
+        "endYear": 217,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 22,
+        "original": "建安二十二年"
+      },
+      "participants": [
+        {
+          "name": "曹宇",
+          "personId": "sgz-b20-05",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "鲁阳",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0007",
+        "sectionId": "sgz-v20-s06",
+        "layer": "body",
+        "quote": "改封魯陽侯"
+      },
+      "summary": "曹宇改封鲁阳侯。"
+    },
+    {
+      "id": "sgz-v20-7-3a13d60a",
+      "category": "封爵",
+      "title": "曹宇进爵为公",
+      "placeId": null,
+      "sourceOrder": 20004407,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年"
+      },
+      "participants": [
+        {
+          "name": "曹宇",
+          "personId": "sgz-b20-05",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0007",
+        "sectionId": "sgz-v20-s06",
+        "layer": "body",
+        "quote": "進爵爲公"
+      },
+      "summary": "曹宇进爵为公。"
+    },
+    {
+      "id": "sgz-v20-7-2333efc5",
+      "category": "封爵",
+      "title": "曹宇封下邳王",
+      "placeId": null,
+      "sourceOrder": 20004408,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年"
+      },
+      "participants": [
+        {
+          "name": "曹宇",
+          "personId": "sgz-b20-05",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "下邳",
+          "role": "封邑",
+          "placeId": "xiapi",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0007",
+        "sectionId": "sgz-v20-s06",
+        "layer": "body",
+        "quote": "爲下邳王"
+      },
+      "summary": "曹宇封下邳王。"
+    },
+    {
+      "id": "sgz-v20-7-55a2050f",
+      "category": "封爵",
+      "title": "曹宇改封单父县",
+      "placeId": null,
+      "sourceOrder": 20004409,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 224,
+        "endYear": 224,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 5,
+        "original": "黄初五年"
+      },
+      "participants": [
+        {
+          "name": "曹宇",
+          "personId": "sgz-b20-05",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "单父",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0007",
+        "sectionId": "sgz-v20-s06",
+        "layer": "body",
+        "quote": "改封單父縣"
+      },
+      "summary": "曹宇改封单父县。"
+    },
+    {
+      "id": "sgz-v20-7-29deb294",
+      "category": "封爵",
+      "title": "曹宇改封燕王",
+      "placeId": null,
+      "sourceOrder": 20004410,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 232,
+        "endYear": 232,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 6,
+        "original": "太和六年"
+      },
+      "participants": [
+        {
+          "name": "曹宇",
+          "personId": "sgz-b20-05",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "燕",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0007",
+        "sectionId": "sgz-v20-s06",
+        "layer": "body",
+        "quote": "改封燕王"
+      },
+      "summary": "曹宇改封燕王。"
+    },
+    {
+      "id": "sgz-v20-7-b4557fc2",
+      "category": "人物活动",
+      "title": "曹宇受征入朝",
+      "placeId": null,
+      "sourceOrder": 20004411,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 235,
+        "endYear": 235,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 3,
+        "original": "青龙三年"
+      },
+      "participants": [
+        {
+          "name": "曹宇",
+          "personId": "sgz-b20-05",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0007",
+        "sectionId": "sgz-v20-s06",
+        "layer": "body",
+        "quote": "徴入朝"
+      },
+      "summary": "曹宇受征入朝。"
+    },
+    {
+      "id": "sgz-v20-7-59b1905a",
+      "category": "人物活动",
+      "title": "曹宇再次受征赴京都",
+      "placeId": "luoyang",
+      "sourceOrder": 20004412,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 238,
+        "endYear": 238,
+        "polityId": "wei",
+        "era": "景初",
+        "eraYear": 2,
+        "original": "景初二年夏"
+      },
+      "participants": [
+        {
+          "name": "曹宇",
+          "personId": "sgz-b20-05",
+          "role": "在场",
+          "presence": "attested"
+        },
+        {
+          "name": "曹叡",
+          "personId": "p-0124",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "洛阳",
+          "role": "到达",
+          "placeId": "luoyang",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0007",
+        "sectionId": "sgz-v20-s06",
+        "layer": "body",
+        "quote": "復徴詣京都"
+      },
+      "summary": "曹宇再次受征赴京都。"
+    },
+    {
+      "id": "sgz-v20-8-de0200e3",
+      "category": "封爵",
+      "title": "曹林徙封谯",
+      "placeId": null,
+      "sourceOrder": 20004515,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 217,
+        "endYear": 217,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 22,
+        "original": "建安二十二年"
+      },
+      "participants": [
+        {
+          "name": "曹林",
+          "personId": "sgz-b20-06",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "谯",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0008",
+        "sectionId": "sgz-v20-s07",
+        "layer": "body",
+        "quote": "徙封譙"
+      },
+      "summary": "曹林徙封谯。"
+    },
+    {
+      "id": "sgz-v20-8-3a13d60a",
+      "category": "封爵",
+      "title": "曹林进爵为公",
+      "placeId": null,
+      "sourceOrder": 20004516,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年"
+      },
+      "participants": [
+        {
+          "name": "曹林",
+          "personId": "sgz-b20-06",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0008",
+        "sectionId": "sgz-v20-s07",
+        "layer": "body",
+        "quote": "進爵爲公"
+      },
+      "summary": "曹林进爵为公。"
+    },
+    {
+      "id": "sgz-v20-8-74fc9fcf",
+      "category": "人物活动",
+      "title": "曹林进为谯王",
+      "placeId": null,
+      "sourceOrder": 20004517,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年"
+      },
+      "participants": [
+        {
+          "name": "曹林",
+          "personId": "sgz-b20-06",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "谯",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0008",
+        "sectionId": "sgz-v20-s07",
+        "layer": "body",
+        "quote": "爲譙王"
+      },
+      "summary": "曹林进为谯王。"
+    },
+    {
+      "id": "sgz-v20-8-2ca5665c",
+      "category": "封爵",
+      "title": "曹林改封谯县",
+      "placeId": null,
+      "sourceOrder": 20004518,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 224,
+        "endYear": 224,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 5,
+        "original": "黄初五年"
+      },
+      "participants": [
+        {
+          "name": "曹林",
+          "personId": "sgz-b20-06",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "谯",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0008",
+        "sectionId": "sgz-v20-s07",
+        "layer": "body",
+        "quote": "改封譙縣"
+      },
+      "summary": "曹林改封谯县。"
+    },
+    {
+      "id": "sgz-v20-8-20974625",
+      "category": "封爵",
+      "title": "曹林徙封鄄城",
+      "placeId": null,
+      "sourceOrder": 20004519,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 226,
+        "endYear": 226,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 7,
+        "original": "黄初七年"
+      },
+      "participants": [
+        {
+          "name": "曹林",
+          "personId": "sgz-b20-06",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "鄄城",
+          "role": "封邑",
+          "placeId": "han-geo-9e4f88884a9b",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0008",
+        "sectionId": "sgz-v20-s07",
+        "layer": "body",
+        "quote": "徙封鄄城"
+      },
+      "summary": "曹林徙封鄄城。"
+    },
+    {
+      "id": "sgz-v20-8-3fc86c67",
+      "category": "封爵",
+      "title": "曹林改封沛",
+      "placeId": null,
+      "sourceOrder": 20004520,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 232,
+        "endYear": 232,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 6,
+        "original": "太和六年"
+      },
+      "participants": [
+        {
+          "name": "曹林",
+          "personId": "sgz-b20-06",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "沛",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0008",
+        "sectionId": "sgz-v20-s07",
+        "layer": "body",
+        "quote": "改封沛"
+      },
+      "summary": "曹林改封沛。"
+    },
+    {
+      "id": "sgz-v20-8-399b4874",
+      "category": "人物活动",
+      "title": "曹纬继曹林",
+      "placeId": null,
+      "sourceOrder": 20004521,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "曹林卒后"
+      },
+      "participants": [
+        {
+          "name": "曹纬",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹林",
+          "personId": "sgz-b20-06",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0008",
+        "sectionId": "sgz-v20-s07",
+        "layer": "body",
+        "quote": "子緯嗣"
+      },
+      "summary": "曹纬继曹林。"
+    },
+    {
+      "id": "sgz-v20-8-987e0620",
+      "category": "人物活动",
+      "title": "嵇氏谱记嵇康之妻为曹林孙女",
+      "placeId": null,
+      "sourceOrder": 20004522,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "谱未记婚年"
+      },
+      "participants": [
+        {
+          "name": "嵇康",
+          "personId": "sgz-b21-16",
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹林",
+          "personId": "sgz-b20-06",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0008",
+        "sectionId": "sgz-v20-s07",
+        "layer": "annotation",
+        "quote": "嵇康妻，林子之女也",
+        "annotationId": "sgz-v20-p0008-n01",
+        "citedWork": "《嵇氏谱》"
+      },
+      "summary": "嵇氏谱记嵇康之妻为曹林孙女。"
+    },
+    {
+      "id": "sgz-v20-9-6b85c8bc",
+      "category": "人物活动",
+      "title": "曹衮从平乡徙东乡，同年改赞侯",
+      "placeId": null,
+      "sourceOrder": 20004623,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 217,
+        "endYear": 217,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 22,
+        "original": "建安二十二年"
+      },
+      "participants": [
+        {
+          "name": "曹衮",
+          "personId": "sgz-b20-07",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "东乡",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "赞",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0009",
+        "sectionId": "sgz-v20-s08",
+        "layer": "body",
+        "quote": "其年又改封贊侯"
+      },
+      "summary": "曹衮从平乡徙东乡，同年改赞侯。"
+    },
+    {
+      "id": "sgz-v20-9-566b26c2",
+      "category": "封爵",
+      "title": "曹衮进公爵，告诫官属辅其过失，后责文学上表称美",
+      "placeId": null,
+      "sourceOrder": 20004624,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年"
+      },
+      "participants": [
+        {
+          "name": "曹衮",
+          "personId": "sgz-b20-07",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0009",
+        "sectionId": "sgz-v20-s08",
+        "layer": "body",
+        "quote": "宜輔其闕"
+      },
+      "summary": "曹衮进公爵，告诫官属辅其过失，后责文学上表称美。"
+    },
+    {
+      "id": "sgz-v20-9-34d2ac7b",
+      "category": "封爵",
+      "title": "曹衮封北海王",
+      "placeId": null,
+      "sourceOrder": 20004625,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年"
+      },
+      "participants": [
+        {
+          "name": "曹衮",
+          "personId": "sgz-b20-07",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "北海",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0009",
+        "sectionId": "sgz-v20-s08",
+        "layer": "body",
+        "quote": "爲北海王"
+      },
+      "summary": "曹衮封北海王。"
+    },
+    {
+      "id": "sgz-v20-9-c97d4880",
+      "category": "人物活动",
+      "title": "据传邺西漳水见黄龙，曹衮献颂，获赐黄金十斤",
+      "placeId": null,
+      "sourceOrder": 20004626,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年"
+      },
+      "participants": [
+        {
+          "name": "曹衮",
+          "personId": "sgz-b20-07",
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "漳水",
+          "role": "祥瑞所记",
+          "placeId": "sgz-wei-geo-e4162243bc7a",
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0009",
+        "sectionId": "sgz-v20-s08",
+        "layer": "body",
+        "quote": "黃龍見鄴西漳水"
+      },
+      "summary": "据传邺西漳水见黄龙，曹衮献颂，获赐黄金十斤。"
+    },
+    {
+      "id": "sgz-v20-9-d07ad689",
+      "category": "封爵",
+      "title": "曹衮改封赞王",
+      "placeId": null,
+      "sourceOrder": 20004627,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 223,
+        "endYear": 223,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 4,
+        "original": "黄初四年"
+      },
+      "participants": [
+        {
+          "name": "曹衮",
+          "personId": "sgz-b20-07",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "赞",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0009",
+        "sectionId": "sgz-v20-s08",
+        "layer": "body",
+        "quote": "改封贊王"
+      },
+      "summary": "曹衮改封赞王。"
+    },
+    {
+      "id": "sgz-v20-9-af364e9d",
+      "category": "封爵",
+      "title": "曹衮徙封濮阳",
+      "placeId": null,
+      "sourceOrder": 20004628,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 226,
+        "endYear": 226,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 7,
+        "original": "黄初七年"
+      },
+      "participants": [
+        {
+          "name": "曹衮",
+          "personId": "sgz-b20-07",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "濮阳",
+          "role": "封邑",
+          "placeId": "puyang",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0009",
+        "sectionId": "sgz-v20-s08",
+        "layer": "body",
+        "quote": "徙封濮陽"
+      },
+      "summary": "曹衮徙封濮阳。"
+    },
+    {
+      "id": "sgz-v20-9-f4110fb4",
+      "category": "人物活动",
+      "title": "曹衮就国濮阳，令妃妾纺织",
+      "placeId": "puyang",
+      "sourceOrder": 20004629,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 228,
+        "endYear": 228,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 2,
+        "original": "太和二年"
+      },
+      "participants": [
+        {
+          "name": "曹衮",
+          "personId": "sgz-b20-07",
+          "role": "在场",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "濮阳",
+          "role": "到达",
+          "placeId": "puyang",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0009",
+        "sectionId": "sgz-v20-s08",
+        "layer": "body",
+        "quote": "二年就國"
+      },
+      "summary": "曹衮就国濮阳，令妃妾纺织。"
+    },
+    {
+      "id": "sgz-v20-9-20def76d",
+      "category": "人物活动",
+      "title": "曹衮冬入朝",
+      "placeId": "luoyang",
+      "sourceOrder": 20004630,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 231,
+        "endYear": 231,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 5,
+        "original": "太和五年冬"
+      },
+      "participants": [
+        {
+          "name": "曹衮",
+          "personId": "sgz-b20-07",
+          "role": "在场",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "洛阳",
+          "role": "到达",
+          "placeId": "luoyang",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0009",
+        "sectionId": "sgz-v20-s08",
+        "layer": "body",
+        "quote": "五年冬，入朝"
+      },
+      "summary": "曹衮冬入朝。"
+    },
+    {
+      "id": "sgz-v20-9-f552af3e",
+      "category": "封爵",
+      "title": "曹衮改封中山",
+      "placeId": null,
+      "sourceOrder": 20004631,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 232,
+        "endYear": 232,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 6,
+        "original": "太和六年"
+      },
+      "participants": [
+        {
+          "name": "曹衮",
+          "personId": "sgz-b20-07",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "中山",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0009",
+        "sectionId": "sgz-v20-s08",
+        "layer": "body",
+        "quote": "改封中山"
+      },
+      "summary": "曹衮改封中山。"
+    },
+    {
+      "id": "sgz-v20-10-ban",
+      "category": "人物活动",
+      "title": "曹衮因先前入朝犯京都禁，削二县七百五十户",
+      "placeId": null,
+      "sourceOrder": 20004732,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 233,
+        "endYear": 233,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 1,
+        "original": "青龙元年"
+      },
+      "participants": [
+        {
+          "name": "曹衮",
+          "personId": "sgz-b20-07",
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹叡",
+          "personId": "p-0124",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0010",
+        "sectionId": "sgz-v20-s08",
+        "layer": "body",
+        "quote": "詔削縣二"
+      },
+      "summary": "曹衮因先前入朝犯京都禁，削二县七百五十户。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 233,
+            "endYear": 233,
+            "polityId": "wei",
+            "era": "青龙",
+            "eraYear": 1,
+            "original": "青龙元年"
+          },
+          "participants": [
+            {
+              "name": "曹衮",
+              "personId": "sgz-b20-07",
+              "role": "相关人物",
+              "presence": "unspecified"
+            },
+            {
+              "name": "曹叡",
+              "personId": "p-0124",
+              "role": "相关人物",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 20,
+            "paragraphId": "sgz-v20-p0010",
+            "sectionId": "sgz-v20-s08",
+            "layer": "annotation",
+            "quote": "犯交通京師之禁",
+            "annotationId": "sgz-v20-p0010-n01",
+            "citedWork": "《魏书》"
+          },
+          "summary": "魏书诏辞明确为交通京师之禁。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v20-10-f2a3bf15",
+      "category": "人物活动",
+      "title": "恢复曹衮被削二县",
+      "placeId": null,
+      "sourceOrder": 20004734,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 234,
+        "endYear": 234,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 2,
+        "original": "青龙二年"
+      },
+      "participants": [
+        {
+          "name": "曹衮",
+          "personId": "sgz-b20-07",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0010",
+        "sectionId": "sgz-v20-s08",
+        "layer": "body",
+        "quote": "復所削縣"
+      },
+      "summary": "恢复曹衮被削二县。"
+    },
+    {
+      "id": "sgz-v20-10-59b61c7f",
+      "category": "人物活动",
+      "title": "曹衮病重，曹叡遣太医并令太妃、曹林探视",
+      "placeId": null,
+      "sourceOrder": 20004735,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 235,
+        "endYear": 235,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 3,
+        "original": "青龙三年秋"
+      },
+      "participants": [
+        {
+          "name": "曹衮",
+          "personId": "sgz-b20-07",
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹林",
+          "personId": "sgz-b20-06",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹叡",
+          "personId": "p-0124",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0010",
+        "sectionId": "sgz-v20-s08",
+        "layer": "body",
+        "quote": "幷就省疾"
+      },
+      "summary": "曹衮病重，曹叡遣太医并令太妃、曹林探视。"
+    },
+    {
+      "id": "sgz-v20-10-fdcdcc87",
+      "category": "人物活动",
+      "title": "曹衮嘱营墓近蘧瑗，病中移居遂志之堂，教诫世子",
+      "placeId": null,
+      "sourceOrder": 20004736,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 235,
+        "endYear": 235,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 3,
+        "original": "青龙三年"
+      },
+      "participants": [
+        {
+          "name": "曹衮",
+          "personId": "sgz-b20-07",
+          "role": "在场",
+          "presence": "attested"
+        }
+      ],
+      "locations": [
+        {
+          "name": "遂志之堂",
+          "role": "现场",
+          "placeId": "sgz-v20-site-suizhitang",
+          "precision": "unknown"
+        },
+        {
+          "name": "濮阳",
+          "role": "拟葬",
+          "placeId": "puyang",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0010",
+        "sectionId": "sgz-v20-s08",
+        "layer": "body",
+        "quote": "輿疾往居之"
+      },
+      "summary": "曹衮嘱营墓近蘧瑗，病中移居遂志之堂，教诫世子。"
+    },
+    {
+      "id": "sgz-v20-10-29ba5aca",
+      "category": "人物活动",
+      "title": "曹衮卒，曹林奉诏留至葬毕，子曹孚嗣",
+      "placeId": null,
+      "sourceOrder": 20004737,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 235,
+        "endYear": 235,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 3,
+        "original": "青龙三年"
+      },
+      "participants": [
+        {
+          "name": "曹衮",
+          "personId": "sgz-b20-07",
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹林",
+          "personId": "sgz-b20-06",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹孚",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0010",
+        "sectionId": "sgz-v20-s08",
+        "layer": "body",
+        "quote": "詔沛王林留訖葬"
+      },
+      "summary": "曹衮卒，曹林奉诏留至葬毕，子曹孚嗣。"
+    },
+    {
+      "id": "sgz-v20-11-89023cb9",
+      "category": "封爵",
+      "title": "曹玹早卒无子，曹林子曹赞袭爵邑",
+      "placeId": null,
+      "sourceOrder": 20004838,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 215,
+        "endYear": 215,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 20,
+        "original": "建安二十年"
+      },
+      "participants": [
+        {
+          "name": "曹赞（曹林子）",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹玹",
+          "personId": "sgz-b20-08",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0011",
+        "sectionId": "sgz-v20-s09",
+        "layer": "body",
+        "quote": "以沛王林子贊襲玹爵邑"
+      },
+      "summary": "曹玹早卒无子，曹林子曹赞袭爵邑。"
+    },
+    {
+      "id": "sgz-v20-11-77f14342",
+      "category": "人物活动",
+      "title": "曹赞早卒无子，曹壹续曹玹后",
+      "placeId": null,
+      "sourceOrder": 20004839,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "曹赞早卒后"
+      },
+      "participants": [
+        {
+          "name": "曹壹",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹赞（曹林子）",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0011",
+        "sectionId": "sgz-v20-s09",
+        "layer": "body",
+        "quote": "以贊弟壹紹玹後"
+      },
+      "summary": "曹赞早卒无子，曹壹续曹玹后。"
+    },
+    {
+      "id": "sgz-v20-11-bc2efaaa",
+      "category": "封爵",
+      "title": "曹壹改封济阳侯",
+      "placeId": null,
+      "sourceOrder": 20004840,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年"
+      },
+      "participants": [
+        {
+          "name": "曹壹",
+          "personId": null,
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "济阳",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0011",
+        "sectionId": "sgz-v20-s09",
+        "layer": "body",
+        "quote": "改封濟陽侯"
+      },
+      "summary": "曹壹改封济阳侯。"
+    },
+    {
+      "id": "sgz-v20-11-e1fcb0bc",
+      "category": "封爵",
+      "title": "曹壹进爵为公",
+      "placeId": null,
+      "sourceOrder": 20004841,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 223,
+        "endYear": 223,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 4,
+        "original": "黄初四年"
+      },
+      "participants": [
+        {
+          "name": "曹壹",
+          "personId": null,
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0011",
+        "sectionId": "sgz-v20-s09",
+        "layer": "body",
+        "quote": "四年，進爵爲公"
+      },
+      "summary": "曹壹进爵为公。"
+    },
+    {
+      "id": "sgz-v20-11-eed110a7",
+      "category": "人物活动",
+      "title": "追进曹玹为怀公",
+      "placeId": null,
+      "sourceOrder": 20004842,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 230,
+        "endYear": 230,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 4,
+        "original": "太和四年"
+      },
+      "participants": [
+        {
+          "name": "曹玹",
+          "personId": "sgz-b20-08",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0011",
+        "sectionId": "sgz-v20-s09",
+        "layer": "body",
+        "quote": "追進玹爵"
+      },
+      "summary": "追进曹玹为怀公。"
+    },
+    {
+      "id": "sgz-v20-11-277dfbf3",
+      "category": "人物活动",
+      "title": "曹玹追进怀王，曹赞追谥西乡哀侯",
+      "placeId": null,
+      "sourceOrder": 20004843,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 232,
+        "endYear": 232,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 6,
+        "original": "太和六年"
+      },
+      "participants": [
+        {
+          "name": "曹玹",
+          "personId": "sgz-b20-08",
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹赞（曹林子）",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0011",
+        "sectionId": "sgz-v20-s09",
+        "layer": "body",
+        "quote": "又進號曰懷王"
+      },
+      "summary": "曹玹追进怀王，曹赞追谥西乡哀侯。"
+    },
+    {
+      "id": "sgz-v20-11-89a851f4",
+      "category": "封爵",
+      "title": "曹壹卒谥悼公，曹恒嗣爵",
+      "placeId": null,
+      "sourceOrder": 20004844,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "曹壹卒后"
+      },
+      "participants": [
+        {
+          "name": "曹恒",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹壹",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0011",
+        "sectionId": "sgz-v20-s09",
+        "layer": "body",
+        "quote": "子恆嗣"
+      },
+      "summary": "曹壹卒谥悼公，曹恒嗣爵。"
+    },
+    {
+      "id": "sgz-v20-12-adaf218f",
+      "category": "封爵",
+      "title": "曹峻徙封襄邑",
+      "placeId": null,
+      "sourceOrder": 20004945,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 217,
+        "endYear": 217,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 22,
+        "original": "建安二十二年"
+      },
+      "participants": [
+        {
+          "name": "曹峻",
+          "personId": "sgz-b20-09",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "襄邑",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0012",
+        "sectionId": "sgz-v20-s10",
+        "layer": "body",
+        "quote": "徙封襄邑"
+      },
+      "summary": "曹峻徙封襄邑。"
+    },
+    {
+      "id": "sgz-v20-12-3a13d60a",
+      "category": "封爵",
+      "title": "曹峻进公爵",
+      "placeId": null,
+      "sourceOrder": 20004946,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年"
+      },
+      "participants": [
+        {
+          "name": "曹峻",
+          "personId": "sgz-b20-09",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0012",
+        "sectionId": "sgz-v20-s10",
+        "layer": "body",
+        "quote": "進爵爲公"
+      },
+      "summary": "曹峻进公爵。"
+    },
+    {
+      "id": "sgz-v20-12-e0b0dca1",
+      "category": "封爵",
+      "title": "曹峻封陈留王",
+      "placeId": null,
+      "sourceOrder": 20004947,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年"
+      },
+      "participants": [
+        {
+          "name": "曹峻",
+          "personId": "sgz-b20-09",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "陈留",
+          "role": "封邑",
+          "placeId": "eh-chenliu-01",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0012",
+        "sectionId": "sgz-v20-s10",
+        "layer": "body",
+        "quote": "爲陳留王"
+      },
+      "summary": "曹峻封陈留王。"
+    },
+    {
+      "id": "sgz-v20-12-0a51a368",
+      "category": "封爵",
+      "title": "曹峻改封襄邑县",
+      "placeId": null,
+      "sourceOrder": 20004948,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 224,
+        "endYear": 224,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 5,
+        "original": "黄初五年"
+      },
+      "participants": [
+        {
+          "name": "曹峻",
+          "personId": "sgz-b20-09",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "襄邑",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0012",
+        "sectionId": "sgz-v20-s10",
+        "layer": "body",
+        "quote": "改封襄邑縣"
+      },
+      "summary": "曹峻改封襄邑县。"
+    },
+    {
+      "id": "sgz-v20-12-5a573a9c",
+      "category": "封爵",
+      "title": "曹峻复封陈留",
+      "placeId": null,
+      "sourceOrder": 20004949,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 232,
+        "endYear": 232,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 6,
+        "original": "太和六年"
+      },
+      "participants": [
+        {
+          "name": "曹峻",
+          "personId": "sgz-b20-09",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "陈留",
+          "role": "封邑",
+          "placeId": "eh-chenliu-01",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0012",
+        "sectionId": "sgz-v20-s10",
+        "layer": "body",
+        "quote": "又封陳留"
+      },
+      "summary": "曹峻复封陈留。"
+    },
+    {
+      "id": "sgz-v20-12-bffe6a84",
+      "category": "封爵",
+      "title": "曹峻卒，曹澳嗣爵",
+      "placeId": null,
+      "sourceOrder": 20004950,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 259,
+        "endYear": 259,
+        "polityId": "wei",
+        "era": "甘露",
+        "eraYear": 4,
+        "original": "甘露四年"
+      },
+      "participants": [
+        {
+          "name": "曹峻",
+          "personId": "sgz-b20-09",
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹澳",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0012",
+        "sectionId": "sgz-v20-s10",
+        "layer": "body",
+        "quote": "甘露四年薨。子澳嗣"
+      },
+      "summary": "曹峻卒，曹澳嗣爵。"
+    },
+    {
+      "id": "sgz-v20-13-f1b80520",
+      "category": "封爵",
+      "title": "曹矩追封范阳闵公",
+      "placeId": null,
+      "sourceOrder": 20005051,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年"
+      },
+      "participants": [
+        {
+          "name": "曹矩",
+          "personId": "sgz-b20-10",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0013",
+        "sectionId": "sgz-v20-s11",
+        "layer": "body",
+        "quote": "追封諡矩爲范陽閔公"
+      },
+      "summary": "曹矩追封范阳闵公。"
+    },
+    {
+      "id": "sgz-v20-13-260f8391",
+      "category": "封爵",
+      "title": "曹敏改封范阳王",
+      "placeId": null,
+      "sourceOrder": 20005052,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 224,
+        "endYear": 224,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 5,
+        "original": "黄初五年"
+      },
+      "participants": [
+        {
+          "name": "曹敏",
+          "personId": null,
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "范阳",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0013",
+        "sectionId": "sgz-v20-s11",
+        "layer": "body",
+        "quote": "改封敏范陽王"
+      },
+      "summary": "曹敏改封范阳王。"
+    },
+    {
+      "id": "sgz-v20-13-2dfd512e",
+      "category": "封爵",
+      "title": "曹敏徙封句阳",
+      "placeId": null,
+      "sourceOrder": 20005053,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 226,
+        "endYear": 226,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 7,
+        "original": "黄初七年"
+      },
+      "participants": [
+        {
+          "name": "曹敏",
+          "personId": null,
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "句阳",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0013",
+        "sectionId": "sgz-v20-s11",
+        "layer": "body",
+        "quote": "徙封句陽"
+      },
+      "summary": "曹敏徙封句阳。"
+    },
+    {
+      "id": "sgz-v20-13-657b6691",
+      "category": "封爵",
+      "title": "追进曹矩为王，曹敏改封琅邪王",
+      "placeId": null,
+      "sourceOrder": 20005054,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 232,
+        "endYear": 232,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 6,
+        "original": "太和六年"
+      },
+      "participants": [
+        {
+          "name": "曹矩",
+          "personId": "sgz-b20-10",
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹敏",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "琅邪",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0013",
+        "sectionId": "sgz-v20-s11",
+        "layer": "body",
+        "quote": "改封敏琅邪王"
+      },
+      "summary": "追进曹矩为王，曹敏改封琅邪王。"
+    },
+    {
+      "id": "sgz-v20-13-30b90a3f",
+      "category": "封爵",
+      "title": "曹敏卒谥原王，曹焜嗣爵",
+      "placeId": null,
+      "sourceOrder": 20005055,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "曹敏卒后"
+      },
+      "participants": [
+        {
+          "name": "曹焜",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹敏",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0013",
+        "sectionId": "sgz-v20-s11",
+        "layer": "body",
+        "quote": "子焜嗣"
+      },
+      "summary": "曹敏卒谥原王，曹焜嗣爵。"
+    },
+    {
+      "id": "sgz-v20-14-67540b35",
+      "category": "人物活动",
+      "title": "曹干徙赖亭侯，同年改弘农侯",
+      "placeId": null,
+      "sourceOrder": 20005156,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 217,
+        "endYear": 217,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 22,
+        "original": "建安二十二年"
+      },
+      "participants": [
+        {
+          "name": "曹干",
+          "personId": "sgz-b20-11",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "赖亭",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "弘农",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0014",
+        "sectionId": "sgz-v20-s12",
+        "layer": "body",
+        "quote": "其年改封弘農侯"
+      },
+      "summary": "曹干徙赖亭侯，同年改弘农侯。"
+    },
+    {
+      "id": "sgz-v20-14-c9461f80",
+      "category": "封爵",
+      "title": "曹干徙封燕公",
+      "placeId": null,
+      "sourceOrder": 20005157,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年"
+      },
+      "participants": [
+        {
+          "name": "曹干",
+          "personId": "sgz-b20-11",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "燕",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0014",
+        "sectionId": "sgz-v20-s12",
+        "layer": "body",
+        "quote": "徙封燕公"
+      },
+      "summary": "曹干徙封燕公。"
+    },
+    {
+      "id": "sgz-v20-14-aac5690c",
+      "category": "封爵",
+      "title": "曹干封河间王",
+      "placeId": null,
+      "sourceOrder": 20005158,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年"
+      },
+      "participants": [
+        {
+          "name": "曹干",
+          "personId": "sgz-b20-11",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "河间",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0014",
+        "sectionId": "sgz-v20-s12",
+        "layer": "body",
+        "quote": "爲河間王"
+      },
+      "summary": "曹干封河间王。"
+    },
+    {
+      "id": "sgz-v20-14-4303f45b",
+      "category": "封爵",
+      "title": "曹干改封乐城县",
+      "placeId": null,
+      "sourceOrder": 20005159,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 224,
+        "endYear": 224,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 5,
+        "original": "黄初五年"
+      },
+      "participants": [
+        {
+          "name": "曹干",
+          "personId": "sgz-b20-11",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "乐城",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0014",
+        "sectionId": "sgz-v20-s12",
+        "layer": "body",
+        "quote": "改封樂城縣"
+      },
+      "summary": "曹干改封乐城县。"
+    },
+    {
+      "id": "sgz-v20-14-770069f8",
+      "category": "封爵",
+      "title": "曹干徙封钜鹿",
+      "placeId": null,
+      "sourceOrder": 20005160,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 226,
+        "endYear": 226,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 7,
+        "original": "黄初七年"
+      },
+      "participants": [
+        {
+          "name": "曹干",
+          "personId": "sgz-b20-11",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "钜鹿",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0014",
+        "sectionId": "sgz-v20-s12",
+        "layer": "body",
+        "quote": "徙封鉅鹿"
+      },
+      "summary": "曹干徙封钜鹿。"
+    },
+    {
+      "id": "sgz-v20-14-4e82f71e",
+      "category": "封爵",
+      "title": "曹干改封赵王",
+      "placeId": null,
+      "sourceOrder": 20005161,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 232,
+        "endYear": 232,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 6,
+        "original": "太和六年"
+      },
+      "participants": [
+        {
+          "name": "曹干",
+          "personId": "sgz-b20-11",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "赵",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0014",
+        "sectionId": "sgz-v20-s12",
+        "layer": "body",
+        "quote": "改封趙王"
+      },
+      "summary": "曹干改封赵王。"
+    },
+    {
+      "id": "sgz-v20-14-guests",
+      "category": "人物活动",
+      "title": "曹干私通宾客，有司奏劾，曹叡以玺书戒谕",
+      "placeId": null,
+      "sourceOrder": 20005162,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 234,
+        "endYear": 234,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 2,
+        "original": "青龙二年"
+      },
+      "participants": [
+        {
+          "name": "曹干",
+          "personId": "sgz-b20-11",
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹叡",
+          "personId": "p-0124",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0014",
+        "sectionId": "sgz-v20-s12",
+        "layer": "body",
+        "quote": "私通賓客"
+      },
+      "summary": "曹干私通宾客，有司奏劾，曹叡以玺书戒谕。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 234,
+            "endYear": 234,
+            "polityId": "wei",
+            "era": "青龙",
+            "eraYear": 2,
+            "original": "青龙二年"
+          },
+          "participants": [
+            {
+              "name": "曹干",
+              "personId": "sgz-b20-11",
+              "role": "相关人物",
+              "presence": "unspecified"
+            },
+            {
+              "name": "曹叡",
+              "personId": "p-0124",
+              "role": "相关人物",
+              "presence": "unspecified"
+            },
+            {
+              "name": "曹纂",
+              "personId": null,
+              "role": "相关人物",
+              "presence": "unspecified"
+            },
+            {
+              "name": "王乔",
+              "personId": null,
+              "role": "相关人物",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 20,
+            "paragraphId": "sgz-v20-p0015",
+            "sectionId": "sgz-v20-s12",
+            "layer": "body",
+            "quote": "已詔有司宥王之失"
+          },
+          "summary": "玺书点出曹纂、王乔等聚会王家，曹叡下诏宽宥。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v20-14-dd95d856",
+      "category": "人物活动",
+      "title": "魏略称曹干一名良，陈氏所生、王夫人抚养，曹操临终托付曹丕",
+      "placeId": null,
+      "sourceOrder": 20005164,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 220,
+        "endYear": 220,
+        "polityId": "han",
+        "era": "延康",
+        "eraYear": 1,
+        "original": "延康元年"
+      },
+      "participants": [
+        {
+          "name": "曹干",
+          "personId": "sgz-b20-11",
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹操",
+          "personId": "person-6",
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹丕",
+          "personId": "p-0074",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0014",
+        "sectionId": "sgz-v20-s12",
+        "layer": "annotation",
+        "quote": "以累汝也",
+        "annotationId": "sgz-v20-p0014-n01",
+        "citedWork": "《魏略》"
+      },
+      "summary": "魏略称曹干一名良，陈氏所生、王夫人抚养，曹操临终托付曹丕。"
+    },
+    {
+      "id": "sgz-v20-16-2d58327e",
+      "category": "封爵",
+      "title": "曹干历次增邑，合五千户",
+      "placeId": null,
+      "sourceOrder": 20005365,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 237,
+        "endYear": 264,
+        "original": "景初、正元、景元中累增"
+      },
+      "participants": [
+        {
+          "name": "曹干",
+          "personId": "sgz-b20-11",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0016",
+        "sectionId": "sgz-v20-s12",
+        "layer": "body",
+        "quote": "幷前五千戸"
+      },
+      "summary": "曹干历次增邑，合五千户。"
+    },
+    {
+      "id": "sgz-v20-18-a120b2bf",
+      "category": "封爵",
+      "title": "曹彪进爵徙封汝阳公",
+      "placeId": null,
+      "sourceOrder": 20005566,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年"
+      },
+      "participants": [
+        {
+          "name": "曹彪",
+          "personId": "p-0146",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "汝阳",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0018",
+        "sectionId": "sgz-v20-s14",
+        "layer": "body",
+        "quote": "徙封汝陽公"
+      },
+      "summary": "曹彪进爵徙封汝阳公。"
+    },
+    {
+      "id": "sgz-v20-18-defbbca2",
+      "category": "封爵",
+      "title": "曹彪封弋阳王，同年徙吴王",
+      "placeId": null,
+      "sourceOrder": 20005567,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年"
+      },
+      "participants": [
+        {
+          "name": "曹彪",
+          "personId": "p-0146",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "弋阳",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "吴",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0018",
+        "sectionId": "sgz-v20-s14",
+        "layer": "body",
+        "quote": "其年徙封呉王"
+      },
+      "summary": "曹彪封弋阳王，同年徙吴王。"
+    },
+    {
+      "id": "sgz-v20-18-5c43333b",
+      "category": "封爵",
+      "title": "曹彪改封寿春县",
+      "placeId": null,
+      "sourceOrder": 20005568,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 224,
+        "endYear": 224,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 5,
+        "original": "黄初五年"
+      },
+      "participants": [
+        {
+          "name": "曹彪",
+          "personId": "p-0146",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "寿春",
+          "role": "封邑",
+          "placeId": "shouchun",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0018",
+        "sectionId": "sgz-v20-s14",
+        "layer": "body",
+        "quote": "改封壽春縣"
+      },
+      "summary": "曹彪改封寿春县。"
+    },
+    {
+      "id": "sgz-v20-18-fc5d6799",
+      "category": "封爵",
+      "title": "曹彪徙封白马",
+      "placeId": null,
+      "sourceOrder": 20005569,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 226,
+        "endYear": 226,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 7,
+        "original": "黄初七年"
+      },
+      "participants": [
+        {
+          "name": "曹彪",
+          "personId": "p-0146",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "白马",
+          "role": "封邑",
+          "placeId": "boma",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0018",
+        "sectionId": "sgz-v20-s14",
+        "layer": "body",
+        "quote": "徙封白馬"
+      },
+      "summary": "曹彪徙封白马。"
+    },
+    {
+      "id": "sgz-v20-18-34d9d072",
+      "category": "封爵",
+      "title": "曹彪改封楚王",
+      "placeId": null,
+      "sourceOrder": 20005570,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 232,
+        "endYear": 232,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 6,
+        "original": "太和六年"
+      },
+      "participants": [
+        {
+          "name": "曹彪",
+          "personId": "p-0146",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "楚",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0018",
+        "sectionId": "sgz-v20-s14",
+        "layer": "body",
+        "quote": "改封楚"
+      },
+      "summary": "曹彪改封楚王。"
+    },
+    {
+      "id": "sgz-v20-18-15d9e8fc",
+      "category": "人物活动",
+      "title": "曹彪因来朝犯禁，削三县一千五百户",
+      "placeId": null,
+      "sourceOrder": 20005571,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 233,
+        "endYear": 233,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 1,
+        "original": "青龙元年"
+      },
+      "participants": [
+        {
+          "name": "曹彪",
+          "personId": "p-0146",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0018",
+        "sectionId": "sgz-v20-s14",
+        "layer": "body",
+        "quote": "詔削縣三"
+      },
+      "summary": "曹彪因来朝犯禁，削三县一千五百户。"
+    },
+    {
+      "id": "sgz-v20-18-bb5eae4e",
+      "category": "人物活动",
+      "title": "大赦，恢复曹彪所削三县",
+      "placeId": null,
+      "sourceOrder": 20005572,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 234,
+        "endYear": 234,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 2,
+        "original": "青龙二年"
+      },
+      "participants": [
+        {
+          "name": "曹彪",
+          "personId": "p-0146",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0018",
+        "sectionId": "sgz-v20-s14",
+        "layer": "body",
+        "quote": "大赦，復所削縣"
+      },
+      "summary": "大赦，恢复曹彪所削三县。"
+    },
+    {
+      "id": "sgz-v20-18-57dffcdc",
+      "category": "封爵",
+      "title": "曹彪增邑五百户，合三千户",
+      "placeId": null,
+      "sourceOrder": 20005573,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 239,
+        "endYear": 239,
+        "polityId": "wei",
+        "era": "景初",
+        "eraYear": 3,
+        "original": "景初三年"
+      },
+      "participants": [
+        {
+          "name": "曹彪",
+          "personId": "p-0146",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0018",
+        "sectionId": "sgz-v20-s14",
+        "layer": "body",
+        "quote": "增戸五百"
+      },
+      "summary": "曹彪增邑五百户，合三千户。"
+    },
+    {
+      "id": "sgz-v20-19-1332a950",
+      "category": "封爵",
+      "title": "曹彪世子曹嘉封常山真定王",
+      "placeId": null,
+      "sourceOrder": 20005677,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 254,
+        "endYear": 254,
+        "polityId": "wei",
+        "era": "正元",
+        "eraYear": 1,
+        "original": "正元元年"
+      },
+      "participants": [
+        {
+          "name": "曹嘉",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹彪",
+          "personId": "p-0146",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "真定",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0019",
+        "sectionId": "sgz-v20-s14",
+        "layer": "body",
+        "quote": "封彪世子嘉爲常山眞定王"
+      },
+      "summary": "曹彪世子曹嘉封常山真定王。"
+    },
+    {
+      "id": "sgz-v20-19-848ac79c",
+      "category": "封爵",
+      "title": "曹嘉增邑至二千五百户",
+      "placeId": null,
+      "sourceOrder": 20005678,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 260,
+        "endYear": 260,
+        "polityId": "wei",
+        "era": "景元",
+        "eraYear": 1,
+        "original": "景元元年"
+      },
+      "participants": [
+        {
+          "name": "曹嘉",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0019",
+        "sectionId": "sgz-v20-s14",
+        "layer": "body",
+        "quote": "增邑，幷前二千五百戸"
+      },
+      "summary": "曹嘉增邑至二千五百户。"
+    },
+    {
+      "id": "sgz-v20-19-13c47394",
+      "category": "封爵",
+      "title": "曹嘉入晋封高邑公",
+      "placeId": null,
+      "sourceOrder": 20005679,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "入晋后"
+      },
+      "participants": [
+        {
+          "name": "曹嘉",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "高邑",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0019",
+        "sectionId": "sgz-v20-s14",
+        "layer": "annotation",
+        "quote": "封髙邑公",
+        "annotationId": "sgz-v20-p0019-n01",
+        "citedWork": "裴松之案"
+      },
+      "summary": "曹嘉入晋封高邑公。"
+    },
+    {
+      "id": "sgz-v20-19-65e951fb",
+      "category": "人物活动",
+      "title": "曹嘉与石崇同为国子博士",
+      "placeId": null,
+      "sourceOrder": 20005680,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "inferredWindow": true,
+        "precision": "range",
+        "startYear": 291,
+        "endYear": 299,
+        "original": "元康中"
+      },
+      "participants": [
+        {
+          "name": "曹嘉",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "石崇",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0019",
+        "sectionId": "sgz-v20-s14",
+        "layer": "annotation",
+        "quote": "與石崇倶爲國子博士",
+        "annotationId": "sgz-v20-p0019-n01",
+        "citedWork": "裴松之案"
+      },
+      "summary": "曹嘉与石崇同为国子博士。"
+    },
+    {
+      "id": "sgz-v20-19-770fb4e1",
+      "category": "人物活动",
+      "title": "曹嘉任东莞太守时寄诗给屯下邳的石崇，石崇作答",
+      "placeId": null,
+      "sourceOrder": 20005681,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "同任博士后"
+      },
+      "participants": [
+        {
+          "name": "曹嘉",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "石崇",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "东莞",
+          "role": "辖地",
+          "placeId": null,
+          "precision": "unknown"
+        },
+        {
+          "name": "下邳",
+          "role": "石崇驻地",
+          "placeId": "xiapi",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0019",
+        "sectionId": "sgz-v20-s14",
+        "layer": "annotation",
+        "quote": "嘉以詩遺崇",
+        "annotationId": "sgz-v20-p0019-n01",
+        "citedWork": "裴松之案"
+      },
+      "summary": "曹嘉任东莞太守时寄诗给屯下邳的石崇，石崇作答。"
+    },
+    {
+      "id": "sgz-v20-19-52d7257e",
+      "category": "人物活动",
+      "title": "李重奏荐曹嘉为员外散骑侍郎，未载获授",
+      "placeId": null,
+      "sourceOrder": 20005682,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "曹嘉历二郡后"
+      },
+      "participants": [
+        {
+          "name": "李重",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹嘉",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0019",
+        "sectionId": "sgz-v20-s14",
+        "layer": "annotation",
+        "quote": "可以嘉爲員外散騎侍郎",
+        "annotationId": "sgz-v20-p0019-n01",
+        "citedWork": "王隐《晋书》"
+      },
+      "summary": "李重奏荐曹嘉为员外散骑侍郎，未载获授。"
+    },
+    {
+      "id": "sgz-v20-22-9f00c3f4",
+      "category": "人物活动",
+      "title": "曹整奉从叔父郎中曹绍后",
+      "placeId": null,
+      "sourceOrder": 20005983,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "曹整封侯前"
+      },
+      "participants": [
+        {
+          "name": "曹整",
+          "personId": "sgz-b20-16",
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹绍",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0022",
+        "sectionId": "sgz-v20-s17",
+        "layer": "body",
+        "quote": "奉從叔父郎中紹後"
+      },
+      "summary": "曹整奉从叔父郎中曹绍后。"
+    },
+    {
+      "id": "sgz-v20-22-3d8b6df8",
+      "category": "人物活动",
+      "title": "曹整卒无子",
+      "placeId": null,
+      "sourceOrder": 20005984,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 218,
+        "endYear": 218,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 23,
+        "original": "建安二十三年"
+      },
+      "participants": [
+        {
+          "name": "曹整",
+          "personId": "sgz-b20-16",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0022",
+        "sectionId": "sgz-v20-s17",
+        "layer": "body",
+        "quote": "二十三年薨"
+      },
+      "summary": "曹整卒无子。"
+    },
+    {
+      "id": "sgz-v20-22-87bbd77c",
+      "category": "封爵",
+      "title": "追进曹整为戴公，曹据子曹范奉后",
+      "placeId": null,
+      "sourceOrder": 20005985,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年"
+      },
+      "participants": [
+        {
+          "name": "曹整",
+          "personId": "sgz-b20-16",
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹范",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹据",
+          "personId": "sgz-b20-04",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0022",
+        "sectionId": "sgz-v20-s17",
+        "layer": "body",
+        "quote": "以彭城王據子范奉整後"
+      },
+      "summary": "追进曹整为戴公，曹据子曹范奉后。"
+    },
+    {
+      "id": "sgz-v20-22-2af1a843",
+      "category": "封爵",
+      "title": "曹范封平氏侯",
+      "placeId": null,
+      "sourceOrder": 20005986,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年"
+      },
+      "participants": [
+        {
+          "name": "曹范",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "平氏",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0022",
+        "sectionId": "sgz-v20-s17",
+        "layer": "body",
+        "quote": "封平氏侯"
+      },
+      "summary": "曹范封平氏侯。"
+    },
+    {
+      "id": "sgz-v20-22-b0280b99",
+      "category": "封爵",
+      "title": "曹范徙封成武",
+      "placeId": null,
+      "sourceOrder": 20005987,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 223,
+        "endYear": 223,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 4,
+        "original": "黄初四年"
+      },
+      "participants": [
+        {
+          "name": "曹范",
+          "personId": null,
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "成武",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0022",
+        "sectionId": "sgz-v20-s17",
+        "layer": "body",
+        "quote": "徙封成武"
+      },
+      "summary": "曹范徙封成武。"
+    },
+    {
+      "id": "sgz-v20-22-3a13d60a",
+      "category": "封爵",
+      "title": "曹范进公爵",
+      "placeId": null,
+      "sourceOrder": 20005988,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 229,
+        "endYear": 229,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 3,
+        "original": "太和三年"
+      },
+      "participants": [
+        {
+          "name": "曹范",
+          "personId": null,
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0022",
+        "sectionId": "sgz-v20-s17",
+        "layer": "body",
+        "quote": "進爵爲公"
+      },
+      "summary": "曹范进公爵。"
+    },
+    {
+      "id": "sgz-v20-22-7c85b77e",
+      "category": "人物活动",
+      "title": "曹范卒，谥悼公，无后",
+      "placeId": null,
+      "sourceOrder": 20005989,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 235,
+        "endYear": 235,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 3,
+        "original": "青龙三年"
+      },
+      "participants": [
+        {
+          "name": "曹范",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0022",
+        "sectionId": "sgz-v20-s17",
+        "layer": "body",
+        "quote": "諡曰悼公"
+      },
+      "summary": "曹范卒，谥悼公，无后。"
+    },
+    {
+      "id": "sgz-v20-22-9e5ab492",
+      "category": "人物活动",
+      "title": "改以曹范弟曹阐为郿公，奉曹整后",
+      "placeId": null,
+      "sourceOrder": 20005990,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 236,
+        "endYear": 236,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 4,
+        "original": "青龙四年"
+      },
+      "participants": [
+        {
+          "name": "曹阐",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹整",
+          "personId": "sgz-b20-16",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "郿",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0022",
+        "sectionId": "sgz-v20-s17",
+        "layer": "body",
+        "quote": "東安鄕公闡爲郿公"
+      },
+      "summary": "改以曹范弟曹阐为郿公，奉曹整后。"
+    },
+    {
+      "id": "sgz-v20-24-dfb6d069",
+      "category": "人物活动",
+      "title": "曹均奉叔父蓟恭公曹彬后",
+      "placeId": null,
+      "sourceOrder": 20006191,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "曹均封樊侯前"
+      },
+      "participants": [
+        {
+          "name": "曹均",
+          "personId": "sgz-b20-18",
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹彬",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0024",
+        "sectionId": "sgz-v20-s19",
+        "layer": "body",
+        "quote": "奉叔父薊恭公彬後"
+      },
+      "summary": "曹均奉叔父蓟恭公曹彬后。"
+    },
+    {
+      "id": "sgz-v20-24-ec4bc447",
+      "category": "人物活动",
+      "title": "曹均卒，子曹抗嗣",
+      "placeId": null,
+      "sourceOrder": 20006192,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 219,
+        "endYear": 219,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 24,
+        "original": "建安二十四年"
+      },
+      "participants": [
+        {
+          "name": "曹均",
+          "personId": "sgz-b20-18",
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹抗",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0024",
+        "sectionId": "sgz-v20-s19",
+        "layer": "body",
+        "quote": "二十四年薨。子抗嗣"
+      },
+      "summary": "曹均卒，子曹抗嗣。"
+    },
+    {
+      "id": "sgz-v20-24-1d4c27d8",
+      "category": "封爵",
+      "title": "曹均追进公爵，谥安",
+      "placeId": null,
+      "sourceOrder": 20006193,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年"
+      },
+      "participants": [
+        {
+          "name": "曹均",
+          "personId": "sgz-b20-18",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0024",
+        "sectionId": "sgz-v20-s19",
+        "layer": "body",
+        "quote": "追進公爵"
+      },
+      "summary": "曹均追进公爵，谥安。"
+    },
+    {
+      "id": "sgz-v20-24-eafa46af",
+      "category": "封爵",
+      "title": "曹抗徙封蓟公",
+      "placeId": null,
+      "sourceOrder": 20006194,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年"
+      },
+      "participants": [
+        {
+          "name": "曹抗",
+          "personId": null,
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "蓟",
+          "role": "封邑",
+          "placeId": "ji-han",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0024",
+        "sectionId": "sgz-v20-s19",
+        "layer": "body",
+        "quote": "徙封抗薊公"
+      },
+      "summary": "曹抗徙封蓟公。"
+    },
+    {
+      "id": "sgz-v20-24-4d5413f1",
+      "category": "封爵",
+      "title": "曹抗徙封屯留公",
+      "placeId": null,
+      "sourceOrder": 20006195,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 223,
+        "endYear": 223,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 4,
+        "original": "黄初四年"
+      },
+      "participants": [
+        {
+          "name": "曹抗",
+          "personId": null,
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "屯留",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0024",
+        "sectionId": "sgz-v20-s19",
+        "layer": "body",
+        "quote": "徙封屯留公"
+      },
+      "summary": "曹抗徙封屯留公。"
+    },
+    {
+      "id": "sgz-v20-24-9babc21d",
+      "category": "人物活动",
+      "title": "曹抗卒谥定公，子曹谌嗣",
+      "placeId": null,
+      "sourceOrder": 20006196,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 237,
+        "endYear": 237,
+        "polityId": "wei",
+        "era": "景初",
+        "eraYear": 1,
+        "original": "景初元年"
+      },
+      "participants": [
+        {
+          "name": "曹抗",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹谌",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0024",
+        "sectionId": "sgz-v20-s19",
+        "layer": "body",
+        "quote": "諡曰定公。子諶嗣"
+      },
+      "summary": "曹抗卒谥定公，子曹谌嗣。"
+    },
+    {
+      "id": "sgz-v20-26-9150bcdd",
+      "category": "人物活动",
+      "title": "曹徽奉叔公朗陵哀侯曹玉后",
+      "placeId": null,
+      "sourceOrder": 20006397,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "封历城侯前"
+      },
+      "participants": [
+        {
+          "name": "曹徽",
+          "personId": "sgz-b20-20",
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹玉",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0026",
+        "sectionId": "sgz-v20-s21",
+        "layer": "body",
+        "quote": "奉叔公朗陵哀侯玉後"
+      },
+      "summary": "曹徽奉叔公朗陵哀侯曹玉后。"
+    },
+    {
+      "id": "sgz-v20-26-3a13d60a",
+      "category": "封爵",
+      "title": "曹徽进公爵",
+      "placeId": null,
+      "sourceOrder": 20006398,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 221,
+        "endYear": 221,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 2,
+        "original": "黄初二年"
+      },
+      "participants": [
+        {
+          "name": "曹徽",
+          "personId": "sgz-b20-20",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0026",
+        "sectionId": "sgz-v20-s21",
+        "layer": "body",
+        "quote": "進爵爲公"
+      },
+      "summary": "曹徽进公爵。"
+    },
+    {
+      "id": "sgz-v20-26-3a43de1a",
+      "category": "封爵",
+      "title": "曹徽封庐江王",
+      "placeId": null,
+      "sourceOrder": 20006399,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年"
+      },
+      "participants": [
+        {
+          "name": "曹徽",
+          "personId": "sgz-b20-20",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "庐江",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0026",
+        "sectionId": "sgz-v20-s21",
+        "layer": "body",
+        "quote": "爲廬江王"
+      },
+      "summary": "曹徽封庐江王。"
+    },
+    {
+      "id": "sgz-v20-26-4f3003d5",
+      "category": "封爵",
+      "title": "曹徽徙封寿张王",
+      "placeId": null,
+      "sourceOrder": 20006400,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 223,
+        "endYear": 223,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 4,
+        "original": "黄初四年"
+      },
+      "participants": [
+        {
+          "name": "曹徽",
+          "personId": "sgz-b20-20",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "寿张",
+          "role": "封邑",
+          "placeId": "shouzhang",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0026",
+        "sectionId": "sgz-v20-s21",
+        "layer": "body",
+        "quote": "徙封壽張王"
+      },
+      "summary": "曹徽徙封寿张王。"
+    },
+    {
+      "id": "sgz-v20-26-8c9775af",
+      "category": "封爵",
+      "title": "曹徽改封寿张县",
+      "placeId": null,
+      "sourceOrder": 20006401,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 224,
+        "endYear": 224,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 5,
+        "original": "黄初五年"
+      },
+      "participants": [
+        {
+          "name": "曹徽",
+          "personId": "sgz-b20-20",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "寿张",
+          "role": "封邑",
+          "placeId": "shouzhang",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0026",
+        "sectionId": "sgz-v20-s21",
+        "layer": "body",
+        "quote": "改封壽張縣"
+      },
+      "summary": "曹徽改封寿张县。"
+    },
+    {
+      "id": "sgz-v20-26-b5f44004",
+      "category": "封爵",
+      "title": "曹徽改封东平",
+      "placeId": null,
+      "sourceOrder": 20006402,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 232,
+        "endYear": 232,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 6,
+        "original": "太和六年"
+      },
+      "participants": [
+        {
+          "name": "曹徽",
+          "personId": "sgz-b20-20",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "东平",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0026",
+        "sectionId": "sgz-v20-s21",
+        "layer": "body",
+        "quote": "改封東平"
+      },
+      "summary": "曹徽改封东平。"
+    },
+    {
+      "id": "sgz-v20-26-official",
+      "category": "人物活动",
+      "title": "曹徽令官属殴寿张县吏，削一县五百户，同年恢复",
+      "placeId": null,
+      "sourceOrder": 20006403,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 234,
+        "endYear": 234,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 2,
+        "original": "青龙二年"
+      },
+      "participants": [
+        {
+          "name": "曹徽",
+          "personId": "sgz-b20-20",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "寿张",
+          "role": "县吏所属",
+          "placeId": "shouzhang",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0026",
+        "sectionId": "sgz-v20-s21",
+        "layer": "body",
+        "quote": "徽使官屬撾壽張縣吏"
+      },
+      "summary": "曹徽令官属殴寿张县吏，削一县五百户，同年恢复。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 234,
+            "endYear": 234,
+            "polityId": "wei",
+            "era": "青龙",
+            "eraYear": 2,
+            "original": "青龙二年"
+          },
+          "participants": [
+            {
+              "name": "曹徽",
+              "personId": "sgz-b20-20",
+              "role": "相关人物",
+              "presence": "unspecified"
+            },
+            {
+              "name": "曹叡",
+              "personId": "p-0124",
+              "role": "相关人物",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [
+            {
+              "name": "寿张",
+              "role": "县吏所属",
+              "placeId": "shouzhang",
+              "precision": "historical-region"
+            }
+          ],
+          "citation": {
+            "volume": 20,
+            "paragraphId": "sgz-v20-p0015",
+            "sectionId": "sgz-v20-s12",
+            "layer": "body",
+            "quote": "復使屬官毆壽張吏"
+          },
+          "summary": "曹叡诫曹干书追述东平王令属官殴寿张吏事。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v20-26-a7068711",
+      "category": "封爵",
+      "title": "曹徽卒，曹翕嗣爵",
+      "placeId": null,
+      "sourceOrder": 20006405,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 242,
+        "endYear": 242,
+        "polityId": "wei",
+        "era": "正始",
+        "eraYear": 3,
+        "original": "正始三年"
+      },
+      "participants": [
+        {
+          "name": "曹徽",
+          "personId": "sgz-b20-20",
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹翕",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0026",
+        "sectionId": "sgz-v20-s21",
+        "layer": "body",
+        "quote": "正始三年薨。子翕嗣"
+      },
+      "summary": "曹徽卒，曹翕嗣爵。"
+    },
+    {
+      "id": "sgz-v20-26-291ee357",
+      "category": "人物活动",
+      "title": "曹翕遣世子曹琨奉表入朝，诏授世子印绶、加骑都尉并赐服钱",
+      "placeId": null,
+      "sourceOrder": 20006406,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 266,
+        "endYear": 266,
+        "polityId": "jin",
+        "era": "泰始",
+        "eraYear": 2,
+        "original": "泰始二年"
+      },
+      "participants": [
+        {
+          "name": "曹翕",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹琨",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0026",
+        "sectionId": "sgz-v20-s21",
+        "layer": "annotation",
+        "quote": "翕遣世子琨奉表來朝",
+        "annotationId": "sgz-v20-p0026-n01",
+        "citedWork": "裴松之案"
+      },
+      "summary": "曹翕遣世子曹琨奉表入朝，诏授世子印绶、加骑都尉并赐服钱。"
+    },
+    {
+      "id": "sgz-v20-26-004ec497",
+      "category": "人物活动",
+      "title": "曹翕撰解寒食散方，与皇甫谧所撰并行",
+      "placeId": null,
+      "sourceOrder": 20006407,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "未系撰年"
+      },
+      "participants": [
+        {
+          "name": "曹翕",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "皇甫谧",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0026",
+        "sectionId": "sgz-v20-s21",
+        "layer": "annotation",
+        "quote": "翕撰解寒食散方",
+        "annotationId": "sgz-v20-p0026-n01",
+        "citedWork": "裴松之案"
+      },
+      "summary": "曹翕撰解寒食散方，与皇甫谧所撰并行。"
+    },
+    {
+      "id": "sgz-v20-27-658d9926",
+      "category": "封爵",
+      "title": "曹茂改封平舆侯",
+      "placeId": null,
+      "sourceOrder": 20006508,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 218,
+        "endYear": 218,
+        "polityId": "han",
+        "era": "建安",
+        "eraYear": 23,
+        "original": "建安二十三年"
+      },
+      "participants": [
+        {
+          "name": "曹茂",
+          "personId": "sgz-b20-21",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "平舆",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0027",
+        "sectionId": "sgz-v20-s22",
+        "layer": "body",
+        "quote": "改封平輿侯"
+      },
+      "summary": "曹茂改封平舆侯。"
+    },
+    {
+      "id": "sgz-v20-27-adb98cd9",
+      "category": "封爵",
+      "title": "曹茂进爵徙乘氏公",
+      "placeId": null,
+      "sourceOrder": 20006509,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年"
+      },
+      "participants": [
+        {
+          "name": "曹茂",
+          "personId": "sgz-b20-21",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "乘氏",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0027",
+        "sectionId": "sgz-v20-s22",
+        "layer": "body",
+        "quote": "徙封乘氏公"
+      },
+      "summary": "曹茂进爵徙乘氏公。"
+    },
+    {
+      "id": "sgz-v20-27-1cc54a91",
+      "category": "封爵",
+      "title": "曹茂徙封中丘",
+      "placeId": null,
+      "sourceOrder": 20006510,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 226,
+        "endYear": 226,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 7,
+        "original": "黄初七年"
+      },
+      "participants": [
+        {
+          "name": "曹茂",
+          "personId": "sgz-b20-21",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "中丘",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0027",
+        "sectionId": "sgz-v20-s22",
+        "layer": "body",
+        "quote": "徙封中丘"
+      },
+      "summary": "曹茂徙封中丘。"
+    },
+    {
+      "id": "sgz-v20-27-liaocheng",
+      "category": "封爵",
+      "title": "曹茂徙聊城公，同年封王",
+      "placeId": null,
+      "sourceOrder": 20006511,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 227,
+        "endYear": 227,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 1,
+        "original": "太和元年"
+      },
+      "participants": [
+        {
+          "name": "曹茂",
+          "personId": "sgz-b20-21",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "聊城",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0027",
+        "sectionId": "sgz-v20-s22",
+        "layer": "body",
+        "quote": "徙封聊城公，其年爲王"
+      },
+      "summary": "曹茂徙聊城公，同年封王。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "exact",
+            "startYear": 227,
+            "endYear": 227,
+            "polityId": "wei",
+            "era": "太和",
+            "eraYear": 1,
+            "original": "太和元年"
+          },
+          "participants": [
+            {
+              "name": "曹茂",
+              "personId": "sgz-b20-21",
+              "role": "传主",
+              "presence": "unspecified"
+            },
+            {
+              "name": "曹叡",
+              "personId": "p-0124",
+              "role": "相关人物",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [
+            {
+              "name": "聊城",
+              "role": "封邑",
+              "placeId": null,
+              "precision": "unknown"
+            }
+          ],
+          "citation": {
+            "volume": 20,
+            "paragraphId": "sgz-v20-p0028",
+            "sectionId": "sgz-v20-s22",
+            "layer": "body",
+            "quote": "今封茂爲聊城王"
+          },
+          "summary": "明帝诏称太皇太后数次为曹茂进言，乃封为王。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v20-29-a5cfe882",
+      "category": "封爵",
+      "title": "曹茂改封曲阳王",
+      "placeId": null,
+      "sourceOrder": 20006713,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 232,
+        "endYear": 232,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 6,
+        "original": "太和六年"
+      },
+      "participants": [
+        {
+          "name": "曹茂",
+          "personId": "sgz-b20-21",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "曲阳",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0029",
+        "sectionId": "sgz-v20-s22",
+        "layer": "body",
+        "quote": "改封曲陽王"
+      },
+      "summary": "曹茂改封曲阳王。"
+    },
+    {
+      "id": "sgz-v20-29-73311f97",
+      "category": "人物活动",
+      "title": "曹茂在曹徽卒后称病未发哀，削一县五百户",
+      "placeId": null,
+      "sourceOrder": 20006714,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 242,
+        "endYear": 242,
+        "polityId": "wei",
+        "era": "正始",
+        "eraYear": 3,
+        "original": "正始三年"
+      },
+      "participants": [
+        {
+          "name": "曹茂",
+          "personId": "sgz-b20-21",
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹徽",
+          "personId": "sgz-b20-20",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0029",
+        "sectionId": "sgz-v20-s22",
+        "layer": "body",
+        "quote": "茂稱嗌痛，不肯發哀"
+      },
+      "summary": "曹茂在曹徽卒后称病未发哀，削一县五百户。"
+    },
+    {
+      "id": "sgz-v20-29-966f15eb",
+      "category": "封爵",
+      "title": "曹茂徙封乐陵，复所削户并增七百户",
+      "placeId": null,
+      "sourceOrder": 20006715,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 244,
+        "endYear": 244,
+        "polityId": "wei",
+        "era": "正始",
+        "eraYear": 5,
+        "original": "正始五年"
+      },
+      "participants": [
+        {
+          "name": "曹茂",
+          "personId": "sgz-b20-21",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "乐陵",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0029",
+        "sectionId": "sgz-v20-s22",
+        "layer": "body",
+        "quote": "詔以茂租奉少"
+      },
+      "summary": "曹茂徙封乐陵，复所削户并增七百户。"
+    },
+    {
+      "id": "sgz-v20-31-301142a7",
+      "category": "人物活动",
+      "title": "曹协追改号谥为赞哀王",
+      "placeId": null,
+      "sourceOrder": 20006916,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 234,
+        "endYear": 234,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 2,
+        "original": "青龙二年"
+      },
+      "participants": [
+        {
+          "name": "曹协",
+          "personId": "sgz-b20-22",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0031",
+        "sectionId": "sgz-v20-s24",
+        "layer": "body",
+        "quote": "更追改號諡"
+      },
+      "summary": "曹协追改号谥为赞哀王。"
+    },
+    {
+      "id": "sgz-v20-31-65d9d533",
+      "category": "人物活动",
+      "title": "曹寻继曹协",
+      "placeId": null,
+      "sourceOrder": 20006917,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 235,
+        "endYear": 235,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 3,
+        "original": "青龙三年"
+      },
+      "participants": [
+        {
+          "name": "曹寻",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0031",
+        "sectionId": "sgz-v20-s24",
+        "layer": "body",
+        "quote": "子殤王尋嗣"
+      },
+      "summary": "曹寻继曹协。"
+    },
+    {
+      "id": "sgz-v20-31-57dffcdc",
+      "category": "封爵",
+      "title": "赞殇王曹寻的食邑增至三千户",
+      "placeId": null,
+      "sourceOrder": 20006918,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 239,
+        "endYear": 239,
+        "polityId": "wei",
+        "era": "景初",
+        "eraYear": 3,
+        "original": "景初三年"
+      },
+      "participants": [
+        {
+          "name": "曹寻",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0031",
+        "sectionId": "sgz-v20-s24",
+        "layer": "body",
+        "quote": "增戸五百"
+      },
+      "summary": "曹寻增邑五百户，合三千户。"
+    },
+    {
+      "id": "sgz-v20-31-c51338c2",
+      "category": "人物活动",
+      "title": "曹寻卒无子，国除",
+      "placeId": null,
+      "sourceOrder": 20006919,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 248,
+        "endYear": 248,
+        "polityId": "wei",
+        "era": "正始",
+        "eraYear": 9,
+        "original": "正始九年"
+      },
+      "participants": [
+        {
+          "name": "曹寻",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0031",
+        "sectionId": "sgz-v20-s24",
+        "layer": "body",
+        "quote": "正始九年薨"
+      },
+      "summary": "曹寻卒无子，国除。"
+    },
+    {
+      "id": "sgz-v20-32-095569dc",
+      "category": "封爵",
+      "title": "曹蕤改封北海",
+      "placeId": null,
+      "sourceOrder": 20007020,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 232,
+        "endYear": 232,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 6,
+        "original": "太和六年"
+      },
+      "participants": [
+        {
+          "name": "曹蕤",
+          "personId": "sgz-b20-23",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "北海",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0032",
+        "sectionId": "sgz-v20-s25",
+        "layer": "body",
+        "quote": "改封北海"
+      },
+      "summary": "曹蕤改封北海。"
+    },
+    {
+      "id": "sgz-v20-32-b210a80d",
+      "category": "人物活动",
+      "title": "曹蕤卒",
+      "placeId": null,
+      "sourceOrder": 20007021,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 233,
+        "endYear": 233,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 1,
+        "original": "青龙元年"
+      },
+      "participants": [
+        {
+          "name": "曹蕤",
+          "personId": "sgz-b20-23",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0032",
+        "sectionId": "sgz-v20-s25",
+        "layer": "body",
+        "quote": "靑龍元年薨"
+      },
+      "summary": "曹蕤卒。"
+    },
+    {
+      "id": "sgz-v20-32-bcee760c",
+      "category": "封爵",
+      "title": "琅邪王子曹赞奉曹蕤后，封昌乡公",
+      "placeId": null,
+      "sourceOrder": 20007022,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 234,
+        "endYear": 234,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 2,
+        "original": "青龙二年"
+      },
+      "participants": [
+        {
+          "name": "曹赞（琅邪王子）",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹蕤",
+          "personId": "sgz-b20-23",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "昌乡",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0032",
+        "sectionId": "sgz-v20-s25",
+        "layer": "body",
+        "quote": "琅邪王子贊奉蕤後"
+      },
+      "summary": "琅邪王子曹赞奉曹蕤后，封昌乡公。"
+    },
+    {
+      "id": "sgz-v20-32-47269b1f",
+      "category": "人物活动",
+      "title": "曹赞立为饶安王",
+      "placeId": null,
+      "sourceOrder": 20007023,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 238,
+        "endYear": 238,
+        "polityId": "wei",
+        "era": "景初",
+        "eraYear": 2,
+        "original": "景初二年"
+      },
+      "participants": [
+        {
+          "name": "曹赞（琅邪王子）",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "饶安",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0032",
+        "sectionId": "sgz-v20-s25",
+        "layer": "body",
+        "quote": "立爲饒安王"
+      },
+      "summary": "曹赞立为饶安王。"
+    },
+    {
+      "id": "sgz-v20-32-e5668597",
+      "category": "封爵",
+      "title": "曹赞徙封文安",
+      "placeId": null,
+      "sourceOrder": 20007024,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 246,
+        "endYear": 246,
+        "polityId": "wei",
+        "era": "正始",
+        "eraYear": 7,
+        "original": "正始七年"
+      },
+      "participants": [
+        {
+          "name": "曹赞（琅邪王子）",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "文安",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0032",
+        "sectionId": "sgz-v20-s25",
+        "layer": "body",
+        "quote": "徙封文安"
+      },
+      "summary": "曹赞徙封文安。"
+    },
+    {
+      "id": "sgz-v20-33-b794c1cb",
+      "category": "人物活动",
+      "title": "曹鉴卒后十年赐谥",
+      "placeId": null,
+      "sourceOrder": 20007125,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 235,
+        "endYear": 235,
+        "polityId": "wei",
+        "era": "青龙",
+        "eraYear": 3,
+        "original": "青龙三年"
+      },
+      "participants": [
+        {
+          "name": "曹鉴",
+          "personId": "sgz-b20-24",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0033",
+        "sectionId": "sgz-v20-s26",
+        "layer": "body",
+        "quote": "靑龍三年賜諡"
+      },
+      "summary": "曹鉴卒后十年赐谥。"
+    },
+    {
+      "id": "sgz-v20-34-2541d42e",
+      "category": "封爵",
+      "title": "曹霖改封馆陶县",
+      "placeId": null,
+      "sourceOrder": 20007226,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 225,
+        "endYear": 225,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 6,
+        "original": "黄初六年"
+      },
+      "participants": [
+        {
+          "name": "曹霖",
+          "personId": "sgz-b20-25",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "馆陶",
+          "role": "封邑",
+          "placeId": "eh-wei-08",
+          "precision": "historical-region"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0034",
+        "sectionId": "sgz-v20-s27",
+        "layer": "body",
+        "quote": "改封館陶縣"
+      },
+      "summary": "曹霖改封馆陶县。"
+    },
+    {
+      "id": "sgz-v20-34-8579d544",
+      "category": "人物活动",
+      "title": "明帝厚待曹霖，本传记曹霖多残害婢妾",
+      "placeId": null,
+      "sourceOrder": 20007227,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "sequence",
+        "startYear": null,
+        "endYear": null,
+        "original": "明帝即位后"
+      },
+      "participants": [
+        {
+          "name": "曹霖",
+          "personId": "sgz-b20-25",
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹叡",
+          "personId": "p-0124",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0034",
+        "sectionId": "sgz-v20-s27",
+        "layer": "body",
+        "quote": "婢妾之間，多所殘害"
+      },
+      "summary": "明帝厚待曹霖，本传记曹霖多残害婢妾。"
+    },
+    {
+      "id": "sgz-v20-34-44d95b76",
+      "category": "封爵",
+      "title": "曹霖改封东海",
+      "placeId": null,
+      "sourceOrder": 20007228,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 232,
+        "endYear": 232,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 6,
+        "original": "太和六年"
+      },
+      "participants": [
+        {
+          "name": "曹霖",
+          "personId": "sgz-b20-25",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "东海",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0034",
+        "sectionId": "sgz-v20-s27",
+        "layer": "body",
+        "quote": "改封東海"
+      },
+      "summary": "曹霖改封东海。"
+    },
+    {
+      "id": "sgz-v20-34-21ee446c",
+      "category": "封爵",
+      "title": "曹霖卒，曹启嗣爵",
+      "placeId": null,
+      "sourceOrder": 20007229,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 249,
+        "endYear": 249,
+        "polityId": "wei",
+        "era": "嘉平",
+        "eraYear": 1,
+        "original": "嘉平元年"
+      },
+      "participants": [
+        {
+          "name": "曹霖",
+          "personId": "sgz-b20-25",
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹启",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0034",
+        "sectionId": "sgz-v20-s27",
+        "layer": "body",
+        "quote": "嘉平元年薨。子啓嗣"
+      },
+      "summary": "曹霖卒，曹启嗣爵。"
+    },
+    {
+      "id": "sgz-v20-35-c72e999d",
+      "category": "人物活动",
+      "title": "曹礼改为京兆王",
+      "placeId": null,
+      "sourceOrder": 20007330,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年"
+      },
+      "participants": [
+        {
+          "name": "曹礼",
+          "personId": "sgz-b20-26",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "京兆",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0035",
+        "sectionId": "sgz-v20-s28",
+        "layer": "body",
+        "quote": "改爲京兆王"
+      },
+      "summary": "曹礼改为京兆王。"
+    },
+    {
+      "id": "sgz-v20-35-90473f0d",
+      "category": "封爵",
+      "title": "曹礼改封元城王",
+      "placeId": null,
+      "sourceOrder": 20007331,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 225,
+        "endYear": 225,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 6,
+        "original": "黄初六年"
+      },
+      "participants": [
+        {
+          "name": "曹礼",
+          "personId": "sgz-b20-26",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "元城",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0035",
+        "sectionId": "sgz-v20-s28",
+        "layer": "body",
+        "quote": "改封元城王"
+      },
+      "summary": "曹礼改封元城王。"
+    },
+    {
+      "id": "sgz-v20-35-94c50304",
+      "category": "人物活动",
+      "title": "曹礼卒",
+      "placeId": null,
+      "sourceOrder": 20007332,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 229,
+        "endYear": 229,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 3,
+        "original": "太和三年"
+      },
+      "participants": [
+        {
+          "name": "曹礼",
+          "personId": "sgz-b20-26",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0035",
+        "sectionId": "sgz-v20-s28",
+        "layer": "body",
+        "quote": "太和三年薨"
+      },
+      "summary": "曹礼卒。"
+    },
+    {
+      "id": "sgz-v20-35-a5e752bb",
+      "category": "人物活动",
+      "title": "任城王曹楷子曹悌奉曹礼后",
+      "placeId": null,
+      "sourceOrder": 20007333,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 231,
+        "endYear": 231,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 5,
+        "original": "太和五年"
+      },
+      "participants": [
+        {
+          "name": "曹悌",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹楷",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹礼",
+          "personId": "sgz-b20-26",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0035",
+        "sectionId": "sgz-v20-s28",
+        "layer": "body",
+        "quote": "以任城王楷子悌嗣禮後"
+      },
+      "summary": "任城王曹楷子曹悌奉曹礼后。"
+    },
+    {
+      "id": "sgz-v20-35-34eeb319",
+      "category": "封爵",
+      "title": "曹悌改封梁王",
+      "placeId": null,
+      "sourceOrder": 20007334,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 232,
+        "endYear": 232,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 6,
+        "original": "太和六年"
+      },
+      "participants": [
+        {
+          "name": "曹悌",
+          "personId": null,
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "梁",
+          "role": "封邑",
+          "placeId": "sgz-v01-site-liang",
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0035",
+        "sectionId": "sgz-v20-s28",
+        "layer": "body",
+        "quote": "改封梁王"
+      },
+      "summary": "曹悌改封梁王。"
+    },
+    {
+      "id": "sgz-v20-36-1502e07e",
+      "category": "人物活动",
+      "title": "曹邕进淮南王，以九江郡为国",
+      "placeId": null,
+      "sourceOrder": 20007435,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 222,
+        "endYear": 222,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 3,
+        "original": "黄初三年"
+      },
+      "participants": [
+        {
+          "name": "曹邕",
+          "personId": "sgz-b20-27",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "九江",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0036",
+        "sectionId": "sgz-v20-s29",
+        "layer": "body",
+        "quote": "進爲淮南王"
+      },
+      "summary": "曹邕进淮南王，以九江郡为国。"
+    },
+    {
+      "id": "sgz-v20-36-85f6c25b",
+      "category": "封爵",
+      "title": "曹邕改封陈",
+      "placeId": null,
+      "sourceOrder": 20007436,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 223,
+        "endYear": 223,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 4,
+        "original": "黄初四年"
+      },
+      "participants": [
+        {
+          "name": "曹邕",
+          "personId": "sgz-b20-27",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "陈",
+          "role": "封邑",
+          "placeId": "sgz-v01-site-chen",
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0036",
+        "sectionId": "sgz-v20-s29",
+        "layer": "body",
+        "quote": "改封陳"
+      },
+      "summary": "曹邕改封陈。"
+    },
+    {
+      "id": "sgz-v20-36-651c902f",
+      "category": "封爵",
+      "title": "曹邕改封邯郸",
+      "placeId": null,
+      "sourceOrder": 20007437,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 225,
+        "endYear": 225,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 6,
+        "original": "黄初六年"
+      },
+      "participants": [
+        {
+          "name": "曹邕",
+          "personId": "sgz-b20-27",
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "邯郸",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0036",
+        "sectionId": "sgz-v20-s29",
+        "layer": "body",
+        "quote": "改封邯鄲"
+      },
+      "summary": "曹邕改封邯郸。"
+    },
+    {
+      "id": "sgz-v20-36-94c50304",
+      "category": "人物活动",
+      "title": "曹邕卒",
+      "placeId": null,
+      "sourceOrder": 20007438,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 229,
+        "endYear": 229,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 3,
+        "original": "太和三年"
+      },
+      "participants": [
+        {
+          "name": "曹邕",
+          "personId": "sgz-b20-27",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0036",
+        "sectionId": "sgz-v20-s29",
+        "layer": "body",
+        "quote": "太和三年薨"
+      },
+      "summary": "曹邕卒。"
+    },
+    {
+      "id": "sgz-v20-36-a5f731ef",
+      "category": "人物活动",
+      "title": "曹楷子曹温奉曹邕后",
+      "placeId": null,
+      "sourceOrder": 20007439,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 231,
+        "endYear": 231,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 5,
+        "original": "太和五年"
+      },
+      "participants": [
+        {
+          "name": "曹温",
+          "personId": null,
+          "role": "传主",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹楷",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹邕",
+          "personId": "sgz-b20-27",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0036",
+        "sectionId": "sgz-v20-s29",
+        "layer": "body",
+        "quote": "以任城王楷子温嗣邕後"
+      },
+      "summary": "曹楷子曹温奉曹邕后。"
+    },
+    {
+      "id": "sgz-v20-36-ef6aa61f",
+      "category": "封爵",
+      "title": "曹温改封鲁阳",
+      "placeId": null,
+      "sourceOrder": 20007440,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 232,
+        "endYear": 232,
+        "polityId": "wei",
+        "era": "太和",
+        "eraYear": 6,
+        "original": "太和六年"
+      },
+      "participants": [
+        {
+          "name": "曹温",
+          "personId": null,
+          "role": "受封",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [
+        {
+          "name": "鲁阳",
+          "role": "封邑",
+          "placeId": null,
+          "precision": "unknown"
+        }
+      ],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0036",
+        "sectionId": "sgz-v20-s29",
+        "layer": "body",
+        "quote": "改封魯陽"
+      },
+      "summary": "曹温改封鲁阳。"
+    },
+    {
+      "id": "sgz-v20-40-memorial",
+      "category": "封爵",
+      "title": "宗室曹冏上书论魏封建，主张亲疏并用",
+      "placeId": null,
+      "sourceOrder": 20007841,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "approximate",
+        "startYear": 243,
+        "endYear": 243,
+        "original": "据自魏兴二十四年推估"
+      },
+      "participants": [
+        {
+          "name": "曹冏（上书宗室）",
+          "personId": null,
+          "role": "相关人物",
+          "presence": "unspecified"
+        },
+        {
+          "name": "曹爽",
+          "personId": "p-0141",
+          "role": "相关人物",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0040",
+        "sectionId": "sgz-v20-s32",
+        "layer": "annotation",
+        "quote": "宗室曹冏上書",
+        "annotationId": "sgz-v20-p0040-n01",
+        "citedWork": "《魏氏春秋》"
+      },
+      "summary": "宗室曹冏上书论魏封建，主张亲疏并用。",
+      "supportingEvidence": [
+        {
+          "time": {
+            "precision": "approximate",
+            "startYear": 243,
+            "endYear": 243,
+            "original": "据自魏兴二十四年推估"
+          },
+          "participants": [
+            {
+              "name": "曹冏（上书宗室）",
+              "personId": null,
+              "role": "相关人物",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 20,
+            "paragraphId": "sgz-v20-p0046",
+            "sectionId": "sgz-v20-s32",
+            "layer": "annotation",
+            "quote": "於今二十有四年矣",
+            "annotationId": "sgz-v20-p0046-n01",
+            "citedWork": "《魏氏春秋》"
+          },
+          "summary": "曹冏以魏兴二十四年自述论时，批评宗室缺乏实任。"
+        },
+        {
+          "time": {
+            "precision": "sequence",
+            "startYear": null,
+            "endYear": null,
+            "original": "曹冏上书时"
+          },
+          "participants": [
+            {
+              "name": "曹冏（上书宗室）",
+              "personId": null,
+              "role": "相关人物",
+              "presence": "unspecified"
+            },
+            {
+              "name": "曹爽",
+              "personId": "p-0141",
+              "role": "相关人物",
+              "presence": "unspecified"
+            }
+          ],
+          "locations": [],
+          "citation": {
+            "volume": 20,
+            "paragraphId": "sgz-v20-p0047",
+            "sectionId": "sgz-v20-s32",
+            "layer": "annotation",
+            "quote": "爽不能納",
+            "annotationId": "sgz-v20-p0047-n01",
+            "citedWork": "《魏氏春秋》"
+          },
+          "summary": "引书称曹冏希望感悟曹爽，其议未获采纳。"
+        }
+      ]
+    },
+    {
+      "id": "sgz-v20-17-a4d7087f",
+      "category": "人物活动",
+      "title": "曹上早卒，无后",
+      "placeId": null,
+      "sourceOrder": 20005544,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "本传仅称早薨"
+      },
+      "participants": [
+        {
+          "name": "曹上",
+          "personId": "sgz-b20-12",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0017",
+        "sectionId": "sgz-v20-s13",
+        "layer": "body",
+        "quote": "早薨"
+      },
+      "summary": "曹上早卒，无后。"
+    },
+    {
+      "id": "sgz-v20-20-a4d7087f",
+      "category": "人物活动",
+      "title": "曹勤早卒，无后",
+      "placeId": null,
+      "sourceOrder": 20005845,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "本传仅称早薨"
+      },
+      "participants": [
+        {
+          "name": "曹勤",
+          "personId": "sgz-b20-14",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0020",
+        "sectionId": "sgz-v20-s15",
+        "layer": "body",
+        "quote": "早薨"
+      },
+      "summary": "曹勤早卒，无后。"
+    },
+    {
+      "id": "sgz-v20-21-a4d7087f",
+      "category": "人物活动",
+      "title": "曹乘早卒，无后",
+      "placeId": null,
+      "sourceOrder": 20005946,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "本传仅称早薨"
+      },
+      "participants": [
+        {
+          "name": "曹乘",
+          "personId": "sgz-b20-15",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0021",
+        "sectionId": "sgz-v20-s16",
+        "layer": "body",
+        "quote": "早薨"
+      },
+      "summary": "曹乘早卒，无后。"
+    },
+    {
+      "id": "sgz-v20-23-a4d7087f",
+      "category": "人物活动",
+      "title": "曹京早卒，无后",
+      "placeId": null,
+      "sourceOrder": 20006147,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "本传仅称早薨"
+      },
+      "participants": [
+        {
+          "name": "曹京",
+          "personId": "sgz-b20-17",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0023",
+        "sectionId": "sgz-v20-s18",
+        "layer": "body",
+        "quote": "早薨"
+      },
+      "summary": "曹京早卒，无后。"
+    },
+    {
+      "id": "sgz-v20-25-a4d7087f",
+      "category": "人物活动",
+      "title": "曹棘早卒，无后",
+      "placeId": null,
+      "sourceOrder": 20006348,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "本传仅称早薨"
+      },
+      "participants": [
+        {
+          "name": "曹棘",
+          "personId": "sgz-b20-19",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0025",
+        "sectionId": "sgz-v20-s20",
+        "layer": "body",
+        "quote": "早薨"
+      },
+      "summary": "曹棘早卒，无后。"
+    },
+    {
+      "id": "sgz-v20-31-a4d7087f",
+      "category": "人物活动",
+      "title": "曹协早卒",
+      "placeId": null,
+      "sourceOrder": 20006949,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "unknown",
+        "startYear": null,
+        "endYear": null,
+        "original": "本传仅称早薨"
+      },
+      "participants": [
+        {
+          "name": "曹协",
+          "personId": "sgz-b20-22",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0031",
+        "sectionId": "sgz-v20-s24",
+        "layer": "body",
+        "quote": "早薨"
+      },
+      "summary": "曹协早卒。"
+    },
+    {
+      "id": "sgz-v20-37-f5fdfc69",
+      "category": "人物活动",
+      "title": "曹贡黄初四年卒，无子，国除",
+      "placeId": null,
+      "sourceOrder": 20007550,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 223,
+        "endYear": 223,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 4,
+        "original": "黄初四年"
+      },
+      "participants": [
+        {
+          "name": "曹贡",
+          "personId": "sgz-b20-28",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0037",
+        "sectionId": "sgz-v20-s30",
+        "layer": "body",
+        "quote": "四年薨。無子。國除"
+      },
+      "summary": "曹贡黄初四年卒，无子，国除。"
+    },
+    {
+      "id": "sgz-v20-38-f5fdfc69",
+      "category": "人物活动",
+      "title": "广平哀王曹俨身后无嗣，封国撤除",
+      "placeId": null,
+      "sourceOrder": 20007651,
+      "reviewStatus": "原文定位，待专题复核",
+      "time": {
+        "precision": "exact",
+        "startYear": 223,
+        "endYear": 223,
+        "polityId": "wei",
+        "era": "黄初",
+        "eraYear": 4,
+        "original": "黄初四年"
+      },
+      "participants": [
+        {
+          "name": "曹俨",
+          "personId": "sgz-b20-29",
+          "role": "传主",
+          "presence": "unspecified"
+        }
+      ],
+      "locations": [],
+      "citation": {
+        "volume": 20,
+        "paragraphId": "sgz-v20-p0038",
+        "sectionId": "sgz-v20-s31",
+        "layer": "body",
+        "quote": "四年薨。無子。國除"
+      },
+      "summary": "曹俨黄初四年卒，无子，国除。"
     }
   ],
   "existingEvidence": {
@@ -152519,6 +159613,53 @@
           "quote": "從至宛，降張繡。繡復叛"
         },
         "summary": "于禁随曹操至宛，张绣先降后反，曹军退向舞阴。"
+      },
+      {
+        "time": {
+          "precision": "exact",
+          "startYear": 197,
+          "endYear": 197,
+          "polityId": "han",
+          "era": "建安",
+          "eraYear": 2,
+          "original": "建安二年"
+        },
+        "participants": [
+          {
+            "name": "曹昂",
+            "personId": "p-0055",
+            "role": "在场",
+            "presence": "attested"
+          },
+          {
+            "name": "张绣",
+            "personId": "p-0054",
+            "role": "相关人物",
+            "presence": "unspecified"
+          },
+          {
+            "name": "曹操",
+            "personId": "person-6",
+            "role": "相关人物",
+            "presence": "unspecified"
+          }
+        ],
+        "locations": [
+          {
+            "name": "宛",
+            "role": "现场",
+            "placeId": "wan",
+            "precision": "historical-region"
+          }
+        ],
+        "citation": {
+          "volume": 20,
+          "paragraphId": "sgz-v20-p0002",
+          "sectionId": "sgz-v20-s02",
+          "layer": "body",
+          "quote": "隨太祖南征"
+        },
+        "summary": "曹昂随曹操南征，死于张绣之乱。"
       }
     ],
     "yuan-shu-dies": [
@@ -157653,6 +164794,53 @@
           "citedWork": "《魏略》"
         },
         "summary": "《魏略》追记令狐愚家属因废立之谋遇诛，令狐邵子令狐华以疏属免坐。"
+      },
+      {
+        "time": {
+          "precision": "exact",
+          "startYear": 249,
+          "endYear": 249,
+          "polityId": "wei",
+          "era": "嘉平",
+          "eraYear": 1,
+          "original": "嘉平元年"
+        },
+        "participants": [
+          {
+            "name": "曹彪",
+            "personId": "p-0146",
+            "role": "传主",
+            "presence": "unspecified"
+          },
+          {
+            "name": "王凌",
+            "personId": "p-0145",
+            "role": "相关人物",
+            "presence": "unspecified"
+          },
+          {
+            "name": "令狐愚",
+            "personId": "p-0147",
+            "role": "相关人物",
+            "presence": "unspecified"
+          }
+        ],
+        "locations": [
+          {
+            "name": "许昌",
+            "role": "意向",
+            "placeId": "xu",
+            "precision": "historical-region"
+          }
+        ],
+        "citation": {
+          "volume": 20,
+          "paragraphId": "sgz-v20-p0018",
+          "sectionId": "sgz-v20-s14",
+          "layer": "body",
+          "quote": "謀迎彪都許昌"
+        },
+        "summary": "令狐愚与王凌谋迎曹彪都许昌。"
       }
     ],
     "dongxing": [
